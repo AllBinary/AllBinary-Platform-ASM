@@ -1,0 +1,228 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.user.commerce.money.payment
+; jclass PaymentFactory extends Object
+f_PaymentFactory__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_PaymentFactory__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_PaymentFactory__sinit], 1
+    call f_Object__clinit ; jsig >I
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_PaymentFactory__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_PaymentFactory__init_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_Object__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_PaymentFactory__initFields ; jsig I>I
+    add rsp, 8
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_PaymentFactory__new_0: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_PaymentFactory__clinit ; jsig >I
+    push jcid_PaymentFactory
+    push jsize_PaymentFactory
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_PaymentFactory__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 58dc2d20170c70d70828 14 80 97 121 109 101 110 116 70 97 99 116 111 114 121
+f_PaymentFactory__s_getInstance_1__pO: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 32
+    call f_PaymentFactory__clinit ; jsig >I
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+.L2:
+    push qword [rbp-8]
+    call f_Payment__new_1 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    jmp .L1
+    jmp .L2
+.L1:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L3:
+    test rax, rax
+    jz .L4
+    mov rax, [g_jexc]
+    mov [rbp-24], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_FACTORYERROR ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    push qword [rbp-16]
+    push qword [rbp-32]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_58dc2d20170c70d70828 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_put_4__hSSSU ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+.L6:
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_PaymentFactory__sinit: dq 0
+section .text
+

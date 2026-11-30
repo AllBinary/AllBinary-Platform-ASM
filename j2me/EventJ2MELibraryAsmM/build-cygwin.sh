@@ -1,0 +1,147 @@
+#!/usr/bin/env bash
+
+# Checks the x86-64 assembly (NASM, win64) files the ASM converter generated. The files are the Goose converter's output
+# translated to NASM, so a project is one program like Goose: the runtime (allbinary_java.asm and the class files), the
+# assembly of the dependencies (META-INF/asm/src of their jars) and this project are copied to one tree and
+# AsmProgramGenerator writes jprogram.asm (class id constants, every file, method dispatchers, field accessors, jisa,
+# jclassname, the String literals, the entry jmain, and stubs for members of classes of dependencies Maven does not add,
+# which are reported). The check, with no executable written:
+# - AsmProgramGenerator: a missing class, an unresolved member (method, field, inherited or unqualified name), a call
+#   whose argument count or kinds (integer, f64, bool) differ from the definition, or a function defined twice fails,
+# - nasm -f win64 assembles the program to an object file: a syntax error or a label no file defines fails,
+# - ld links the object with kernel32 to NUL: an external (operating system) function that does not resolve fails; the
+#   only accepted ld message is the one about the NUL output it can not finish, so nothing is written.
+# This project's sources are written to <output>/src.
+# Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
+
+set -uo pipefail
+
+export PATH="/usr/local/bin:/usr/bin:/bin:$PATH"
+export LC_ALL=C
+
+source_dir="$(cygpath -u "$1")"
+output_dir="$(cygpath -u "$2")"
+object_dir="$(cygpath -u "$3")"
+dependency_dir="$(cygpath -u "$4")"
+runtime_dir="$(cygpath -u "$5")"
+compiler="$(cygpath -u "$6")"
+read -r -a compiler_flags <<< "$7"
+artifact="$8"
+fail_on_error="${9:-true}"
+generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/asm/AsmProgramGenerator.java"
+# ld and the kernel32 import library of the same MinGW tool folder as nasm (Strawberry Perl's c/bin)
+linker="$(dirname "$compiler")/ld.exe"
+libraries="$(cygpath -m "$(dirname "$compiler")/../x86_64-w64-mingw32/lib")"
+
+if [ ! -d "$source_dir" ]; then
+    echo "No ASM sources: $source_dir"
+    exit 0
+fi
+
+rm -rf "$output_dir" "$object_dir"
+tree="$object_dir/tree"
+mkdir -p "$output_dir/src" "$output_dir/modules/$artifact" "$tree"
+cp -R "$source_dir/." "$output_dir/src/"
+# The sources again under modules/<artifactId>: all dependency jars are unpacked into one folder, so a class two modules
+# have (a platform variant and its No*/Null*/None* stub) is only told apart there
+cp -R "$source_dir/." "$output_dir/modules/$artifact/"
+cp -R "$runtime_dir/." "$tree/"
+if [ -d "$dependency_dir/src" ]; then
+    cp -R "$dependency_dir/src/." "$tree/"
+fi
+# A file more dependency modules have: the one of a module that is not a No*/Null*/None* stub, else the one with more
+# functions (a superset satisfies code written against the smaller one), as for Goose
+if [ -d "$dependency_dir/modules" ]; then
+    perl -e '
+        use strict;
+        my ($modules, $target) = @ARGV;
+        my %candidates;
+        opendir(my $dir, $modules) or exit 0;
+        my @names = sort grep { !/^\./ && -d "$modules/$_" } readdir($dir);
+        closedir($dir);
+        for my $module (@names) {
+            my @stack = ("");
+            while (@stack) {
+                my $relative = shift @stack;
+                my $path = $relative eq "" ? "$modules/$module" : "$modules/$module/$relative";
+                if (-d $path) {
+                    opendir(my $sub, $path) or next;
+                    push @stack, map { $relative eq "" ? $_ : "$relative/$_" } grep { !/^\./ } readdir($sub);
+                    closedir($sub);
+                } elsif ($relative =~ /\.asm$/) {
+                    push @{$candidates{$relative}}, $module;
+                }
+            }
+        }
+        sub stub { return $_[0] =~ /^(No|Null|None)[A-Z]/ ? 1 : 0; }
+        sub members {
+            my ($file) = @_;
+            open(my $in, "<", $file) or return 0;
+            my $count = 0;
+            while (my $line = <$in>) { $count++ if $line =~ /^f_/; }
+            close($in);
+            return $count;
+        }
+        for my $relative (sort keys %candidates) {
+            my @list = @{$candidates{$relative}};
+            next if @list < 2;
+            my $best = $list[0];
+            for my $module (@list[1..$#list]) {
+                my ($a, $b) = (stub($best), stub($module));
+                if ($a != $b) {
+                    $best = $module if $a;
+                } elsif (members("$modules/$module/$relative") > members("$modules/$best/$relative")) {
+                    $best = $module;
+                }
+            }
+            print "Asm duplicate file $relative: using $best (of @list)\n";
+            system("cp", "$modules/$best/$relative", "$target/$relative");
+        }
+    ' "$dependency_dir/modules" "$tree"
+fi
+cp -R "$source_dir/." "$tree/"
+echo "ASM files: $(find "$source_dir" -type f -name '*.asm' | wc -l)"
+
+# A deep project folder plus a deep package can pass the Windows 260 character path limit, so the program is made in a
+# short temporary copy of the tree
+short_tree="$(mktemp -d /tmp/asmXXXXXX)"
+trap 'rm -rf "$short_tree"' EXIT
+cp -R "$tree/." "$short_tree/"
+cd "$short_tree" || exit 1
+generated="$(java "$generator" . jprogram.asm)" || { echo "$generated"; exit 1; }
+echo "$generated" | grep -v '^Asm program: same name interface'
+# The classes the program has, so an optional dependency adder adds only classes no file defines
+grep -h -o -E "^; j(class|interface) [A-Za-z0-9_]+" -r --include='*.asm' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+cp jprogram.asm "$object_dir/"
+
+# nasm: the whole program to one win64 object file (-O0: no jump size passes; near jumps everywhere)
+output="$("$compiler" "${compiler_flags[@]}" -o jprogram.obj jprogram.asm 2>&1)"
+status=$?
+problems="$(echo "$output" | grep -E ': (error|fatal|panic):')"
+echo "$problems" | grep -v '^$' | head -200
+errors="$(echo "$problems" | grep -c -E ': (error|fatal|panic):')"
+if [ "$status" = "0" ] && [ -f jprogram.obj ]; then
+    # ld: every external symbol resolves (kernel32); the output is NUL, so no executable is written
+    link="$("$linker" -e jmain --subsystem console -o NUL jprogram.obj -L"$libraries" -lkernel32 2>&1)"
+    unresolved="$(echo "$link" | grep -v -E 'NUL: final close failed: file truncated' | grep -v '^$')"
+    if [ -n "$unresolved" ]; then
+        echo "$unresolved" | head -100
+        errors=$((errors + $(echo "$unresolved" | wc -l)))
+    fi
+    echo "ASM linked to NUL: $(echo "$link" | grep -c 'final close failed') (ld resolution check)"
+fi
+# A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
+# does not have), a member the program does not have, a wrong argument count or kind, or a function defined twice: the
+# module fails, so the dependency is added or the converter is fixed
+stubbed="$(echo "$generated" | grep -c -E '^Asm (missing class|unresolved|signature|duplicate):')"
+errors=$((errors + stubbed))
+if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
+    echo "ASM assembled: $artifact"
+    exit 0
+fi
+echo "ASM errors: $errors (nasm exit $status)"
+echo "ASM build failed: $artifact" >&2
+if [ "$fail_on_error" = "true" ]; then
+    exit 1
+fi
+exit 0

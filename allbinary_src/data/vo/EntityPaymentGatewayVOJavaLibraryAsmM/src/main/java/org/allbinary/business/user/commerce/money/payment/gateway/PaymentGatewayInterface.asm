@@ -1,0 +1,113 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.user.commerce.money.payment.gateway
+; jinterface PaymentGatewayInterface extends TableMappingInterface
+; jabstract PaymentGatewayInterface getEnable_0
+; jabstract PaymentGatewayInterface getStoreName_0
+; jabstract PaymentGatewayInterface getName_0
+; jabstract PaymentGatewayInterface getPaymentMethod_0
+; jabstract PaymentGatewayInterface getMode_0
+; jabstract PaymentGatewayInterface getTestProtocol_0
+; jabstract PaymentGatewayInterface getTestServer_0
+; jabstract PaymentGatewayInterface getTestPort_0
+; jabstract PaymentGatewayInterface getTestPath_0
+; jabstract PaymentGatewayInterface getServerProtocol_0
+; jabstract PaymentGatewayInterface getServer_0
+; jabstract PaymentGatewayInterface getServerPort_0
+; jabstract PaymentGatewayInterface getServerPath_0
+; jabstract PaymentGatewayInterface getUserName_0
+; jabstract PaymentGatewayInterface getPassword_0
+; jabstract PaymentGatewayInterface getProxyProtocol_0
+; jabstract PaymentGatewayInterface getProxyServer_0
+; jabstract PaymentGatewayInterface getProxyPath_0
+; jabstract PaymentGatewayInterface getProxyPort_0
+; jabstract PaymentGatewayInterface getProxyUserName_0
+; jabstract PaymentGatewayInterface getProxyPassword_0
+; jabstract PaymentGatewayInterface getTimeout_0
+; jabstract PaymentGatewayInterface getProxyTimeout_0
+; jabstract PaymentGatewayInterface getSpecial1_0
+; jabstract PaymentGatewayInterface getSpecial2_0
+; jabstract PaymentGatewayInterface getSpecial3_0
+; jabstract PaymentGatewayInterface getSpecial4_0
+; jabstract PaymentGatewayInterface getSpecial5_0
+; jabstract PaymentGatewayInterface getSpecial6_0
+; jabstract PaymentGatewayInterface getSpecial7_0
+; jabstract PaymentGatewayInterface getSpecial8_0
+; jabstract PaymentGatewayInterface getSpecial9_0
+; jabstract PaymentGatewayInterface getLastModified_0
+; jabstract PaymentGatewayInterface getTimeEntered_0
+; jabstract PaymentGatewayInterface setEnable_1
+; jabstract PaymentGatewayInterface setStoreName_1
+; jabstract PaymentGatewayInterface setName_1
+; jabstract PaymentGatewayInterface setPaymentMethod_1
+; jabstract PaymentGatewayInterface setMode_1
+; jabstract PaymentGatewayInterface setTestProtocol_1
+; jabstract PaymentGatewayInterface setTestServer_1
+; jabstract PaymentGatewayInterface setTestPort_1
+; jabstract PaymentGatewayInterface setTestPath_1
+; jabstract PaymentGatewayInterface setServerProtocol_1
+; jabstract PaymentGatewayInterface setServer_1
+; jabstract PaymentGatewayInterface setServerPort_1
+; jabstract PaymentGatewayInterface setServerPath_1
+; jabstract PaymentGatewayInterface setUserName_1
+; jabstract PaymentGatewayInterface setPassword_1
+; jabstract PaymentGatewayInterface setProxyProtocol_1
+; jabstract PaymentGatewayInterface setProxyServer_1
+; jabstract PaymentGatewayInterface setProxyPath_1
+; jabstract PaymentGatewayInterface setProxyPort_1
+; jabstract PaymentGatewayInterface setProxyUserName_1
+; jabstract PaymentGatewayInterface setProxyPassword_1
+; jabstract PaymentGatewayInterface setTimeout_1
+; jabstract PaymentGatewayInterface setProxyTimeout_1
+; jabstract PaymentGatewayInterface setSpecial1_1
+; jabstract PaymentGatewayInterface setSpecial2_1
+; jabstract PaymentGatewayInterface setSpecial3_1
+; jabstract PaymentGatewayInterface setSpecial4_1
+; jabstract PaymentGatewayInterface setSpecial5_1
+; jabstract PaymentGatewayInterface setSpecial6_1
+; jabstract PaymentGatewayInterface setSpecial7_1
+; jabstract PaymentGatewayInterface setSpecial8_1
+; jabstract PaymentGatewayInterface setSpecial9_1
+; jabstract PaymentGatewayInterface setLastModified_1
+; jabstract PaymentGatewayInterface setTimeEntered_1
+; jabstract PaymentGatewayInterface toHashMap_1
+; jabstract PaymentGatewayInterface toVector_1
+f_PaymentGatewayInterface__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_PaymentGatewayInterface__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_PaymentGatewayInterface__sinit], 1
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_PaymentGatewayInterface__sinit: dq 0
+section .text
+

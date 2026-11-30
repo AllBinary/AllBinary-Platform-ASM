@@ -1,0 +1,1804 @@
+section .text
+; 
+;  * 
+;  * AllBinary Open License Version 1 
+;  * Copyright (c) 2022 AllBinary 
+;  *  
+;  * By agreeing to this license you and any business entity you represent are 
+;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;  *  
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;  *  
+;  * Created By: Travis Berthelot 
+;  *   
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.layer
+; jclass RTSLayerSelectedLogHelper extends RTSLayerLogHelper
+; jfield RTSLayerSelectedLogHelper logUtil commonSeps positionStrings TRACKTO_TURNTO
+f_RTSLayerSelectedLogHelper__sget_instanceC: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    call f_RTSLayerSelectedLogHelper__clinit ; jsig >I
+    mov rax, [g_RTSLayerSelectedLogHelper__sv_instanceC]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_RTSLayerSelectedLogHelper__sset_instanceC: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    call f_RTSLayerSelectedLogHelper__clinit ; jsig >I
+    mov rax, [rbp+16]
+    mov [g_RTSLayerSelectedLogHelper__sv_instanceC], rax
+    mov rax, [rbp+16]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_RTSLayerSelectedLogHelper__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_RTSLayerSelectedLogHelper__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_RTSLayerSelectedLogHelper__sinit], 1
+    call f_RTSLayerLogHelper__clinit ; jsig >I
+    call f_RTSLayerSelectedLogHelper__new_0 ; jsig >I
+    mov [g_RTSLayerSelectedLogHelper__sv_instanceC], rax
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr b6a94921c5bec3678e3a 14 116 114 97 99 107 84 111 58 116 117 114 110 84 111
+f_RTSLayerSelectedLogHelper__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_RTSLayerSelectedLogHelper__uset_logUtil ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_CommonSeps__s_getInstance_0 ; jsig >I
+    push rax
+    call f_RTSLayerSelectedLogHelper__uset_commonSeps ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+16]
+    call f_PositionStrings__s_getInstance_0 ; jsig >I
+    push rax
+    call f_RTSLayerSelectedLogHelper__uset_positionStrings ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp+16]
+    call f_jlit_b6a94921c5bec3678e3a ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_RTSLayerSelectedLogHelper__uset_TRACKTO_TURNTO ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_RTSLayerSelectedLogHelper__init_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_RTSLayerLogHelper__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_RTSLayerSelectedLogHelper__initFields ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_RTSLayerSelectedLogHelper__new_0: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_RTSLayerSelectedLogHelper__clinit ; jsig >I
+    push jcid_RTSLayerSelectedLogHelper
+    push jsize_RTSLayerSelectedLogHelper
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_RTSLayerSelectedLogHelper__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_RTSLayerSelectedLogHelper__s_getInstance_0: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    call f_RTSLayerSelectedLogHelper__clinit ; jsig >I
+    call f_RTSLayerSelectedLogHelper__sget_instanceC ; jsig >I
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 18039b2621ea34e19401 4 32 45 62 32
+; jstr bd1cc3f4aca809148359 44 115 101 108 101 99 116 101 100 58 32 115 101 116 67 108 111 115 101 115 116 71 101 111 103 114 97 112 104 105 99 77 97 112 67 101 108 108 72 105 115 116 111 114 121
+f_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: ; jsig III>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 24
+    mov rax, [rbp+24]
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-24]
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-24]
+    push qword [rbp+32]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp-24]
+    call f_CommonLabels__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_START ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp-24]
+    push qword [rbp-16]
+    call f_jm_size_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    push qword [rbp-24]
+    call f_jlit_18039b2621ea34e19401 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    push qword [rbp-24]
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_jm_toString_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
+    push qword [rbp+32]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    call f_jlit_bd1cc3f4aca809148359 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 7dc84bbc270db1d52002 17 115 101 108 101 99 116 101 100 58 32 116 114 97 99 107 84 111
+f_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: ; jsig IIIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 48
+    mov rax, [rbp+48]
+    mov [rbp-8], rax
+    mov rax, [rbp+40]
+    mov [rbp-16], rax
+    mov rax, [rbp+32]
+    mov [rbp-24], rax
+    mov rax, [rbp+24]
+    mov [rbp-32], rax
+    mov rax, [rbp+16]
+    mov [rbp-40], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-48]
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-48]
+    push qword [rbp+56]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp-48]
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_jm_toString_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp-48]
+    push qword [rbp+56]
+    call f_RTSLayerSelectedLogHelper__uget_positionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_DX_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    push qword [rbp-48]
+    push qword [rbp-24]
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    push qword [rbp-48]
+    push qword [rbp+56]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
+    push qword [rbp-48]
+    push qword [rbp+56]
+    call f_RTSLayerSelectedLogHelper__uget_positionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_DY_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    push qword [rbp-48]
+    push qword [rbp-32]
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
+    push qword [rbp-48]
+    push qword [rbp+56]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+    push qword [rbp-48]
+    push qword [rbp-40]
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
+    push qword [rbp+56]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+56]
+    call f_jlit_7dc84bbc270db1d52002 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 1bbac4d2b8930fc0176c 12 32 115 116 101 101 114 105 110 103 32 45 32
+; jstr 0bba9a7214cab2afb608 8 32 97 110 103 108 101 58 32
+; jstr bec195615dde74fc499f 16 32 109 111 118 101 109 101 110 116 65 110 103 108 101 58 32
+; jstr 56fc017ad4d150fbeb2c 17 32 97 110 103 108 101 73 110 99 114 101 109 101 110 116 58 32
+; jstr 2d783fecb51a16b30053 10 32 69 118 97 100 105 110 103 58 32
+f_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI: ; jsig IIIIIIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 80
+    mov rax, [rbp+72]
+    mov [rbp-8], rax
+    mov rax, [rbp+64]
+    mov [rbp-16], rax
+    mov rax, [rbp+56]
+    mov [rbp-24], rax
+    mov rax, [rbp+48]
+    mov [rbp-32], rax
+    mov rax, [rbp+40]
+    mov [rbp-40], rax
+    mov rax, [rbp+32]
+    mov [rbp-48], rax
+    mov rax, [rbp+24]
+    mov [rbp-56], rax
+    mov rax, [rbp+16]
+    mov [rbp-64], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-72]
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-72]
+    call f_jlit_1bbac4d2b8930fc0176c ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp-72]
+    push qword [rbp+80]
+    call f_RTSLayerSelectedLogHelper__uget_positionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_DX_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp-72]
+    push qword [rbp-16]
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    push qword [rbp-72]
+    push qword [rbp+80]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    push qword [rbp-72]
+    push qword [rbp+80]
+    call f_RTSLayerSelectedLogHelper__uget_positionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_DY_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
+    push qword [rbp-72]
+    push qword [rbp-24]
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    push qword [rbp-72]
+    call f_jlit_0bba9a7214cab2afb608 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
+    push qword [rbp-72]
+    push qword [rbp-40]
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+    push qword [rbp-72]
+    call f_jlit_bec195615dde74fc499f ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
+    push qword [rbp-72]
+    push qword [rbp-48]
+    call f_jgetf_name ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
+    push qword [rbp-72]
+    push qword [rbp+80]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_FORWARD_SLASH ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
+    push qword [rbp-72]
+    push qword [rbp-48]
+    call f_jm_getValue_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendshort_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    mov rax, 0
+    jmp .ret
+.L13:
+    mov rax, [rbp-32]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    push qword [rbp-32]
+    call f_jm_getAngleIncrementInfo_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getAngleIncrement_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
+    push qword [rbp-72]
+    call f_jlit_56fc017ad4d150fbeb2c ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
+    push qword [rbp-72]
+    push qword [rbp-80]
+    call f_jm_appendshort_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
+.L14:
+    push qword [rbp-72]
+    call f_jlit_2d783fecb51a16b30053 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    mov rax, 0
+    jmp .ret
+.L18:
+    push qword [rbp-72]
+    push qword [rbp-56]
+    call f_jm_appendboolean_1__hZ ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    mov rax, 0
+    jmp .ret
+.L19:
+    push qword [rbp+80]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+80]
+    push qword [rbp+80]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    mov rax, 0
+    jmp .ret
+.L20:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 983aa5ec49f3967a74ad 27 32 115 116 101 101 114 105 110 103 32 45 32 100 111 110 101 32 109 111 118 105 110 103 32 48 44 48
+f_RTSLayerSelectedLogHelper__m_doneMoving_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_983aa5ec49f3967a74ad ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 7e88fa3d5512fce6f5a6 24 32 115 116 101 101 114 105 110 103 32 45 32 99 108 111 115 101 32 101 110 111 117 103 104
+f_RTSLayerSelectedLogHelper__m_closeEnough_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_7e88fa3d5512fce6f5a6 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr a54f7b4b40d2425a452d 28 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 76 101 102 116
+f_RTSLayerSelectedLogHelper__m_movingLeft_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_a54f7b4b40d2425a452d ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr a1ffffb3aa61fb2c4d92 29 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 82 105 103 104 116
+f_RTSLayerSelectedLogHelper__m_movingRight_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_a1ffffb3aa61fb2c4d92 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 873333e02c35e8b95694 26 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 85 112
+f_RTSLayerSelectedLogHelper__m_movingUp_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_873333e02c35e8b95694 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 51b09bd395c41f6a4f2b 28 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 68 111 119 110
+f_RTSLayerSelectedLogHelper__m_movingDown_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_51b09bd395c41f6a4f2b ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 466cade5b92aaddfddc6 96 32 115 116 101 101 114 105 110 103 32 45 32 99 111 114 114 101 99 116 32 97 110 103 108 101 44 32 98 117 116 32 109 111 118 101 109 101 110 116 32 110 111 116 32 110 101 101 100 101 100 32 102 111 114 32 99 117 114 114 101 110 116 32 100 101 108 116 97 115 32 115 111 32 114 101 115 101 116 105 110 103 32 109 111 118 101 109 101 110 116 32 97 110 103 108 101
+f_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_466cade5b92aaddfddc6 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr d2cabb2138c3c739e65f 17 32 115 116 101 101 114 105 110 103 32 45 32 101 118 97 100 101
+f_RTSLayerSelectedLogHelper__m_evade_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_d2cabb2138c3c739e65f ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr ff7e978dedf910c56801 25 32 115 116 101 101 114 105 110 103 32 45 32 114 111 116 97 116 105 110 103 32 108 101 102 116
+f_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_ff7e978dedf910c56801 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr d820d0b09039a6674ea2 26 32 115 116 101 101 114 105 110 103 32 45 32 114 111 116 97 116 105 110 103 32 114 105 103 104 116
+f_RTSLayerSelectedLogHelper__m_rotateRight_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_d820d0b09039a6674ea2 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 248ae37e2d4e7c4eb4e4 27 32 115 116 101 101 114 105 110 103 32 45 32 109 111 118 101 109 101 110 116 65 110 103 108 101 58 32
+f_RTSLayerSelectedLogHelper__m_handle_2__pOO: ; jsig III>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 16
+    mov rax, [rbp+24]
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+32]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_248ae37e2d4e7c4eb4e4 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-16]
+    call f_jgetf_name ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+32]
+    call f_RTSLayerSelectedLogHelper__uget_commonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_FORWARD_SLASH ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-16]
+    call f_jm_getValue_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendshort_1__hI ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    push qword [rbp+32]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 0ed61f6e0647fb8cf21d 25 32 115 116 101 101 114 105 110 103 32 45 32 68 111 32 110 111 116 32 114 111 116 97 116 101
+f_RTSLayerSelectedLogHelper__m_noRotation_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_0ed61f6e0647fb8cf21d ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_RTSLayerSelectedLogHelper__uget_TRACKTO_TURNTO ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 52346bfe7b4c3e310b0e 35 32 45 32 116 114 121 105 110 103 32 116 111 32 109 111 118 101 32 98 117 116 32 110 111 116 32 111 110 32 112 97 116 104 58 32
+; jstr 735be1e9bbb4eb06d1e2 6 116 117 114 110 84 111
+f_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO: ; jsig IIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 40
+    mov rax, [rbp+40]
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+48]
+    call f_RTSLayerSelectedLogHelper__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_CommonSeps__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-16]
+    call f_jm_getTotalVisited_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_CommonSeps__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_SPACE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-40]
+    push qword [rbp-24]
+    call f_jm_toString_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_52346bfe7b4c3e310b0e ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-40]
+    push qword [rbp-32]
+    call f_jm_toString_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+48]
+    call f_jlit_735be1e9bbb4eb06d1e2 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_RTSLayerSelectedLogHelper__sinit: dq 0
+g_RTSLayerSelectedLogHelper__sv_instanceC: dq 0
+section .text
+

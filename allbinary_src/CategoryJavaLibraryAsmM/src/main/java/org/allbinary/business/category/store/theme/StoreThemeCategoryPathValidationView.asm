@@ -1,0 +1,170 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.category.store.theme
+; jclass StoreThemeCategoryPathValidationView extends StoreThemeCategoryPathView implements ValidationInterface
+f_StoreThemeCategoryPathValidationView__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_StoreThemeCategoryPathValidationView__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_StoreThemeCategoryPathValidationView__sinit], 1
+    call f_StoreThemeCategoryPathView__clinit ; jsig >I
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_StoreThemeCategoryPathValidationView__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_StoreThemeCategoryPathValidationView__init_1: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    push qword [rbp-8]
+    call f_StoreThemeCategoryPathView__init_1 ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+24]
+    call f_StoreThemeCategoryPathValidationView__initFields ; jsig I>I
+    add rsp, 8
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_StoreThemeCategoryPathValidationView__new_1: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_StoreThemeCategoryPathValidationView__clinit ; jsig >I
+    push jcid_StoreThemeCategoryPathValidationView
+    push jsize_StoreThemeCategoryPathValidationView
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push qword [rbp+16]
+    call f_StoreThemeCategoryPathValidationView__init_1 ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_StoreThemeCategoryPathValidationView__m_isValid_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 1
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_StoreThemeCategoryPathValidationView__m_toValidationInfoDoc_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_StoreThemeCategoryPathValidationView__m_toValidationInfoNode_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    mov rax, 0
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr af57223e36cdc7bfce5b 5 69 114 114 111 114
+f_StoreThemeCategoryPathValidationView__m_validationInfo_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    call f_jlit_af57223e36cdc7bfce5b ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_StoreThemeCategoryPathValidationView__sinit: dq 0
+section .text
+

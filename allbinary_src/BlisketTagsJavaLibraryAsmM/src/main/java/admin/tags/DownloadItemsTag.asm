@@ -1,0 +1,370 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage admin.tags
+; jclass DownloadItemsTag extends TableTag
+f_DownloadItemsTag__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_DownloadItemsTag__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_DownloadItemsTag__sinit], 1
+    call f_TableTag__clinit ; jsig >I
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_DownloadItemsTag__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_DownloadItemsTag__init_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_TableTag__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_DownloadItemsTag__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp+16]
+    call f_DownloadItemsHelperFactory__new_0 ; jsig >I
+    push rax
+    call f_jm_setTagHelperFactory_1__hO ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+16]
+    call f_DownloadItemsRequestHelperFactory__new_0 ; jsig >I
+    push rax
+    call f_jm_setTagRequestHelperFactory_1__hO ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_DownloadItemsTag__new_0: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_DownloadItemsTag__clinit ; jsig >I
+    push jcid_DownloadItemsTag
+    push jsize_DownloadItemsTag
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_DownloadItemsTag__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_DownloadItemsTag__m_doStartTag_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 16
+.L1:
+    push qword [rbp+16]
+    call f_jm_isEnabled_0 ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    push qword [rbp+16]
+    call f_jm_getCommand_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    push qword [rbp+16]
+    call f_jm_getCommand_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_GLOBALS2__sget_BACKUP ; jsig >I
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    push qword [rbp+16]
+    call f_jm_getCommand_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_GLOBALS2__sget_RESTORE ; jsig >I
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L4:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    push qword [rbp+16]
+    call f_jm_getCommand_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_DownloadItemsTag__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_CREATE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L5:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    push qword [rbp+16]
+    call f_jm_getCommand_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_DownloadItemsTag__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_DROP ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L6:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    push qword [rbp+16]
+    call f_jm_getParent_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    call f_ParentInventoryTagHelper__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp+16]
+    push qword [rbp-8]
+    call f_jm_isValid_2__hOO ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    push qword [rbp+16]
+    call f_jm_getPropertiesHashMap_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbTagData__sget_PARENT ; jsig >I
+    push rax
+    push qword [rbp-8]
+    call f_jm_put_2__hSO ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+.L7:
+    push qword [rbp+16]
+    call f_TableTag__m_doStartTag_0 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L3:
+.L2:
+    push qword [rbp+16]
+    call f_DownloadItemsTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    jmp .L0
+    jmp .L1
+.L0:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L11:
+    test rax, rax
+    jz .L12
+    mov rax, [g_jexc]
+    mov [rbp-16], rax
+    mov qword [g_jexc], 0
+    push qword [rbp+16]
+    call f_DownloadItemsTag__uget_pageContext ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    mov rax, 0
+    jmp .ret
+.L13:
+    push qword [rbp+16]
+    call f_DownloadItemsTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L12:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_DownloadItemsTag__sinit: dq 0
+section .text
+

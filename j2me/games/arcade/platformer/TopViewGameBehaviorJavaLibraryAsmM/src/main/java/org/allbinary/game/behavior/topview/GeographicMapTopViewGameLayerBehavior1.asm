@@ -1,0 +1,1314 @@
+section .text
+; 
+;  * 
+;  * AllBinary Open License Version 1 
+;  * Copyright (c) 2022 AllBinary 
+;  *  
+;  * By agreeing to this license you and any business entity you represent are 
+;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
+;  *  
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+;  *  
+;  * Created By: Travis Berthelot 
+;  *   
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.game.behavior.topview
+; jclass GeographicMapTopViewGameLayerBehavior1 extends GeographicMapTopViewLayerBehavior
+; jfield GeographicMapTopViewGameLayerBehavior1 logUtil gravityUtil geographicMapBehavior autoStepBlocks offsetY previousGeographicMapCellPosition
+f_GeographicMapTopViewGameLayerBehavior1__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_GeographicMapTopViewGameLayerBehavior1__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_GeographicMapTopViewGameLayerBehavior1__sinit], 1
+    call f_GeographicMapTopViewLayerBehavior__clinit ; jsig >I
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_logUtil ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_GravityUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_gravityUtil ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+16]
+    call f_MultiGeographicMapBehavior__new_0 ; jsig >I
+    push rax
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_geographicMapBehavior ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp+16]
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    push rax
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__init_3: ; jsig IIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 24
+    mov rax, [rbp+32]
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp+40]
+    push qword [rbp-8]
+    call f_GeographicMapTopViewLayerBehavior__init_1 ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+40]
+    call f_GeographicMapTopViewGameLayerBehavior1__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp+40]
+    push qword [rbp-16]
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_autoStepBlocks ; jsig II>I
+    add rsp, 16
+    push qword [rbp+40]
+    push qword [rbp-24]
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_offsetY ; jsig II>I
+    add rsp, 16
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__new_3: ; jsig III>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_GeographicMapTopViewGameLayerBehavior1__clinit ; jsig >I
+    push jcid_GeographicMapTopViewGameLayerBehavior1
+    push jsize_GeographicMapTopViewGameLayerBehavior1
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push qword [rbp+32]
+    push qword [rbp+24]
+    push qword [rbp+16]
+    call f_GeographicMapTopViewGameLayerBehavior1__init_3 ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO: ; jsig IIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 40
+    mov rax, [rbp+40]
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    mov rax, [rbp-32]
+    push rax
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    push qword [rbp-24]
+    push qword [rbp-32]
+    call f_jm_getCellTypeAt_3__hAAO ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+48]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_jm_hasSolidBlock_2__hAA ; jsig III>I
+    add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp-40]
+    call f_jnot ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_GAME_GRAVITY_VELOCITY ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_process_2__hOI ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    call f_jm_limitXYToForwardAndReverseMaxVelocity_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    push qword [rbp+48]
+    call f_jm_gravity_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
+    jmp .L7
+.L3:
+.L7:
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII: ; jsig IIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 48
+    mov rax, [rbp+40]
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    push qword [rbp-16]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    mov rax, 0
+    mov rcx, [rbp-24]
+    sub rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_getWidth_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-16]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    mov rax, 0
+    mov rcx, [rbp-32]
+    sub rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_getHeight_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-40]
+    push qword [rbp-48]
+    call f_jm_getCellPositionAtXYNoThrow_2__hII ; jsig III>I
+    add rsp, 24
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO: ; jsig III>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 32
+    mov rax, [rbp+24]
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-16]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_getHeight_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-24]
+    push qword [rbp-32]
+    call f_jm_getCellPositionAtXYNoThrow_2__hII ; jsig III>I
+    add rsp, 24
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO: ; jsig III>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 32
+    mov rax, [rbp+24]
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_getWidth_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-16]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_getHeight_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-24]
+    push qword [rbp-32]
+    call f_jm_getCellPositionAtXYNoThrow_2__hII ; jsig III>I
+    add rsp, 24
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII: ; jsig IIIIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 80
+    mov rax, [rbp+56]
+    mov [rbp-8], rax
+    mov rax, [rbp+48]
+    mov [rbp-16], rax
+    mov rax, [rbp+40]
+    mov [rbp-24], rax
+    mov rax, [rbp+32]
+    mov [rbp-32], rax
+    mov rax, [rbp+24]
+    mov [rbp-40], rax
+    mov rax, [rbp+16]
+    mov [rbp-48], rax
+    push qword [rbp+64]
+    push qword [rbp-8]
+    push qword [rbp-32]
+    push qword [rbp-40]
+    push qword [rbp-48]
+    call f_jm_getPosition_4__hAOII ; jsig IIIII>I
+    add rsp, 40
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+64]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_previousGeographicMapCellPosition ; jsig I>I
+    add rsp, 8
+    mov rcx, [rbp-56]
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, [rbp-56]
+    push rax
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L1:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, [rbp-56]
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_getAllBinaryTiledLayer_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp-64]
+    call f_jm_getColumn_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    push qword [rbp-64]
+    call f_jm_getRow_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L4:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    push qword [rbp-64]
+    call f_jm_getColumn_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_getColumns_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L5:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    push qword [rbp-64]
+    call f_jm_getRow_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_getRows_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L6:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    push qword [rbp+64]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    push qword [rbp-16]
+    push qword [rbp-64]
+    call f_jm_getCellTypeAt_3__hAAO ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
+    push qword [rbp+64]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_hasSolidBlock_2__hAA ; jsig III>I
+    add rsp, 24
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+    mov rax, [rbp-80]
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    push qword [rbp-24]
+    call f_jm_getVelocityXBasicDecimalP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    call f_jm_setint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
+    push qword [rbp+64]
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    push rax
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition ; jsig II>I
+    add rsp, 16
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    jmp .ret
+    jmp .L12
+.L10:
+    push qword [rbp+64]
+    push qword [rbp-64]
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition ; jsig II>I
+    add rsp, 16
+    mov rax, [rbp-64]
+    jmp .ret
+.L12:
+.L7:
+.L2:
+    push qword [rbp+64]
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    push rax
+    call f_GeographicMapTopViewGameLayerBehavior1__uset_previousGeographicMapCellPosition ; jsig II>I
+    add rsp, 16
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_moveAndLand_7__pAAOOOII: ; jsig IIIIIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 64
+    mov rax, [rbp+64]
+    mov [rbp-8], rax
+    mov rax, [rbp+56]
+    mov [rbp-16], rax
+    mov rax, [rbp+48]
+    mov [rbp-24], rax
+    mov rax, [rbp+40]
+    mov [rbp-32], rax
+    mov rax, [rbp+32]
+    mov [rbp-40], rax
+    mov rax, [rbp+24]
+    mov [rbp-48], rax
+    mov rax, [rbp+16]
+    mov [rbp-56], rax
+    mov rax, [rbp-24]
+    push rax
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, [rbp-40]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    push qword [rbp-48]
+    push qword [rbp-56]
+    call f_jm_terrainMove_4__hAAII ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    jmp .L2
+.L0:
+.L2:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_move_6__pAAOOII: ; jsig IIIIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 56
+    mov rax, [rbp+56]
+    mov [rbp-8], rax
+    mov rax, [rbp+48]
+    mov [rbp-16], rax
+    mov rax, [rbp+40]
+    mov [rbp-24], rax
+    mov rax, [rbp+32]
+    mov [rbp-32], rax
+    mov rax, [rbp+24]
+    mov [rbp-40], rax
+    mov rax, [rbp+16]
+    mov [rbp-48], rax
+    push qword [rbp+64]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    push qword [rbp-32]
+    push qword [rbp-40]
+    push qword [rbp-48]
+    call f_jm_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__hAAOOII ; jsig IIIIIII>I
+    add rsp, 56
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+64]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    push qword [rbp-56]
+    push qword [rbp-24]
+    push qword [rbp-32]
+    push qword [rbp-40]
+    push qword [rbp-48]
+    call f_jm_moveAndLand_7__hAAOOOII ; jsig IIIIIIII>I
+    add rsp, 64
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    mov rax, [rbp-56]
+    push rax
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+    jmp .L3
+.L2:
+    mov rax, 1
+    jmp .ret
+.L3:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO: ; jsig IIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 64
+    mov rax, [rbp+40]
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    push qword [rbp+48]
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jm_getLeftPosition_2__hAO ; jsig III>I
+    add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-40]
+    push rax
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_getGeographicMapCellPositionFactory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_getColumn_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_getRow_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    sub rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getAt_2__hII ; jsig III>I
+    add rsp, 24
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    push qword [rbp-16]
+    push qword [rbp-48]
+    call f_jm_getCellTypeAt_3__hAAO ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp+48]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_hasSolidBlock_2__hAA ; jsig III>I
+    add rsp, 24
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [rbp-56]
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_autoStepBlocks ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, [rbp-32]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jm_leftp_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    jmp .L8
+.L6:
+    push qword [rbp-24]
+    call f_jm_getVelocityXBasicDecimalP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    call f_jm_setint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+.L8:
+    jmp .L10
+.L5:
+    mov rax, [rbp-32]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jm_leftp_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
+.L10:
+.L1:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO: ; jsig IIIII>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 64
+    mov rax, [rbp+40]
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    push qword [rbp+48]
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jm_getRightPosition_2__hAO ; jsig III>I
+    add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-40]
+    push rax
+    call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_getGeographicMapCellPositionFactory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_getColumn_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_getRow_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    sub rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getAt_2__hII ; jsig III>I
+    add rsp, 24
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_geographicMapBehavior ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    push qword [rbp-16]
+    push qword [rbp-48]
+    call f_jm_getCellTypeAt_3__hAAO ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp+48]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_hasSolidBlock_2__hAA ; jsig III>I
+    add rsp, 24
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [rbp-56]
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    push qword [rbp+48]
+    call f_GeographicMapTopViewGameLayerBehavior1__uget_autoStepBlocks ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, [rbp-32]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jm_rightp_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    jmp .L8
+.L6:
+    push qword [rbp-24]
+    call f_jm_getVelocityXBasicDecimalP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    call f_jm_setint_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+.L8:
+    jmp .L10
+.L5:
+    mov rax, [rbp-32]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jm_rightp_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
+.L10:
+.L1:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_GeographicMapTopViewGameLayerBehavior1__sinit: dq 0
+section .text
+

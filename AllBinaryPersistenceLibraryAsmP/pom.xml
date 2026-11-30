@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPAsm</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPAsm</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibraryAsmM</module>
+        <module>../allbinary_src/PermutationsJavaLibraryAsmM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibraryAsmM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibraryAsmM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibraryAsmM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibraryAsmM</module>-->
+        <module>../j2me/PCResourceLibraryAsmM</module>
+        <module>../j2me/ProgressJ2MEJavaLibraryAsmM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibraryAsmM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibraryAsmM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibraryAsmM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibraryAsmM</module>
+        -->
+    </modules>
+
+</project>
+

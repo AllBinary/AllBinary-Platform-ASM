@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMAsm</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMAsm</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryAsmM</module>
+        <module>../TempBaseJavaLibraryAsmM</module>
+        
+        <module>../../allbinary_src/LogAsmM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcAsmM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryAsmM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryAsmM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryAsmM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryAsmM</module>
+
+        <module>../ExceptionHTMLJavaLibraryAsmM</module>
+        <module>../J2MEExceptionLibraryAsmM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryAsmM</module>
+        <module>../J2MEUtilJavaLibraryAsmM</module>
+        <module>../J2MEColorJavaLibraryAsmM</module>
+        <module>../EventJ2MELibraryAsmM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryAsmM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryAsmM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryAsmM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryAsmM</module>-->
+        <module>../logging/LoggingNoneAsmM</module>
+        <module>../logging/LoggingJ2MEAllAsmM</module>
+        <module>../logging/LoggingJ2MEExceptionAsmM</module>
+        <!--<module>../logging/LoggingAndroidAllAsmM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionAsmM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryAsmM</module>
+        
+        <module>../lib/BaseMathLibraryAsmM</module>
+        <module>../lib/BasicMathLibraryAsmM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryAsmM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryAsmM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryAsmM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryAsmM</module>
+        <module>../time/TimeJavaLibraryAsmM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryAsmM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryAsmM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryAsmM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryAsmM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryAsmM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOAsmM</module>
+
+        <module>../lib/TrigBaseLibraryAsmM</module>
+
+    </modules>
+
+</project>
+

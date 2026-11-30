@@ -1,0 +1,337 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.logic.communication.smtp.configuration.server
+; jclass EmailServerConfigurationView extends Object implements DomNodeInterface
+; jfield EmailServerConfigurationView emailServerConfigurationInterface
+f_EmailServerConfigurationView__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_EmailServerConfigurationView__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_EmailServerConfigurationView__sinit], 1
+    call f_Object__clinit ; jsig >I
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__init_1: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 40
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_Object__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+24]
+    call f_EmailServerConfigurationView__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jm_getChildNodes_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    call f_EmailServerConfigurationData__sget_SERVER ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    add rsp, 16
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    call f_EmailServerConfigurationData__sget_ACCOUNT ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    add rsp, 16
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    call f_EmailServerConfigurationData__sget_PASSWORD ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    add rsp, 16
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    push qword [rbp+24]
+    push qword [rbp-32]
+    push qword [rbp-40]
+    push qword [rbp-24]
+    call f_EmailServerConfiguration__new_3 ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_EmailServerConfigurationView__uset_emailServerConfigurationInterface ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__new_1: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_EmailServerConfigurationView__clinit ; jsig >I
+    push jcid_EmailServerConfigurationView
+    push jsize_EmailServerConfigurationView
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push qword [rbp+16]
+    call f_EmailServerConfigurationView__init_1 ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__init_b_1: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_Object__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+24]
+    call f_EmailServerConfigurationView__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp+24]
+    push qword [rbp-8]
+    call f_EmailServerConfigurationView__uset_emailServerConfigurationInterface ; jsig II>I
+    add rsp, 16
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__new_b_1: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_EmailServerConfigurationView__clinit ; jsig >I
+    push jcid_EmailServerConfigurationView
+    push jsize_EmailServerConfigurationView
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push qword [rbp+16]
+    call f_EmailServerConfigurationView__init_b_1 ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__m_getEmailConfigurationInterface_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_EmailServerConfigurationView__uget_emailServerConfigurationInterface ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_EmailServerConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 32
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    call f_EmailServerConfigurationView__uget_emailServerConfigurationInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_EmailServerConfigurationMapping__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp-16]
+    call f_jm_toHashMap_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    call f_EmailServerConfigurationData__sget_NAME ; jsig >I
+    push rax
+    push qword [rbp-24]
+    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
+    add rsp, 24
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    mov rax, [rbp-32]
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_EmailServerConfigurationView__sinit: dq 0
+section .text
+

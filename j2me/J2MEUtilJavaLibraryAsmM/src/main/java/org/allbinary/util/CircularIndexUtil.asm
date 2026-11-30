@@ -1,0 +1,512 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.util
+; jclass CircularIndexUtil extends Object
+; jfield CircularIndexUtil index lastIndex size
+f_CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    call f_CircularIndexUtil__clinit ; jsig >I
+    mov rax, [g_CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__sset_NULL_CIRCULAR_INDEX_UTIL: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    call f_CircularIndexUtil__clinit ; jsig >I
+    mov rax, [rbp+16]
+    mov [g_CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL], rax
+    mov rax, [rbp+16]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_CircularIndexUtil__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_CircularIndexUtil__sinit], 1
+    call f_Object__clinit ; jsig >I
+    push 0
+    push 0
+    call f_CircularIndexUtil__new_2 ; jsig II>I
+    add rsp, 16
+    mov [g_CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL], rax
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    push 0
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    push 0
+    call f_CircularIndexUtil__uset_lastIndex ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+16]
+    push 0
+    call f_CircularIndexUtil__uset_size ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__init_2: ; jsig III>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 16
+    mov rax, [rbp+24]
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+32]
+    call f_Object__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+32]
+    call f_CircularIndexUtil__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp+32]
+    push qword [rbp-16]
+    call f_jm_setSize_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+32]
+    push qword [rbp-8]
+    call f_jm_setIndex_1__hI ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__new_2: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_CircularIndexUtil__clinit ; jsig >I
+    push jcid_CircularIndexUtil
+    push jsize_CircularIndexUtil
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push qword [rbp+24]
+    push qword [rbp+16]
+    call f_CircularIndexUtil__init_2 ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__m_next_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_lastIndex ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setge al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    push qword [rbp+16]
+    push 0
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+    jmp .L1
+.L0:
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    add rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+.L1:
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__m_previous_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_lastIndex ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+    jmp .L1
+.L0:
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    sub rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+.L1:
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__m_setIndex_1__pI: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    mov rax, [rbp-8]
+    push rax
+    push qword [rbp+24]
+    call f_CircularIndexUtil__uget_lastIndex ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+24]
+    push qword [rbp-8]
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__m_getIndex_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__s_createInstance_1__pI: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_CircularIndexUtil__clinit ; jsig >I
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push 0
+    push qword [rbp-8]
+    call f_CircularIndexUtil__new_2 ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__s_createInstanceAt_2__pII: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 16
+    call f_CircularIndexUtil__clinit ; jsig >I
+    mov rax, [rbp+24]
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_CircularIndexUtil__new_2 ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__m_setSize_1__pI: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    push qword [rbp-8]
+    call f_CircularIndexUtil__uset_size ; jsig II>I
+    add rsp, 16
+    push qword [rbp+24]
+    mov rax, [rbp-8]
+    mov rcx, 1
+    sub rax, rcx
+    push rax
+    call f_ji ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_CircularIndexUtil__uset_lastIndex ; jsig II>I
+    add rsp, 16
+    push qword [rbp+24]
+    push 0
+    call f_CircularIndexUtil__uset_index ; jsig II>I
+    add rsp, 16
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_CircularIndexUtil__m_getSize_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_size ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 2b85d3c548a813217871 11 108 97 115 116 73 110 100 101 120 58 32
+; jstr 2257b428471ae8efeffb 6 115 105 122 101 58 32
+f_CircularIndexUtil__m_toString_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    call f_StringMaker__new_0 ; jsig >I
+    push rax
+    call f_CommonLabels__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_INDEX_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_index ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_2b85d3c548a813217871 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_lastIndex ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_2257b428471ae8efeffb ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    call f_CircularIndexUtil__uget_size ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_CircularIndexUtil__sinit: dq 0
+g_CircularIndexUtil__sv_NULL_CIRCULAR_INDEX_UTIL: dq 0
+section .text
+

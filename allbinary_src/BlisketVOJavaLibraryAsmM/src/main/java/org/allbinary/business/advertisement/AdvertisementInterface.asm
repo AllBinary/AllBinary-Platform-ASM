@@ -1,0 +1,66 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.business.advertisement
+; jinterface AdvertisementInterface
+; jabstract AdvertisementInterface getArtist_0
+; jabstract AdvertisementInterface getArtistLink_0
+; jabstract AdvertisementInterface getTitle_0
+; jabstract AdvertisementInterface getDateAdded_0
+; jabstract AdvertisementInterface getDirectory_0
+; jabstract AdvertisementInterface getFramedLink_0
+; jabstract AdvertisementInterface getListPrice_0
+; jabstract AdvertisementInterface getOurPrice_0
+; jabstract AdvertisementInterface getRank_0
+; jabstract AdvertisementInterface getImage_0
+; jabstract AdvertisementInterface getProduct_0
+; jabstract AdvertisementInterface getThumbnail_0
+; jabstract AdvertisementInterface getDisplayInBrowserContraintsInterface_0
+; jabstract AdvertisementInterface setArtist_1
+; jabstract AdvertisementInterface setArtistLink_1
+; jabstract AdvertisementInterface setTitle_1
+; jabstract AdvertisementInterface setDateAdded_1
+; jabstract AdvertisementInterface setDirectory_1
+; jabstract AdvertisementInterface setFramedLink_1
+; jabstract AdvertisementInterface setRank_1
+; jabstract AdvertisementInterface setImage_1
+; jabstract AdvertisementInterface setProduct_1
+; jabstract AdvertisementInterface setThumbnail_1
+f_AdvertisementInterface__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_AdvertisementInterface__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_AdvertisementInterface__sinit], 1
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_AdvertisementInterface__sinit: dq 0
+section .text
+

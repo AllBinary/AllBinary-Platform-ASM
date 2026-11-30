@@ -1,0 +1,424 @@
+section .text
+; 
+;  *
+;  * AllBinary Open License Version 1
+;  * Copyright (c) 2011 AllBinary
+;  * 
+;  * By agreeing to this license you and any business entity you represent are
+;  * legally bound to the AllBinary Open License Version 1 legal agreement.
+;  * 
+;  * You may obtain the AllBinary Open License Version 1 legal agreement from
+;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;  * 
+;  * Created By: Travis Berthelot
+;  *  
+;  
+; Generated Code Do Not Modify
+; jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+; jclass InputAutomationTypeJPanel extends JPanel
+; jfield InputAutomationTypeJPanel inputAutomationTypeJComboBox jLabel1
+f_InputAutomationTypeJPanel__clinit: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    mov rax, [g_InputAutomationTypeJPanel__sinit]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov qword [g_InputAutomationTypeJPanel__sinit], 1
+    call f_JPanel__clinit ; jsig >I
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_InputAutomationTypeJPanel__initFields: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_InputAutomationTypeJPanel__init_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_JPanel__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp+16]
+    call f_jm_initComponents_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_InputAutomationTypeJPanel__new_0: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    call f_InputAutomationTypeJPanel__clinit ; jsig >I
+    push jcid_InputAutomationTypeJPanel
+    push jsize_InputAutomationTypeJPanel
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_InputAutomationTypeJPanel__init_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, [rbp-8]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_InputAutomationTypeJPanel__m_getInputAutomationTypeJComboBox_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+    push qword [rbp+24]
+    push qword [rbp-8]
+    call f_InputAutomationTypeJPanel__uset_inputAutomationTypeJComboBox ; jsig II>I
+    add rsp, 16
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 5dacd3db68402318a791 7 68 105 114 101 99 116 88
+; jstr a404d7356eec8c9bc166 9 68 105 114 101 99 116 88 32 56
+; jstr 3d0979f1b942dfa0f274 9 76 111 119 32 76 101 118 101 108
+; jstr ebe210bac08c9ceb8ae5 10 74 97 118 97 32 82 111 98 111 116
+; jstr 745f6b15027ff82facb2 11 73 110 112 117 116 32 84 121 112 101 58
+f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 8
+    push qword [rbp+16]
+    call f_JComboBox__new_0 ; jsig >I
+    push rax
+    call f_InputAutomationTypeJPanel__uset_inputAutomationTypeJComboBox ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+16]
+    call f_JLabel__new_0 ; jsig >I
+    push rax
+    call f_InputAutomationTypeJPanel__uset_jLabel1 ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
+    mov rax, 0
+    jmp .ret
+.L1:
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ; jsig I>I
+    add rsp, 8
+    push rax
+    push 4
+    call f_jr_newArray ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_5dacd3db68402318a791 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    mov rcx, [rsp]
+    push rcx
+    push 0
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    call f_jlit_a404d7356eec8c9bc166 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    mov rcx, [rsp]
+    push rcx
+    push 1
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    call f_jlit_3d0979f1b942dfa0f274 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    mov rcx, [rsp]
+    push rcx
+    push 2
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    call f_jlit_ebe210bac08c9ceb8ae5 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    mov rcx, [rsp]
+    push rcx
+    push 3
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    pop rax
+    push rax
+    call f_DefaultComboBoxModel__new_1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_setModel_1__hO ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_jLabel1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_745f6b15027ff82facb2 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_setText_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp+16]
+    call f_GroupLayout__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
+    push qword [rbp+16]
+    push qword [rbp-8]
+    call f_jm_setLayout_1__hO ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 0
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push qword [rbp-8]
+    call f_GroupLayout__sget_Alignment ; jsig >I
+    push rax
+    call f_jgetf_LEADING ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-8]
+    call f_jm_createSequentialGroup_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_jLabel1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_addComponent_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
+    push rax
+    call f_jgetf_RELATED ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_addPreferredGap_1__hU ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    push 98
+    call f_Short__sget_MAX_VALUE ; jsig >I
+    push rax
+    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
+    add rsp, 40
+    push rax
+    call f_jm_addGroup_1__hU ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
+    push qword [rbp-8]
+    push qword [rbp-8]
+    call f_GroupLayout__sget_Alignment ; jsig >I
+    push rax
+    call f_jgetf_LEADING ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-8]
+    call f_GroupLayout__sget_Alignment ; jsig >I
+    push rax
+    call f_jgetf_BASELINE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_jLabel1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_addComponent_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    call f_InputAutomationTypeJPanel__uget_inputAutomationTypeJComboBox ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
+    push rax
+    call f_GroupLayout__sget_DEFAULT_SIZE ; jsig >I
+    push rax
+    call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
+    push rax
+    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    add rsp, 40
+    push rax
+    call f_jm_addGroup_1__hU ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_InputAutomationTypeJPanel__sinit: dq 0
+section .text
+
