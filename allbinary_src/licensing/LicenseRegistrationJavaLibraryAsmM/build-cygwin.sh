@@ -5,12 +5,15 @@
 # assembly of the dependencies (META-INF/asm/src of their jars) and this project are copied to one tree and
 # AsmProgramGenerator writes jprogram.asm (class id constants, every file, method dispatchers, field accessors, jisa,
 # jclassname, the String literals, the entry jmain, and stubs for members of classes of dependencies Maven does not add,
-# which are reported). The check, with no executable written:
+# which are reported). The check:
 # - AsmProgramGenerator: a missing class, an unresolved member (method, field, inherited or unqualified name), a call
 #   whose argument count or kinds (integer, f64, bool) differ from the definition, or a function defined twice fails,
 # - nasm -f win64 assembles the program to an object file: a syntax error or a label no file defines fails,
-# - ld links the object with kernel32 to NUL: an external (operating system) function that does not resolve fails; the
-#   only accepted ld message is the one about the NUL output it can not finish, so nothing is written.
+# - ld links the object with kernel32 (Tier 3: to allbinary_asm_<artifactId>_clinits.exe in the temporary tree): an
+#   external (operating system) function that does not resolve fails,
+# - the executable runs every static initializer (-clinits, timeout 120 s): a crash, a nonzero exit, a timeout or a missing
+#   "ASM static initializers run: N (K left an exception)" line fails; an exception an initializer leaves is printed
+#   ("ASM static initializer X__clinit left exception E (reset)") and reset. The executable is removed.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -108,7 +111,7 @@ short_tree="$(mktemp -d /tmp/asmXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.asm)" || { echo "$generated"; exit 1; }
+generated="$(java "$generator" . jprogram.asm -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated" | grep -v '^Asm program: same name interface'
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^; j(class|interface) [A-Za-z0-9_]+" -r --include='*.asm' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -122,13 +125,38 @@ echo "$problems" | grep -v '^$' | head -200
 errors="$(echo "$problems" | grep -c -E ': (error|fatal|panic):')"
 if [ "$status" = "0" ] && [ -f jprogram.obj ]; then
     # ld: every external symbol resolves (kernel32); the output is NUL, so no executable is written
-    link="$("$linker" -e jmain --subsystem console -o NUL jprogram.obj -L"$libraries" -lkernel32 2>&1)"
-    unresolved="$(echo "$link" | grep -v -E 'NUL: final close failed: file truncated' | grep -v '^$')"
-    if [ -n "$unresolved" ]; then
+    # Tier 3: ld links the object with kernel32 to an executable with a distinctive name (an unresolved external fails),
+    # which runs every static initializer (AsmProgramGenerator -clinits): an exception one leaves is printed with
+    # "(reset)" and is not a failure (Java throws there too without a platform); a crash, a nonzero exit, a timeout or a
+    # missing "ASM static initializers run: N (K left an exception)" line fails the module. The executable is removed.
+    exe="allbinary_asm_${artifact}_clinits.exe"
+    link="$("$linker" -e jmain --subsystem console -o "$exe" jprogram.obj -L"$libraries" -lkernel32 2>&1)"
+    link_status=$?
+    unresolved="$(echo "$link" | grep -v '^$')"
+    if [ -n "$unresolved" ] || [ "$link_status" != "0" ] || [ ! -f "$exe" ]; then
         echo "$unresolved" | head -100
-        errors=$((errors + $(echo "$unresolved" | wc -l)))
+        errors=$((errors + 1 + $(echo "$unresolved" | grep -c -v '^$')))
+        echo "ASM link failed (ld exit $link_status)"
+    else
+        echo "ASM linked: $exe"
+        run_output="$(timeout 120 "./$exe" < /dev/null 2>&1)"
+        run_status=$?
+        run_output="$(echo "$run_output" | tr -d '\r')"
+        echo "$run_output" | grep -E '^ASM static initializer .* left exception '
+        count_line="$(echo "$run_output" | grep -E '^ASM static initializers run: [0-9]+ \([0-9]+ left an exception\)$')"
+        if [ "$run_status" != "0" ]; then
+            echo "$run_output" | grep -v -E '^ASM static initializer' | tail -20
+            echo "ASM run failed: exit $run_status$([ "$run_status" = "124" ] && echo ' (timeout 120 s)')"
+            errors=$((errors + 1))
+        fi
+        if [ -z "$count_line" ]; then
+            echo "ASM static initializers count line missing"
+            errors=$((errors + 1))
+        else
+            echo "$count_line"
+        fi
     fi
-    echo "ASM linked to NUL: $(echo "$link" | grep -c 'final close failed') (ld resolution check)"
+    rm -f "$exe"
 fi
 # A class no file of the program defines (an optional dependency of a dependency or a Java library class the runtime
 # does not have), a member the program does not have, a wrong argument count or kind, or a function defined twice: the
