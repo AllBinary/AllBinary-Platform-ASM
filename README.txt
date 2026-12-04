@@ -1,4 +1,4 @@
-                             AllBinary Platform ASM
+                             AllBinary Platform Assembly Language (ASM)
 
 What is it?
 
