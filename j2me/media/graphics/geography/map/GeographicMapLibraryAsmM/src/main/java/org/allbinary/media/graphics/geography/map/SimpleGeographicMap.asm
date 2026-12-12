@@ -165,7 +165,7 @@ f_SimpleGeographicMap__init_6: ; jsig IIIIIII>I
     add rsp, 16
     push qword [rbp+64]
     push qword [rbp-48]
-    call f_jm_setBackgroundBasicColor_1__hO ; jsig II>I
+    call f_jm_setBackgroundBasicColor_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -179,7 +179,7 @@ f_SimpleGeographicMap__init_6: ; jsig IIIIIII>I
 .L1:
     push qword [rbp+64]
     push qword [rbp-40]
-    call f_jm_setForegroundBasicColor_1__hO ; jsig II>I
+    call f_jm_setForegroundBasicColor_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

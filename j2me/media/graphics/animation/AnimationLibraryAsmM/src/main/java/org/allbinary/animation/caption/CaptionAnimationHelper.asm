@@ -298,7 +298,7 @@ f_CaptionAnimationHelper__m_update_2__pSO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -374,7 +374,7 @@ f_CaptionAnimationHelper__m_paintXY_3__pOII: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

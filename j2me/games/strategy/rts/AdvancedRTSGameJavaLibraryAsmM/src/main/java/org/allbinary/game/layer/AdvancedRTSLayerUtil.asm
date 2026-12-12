@@ -150,7 +150,7 @@ f_AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO: ; jsig II>I
     call f_RTSLayerUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_createFakeRTSLayerHashtable_1__hO ; jsig II>I
+    call f_jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

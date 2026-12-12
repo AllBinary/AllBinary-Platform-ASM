@@ -112,7 +112,7 @@ f_VectorExplosionAnimationFactory__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

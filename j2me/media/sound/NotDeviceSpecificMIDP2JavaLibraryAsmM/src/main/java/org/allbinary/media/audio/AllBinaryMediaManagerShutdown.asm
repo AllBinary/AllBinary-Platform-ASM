@@ -175,7 +175,7 @@ f_AllBinaryMediaManagerShutdown__s_shutdown_1__pO: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
+    call f_jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -188,7 +188,7 @@ f_AllBinaryMediaManagerShutdown__s_shutdown_1__pO: ; jsig I>I
     jmp .ret
 .L2:
     push qword [rbp-8]
-    call f_AllBinaryMediaManager__s_shutdown_1__hO ; jsig I>I
+    call f_AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

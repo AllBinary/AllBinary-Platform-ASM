@@ -586,7 +586,7 @@ f_LicenseServerInitFileUtil__m_write_0: ; jsig I>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

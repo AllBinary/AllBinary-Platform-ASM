@@ -169,7 +169,7 @@ f_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDisplayChangeEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -184,7 +184,7 @@ f_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO: ; jsig II>I
     call f_DisplayChangeEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerInterface_1__hO ; jsig II>I
+    call f_jm_addListenerInterface_1__hO__xDisplayChangeEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -272,7 +272,7 @@ f_GameLevelDisplayChangeEventListenersFactory__m_clear_0: ; jsig I>I
 .L4:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_removeListener_1__hO ; jsig II>I
+    call f_jm_removeListener_1__hO__xDisplayChangeEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

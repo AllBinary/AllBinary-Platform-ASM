@@ -317,7 +317,7 @@ f_GameKeyEventHandler__m_addListenerForPlayer_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -338,7 +338,7 @@ f_GameKeyEventHandler__m_addListenerForPlayer_2__pOI: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -359,7 +359,7 @@ f_GameKeyEventHandler__m_addListenerForPlayer_2__pOI: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -417,7 +417,7 @@ f_GameKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -434,7 +434,7 @@ f_GameKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -451,7 +451,7 @@ f_GameKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_addListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -509,7 +509,7 @@ f_GameKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_removeListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -526,7 +526,7 @@ f_GameKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_removeListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -543,7 +543,7 @@ f_GameKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_removeListenerSingleThreaded_1__hO ; jsig II>I
+    call f_jm_removeListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -184,7 +184,7 @@ f_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -261,7 +261,7 @@ f_TechRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     mov [rbp-40], rax
     push qword [rbp+56]
     push qword [rbp-24]
-    call f_RTSFormInput__m_process_1__hO ; jsig II>I
+    call f_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -682,7 +682,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     call f_BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -702,7 +702,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     call f_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -722,7 +722,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     call f_BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -742,7 +742,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     call f_BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -762,7 +762,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     call f_BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -782,7 +782,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     call f_BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -956,7 +956,7 @@ f_BasicTouchInputFactory__m_updateAllList_2__pOO: ; jsig III>I
 .L5:
     push qword [rbp-40]
     push qword [rbp-16]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xInputToGameKeyMapping ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

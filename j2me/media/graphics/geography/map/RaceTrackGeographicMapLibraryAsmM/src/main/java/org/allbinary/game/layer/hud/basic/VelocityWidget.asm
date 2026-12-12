@@ -356,7 +356,7 @@ f_VelocityWidget__m_updateMeasurement_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicHud__m_updateMeasurement_1__hO ; jsig II>I
+    call f_BasicHud__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -377,12 +377,12 @@ f_VelocityWidget__m_updateMeasurement_1__pO: ; jsig II>I
     call f_jm_getMaxDigits_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
     push 2
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -413,7 +413,7 @@ f_VelocityWidget__m_updateMeasurement_1__pO: ; jsig II>I
     call f_VelocityWidget__uget_totalDigits ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -424,7 +424,7 @@ f_VelocityWidget__m_updateMeasurement_1__pO: ; jsig II>I
     push rax
     push qword [rbp-16]
     push 2
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax

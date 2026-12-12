@@ -269,7 +269,7 @@ f_CanvasDrawLineString__m_paint_3__pOSI: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -318,7 +318,7 @@ f_CanvasDrawLineString__m_paint_3__pOSI: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawCenterString_6__hOSIIII ; jsig IIIIIII>I
+    call f_jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0

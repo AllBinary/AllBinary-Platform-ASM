@@ -319,7 +319,7 @@ f_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -337,7 +337,7 @@ f_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -354,7 +354,7 @@ f_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_setVelocityWithBigDecimal_3__hOOO ; jsig IIII>I
+    call f_jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -388,7 +388,7 @@ f_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -406,7 +406,7 @@ f_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -423,7 +423,7 @@ f_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_setVelocity_3__hLOO ; jsig IIII>I
+    call f_jm_setVelocity_3__hLOO__xlong_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -457,7 +457,7 @@ f_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -475,7 +475,7 @@ f_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -492,7 +492,7 @@ f_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_addVelocityWithBigDecimal_3__hOOO ; jsig IIII>I
+    call f_jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -526,7 +526,7 @@ f_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -544,7 +544,7 @@ f_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getAngle_1__hO ; jsig II>I
+    call f_jm_getAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -561,7 +561,7 @@ f_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_addVelocity_3__hLOO ; jsig IIII>I
+    call f_jm_addVelocity_3__hLOO__xlong_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -608,7 +608,7 @@ f_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_setVelocity_3__hLOO ; jsig IIII>I
+    call f_jm_setVelocity_3__hLOO__xlong_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -655,7 +655,7 @@ f_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_addVelocity_3__hLOO ; jsig IIII>I
+    call f_jm_addVelocity_3__hLOO__xlong_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

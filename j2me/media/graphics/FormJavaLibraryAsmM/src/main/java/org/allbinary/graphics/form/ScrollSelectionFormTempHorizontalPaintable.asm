@@ -136,7 +136,7 @@ f_ScrollSelectionFormTempHorizontalPaintable__m_paint_5__pOIOII: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_paintItemTempHorizontal_5__hOIOII ; jsig IIIIII>I
+    call f_jm_paintItemTempHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0

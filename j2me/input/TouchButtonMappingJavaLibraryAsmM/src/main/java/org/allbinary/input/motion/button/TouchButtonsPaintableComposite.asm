@@ -559,7 +559,7 @@ f_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO: ; j
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -576,7 +576,7 @@ f_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO: ; j
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xMotionGestureInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -607,7 +607,7 @@ f_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO: ; j
     push rax
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_processInputMapping_2__hOO ; jsig III>I
+    call f_jm_processInputMapping_2__hOO__xGameKey_MotionGestureInput ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

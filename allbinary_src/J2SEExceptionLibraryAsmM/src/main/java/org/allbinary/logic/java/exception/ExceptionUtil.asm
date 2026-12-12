@@ -240,7 +240,7 @@ f_ExceptionUtil__m_getStackTrace_1__pO: ; jsig II>I
 .L2:
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_printStackTrace_1__hO ; jsig II>I
+    call f_jm_printStackTrace_1__hO__xPrintStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -530,7 +530,7 @@ f_GameFeatureUtil__m_setDefault_1__pO: ; jsig II>I
 .L19:
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_isDefault_1__hO ; jsig II>I
+    call f_jm_isDefault_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -539,7 +539,7 @@ f_GameFeatureUtil__m_setDefault_1__pO: ; jsig II>I
     jz .L20
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -568,7 +568,7 @@ f_GameFeatureUtil__m_setDefault_1__pO: ; jsig II>I
 .L20:
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -925,7 +925,7 @@ f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
     jz .L20
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -938,7 +938,7 @@ f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
     jz .L21
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -959,7 +959,7 @@ f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
     jz .L24
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -975,7 +975,7 @@ f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
     jz .L25
     push qword [rbp-64]
     push qword [rbp-104]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1355,7 +1355,7 @@ f_GameFeatureUtil__m_isExclusive_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1367,7 +1367,7 @@ f_GameFeatureUtil__m_isExclusive_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1498,7 +1498,7 @@ f_GameFeatureUtil__m_updateExclusive_1__pS: ; jsig II>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1566,7 +1566,7 @@ f_GameFeatureUtil__m_updateExclusive_1__pS: ; jsig II>I
 .L8:
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -1581,7 +1581,7 @@ f_GameFeatureUtil__m_updateExclusive_1__pS: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_updateExclusiveList_2__hOO ; jsig III>I
+    call f_jm_updateExclusiveList_2__hOO__xFeature_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1621,7 +1621,7 @@ f_GameFeatureUtil__m_updateExclusiveList_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1642,7 +1642,7 @@ f_GameFeatureUtil__m_updateExclusiveList_2__pOO: ; jsig III>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1719,7 +1719,7 @@ f_GameFeatureUtil__m_updateExclusiveList_2__pOO: ; jsig III>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1741,7 +1741,7 @@ f_GameFeatureUtil__m_updateExclusiveList_2__pOO: ; jsig III>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

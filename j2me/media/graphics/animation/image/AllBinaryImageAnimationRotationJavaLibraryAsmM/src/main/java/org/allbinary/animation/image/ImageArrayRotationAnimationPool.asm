@@ -159,7 +159,7 @@ f_ImageArrayRotationAnimationPool__m_remove_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicArrayListResetablePool__m_remove_1__hO ; jsig II>I
+    call f_BasicArrayListResetablePool__m_remove_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

@@ -249,7 +249,7 @@ f_GeographicMapTopViewGameLayerBehavior2__m_gravity_4__pOAAO: ; jsig IIIII>I
     call f_jgetf_GAME_GRAVITY_VELOCITY ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_process_2__hOI ; jsig III>I
+    call f_jm_process_2__hOI__xVelocityProperties_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

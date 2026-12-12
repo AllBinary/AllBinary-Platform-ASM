@@ -103,7 +103,7 @@ f_DamageWeaponLayer__init_11: ; jsig IIIIIIIIIIII>I
     call f_CollidableDamageWeaponBehavior__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCollidableInferface_1__hO ; jsig II>I
+    call f_jm_setCollidableInferface_1__hO__xCollidableDamageWeaponBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

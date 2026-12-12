@@ -207,7 +207,7 @@ f_LayerPlacer__m_processList_1__pO: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xLayerPlacementInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -245,7 +245,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getPoint_1__hO ; jsig II>I
+    call f_jm_getPoint_1__hO__xLayerPlacementInterface ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -316,7 +316,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -328,7 +328,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -342,7 +342,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
 .L6:
     push qword [rbp-32]
     push qword [rbp-48]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -428,7 +428,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
     push qword [rbp-64]
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_jm_getNexInstance_4__hOIII ; jsig IIIII>I
+    call f_jm_getNexInstance_4__hOIII__xABHashtable_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -445,7 +445,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -288,7 +288,7 @@ f_MyFormUtil__m_updateMeasurement_1__pO: ; jsig II>I
 .L7:
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]

@@ -141,7 +141,7 @@ f_BasePathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
     call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -178,7 +178,7 @@ f_BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO: ; jsig III>I
     call f_PathFindingNode__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addStartPathFindingNode_1__hO ; jsig II>I
+    call f_jm_addStartPathFindingNode_1__hO__xPathFindingNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -215,7 +215,7 @@ f_BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO: ; jsig III>I
     call f_PathFindingNode__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addEndPathFindingNode_1__hO ; jsig II>I
+    call f_jm_addEndPathFindingNode_1__hO__xPathFindingNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -298,7 +298,7 @@ f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFindingInfoFactory__init_4: ; jsig IIIII>I
+f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -324,23 +324,23 @@ f_BasePathFindingInfoFactory__init_4: ; jsig IIIII>I
     jmp .ret
 .L0:
     push qword [rbp+48]
-    call f_BasePathFindingInfoFactory__initFields ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_BasePathFindingInfoFactory__uset_pathFindingInfoFactory ; jsig II>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfoFactory ; jsig II>I
     add rsp, 16
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_BasePathFindingInfoFactory__uset_geographicMapInterface ; jsig II>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_geographicMapInterface ; jsig II>I
     add rsp, 16
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_BasePathFindingInfoFactory__uset_pathFindingInfo ; jsig II>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfo ; jsig II>I
     add rsp, 16
     push qword [rbp+48]
     push qword [rbp-32]
-    call f_BasePathFindingInfoFactory__uset_mapArray ; jsig II>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_mapArray ; jsig II>I
     add rsp, 16
     push qword [rbp-16]
     call f_jm_getGeographicMapCellTypeFactory_0 ; jsig I>I
@@ -361,7 +361,7 @@ f_BasePathFindingInfoFactory__init_4: ; jsig IIIII>I
     call f_jm_getStartType_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_BasePathFindingInfoFactory__uset_startLineId ; jsig II>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_startLineId ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -378,7 +378,7 @@ f_BasePathFindingInfoFactory__init_4: ; jsig IIIII>I
     call f_jm_getEndType_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_BasePathFindingInfoFactory__uset_finishLineId ; jsig II>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_finishLineId ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -397,13 +397,13 @@ f_BasePathFindingInfoFactory__init_4: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFindingInfoFactory__new_4: ; jsig IIII>I
+f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_BasePathFindingInfoFactory__clinit ; jsig >I
-    push jcid_BasePathFindingInfoFactory
-    push jsize_BasePathFindingInfoFactory
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit ; jsig >I
+    push jcid_RaceTrackGeographicMapCellPositionFactoryInitVisitor
+    push jsize_RaceTrackGeographicMapCellPositionFactoryInitVisitor
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
@@ -412,7 +412,7 @@ f_BasePathFindingInfoFactory__new_4: ; jsig IIII>I
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
-    call f_BasePathFindingInfoFactory__init_4 ; jsig IIIII>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4 ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -433,7 +433,7 @@ f_BasePathFindingInfoFactory__new_4: ; jsig IIII>I
     ret
 ; jstr e421d85af40293ec991f 6 93 32 105 110 32 91
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
+f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -471,7 +471,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
 .L1:
 .L3:
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_mapArray ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
@@ -492,7 +492,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     jmp .L2
 .L4:
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_geographicMapInterface ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -511,7 +511,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_startLineId ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -524,11 +524,11 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     test rax, rax
     jz .L6
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfoFactory ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfo ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
@@ -547,7 +547,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_finishLineId ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -562,7 +562,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_startLineId ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -575,22 +575,22 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     test rax, rax
     jz .L9
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfoFactory ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfo ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_geographicMapInterface ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getGeographicMapCellPositionFactoryInterface_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_geographicMapInterface ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
@@ -634,11 +634,11 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     jmp .L11
 .L9:
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfoFactory ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfo ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
@@ -656,7 +656,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
 .L11:
 .L8:
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_geographicMapInterface ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getGeographicMapCellTypeFactory_0 ; jsig I>I
@@ -698,7 +698,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     call f_RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_track_1__hO ; jsig II>I
+    call f_jm_track_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -744,7 +744,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     jmp .ret
 .L20:
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_pathFindingInfoFactory ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_logUtil ; jsig I>I
@@ -790,7 +790,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_mapArray ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_alen ; jsig I>I
@@ -814,7 +814,7 @@ f_BasePathFindingInfoFactory__m_visit_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp+32]
-    call f_BasePathFindingInfoFactory__uget_mapArray ; jsig I>I
+    call f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray ; jsig I>I
     add rsp, 8
     push rax
     push 0

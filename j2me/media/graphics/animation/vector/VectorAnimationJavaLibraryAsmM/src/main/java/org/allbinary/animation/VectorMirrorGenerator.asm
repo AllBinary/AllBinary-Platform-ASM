@@ -357,7 +357,7 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI: ; jsig III>I
 .L15:
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -426,7 +426,7 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_jm_getInstance_2__hOI ; jsig III>I
+    call f_jm_getInstance_2__hOI__xBasicArrayList_int ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -456,7 +456,7 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_toAnimationArrayFromListOfPointList_1__hO ; jsig II>I
+    call f_jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-112], rax
     mov rax, [g_jexc]

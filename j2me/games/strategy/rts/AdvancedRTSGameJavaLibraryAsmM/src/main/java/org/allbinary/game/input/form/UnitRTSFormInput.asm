@@ -266,7 +266,7 @@ f_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -361,7 +361,7 @@ f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     mov [rbp-40], rax
     push qword [rbp+56]
     push qword [rbp-24]
-    call f_RTSFormInput__m_process_1__hO ; jsig II>I
+    call f_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -462,7 +462,7 @@ f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-64]
-    call f_jm_getInstance_3__hOOO ; jsig IIII>I
+    call f_jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jr_aset ; jsig III>I
@@ -563,7 +563,7 @@ f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-96]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -659,7 +659,7 @@ f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-112]
     push qword [rbp-40]
-    call f_jm_attemptBuild_5__hOOOOI ; jsig IIIIII>I
+    call f_jm_attemptBuild_5__hOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -881,7 +881,7 @@ f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
     jz .L10
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_construct_1__hO ; jsig II>I
+    call f_jm_construct_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -945,7 +945,7 @@ f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
     push rax
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_set_2__hOO ; jsig III>I
+    call f_jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -961,7 +961,7 @@ f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-32]
     call f_PlayersSingletonFactory__sget_total ; jsig >I
     push rax
-    call f_jm_appendAt_2__hOI ; jsig III>I
+    call f_jm_appendAt_2__hOI__xRTSLayer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -991,7 +991,7 @@ f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
 .L17:
     push qword [rbp-80]
     push qword [rbp-32]
-    call f_jm_addUnit_1__hO ; jsig II>I
+    call f_jm_addUnit_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

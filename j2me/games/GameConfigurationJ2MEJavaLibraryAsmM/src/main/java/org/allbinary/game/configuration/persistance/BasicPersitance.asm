@@ -211,7 +211,7 @@ f_BasicPersitance__m_deleteRecoreStore_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     call f_RecordStore__s_deleteRecordStore_1__hO ; jsig I>I
@@ -313,7 +313,7 @@ f_BasicPersitance__m_deleteAll_1__pO: ; jsig II>I
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hOI ; jsig III>I
+    call f_jm_delete_2__hOI__xAbeClientInformationInterface_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -411,7 +411,7 @@ f_BasicPersitance__m_delete_2__pOI: ; jsig III>I
 .L2:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -569,7 +569,7 @@ f_BasicPersitance__m_getRecordId_1__pO: ; jsig II>I
     call f_BasicPersitance__uget_recordId ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getRecordId_2__hOS ; jsig III>I
+    call f_jm_getRecordId_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

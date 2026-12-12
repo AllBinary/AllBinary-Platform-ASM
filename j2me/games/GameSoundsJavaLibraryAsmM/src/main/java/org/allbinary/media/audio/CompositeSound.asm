@@ -124,7 +124,7 @@ f_CompositeSound__m_init_0: ; jsig I>I
     call f_PlayerComposite__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPlayerP_1__hO ; jsig II>I
+    call f_jm_setPlayerP_1__hO__xPlayerComposite ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

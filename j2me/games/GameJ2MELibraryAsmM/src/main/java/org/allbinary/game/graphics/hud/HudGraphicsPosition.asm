@@ -140,7 +140,7 @@ f_HudGraphicsPosition__init_2: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setPoint_1__hO ; jsig II>I
+    call f_jm_setPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -294,7 +294,7 @@ f_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII: ; jsig I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -316,7 +316,7 @@ f_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII: ; jsig I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]

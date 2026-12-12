@@ -259,7 +259,7 @@ f_Features__m_addDefault_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -276,7 +276,7 @@ f_Features__m_addDefault_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -291,7 +291,7 @@ f_Features__m_addDefault_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -322,7 +322,7 @@ f_Features__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -381,7 +381,7 @@ f_Features__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -403,7 +403,7 @@ f_Features__m_add_1__pO: ; jsig II>I
     call f_GameFeatureEvent__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameFeatureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -474,7 +474,7 @@ f_Features__m_removeDefault_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -491,7 +491,7 @@ f_Features__m_removeDefault_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -521,7 +521,7 @@ f_Features__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -564,7 +564,7 @@ f_Features__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -586,7 +586,7 @@ f_Features__m_remove_1__pO: ; jsig II>I
     call f_GameFeatureEvent__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameFeatureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -998,7 +998,7 @@ f_Features__m_isDefault_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1019,7 +1019,7 @@ f_Features__m_isFeature_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1037,7 +1037,7 @@ f_Features__m_toggle_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1046,7 +1046,7 @@ f_Features__m_toggle_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1062,7 +1062,7 @@ f_Features__m_toggle_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

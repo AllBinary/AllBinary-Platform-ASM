@@ -161,7 +161,7 @@ f_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_CollidableBaseBehavior__m_isCollision_2__hOO ; jsig III>I
+    call f_CollidableBaseBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     jmp .ret
 .L0:

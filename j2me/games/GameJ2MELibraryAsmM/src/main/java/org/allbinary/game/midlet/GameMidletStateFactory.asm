@@ -210,7 +210,7 @@ f_GameMidletStateFactory__m_setCurrentGameState_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameState ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

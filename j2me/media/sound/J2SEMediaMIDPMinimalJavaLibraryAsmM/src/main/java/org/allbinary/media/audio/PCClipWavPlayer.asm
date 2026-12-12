@@ -125,7 +125,7 @@ f_PCClipWavPlayer__init_1: ; jsig II>I
 .L2:
 .L4:
     push qword [rbp-8]
-    call f_AudioSystem__s_getAudioInputStream_1__hO ; jsig I>I
+    call f_AudioSystem__s_getAudioInputStream_1__hO__xInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -139,7 +139,7 @@ f_PCClipWavPlayer__init_1: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAudioInputStream ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -322,7 +322,7 @@ f_PCClipWavPlayer__m_close_0: ; jsig I>I
     call f_PCClipWavPlayer_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xARunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -423,7 +423,7 @@ f_PCClipWavPlayer__m_start_0: ; jsig I>I
     call f_PCClipWavPlayer_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xARunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -552,7 +552,7 @@ f_PCClipWavPlayer__m_create_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_open_1__hO ; jsig II>I
+    call f_jm_open_1__hO__xAudioInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -582,7 +582,7 @@ f_PCClipWavPlayer__m_stop_0: ; jsig I>I
     call f_PCClipWavPlayer_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xARunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

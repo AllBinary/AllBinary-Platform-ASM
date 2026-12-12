@@ -187,7 +187,7 @@ f_ComboSequenceAI__m_processAI_1__pO: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SequenceAI__m_processAI_1__hO ; jsig II>I
+    call f_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

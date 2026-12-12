@@ -208,7 +208,7 @@ f_ThreadObjectUtil__m_waitObjectFor_2__pOL: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_waitFor_2__hOL ; jsig III>I
+    call f_jm_waitFor_2__hOL__xAny_long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

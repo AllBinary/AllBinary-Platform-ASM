@@ -170,7 +170,7 @@ f_ImageScaleUtil__m_createImage2_7__pOODDDDZ: ; jsig IIIIIIII>I
     push qword [rbp-48]
     push qword [rbp-56]
     push 1
-    call f_jm_createImage3_8__hOODDDDZZ ; jsig IIIIIIIII>I
+    call f_jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ; jsig IIIIIIIII>I
     add rsp, 72
     jmp .ret
     mov rax, 0

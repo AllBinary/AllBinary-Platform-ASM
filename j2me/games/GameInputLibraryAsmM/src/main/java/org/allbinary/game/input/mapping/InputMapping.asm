@@ -312,7 +312,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -348,7 +348,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -391,7 +391,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getMappedInput_1__hO ; jsig II>I
+    call f_jm_getMappedInput_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -406,7 +406,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
 .L7:
     push qword [rbp-40]
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xInput ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -415,7 +415,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     jz .L8
     push qword [rbp-40]
     push qword [rbp-16]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -432,7 +432,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -483,7 +483,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -519,7 +519,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -601,7 +601,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -637,7 +637,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -731,7 +731,7 @@ f_InputMapping__m_add_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getMappedInput_1__hO ; jsig II>I
+    call f_jm_getMappedInput_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -746,7 +746,7 @@ f_InputMapping__m_add_2__pOO: ; jsig III>I
 .L0:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -758,7 +758,7 @@ f_InputMapping__m_add_2__pOO: ; jsig III>I
     jz .L1
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -775,7 +775,7 @@ f_InputMapping__m_add_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -806,7 +806,7 @@ f_InputMapping__m_isMapped_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -827,7 +827,7 @@ f_InputMapping__m_getMappedInput_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -868,7 +868,7 @@ f_InputMapping__m_getMappedInput_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xInput_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

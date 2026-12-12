@@ -128,7 +128,7 @@ f_ARectangleFilledAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     call f_ARectangleFilledAnimation__uget_y ; jsig I>I
     add rsp, 8
     push rax
-    call f_RectangleFilledAnimation__m_paintXY_3__hOII ; jsig IIII>I
+    call f_RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

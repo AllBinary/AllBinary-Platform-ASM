@@ -204,7 +204,7 @@ f_Feature__s_add_2__pSO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Feature ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

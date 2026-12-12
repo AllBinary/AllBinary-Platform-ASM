@@ -123,7 +123,7 @@ f_CollidableInterfaceLayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_isCollidable_1__hO ; jsig II>I
+    call f_jm_isCollidable_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

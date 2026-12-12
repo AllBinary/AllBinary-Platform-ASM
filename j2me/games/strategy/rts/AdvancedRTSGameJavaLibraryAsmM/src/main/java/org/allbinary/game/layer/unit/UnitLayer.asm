@@ -521,7 +521,7 @@ f_UnitLayer__init_25: ; jsig IIIIIIIIIIIIIIIIIIIIIIIIII>I
     call f_CollidableUnitBehavior__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCollidableInferface_1__hO ; jsig II>I
+    call f_jm_setCollidableInferface_1__hO__xCollidableUnitBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -733,7 +733,7 @@ f_UnitLayer__init_25: ; jsig IIIIIIIIIIIIIIIIIIIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-168]
-    call f_jm_setFrameByDirection_1__hO ; jsig II>I
+    call f_jm_setFrameByDirection_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -750,7 +750,7 @@ f_UnitLayer__init_25: ; jsig IIIIIIIIIIIIIIIIIIIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-168]
-    call f_jm_setFrameByDirection_1__hO ; jsig II>I
+    call f_jm_setFrameByDirection_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -774,7 +774,7 @@ f_UnitLayer__init_25: ; jsig IIIIIIIIIIIIIIIIIIIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-168]
-    call f_jm_setFrameByDirection_1__hO ; jsig II>I
+    call f_jm_setFrameByDirection_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -910,7 +910,7 @@ f_UnitLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -927,7 +927,7 @@ f_UnitLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1051,7 +1051,7 @@ f_UnitLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
     call f_UnitWaypointBehavior2__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setWaypointBehavior_1__hO ; jsig II>I
+    call f_jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1110,7 +1110,7 @@ f_UnitLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_setWaypoint_1__hO ; jsig II>I
+    call f_jm_setWaypoint_1__hO__xWaypointBase ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1124,7 +1124,7 @@ f_UnitLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
 .L9:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1164,7 +1164,7 @@ f_UnitLayer__m_construct_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_construct_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1344,7 +1344,7 @@ f_UnitLayer__m_updateSensorGeographicMapCellPositionList_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1672,7 +1672,7 @@ f_UnitLayer__m_updateSensorGeographicMapCellPositionList_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-144]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1687,7 +1687,7 @@ f_UnitLayer__m_updateSensorGeographicMapCellPositionList_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-144]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2124,7 +2124,7 @@ f_UnitLayer__m_setClosestGeographicMapCellHistory_1__pO: ; jsig II>I
 .L12:
     push qword [rbp+24]
     push qword [rbp-64]
-    call f_jm_teleportTo_1__hO ; jsig II>I
+    call f_jm_teleportTo_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2154,7 +2154,7 @@ f_UnitLayer__m_init_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_trackAll_1__hO ; jsig II>I
+    call f_jm_trackAll_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2227,7 +2227,7 @@ f_UnitLayer__m_onMovement_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2375,7 +2375,7 @@ f_UnitLayer__m_onMovementFound_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2791,7 +2791,7 @@ f_UnitLayer__m_processBuiltTick_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_processBuiltTick_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2825,7 +2825,7 @@ f_UnitLayer__m_processBuiltTick_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_processTick_1__hO ; jsig II>I
+    call f_jm_processTick_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2989,7 +2989,7 @@ f_UnitLayer__m_getCurrentGeographicMapCellPosition_0: ; jsig I>I
     mov [rbp-32], rax
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_isValid_1__hO ; jsig II>I
+    call f_jm_isValid_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -3057,7 +3057,7 @@ f_UnitLayer__m_fire_2__pOO: ; jsig III>I
     jz .L0
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_fireAll_1__hO ; jsig II>I
+    call f_jm_fireAll_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3562,7 +3562,7 @@ f_UnitLayer__m_processInput_1__pO: ; jsig II>I
     jmp .L2
 .L6:
     push qword [rbp-48]
-    call f_GameKeyEventUtil__s_getKey_1__hO ; jsig I>I
+    call f_GameKeyEventUtil__s_getKey_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -3818,7 +3818,7 @@ f_UnitLayer__m_fireAll_1__pO: ; jsig II>I
     call f_jr_i16 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_process_3__hOII ; jsig IIII>I
+    call f_jm_process_3__hOII__xAllBinaryLayerManager_short_short ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5513,7 +5513,7 @@ f_UnitLayer__m_fireOrMove_0: ; jsig I>I
     call f_jgetf_RED ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_update_2__hUU ; jsig III>I
+    call f_jm_update_2__hSU ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5854,7 +5854,7 @@ f_UnitLayer__m_move_0: ; jsig I>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapX_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -5873,7 +5873,7 @@ f_UnitLayer__m_move_0: ; jsig I>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapY_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -5908,7 +5908,7 @@ f_UnitLayer__m_move_0: ; jsig I>I
     call f_DropCellPositionHistory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-48]
-    call f_jm_getLayerInterface_1__hO ; jsig II>I
+    call f_jm_getLayerInterface_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -5942,7 +5942,7 @@ f_UnitLayer__m_move_0: ; jsig I>I
     push rax
     push qword [rbp-88]
     push qword [rbp-48]
-    call f_jm_addBuildingChase_2__hOO ; jsig III>I
+    call f_jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6188,7 +6188,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_paint_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6249,7 +6249,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6268,7 +6268,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6287,7 +6287,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6304,7 +6304,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6321,7 +6321,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6340,7 +6340,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6359,7 +6359,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6378,7 +6378,7 @@ f_UnitLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6423,7 +6423,7 @@ f_UnitLayer__m_onBuildingEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_moveAwayFromBuilding_1__hO ; jsig II>I
+    call f_jm_moveAwayFromBuilding_1__hO__xBuildingLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

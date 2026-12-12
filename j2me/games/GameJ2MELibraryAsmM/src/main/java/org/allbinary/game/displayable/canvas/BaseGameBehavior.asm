@@ -300,7 +300,7 @@ f_BaseGameBehavior__m_unPause_1__pO: ; jsig II>I
 .L2:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setDisplayable_1__hO ; jsig II>I
+    call f_jm_setDisplayable_1__hO__xAllBinaryGameCanvas ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -524,7 +524,7 @@ f_BaseGameBehavior__m_setHighScore_6__pOOSLZZ: ; jsig IIIIIII>I
     push qword [rbp-32]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_setHighScore2_5__hOSLZZ ; jsig IIIIII>I
+    call f_jm_setHighScore2_5__hOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0

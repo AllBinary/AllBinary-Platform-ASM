@@ -471,7 +471,7 @@ f_SimultaneousCompoundIndexAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -554,7 +554,7 @@ f_SimultaneousCompoundIndexAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintThreedXYZ_4__hOIII ; jsig IIIII>I
+    call f_jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -628,7 +628,7 @@ f_SimultaneousCompoundIndexAnimation__m_set_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xGL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

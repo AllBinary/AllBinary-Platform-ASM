@@ -366,7 +366,7 @@ f_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO: ; jsig III>I
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_3__hOOI ; jsig IIII>I
+    call f_jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -424,7 +424,7 @@ f_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO: ; jsig II>I
     call f_HighScoreNamePersistanceSingleton__uget_RECORD_ID ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getRecordId_2__hOS ; jsig III>I
+    call f_jm_getRecordId_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -491,7 +491,7 @@ f_HighScoreNamePersistanceSingleton__m_delete_3__pOOI: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -684,7 +684,7 @@ f_HighScoreNamePersistanceSingleton__m_load_2__pOO: ; jsig III>I
     mov [rbp-32], rax
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -799,7 +799,7 @@ f_HighScoreNamePersistanceSingleton__m_load_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_jm_getRecord_2__hOI ; jsig III>I
+    call f_jm_getRecord_2__hOI__xRecordStore_int ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -935,7 +935,7 @@ f_HighScoreNamePersistanceSingleton__m_load_2__pOO: ; jsig III>I
     call f_HighScoreNamePersistanceSingleton__uget_name ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_save_3__hOOS ; jsig IIII>I
+    call f_jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1197,7 +1197,7 @@ f_HighScoreNamePersistanceSingleton__m_save_3__pOOS: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1

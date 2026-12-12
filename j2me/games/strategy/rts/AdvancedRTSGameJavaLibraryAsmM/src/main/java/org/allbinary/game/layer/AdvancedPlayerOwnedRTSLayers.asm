@@ -235,7 +235,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,7 +252,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -282,7 +282,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -299,7 +299,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -329,7 +329,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -346,7 +346,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -363,7 +363,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -393,7 +393,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -410,7 +410,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -427,7 +427,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -457,7 +457,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -474,7 +474,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -491,7 +491,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -521,7 +521,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -538,7 +538,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -555,7 +555,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -585,7 +585,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -602,7 +602,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -619,7 +619,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -649,7 +649,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -666,7 +666,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -696,7 +696,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -713,7 +713,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -910,7 +910,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -927,7 +927,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -939,7 +939,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -958,7 +958,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -970,7 +970,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -989,7 +989,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1001,7 +1001,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1020,7 +1020,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1032,7 +1032,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1051,7 +1051,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1063,7 +1063,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

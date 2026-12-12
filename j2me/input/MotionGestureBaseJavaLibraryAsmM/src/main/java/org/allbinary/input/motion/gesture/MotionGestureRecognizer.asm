@@ -427,7 +427,7 @@ f_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: ; jsig IIII>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_setCurrentPoint_1__hO ; jsig II>I
+    call f_jm_setCurrentPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -444,7 +444,7 @@ f_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -516,7 +516,7 @@ f_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: ; jsig IIII>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_setCurrentPoint_1__hO ; jsig II>I
+    call f_jm_setCurrentPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -533,7 +533,7 @@ f_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -638,7 +638,7 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setP2_1__hO ; jsig II>I
+    call f_jm_setP2_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1036,7 +1036,7 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1068,7 +1068,7 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
 .L29:
     push qword [rbp-96]
     push qword [rbp-8]
-    call f_jm_setCurrentPoint_1__hO ; jsig II>I
+    call f_jm_setCurrentPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1085,7 +1085,7 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-96]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1157,7 +1157,7 @@ f_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: ; jsig IIII>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_setCurrentPoint_1__hO ; jsig II>I
+    call f_jm_setCurrentPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1174,7 +1174,7 @@ f_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1258,7 +1258,7 @@ f_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1290,7 +1290,7 @@ f_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: ; jsig IIII>I
 .L5:
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_jm_setCurrentPoint_1__hO ; jsig II>I
+    call f_jm_setCurrentPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1307,7 +1307,7 @@ f_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

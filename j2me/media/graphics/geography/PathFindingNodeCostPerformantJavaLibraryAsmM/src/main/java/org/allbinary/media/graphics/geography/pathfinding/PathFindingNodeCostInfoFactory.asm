@@ -141,7 +141,7 @@ f_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO: ; jsig IIII>I
     mov [rbp-24], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -156,7 +156,7 @@ f_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO: ; jsig IIII>I
 .L0:
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

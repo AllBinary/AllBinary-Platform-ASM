@@ -617,7 +617,7 @@ f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_isInForm_1__hO ; jsig II>I
+    call f_jm_isInForm_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -691,7 +691,7 @@ f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_isInForm_1__hO ; jsig II>I
+    call f_jm_isInForm_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -735,7 +735,7 @@ f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO: ; jsig II>I
     mov [rbp-48], rax
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_select_1__hO ; jsig II>I
+    call f_jm_select_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -806,7 +806,7 @@ f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO: ; jsig II>I
 .L13:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_select_1__hO ; jsig II>I
+    call f_jm_select_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1528,7 +1528,7 @@ f_HumanRTSPlayerGameInput__m_makeSelection_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_addSelectedRTSLayer_1__hO ; jsig II>I
+    call f_jm_addSelectedRTSLayer_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1622,7 +1622,7 @@ f_HumanRTSPlayerGameInput__m_makeSelection_0: ; jsig I>I
 .L42:
     push qword [rbp+16]
     push qword [rbp-96]
-    call f_jm_setSelectedRtsLayer_1__hO ; jsig II>I
+    call f_jm_setSelectedRtsLayer_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1892,7 +1892,7 @@ f_HumanRTSPlayerGameInput__m_processMotionInput_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_processDraggingMotionInput_1__hO ; jsig II>I
+    call f_jm_processDraggingMotionInput_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1918,7 +1918,7 @@ f_HumanRTSPlayerGameInput__m_processMotionInput_1__pO: ; jsig II>I
     jz .L2
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_processSelectionBoxMotionInput_1__hO ; jsig II>I
+    call f_jm_processSelectionBoxMotionInput_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2002,7 +2002,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xRTSFormInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -2031,7 +2031,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO ; jsig II>I
+    call f_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__hO__xRTSFormInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2168,7 +2168,7 @@ f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO: ; jsig II>I
 .L4:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setSelectedRtsLayer_1__hO ; jsig II>I
+    call f_jm_setSelectedRtsLayer_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2264,7 +2264,7 @@ f_HumanRTSPlayerGameInput__m_updateForm_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setCurrentScrollSelectionForm_1__hO ; jsig II>I
+    call f_jm_setCurrentScrollSelectionForm_1__hO__xScrollSelectionForm ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2278,7 +2278,7 @@ f_HumanRTSPlayerGameInput__m_updateForm_2__pOO: ; jsig III>I
 .L0:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setSelectedRtsFormInput_1__hO ; jsig II>I
+    call f_jm_setSelectedRtsFormInput_1__hO__xRTSFormInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2453,7 +2453,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
 .L7:
     push qword [rbp+32]
     push qword [rbp-32]
-    call f_jm_updateFormForLayer_1__hO ; jsig II>I
+    call f_jm_updateFormForLayer_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2496,7 +2496,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     push qword [rbp-24]
     call f_RTSTouchButtonsBuilder__new_0 ; jsig >I
     push rax
-    call f_jm_updateCurrentTouchInputFactory_1__hO ; jsig II>I
+    call f_jm_updateCurrentTouchInputFactory_1__hO__xRTSTouchButtonsBuilder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2513,7 +2513,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     push qword [rbp-24]
     call f_NoBuildingSelectedTouchButtonsBuilder__new_0 ; jsig >I
     push rax
-    call f_jm_updateCurrentTouchInputFactory_1__hO ; jsig II>I
+    call f_jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2575,7 +2575,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
 .L16:
     push qword [rbp-24]
     push qword [rbp-40]
-    call f_jm_updateCurrentTouchInputFactory_1__hO ; jsig II>I
+    call f_jm_updateCurrentTouchInputFactory_1__hO__xEndLevelTouchButtonsBuilder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2701,7 +2701,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     push qword [rbp-24]
     call f_NoBuildingSelectedTouchButtonsBuilder__new_0 ; jsig >I
     push rax
-    call f_jm_updateCurrentTouchInputFactory_1__hO ; jsig II>I
+    call f_jm_updateCurrentTouchInputFactory_1__hO__xNoBuildingSelectedTouchButtonsBuilder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2762,7 +2762,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
 .L28:
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_updateCurrentTouchInputFactory_1__hO ; jsig II>I
+    call f_jm_updateCurrentTouchInputFactory_1__hO__xEndLevelNoBuildingSelectedTouchButtonsBuilder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2781,7 +2781,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setSelectedGeographicCellPosition_1__hO ; jsig II>I
+    call f_jm_setSelectedGeographicCellPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2798,7 +2798,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setSelectedRTSLayer_1__hO ; jsig II>I
+    call f_jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2920,7 +2920,7 @@ f_HumanRTSPlayerGameInput__m_updatePaintable_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3038,7 +3038,7 @@ f_HumanRTSPlayerGameInput__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSPlayerGameInput__m_paint_1__hO ; jsig II>I
+    call f_RTSPlayerGameInput__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3287,7 +3287,7 @@ f_HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

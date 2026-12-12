@@ -222,7 +222,7 @@ f_BasicWeaponPart__init_5: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_init_4__hOOOO ; jsig IIIII>I
+    call f_jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -236,7 +236,7 @@ f_BasicWeaponPart__init_5: ; jsig IIIIII>I
 .L1:
     push qword [rbp+56]
     push qword [rbp-8]
-    call f_jm_setAnimationInterface_1__hO ; jsig II>I
+    call f_jm_setAnimationInterface_1__hO__xAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -304,7 +304,7 @@ f_BasicWeaponPart__m_init_4__pOOOO: ; jsig IIIII>I
     mov [rbp-32], rax
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_jm_setOwnerLayerInterface_1__hO ; jsig II>I
+    call f_jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -318,7 +318,7 @@ f_BasicWeaponPart__m_init_4__pOOOO: ; jsig IIIII>I
 .L0:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_setWeaponProperties_1__hO ; jsig II>I
+    call f_jm_setWeaponProperties_1__hO__xWeaponProperties ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -547,7 +547,7 @@ f_BasicWeaponPart__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

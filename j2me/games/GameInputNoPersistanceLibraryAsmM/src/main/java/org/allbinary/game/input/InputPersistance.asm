@@ -133,7 +133,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -296,7 +296,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -382,7 +382,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -413,7 +413,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
 .L0:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -441,7 +441,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]

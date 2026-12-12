@@ -244,7 +244,7 @@ f_LayerCollisionUtil__m_isCollision_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_isCollision_2__hOO ; jsig III>I
+    call f_jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

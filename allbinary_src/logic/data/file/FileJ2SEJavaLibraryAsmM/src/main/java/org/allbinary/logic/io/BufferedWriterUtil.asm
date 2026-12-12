@@ -467,7 +467,7 @@ f_BufferedWriterUtil__m_overwrite_2__pSS: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_write_2__hOS ; jsig III>I
+    call f_jm_write_2__hOS__xAbFile_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -738,7 +738,7 @@ f_BufferedWriterUtil__m_overwrite_2__pOS: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_write_2__hOS ; jsig III>I
+    call f_jm_write_2__hOS__xAbFile_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -766,7 +766,7 @@ f_BufferedWriterUtil__m_write_2__pOS: ; jsig III>I
     mov rax, [rbp+16]
     mov [rbp-16], rax
     push qword [rbp-8]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_FileWriter__new_1 ; jsig I>I

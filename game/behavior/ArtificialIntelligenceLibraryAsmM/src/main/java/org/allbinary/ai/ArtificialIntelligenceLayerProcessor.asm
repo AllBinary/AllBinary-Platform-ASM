@@ -123,7 +123,7 @@ f_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_processAI_1__hO ; jsig II>I
+    call f_jm_processAI_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

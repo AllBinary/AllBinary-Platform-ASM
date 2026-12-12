@@ -355,7 +355,7 @@ f_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA: ; jsig II>I
     call f_CountedLayerInterfaceFactoryPart__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCountedLayerInterfaceFactoryPart ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -205,7 +205,7 @@ f_BasicPlatormGeographicMapCellTypeFactory__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -217,7 +217,7 @@ f_BasicPlatormGeographicMapCellTypeFactory__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]

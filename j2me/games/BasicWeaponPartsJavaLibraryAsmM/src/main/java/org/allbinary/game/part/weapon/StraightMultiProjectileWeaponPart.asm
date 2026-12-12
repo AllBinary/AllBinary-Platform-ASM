@@ -443,7 +443,7 @@ f_StraightMultiProjectileWeaponPart__m_processScore_5__pOIIOO: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_getInstanceWeaponLayer_8__hOIIIIIOO ; jsig IIIIIIIII>I
+    call f_jm_getInstanceWeaponLayer_8__hOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface ; jsig IIIIIIIII>I
     add rsp, 72
     mov [rbp-120], rax
     mov rax, [g_jexc]

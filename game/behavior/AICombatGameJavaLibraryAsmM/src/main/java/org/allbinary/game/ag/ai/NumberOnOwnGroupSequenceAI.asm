@@ -177,7 +177,7 @@ f_NumberOnOwnGroupSequenceAI__m_processAI_1__pO: ; jsig II>I
     call f_GroupLayerManagerListener__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getGroupSizeFromInterface_1__hO ; jsig II>I
+    call f_jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -226,7 +226,7 @@ f_NumberOnOwnGroupSequenceAI__m_processAI_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SequenceAI__m_processAI_1__hO ; jsig II>I
+    call f_SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

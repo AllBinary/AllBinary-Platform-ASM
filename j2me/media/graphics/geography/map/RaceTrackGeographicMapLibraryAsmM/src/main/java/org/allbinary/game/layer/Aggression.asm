@@ -134,7 +134,7 @@ f_Aggression__init_3: ; jsig IIII>I
     add rsp, 8
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_setRam_1__hO ; jsig II>I
+    call f_jm_setRam_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -148,7 +148,7 @@ f_Aggression__init_3: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setProjectile_1__hO ; jsig II>I
+    call f_jm_setProjectile_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -162,7 +162,7 @@ f_Aggression__init_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_jm_setDrops_1__hO ; jsig II>I
+    call f_jm_setDrops_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

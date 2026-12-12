@@ -845,7 +845,7 @@ f_RTSLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_MultiPlayerGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -909,7 +909,7 @@ f_RTSLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
 .L3:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_setTiledLayer_1__hO ; jsig II>I
+    call f_jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -923,7 +923,7 @@ f_RTSLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
 .L4:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_updateWaypointBehavior_1__hO ; jsig II>I
+    call f_jm_updateWaypointBehavior_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -953,7 +953,7 @@ f_RTSLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -981,7 +981,7 @@ f_RTSLayer__m_construct_1__pO: ; jsig II>I
     call f_ViewPositionEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+24]
-    call f_jm_addListener_1__hO ; jsig II>I
+    call f_jm_addListener_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1219,7 +1219,7 @@ f_RTSLayer__m_processTick_1__pO: ; jsig II>I
     jz .L2
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_processBuiltTick_1__hO ; jsig II>I
+    call f_jm_processBuiltTick_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1369,7 +1369,7 @@ f_RTSLayer__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MultiPlayerGameLayer__m_paintFirst_1__hO ; jsig II>I
+    call f_MultiPlayerGameLayer__m_paintFirst_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1430,7 +1430,7 @@ f_RTSLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1876,7 +1876,7 @@ f_RTSLayer__m_setTarget_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getDistance_2__hOO ; jsig III>I
+    call f_jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1906,7 +1906,7 @@ f_RTSLayer__m_setTarget_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_setTargetWithDistance_2__hOI ; jsig III>I
+    call f_jm_setTargetWithDistance_2__hOI__xPathFindingLayerInterface_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

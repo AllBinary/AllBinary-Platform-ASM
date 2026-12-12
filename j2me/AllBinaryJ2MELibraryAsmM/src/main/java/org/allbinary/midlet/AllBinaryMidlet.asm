@@ -407,7 +407,7 @@ f_AllBinaryMidlet__m_setDisplay_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -450,7 +450,7 @@ f_AllBinaryMidlet__m_setDisplay_1__pO: ; jsig II>I
 .L4:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_setCurrent_1__hO ; jsig II>I
+    call f_jm_setCurrent_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -754,7 +754,7 @@ f_AllBinaryMidlet__m_setStartStateHashtable_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

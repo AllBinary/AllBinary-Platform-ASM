@@ -804,7 +804,7 @@ f_RTSLayerUtil__m_getCost_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_jm_getWeaponPropertiesCost_1__hO ; jsig II>I
+    call f_jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -958,7 +958,7 @@ f_RTSLayerUtil__m_getDowngradeCost_1__pO: ; jsig II>I
     call f_jm_getLevel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createWeaponProperties_3__hOII ; jsig IIII>I
+    call f_jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_getWeaponPropertiesCost_1__hO ; jsig II>I
@@ -975,7 +975,7 @@ f_RTSLayerUtil__m_getDowngradeCost_1__pO: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_jm_getWeaponPropertiesCost_1__hO ; jsig II>I
+    call f_jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1188,7 +1188,7 @@ f_RTSLayerUtil__m_getUpgradeCost_1__pO: ; jsig II>I
     call f_jm_getLevel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createWeaponProperties_3__hOII ; jsig IIII>I
+    call f_jm_createWeaponProperties_3__hOII__xWeaponProperties_int_int ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_getWeaponPropertiesCost_1__hO ; jsig II>I
@@ -1205,7 +1205,7 @@ f_RTSLayerUtil__m_getUpgradeCost_1__pO: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_jm_getWeaponPropertiesCost_1__hO ; jsig II>I
+    call f_jm_getWeaponPropertiesCost_1__hO__xWeaponProperties ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]

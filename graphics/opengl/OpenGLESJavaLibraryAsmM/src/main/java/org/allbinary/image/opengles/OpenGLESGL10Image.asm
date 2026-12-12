@@ -379,7 +379,7 @@ f_OpenGLESGL10Image__m_set_1__pO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_OpenGLESImage__m_initTexture_1__hO ; jsig II>I
+    call f_OpenGLESImage__m_initTexture_1__hO__xGL10 ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -490,7 +490,7 @@ f_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     push qword [rbp-56]
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_drawRegion_9__hOIDDDDIII ; jsig IIIIIIIIII>I
+    call f_jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int ; jsig IIIIIIIIII>I
     add rsp, 80
     mov rax, [g_jexc]
     mov rcx, 0
@@ -529,7 +529,7 @@ f_OpenGLESGL10Image__m_draw_4__pOIII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_draw_4__hOIII ; jsig IIIII>I
+    call f_jm_draw_4__hOIII__xGL10_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

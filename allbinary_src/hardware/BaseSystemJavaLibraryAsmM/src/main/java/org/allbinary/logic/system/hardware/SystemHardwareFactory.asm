@@ -216,7 +216,7 @@ f_SystemHardwareFactory__m_getInstance_1__pO: ; jsig II>I
     call f_HardwareFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xGenericOperatingSystem ; jsig II>I
     add rsp, 16
     push rax
     call f_SystemHardwareFactory__uset_hardwareInterface ; jsig II>I

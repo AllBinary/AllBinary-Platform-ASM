@@ -488,7 +488,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -723,7 +723,7 @@ f_BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     mov [rbp-40], rax
     push qword [rbp+56]
     push qword [rbp-24]
-    call f_RTSFormInput__m_process_1__hO ; jsig II>I
+    call f_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -740,7 +740,7 @@ f_BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_buildFromMotionInput_4__hOOOI ; jsig IIIII>I
+    call f_jm_buildFromMotionInput_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -935,7 +935,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
 .L4:
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_jm_isDemoLocked_1__hO ; jsig II>I
+    call f_jm_isDemoLocked_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1018,7 +1018,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     jz .L10
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1047,7 +1047,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
 .L12:
     push qword [rbp-80]
     push qword [rbp-72]
-    call f_jm_isPath_1__hO ; jsig II>I
+    call f_jm_isPath_1__hO__xGeographicMapCellType ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1085,7 +1085,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_getInstance_3__hOOO ; jsig IIII>I
+    call f_jm_getInstance_3__hOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jr_aset ; jsig III>I
@@ -1164,7 +1164,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1200,7 +1200,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-104]
     push qword [rbp-32]
-    call f_jm_attemptBuild_4__hOOOI ; jsig IIIII>I
+    call f_jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1398,7 +1398,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1446,7 +1446,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_isBuildAttemptValid_2__hOO ; jsig III>I
+    call f_jm_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer ; jsig III>I
     add rsp, 24
     push rax
     call f_jnot ; jsig I>I
@@ -1524,7 +1524,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1551,7 +1551,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
 .L9:
     push qword [rbp-96]
     push qword [rbp-56]
-    call f_jm_isPath_1__hO ; jsig II>I
+    call f_jm_isPath_1__hO__xGeographicMapCellType ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1801,7 +1801,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     jz .L25
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_construct_1__hO ; jsig II>I
+    call f_jm_construct_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1850,7 +1850,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_add_3__hOOO ; jsig IIII>I
+    call f_jm_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1952,7 +1952,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2085,7 +2085,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_isSurroundingCellsOffMap_1__hO ; jsig II>I
+    call f_jm_isSurroundingCellsOffMap_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2184,7 +2184,7 @@ f_BuildingRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
     push rax
     push qword [rbp-40]
     push qword [rbp-24]
-    call f_jm_addAll_2__hOO ; jsig III>I
+    call f_jm_addAll_2__hOO__xBasicArrayList_RTSLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2465,7 +2465,7 @@ f_BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

@@ -437,7 +437,7 @@ f_ApplicationConfiguration__m_update_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

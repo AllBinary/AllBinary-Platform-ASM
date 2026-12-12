@@ -286,7 +286,7 @@ f_GLUtil__m_makeFloatBuffer3_3__pDDD: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-40]
     push 0
-    call f_jm_position_2__hOI ; jsig III>I
+    call f_jm_position_2__hOI__xFloatBuffer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -432,7 +432,7 @@ f_GLUtil__m_makeFloatBuffer4_4__pDDDD: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-48]
     push 0
-    call f_jm_position_2__hOI ; jsig III>I
+    call f_jm_position_2__hOI__xFloatBuffer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -589,7 +589,7 @@ f_GLUtil__m_makeFloatBuffer_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-24]
     push 0
-    call f_jm_position_2__hOI ; jsig III>I
+    call f_jm_position_2__hOI__xFloatBuffer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

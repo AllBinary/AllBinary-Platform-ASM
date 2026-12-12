@@ -253,7 +253,7 @@ f_CollidableWeaponBehavior__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setOwnerLayerInterface_1__hO ; jsig II>I
+    call f_jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -285,7 +285,7 @@ f_CollidableWeaponBehavior__m_isCollision_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_isCollidable_1__hO ; jsig II>I
+    call f_jm_isCollidable_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -320,7 +320,7 @@ f_CollidableWeaponBehavior__m_isCollision_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO ; jsig III>I
+    call f_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     jmp .ret
 .L1:
@@ -345,7 +345,7 @@ f_CollidableWeaponBehavior__m_collide_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_CollidableDestroyableDamageableBehavior__m_collide_2__hOO ; jsig III>I
+    call f_CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -381,7 +381,7 @@ f_CollidableWeaponBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_isCollidable_1__hO ; jsig II>I
+    call f_jm_isCollidable_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -421,7 +421,7 @@ f_CollidableWeaponBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_isCollision_2__hOO ; jsig III>I
+    call f_jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -460,7 +460,7 @@ f_CollidableWeaponBehavior__m_collideInterface_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_process_2__hOO ; jsig III>I
+    call f_jm_process_2__hOO__xDamageableInterface_DamageableInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

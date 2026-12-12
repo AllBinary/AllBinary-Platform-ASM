@@ -161,7 +161,7 @@ f_PrimitiveLongUtil__s_createPowerOfTen_1__pI: ; jsig I>I
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    call f_jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

@@ -270,7 +270,7 @@ f_TouchButton__m_paint_1__pO: ; jsig II>I
     call f_TouchButton__uget_animationY ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

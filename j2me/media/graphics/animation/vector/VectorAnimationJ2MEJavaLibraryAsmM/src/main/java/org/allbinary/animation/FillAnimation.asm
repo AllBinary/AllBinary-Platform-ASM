@@ -165,7 +165,7 @@ f_FillAnimation__m_setBasicColorP_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_IndexedAnimation__m_setBasicColorP_1__hO ; jsig II>I
+    call f_IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,7 +252,7 @@ f_FillAnimation__m_changeBasicColor_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_IndexedAnimation__m_changeBasicColor_1__hO ; jsig II>I
+    call f_IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

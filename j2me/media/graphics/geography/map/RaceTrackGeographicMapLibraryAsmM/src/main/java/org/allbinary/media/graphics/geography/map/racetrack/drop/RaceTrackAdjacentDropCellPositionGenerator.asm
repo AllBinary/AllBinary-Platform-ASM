@@ -440,7 +440,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosit
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -454,7 +454,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosit
 .L10:
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_isPath_1__hO ; jsig II>I
+    call f_jm_isPath_1__hO__xRaceTrackGeographicMapCellType ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -519,7 +519,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_RaceTrackDropCellPositionGenerator__m_update_2__hOO ; jsig III>I
+    call f_RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -613,7 +613,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
 .L3:
     push qword [rbp-40]
     push qword [rbp-24]
-    call f_jm_isCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_isCellPositionWithDrop_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -629,7 +629,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     push rax
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO ; jsig III>I
+    call f_jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -717,7 +717,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Direction ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -797,7 +797,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     push qword [rbp-72]
     push qword [rbp-80]
     push qword [rbp-88]
-    call f_jm_getNextInstance_4__hOIII ; jsig IIIII>I
+    call f_jm_getNextInstance_4__hOIII__xABHashtable_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -823,7 +823,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     push qword [rbp-96]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getAll_4__hOOOO ; jsig IIIII>I
+    call f_jm_getAll_4__hOOOO__xBaseRaceTrackGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayListD ; jsig IIIII>I
     add rsp, 40
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -838,7 +838,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
 .L16:
     push qword [rbp-40]
     push qword [rbp-112]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -885,7 +885,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -902,7 +902,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-120]
-    call f_jm_isPath_1__hO ; jsig II>I
+    call f_jm_isPath_1__hO__xGeographicMapCellType ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -927,7 +927,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
     push qword [rbp-40]
     push qword [rbp-112]
     push qword [rbp-96]
-    call f_jm_addAll_2__hOO ; jsig III>I
+    call f_jm_addAll_2__hOO__xBasicArrayList_AllBinaryLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

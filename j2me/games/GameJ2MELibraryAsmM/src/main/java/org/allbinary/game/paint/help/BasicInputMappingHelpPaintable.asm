@@ -301,7 +301,7 @@ f_BasicInputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_getMappedInput_1__hO ; jsig II>I
+    call f_jm_getMappedInput_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -346,7 +346,7 @@ f_BasicInputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     push rax
     push qword [rbp+32]
     push qword [rbp-80]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I

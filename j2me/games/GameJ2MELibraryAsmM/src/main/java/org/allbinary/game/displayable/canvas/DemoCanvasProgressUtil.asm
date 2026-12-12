@@ -112,7 +112,7 @@ f_DemoCanvasProgressUtil__s_showProgress_1__pO: ; jsig I>I
     mov [rbp-8], rax
     push qword [rbp-8]
     push 0
-    call f_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ ; jsig II>I
+    call f_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -218,7 +218,7 @@ f_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ: ; jsig
     call f_PaintableComposite__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setDefaultPaintableInterface_1__hO ; jsig II>I
+    call f_jm_setDefaultPaintableInterface_1__hO__xPaintableComposite ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

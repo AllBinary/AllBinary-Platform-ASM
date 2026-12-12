@@ -127,7 +127,7 @@ f_ResolveCompleteMotionGestureListener__init_0: ; jsig I>I
     push rax
     call f_GameKeyFromMotionGestureEventListener__new_0 ; jsig >I
     push rax
-    call f_jm_addListener_1__hO ; jsig II>I
+    call f_jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -277,7 +277,7 @@ f_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO: ; jsig
 .L7:
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_jm_isMotionGestureArrayEquals_1__hO ; jsig II>I
+    call f_jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rcx, 1
     cmp rax, rcx
@@ -304,7 +304,7 @@ f_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO: ; jsig
     call f_CompleteMotionGestureInputEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-64]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

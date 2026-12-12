@@ -120,7 +120,7 @@ f_OptimizedGameInputLayerProcessorForCollidableLayer__m_processAt_3__pOOI: ; jsi
     mov [rbp-32], rax
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_processInput_1__hO ; jsig II>I
+    call f_jm_processInput_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

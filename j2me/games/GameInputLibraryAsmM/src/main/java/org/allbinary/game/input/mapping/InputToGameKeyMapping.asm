@@ -545,7 +545,7 @@ f_InputToGameKeyMapping__m_addMapping_1__pO: ; jsig II>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_getMappedInput_1__hO ; jsig II>I
+    call f_jm_getMappedInput_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addAll_2__hOU ; jsig III>I
@@ -645,7 +645,7 @@ f_InputToGameKeyMapping__m_addAll_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_add_2__hOO ; jsig III>I
+    call f_jm_add_2__hOO__xInput_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -686,7 +686,7 @@ f_InputToGameKeyMapping__m_add_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_InputMapping__m_add_2__hOO ; jsig III>I
+    call f_InputMapping__m_add_2__hOO__xInput_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -701,7 +701,7 @@ f_InputToGameKeyMapping__m_add_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_set_2__hOO ; jsig III>I
+    call f_jm_set_2__hOO__xInput_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -747,7 +747,7 @@ f_InputToGameKeyMapping__m_remove_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -764,7 +764,7 @@ f_InputToGameKeyMapping__m_remove_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -794,7 +794,7 @@ f_InputToGameKeyMapping__m_remove_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_InputMapping__m_remove_2__hOO ; jsig III>I
+    call f_InputMapping__m_remove_2__hOO__xInput_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1045,7 +1045,7 @@ f_InputToGameKeyMapping__m_getReverseInstance_1__pI: ; jsig II>I
     jz .L8
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1397,7 +1397,7 @@ f_InputToGameKeyMapping__m_init_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getSmallestCanvasGameKeyCode_1__hO ; jsig II>I
+    call f_jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

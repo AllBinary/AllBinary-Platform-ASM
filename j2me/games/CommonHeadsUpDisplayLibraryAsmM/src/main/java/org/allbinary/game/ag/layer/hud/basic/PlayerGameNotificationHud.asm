@@ -400,7 +400,7 @@ f_PlayerGameNotificationHud__m_updateMeasurement_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GameNotificationHud__m_updateMeasurement_1__hO ; jsig II>I
+    call f_GameNotificationHud__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -712,7 +712,7 @@ f_PlayerGameNotificationHud__m_add_4__pSOOO: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_add_3__hSOO ; jsig IIII>I
+    call f_jm_add_3__hSOO__xString_Integer_BasicColor ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -756,7 +756,7 @@ f_PlayerGameNotificationHud__m_add_4__pSOOO: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_add_3__hSOO ; jsig IIII>I
+    call f_jm_add_3__hSOO__xString_Integer_BasicColor ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1103,7 +1103,7 @@ f_PlayerGameNotificationHud__m_setAndRemoveProcess_0: ; jsig I>I
     call f_jm_removeAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1343,7 +1343,7 @@ f_PlayerGameNotificationHud__m_setNextUnremoveableProcess_0: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1431,7 +1431,7 @@ f_PlayerGameNotificationHud__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1449,7 +1449,7 @@ f_PlayerGameNotificationHud__m_paint_1__pO: ; jsig II>I
     call f_PlayerGameNotificationHud__uget_string ; jsig I>I
     add rsp, 8
     push rax
-    call f_GameNotificationHud__m_paintString_2__hOS ; jsig III>I
+    call f_GameNotificationHud__m_paintString_2__hOS__xGraphics_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

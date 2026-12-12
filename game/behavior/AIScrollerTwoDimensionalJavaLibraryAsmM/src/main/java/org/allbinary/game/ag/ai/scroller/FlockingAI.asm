@@ -271,7 +271,7 @@ f_FlockingAI__m_processAI_1__pO: ; jsig II>I
     jz .L8
     push qword [rbp+24]
     push qword [rbp-56]
-    call f_jm_getXYDistance_1__hO ; jsig II>I
+    call f_jm_getXYDistance_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]

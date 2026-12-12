@@ -467,7 +467,7 @@ f_WorkWaypoint__m_visit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-96]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -483,7 +483,7 @@ f_WorkWaypoint__m_visit_1__pO: ; jsig II>I
     push qword [rbp-88]
     push 0
     push qword [rbp-96]
-    call f_jm_insertWaypoint_2__hIO ; jsig III>I
+    call f_jm_insertWaypoint_2__hIO__xint_RTSLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

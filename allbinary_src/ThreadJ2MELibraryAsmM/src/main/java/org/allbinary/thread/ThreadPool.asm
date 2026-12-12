@@ -618,7 +618,7 @@ f_ThreadPool__m_runTaskWithPriority_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPriorityRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -637,7 +637,7 @@ f_ThreadPool__m_runTaskWithPriority_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xPriorityRunnable ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -656,7 +656,7 @@ f_ThreadPool__m_runTaskWithPriority_1__pO: ; jsig II>I
     push rax
     push qword [rbp-40]
     push qword [rbp-8]
-    call f_jm_addAt_2__hIO ; jsig III>I
+    call f_jm_addAt_2__hIO__xint_PriorityRunnable ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -736,7 +736,7 @@ f_ThreadPool__m_runTask_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

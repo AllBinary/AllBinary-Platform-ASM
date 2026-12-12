@@ -151,7 +151,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -342,7 +342,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     push rax
     push qword [rbp-16]
     push qword [rbp-136]
-    call f_jm_getRecord_2__hOI ; jsig III>I
+    call f_jm_getRecord_2__hOI__xRecordStore_int ; jsig III>I
     add rsp, 24
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -780,7 +780,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     push qword [rbp-64]
     push qword [rbp-56]
     push qword [rbp-48]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xInput_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -807,7 +807,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1002,7 +1002,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1032,7 +1032,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
 .L3:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -1107,7 +1107,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -1174,7 +1174,7 @@ f_InputPersistance__m_save_2__pOO: ; jsig III>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]

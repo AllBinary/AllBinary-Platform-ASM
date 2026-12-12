@@ -948,7 +948,7 @@ f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pO
 .L12:
     push qword [rbp-64]
     push qword [rbp-8]
-    call f_CellPosition__s_toStringCellPosition_1__hO ; jsig I>I
+    call f_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -963,7 +963,7 @@ f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pO
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_CellPosition__s_toStringCellPosition_1__hO ; jsig I>I
+    call f_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1329,7 +1329,7 @@ f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_
 .L26:
     push qword [rbp-64]
     push qword [rbp-8]
-    call f_CellPosition__s_toStringCellPosition_1__hO ; jsig I>I
+    call f_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1363,7 +1363,7 @@ f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_
 .L28:
     push qword [rbp-64]
     push qword [rbp-16]
-    call f_CellPosition__s_toStringCellPosition_1__hO ; jsig I>I
+    call f_CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

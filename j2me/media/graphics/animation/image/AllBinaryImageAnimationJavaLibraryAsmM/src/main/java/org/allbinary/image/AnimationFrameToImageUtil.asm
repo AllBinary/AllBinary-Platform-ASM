@@ -237,7 +237,7 @@ f_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: ; jsig IIII>I
     push qword [rbp-40]
     push 0
     push 0
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -335,7 +335,7 @@ f_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO: ; jsig IIII>I
     push qword [rbp-40]
     push 0
     push 0
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

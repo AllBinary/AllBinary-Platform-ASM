@@ -139,7 +139,7 @@ f_TouchJ2ME__init_0: ; jsig I>I
     call f_GameMotionGestureListener__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addListenerInterface_1__hO ; jsig II>I
+    call f_jm_addListenerInterface_1__hO__xGameMotionGestureListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

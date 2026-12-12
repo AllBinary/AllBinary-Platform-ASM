@@ -255,7 +255,7 @@ f_TouchButtonsPaintable__m_paint_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -323,7 +323,7 @@ f_TouchButtonsPaintable__m_paint_1__pO: ; jsig II>I
 .L11:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_paintHint_1__hO ; jsig II>I
+    call f_jm_paintHint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -211,7 +211,7 @@ f_MotionGestureEvent__init_3: ; jsig IIII>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_jm_setMotionGesture_1__hO ; jsig II>I
+    call f_jm_setMotionGesture_1__hO__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

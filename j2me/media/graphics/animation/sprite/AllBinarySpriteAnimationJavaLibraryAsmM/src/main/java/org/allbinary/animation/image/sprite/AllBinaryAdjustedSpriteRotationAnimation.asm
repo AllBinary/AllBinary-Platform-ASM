@@ -184,7 +184,7 @@ f_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
 .L0:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

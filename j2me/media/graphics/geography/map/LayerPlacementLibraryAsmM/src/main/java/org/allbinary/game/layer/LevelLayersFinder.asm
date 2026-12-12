@@ -214,7 +214,7 @@ f_LevelLayersFinder__m_get_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -227,10 +227,10 @@ f_LevelLayersFinder__m_get_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -245,7 +245,7 @@ f_LevelLayersFinder__m_get_1__pO: ; jsig II>I
     push qword [rbp-40]
     call f_Layer__sget_ID ; jsig >I
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -276,7 +276,7 @@ f_LevelLayersFinder__m_get_1__pO: ; jsig II>I
 .L7:
     push qword [rbp-24]
     push qword [rbp-56]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xInteger ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -288,7 +288,7 @@ f_LevelLayersFinder__m_get_1__pO: ; jsig II>I
     jz .L8
     push qword [rbp-24]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

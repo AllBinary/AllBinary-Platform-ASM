@@ -189,7 +189,7 @@ f_BasicArrayListPool__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
 .L2:
@@ -251,7 +251,7 @@ f_BasicArrayListPool__m_addAll_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCacheableInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -370,7 +370,7 @@ f_BasicArrayListPool__m_releaseUsedBackToPool_1__pO: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayListCacheable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

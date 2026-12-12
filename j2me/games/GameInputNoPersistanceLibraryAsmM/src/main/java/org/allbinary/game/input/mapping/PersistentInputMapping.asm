@@ -385,7 +385,7 @@ f_PersistentInputMapping__m_setDefault_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -415,7 +415,7 @@ f_PersistentInputMapping__m_update_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_deleteAll_1__hO ; jsig II>I
+    call f_jm_deleteAll_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -429,7 +429,7 @@ f_PersistentInputMapping__m_update_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -583,7 +583,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_loadAll_1__hO ; jsig II>I
+    call f_jm_loadAll_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -646,7 +646,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_deleteRecoreStore_1__hO ; jsig II>I
+    call f_jm_deleteRecoreStore_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -660,7 +660,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setDefault_1__hO ; jsig II>I
+    call f_jm_setDefault_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -677,7 +677,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_loadAll_1__hO ; jsig II>I
+    call f_jm_loadAll_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -808,7 +808,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -820,7 +820,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -834,7 +834,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
 .L21:
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -859,7 +859,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     push rax
     push qword [rbp-72]
     push qword [rbp-64]
-    call f_jm_add_2__hOO ; jsig III>I
+    call f_jm_add_2__hOO__xInput_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

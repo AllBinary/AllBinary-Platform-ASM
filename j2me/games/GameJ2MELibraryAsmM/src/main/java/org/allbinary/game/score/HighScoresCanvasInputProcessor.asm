@@ -146,7 +146,7 @@ f_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_PlayerGameInput__m_onPressGameKeyEvent_1__hO ; jsig II>I
+    call f_PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -186,7 +186,7 @@ f_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_PlayerGameInput__m_onDownGameKeyEvent_1__hO ; jsig II>I
+    call f_PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -226,7 +226,7 @@ f_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_PlayerGameInput__m_onUpGameKeyEvent_1__hO ; jsig II>I
+    call f_PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

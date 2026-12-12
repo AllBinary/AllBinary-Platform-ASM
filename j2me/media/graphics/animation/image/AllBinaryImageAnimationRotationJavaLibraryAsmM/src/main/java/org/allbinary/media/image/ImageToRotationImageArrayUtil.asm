@@ -241,7 +241,7 @@ f_ImageToRotationImageArrayUtil__m_generate_3__pOII: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createRotatedImage_2__hOI ; jsig III>I
+    call f_jm_createRotatedImage_2__hOI__xImage_int ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_aset ; jsig III>I

@@ -160,7 +160,7 @@ f_CommandCurrentSelectionFormFactory__s_getInstance_8__pSAOOIZOO: ; jsig IIIIIII
     push qword [rbp-72]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_init_2__hOO ; jsig III>I
+    call f_jm_init_2__hOO__xRectangle_FormType ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

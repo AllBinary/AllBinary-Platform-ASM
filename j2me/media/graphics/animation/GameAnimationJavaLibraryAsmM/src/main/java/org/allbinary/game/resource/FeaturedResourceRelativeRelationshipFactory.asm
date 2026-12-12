@@ -290,7 +290,7 @@ f_FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__
     push qword [rbp+32]
     push qword [rbp-64]
     push qword [rbp-16]
-    call f_jm_duplicate_2__hOO ; jsig III>I
+    call f_jm_duplicate_2__hOO__xBasicArrayList_AllBinaryLayer ; jsig III>I
     add rsp, 24
     jmp .ret
 .L9:
@@ -462,7 +462,7 @@ f_FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO: ; jsig III>I
     call f_RelativeLayerRelationship__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRelativeLayerRelationship ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

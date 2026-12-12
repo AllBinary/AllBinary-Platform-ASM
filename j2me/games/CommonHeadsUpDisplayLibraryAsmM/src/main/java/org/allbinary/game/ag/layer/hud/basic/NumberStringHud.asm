@@ -263,7 +263,7 @@ f_NumberStringHud__m_updateMeasurement_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -286,7 +286,7 @@ f_NumberStringHud__m_updateMeasurement_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicHud__m_updateMeasurement_1__hO ; jsig II>I
+    call f_BasicHud__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -539,7 +539,7 @@ f_NumberStringHud__m_paintXY_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

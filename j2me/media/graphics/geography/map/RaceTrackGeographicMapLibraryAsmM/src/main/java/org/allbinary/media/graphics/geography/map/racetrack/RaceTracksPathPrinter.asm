@@ -329,7 +329,7 @@ f_RaceTracksPathPrinter__m_printPaths_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_printPath_1__hO ; jsig II>I
+    call f_jm_printPath_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

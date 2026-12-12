@@ -158,7 +158,7 @@ f_MyFontProcessor__s_defaultStringWidth_2__pOI: ; jsig II>I
     mov rax, [rbp+16]
     mov [rbp-16], rax
     push qword [rbp-8]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     mov rcx, [rbp-16]
     imul rax, rcx

@@ -270,7 +270,7 @@ f_GameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__
     call f_DownGameKeyEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

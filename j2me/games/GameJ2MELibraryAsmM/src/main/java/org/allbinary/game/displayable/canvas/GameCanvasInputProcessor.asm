@@ -334,7 +334,7 @@ f_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -354,7 +354,7 @@ f_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -432,7 +432,7 @@ f_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_fireEventI_1__hO ; jsig II>I
+    call f_jm_fireEventI_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -452,7 +452,7 @@ f_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_fireEventI_1__hO ; jsig II>I
+    call f_jm_fireEventI_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -545,7 +545,7 @@ f_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 0
-    call f_jm_removeGameKeyEvent_4__hOIIZ ; jsig IIIII>I
+    call f_jm_removeGameKeyEvent_4__hOIIZ__xCanvas_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -584,7 +584,7 @@ f_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ: ; jsig IIIII>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getInstanceForCanvas_2__hOI ; jsig III>I
+    call f_jm_getInstanceForCanvas_2__hOI__xCanvas_int ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -619,7 +619,7 @@ f_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ: ; jsig IIIII>I
     push rax
     push qword [rbp-48]
     push qword [rbp-40]
-    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
+    call f_jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -636,7 +636,7 @@ f_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -656,7 +656,7 @@ f_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ: ; jsig IIIII>I
     add rsp, 16
     push rax
     push qword [rbp-56]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

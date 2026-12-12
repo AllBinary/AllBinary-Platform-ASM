@@ -292,7 +292,7 @@ f_DestroyedLayerProcessor__m_process_1__pO: ; jsig II>I
     mov [rbp-56], rax
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -305,7 +305,7 @@ f_DestroyedLayerProcessor__m_process_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-40]
     push qword [rbp-56]
-    call f_jm_getInstanceForLayer_1__hO ; jsig II>I
+    call f_jm_getInstanceForLayer_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -319,7 +319,7 @@ f_DestroyedLayerProcessor__m_process_1__pO: ; jsig II>I
 .L11:
     push qword [rbp-32]
     push qword [rbp-48]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xDestroyedEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

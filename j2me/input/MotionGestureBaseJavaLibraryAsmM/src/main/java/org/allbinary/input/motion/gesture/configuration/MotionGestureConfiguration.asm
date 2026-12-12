@@ -243,7 +243,7 @@ f_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO: ; jsig III>I
     call f_MotionGestureToMotionGestureActionAssociation__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

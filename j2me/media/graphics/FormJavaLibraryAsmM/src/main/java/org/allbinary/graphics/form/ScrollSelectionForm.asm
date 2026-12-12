@@ -332,7 +332,7 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
+    call f_jm_putF_3__hSOS__xString_LogUtil_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -697,7 +697,7 @@ f_ScrollSelectionForm__m_init_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_PaintableForm__m_init_2__hOO ; jsig III>I
+    call f_PaintableForm__m_init_2__hOO__xRectangle_FormType ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1095,7 +1095,7 @@ f_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII: ; jsig III
     push rax
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_getDiffX_1__hO ; jsig II>I
+    call f_jm_getDiffX_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -1127,7 +1127,7 @@ f_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII: ; js
     push rax
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_getDiffX_1__hO ; jsig II>I
+    call f_jm_getDiffX_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -1151,7 +1151,7 @@ f_ScrollSelectionForm__m_append_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_PaintableForm__m_append_1__hO ; jsig II>I
+    call f_PaintableForm__m_append_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1169,7 +1169,7 @@ f_ScrollSelectionForm__m_getSelectedItem_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getSelectedIndexForPoint_1__hO ; jsig II>I
+    call f_jm_getSelectedIndexForPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1610,7 +1610,7 @@ f_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO: ; jsig II>I
     push qword [rbp-72]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_getDx_4__hIOII ; jsig IIIII>I
+    call f_jm_getDx_4__hIOII__xint_ABCustomItem_int_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -2403,7 +2403,7 @@ f_ScrollSelectionForm__m_isInForm_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -2462,7 +2462,7 @@ f_ScrollSelectionForm__m_paintItem_5__pOIOII: ; jsig IIIIII>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2624,7 +2624,7 @@ f_ScrollSelectionForm__m_paintItem_5__pOIOII: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_paint_5__hOIOII ; jsig IIIIII>I
+    call f_jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0
@@ -2672,7 +2672,7 @@ f_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII: ; jsig IIIIII>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_paintUnselected_3__hOII ; jsig IIII>I
+    call f_jm_paintUnselected_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2693,7 +2693,7 @@ f_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_paint_5__hOIOII ; jsig IIIIII>I
+    call f_jm_paint_5__hOIOII__xGraphics_int_ABCustomItem_int_int ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0

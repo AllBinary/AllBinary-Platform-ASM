@@ -169,7 +169,7 @@ f_FileFactory__m_getInstance_2__pOS: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_AbFile__s_createAbFileWithChild_2__hOS ; jsig II>I
+    call f_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

@@ -237,7 +237,7 @@ f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
     call f_URI__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_browse_1__hO ; jsig II>I
+    call f_jm_browse_1__hO__xURI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

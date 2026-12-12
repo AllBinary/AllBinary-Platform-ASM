@@ -328,7 +328,7 @@ f_RawKeyEventHandler__m_addListeners_1__pO: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_addListener_1__hO ; jsig II>I
+    call f_jm_addListener_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -369,7 +369,7 @@ f_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -384,7 +384,7 @@ f_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -415,7 +415,7 @@ f_RawKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -430,7 +430,7 @@ f_RawKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -461,7 +461,7 @@ f_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -491,7 +491,7 @@ f_RawKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xRawKeyEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -566,7 +566,7 @@ f_RawKeyEventHandler__m_fireEvent_3__pIIZ: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_process_4__hIIZO ; jsig IIIII>I
+    call f_jm_process_4__hIIZO__xint_int_boolean_RawKeyEventListener ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

@@ -197,7 +197,7 @@ f_EnumerationUtil__m_getAsArray_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -207,7 +207,7 @@ f_EnumerationUtil__m_getAsArray_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hO ; jsig II>I

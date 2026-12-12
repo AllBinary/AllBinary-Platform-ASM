@@ -389,7 +389,7 @@ f_HighScoresHelper2__m_selectHighScores_0: ; jsig I>I
 .L8:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_setSelectedHighScores_1__hO ; jsig II>I
+    call f_jm_setSelectedHighScores_1__hO__xHighScores ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

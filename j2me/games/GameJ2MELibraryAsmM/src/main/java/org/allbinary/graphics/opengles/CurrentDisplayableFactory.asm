@@ -505,7 +505,7 @@ f_CurrentDisplayableFactory__m_setMyCanvas_1__pO: ; jsig II>I
     call f_CurrentDisplayableFactory__uget_displayable ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_hasChild_1__hO ; jsig II>I
+    call f_jm_hasChild_1__hO__xMyCanvas ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -527,7 +527,7 @@ f_CurrentDisplayableFactory__m_setMyCanvas_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xMyCanvas ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -559,7 +559,7 @@ f_CurrentDisplayableFactory__m_setMyCanvas_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setDisplayable_1__hO ; jsig II>I
+    call f_jm_setDisplayable_1__hO__xMyCanvas ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -590,7 +590,7 @@ f_CurrentDisplayableFactory__m_setDisplayable_1__pO: ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setOpenGlReadydisplayable_1__hO ; jsig II>I
+    call f_jm_setOpenGlReadydisplayable_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -673,7 +673,7 @@ f_CurrentDisplayableFactory__m_setRunnable_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -749,7 +749,7 @@ f_CurrentDisplayableFactory__m_setRunnable_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1388,7 +1388,7 @@ f_CurrentDisplayableFactory__m_setUsedRunnable_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

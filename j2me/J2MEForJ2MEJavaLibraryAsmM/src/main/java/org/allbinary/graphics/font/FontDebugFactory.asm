@@ -152,7 +152,7 @@ f_FontDebugFactory__m_setFont_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

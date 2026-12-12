@@ -114,7 +114,7 @@ f_KeyPressesAI__init_3: ; jsig IIII>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -173,7 +173,7 @@ f_KeyPressesAI__init_3: ; jsig IIII>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_aset ; jsig III>I

@@ -117,7 +117,7 @@ f_VectorRotationAnimationInterfaceFactory__init_3: ; jsig IIII>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -332,7 +332,7 @@ f_AllMotionRecognizer__m_processStartMotionEvent_4__pIIII: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_processPressedMotionEvent_3__hOII ; jsig IIII>I
+    call f_jm_processPressedMotionEvent_3__hOII__xCustomGPoint_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -440,7 +440,7 @@ f_AllMotionRecognizer__m_processEndMotionEvent_4__pIIII: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_processReleasedMotionEvent_3__hOII ; jsig IIII>I
+    call f_jm_processReleasedMotionEvent_3__hOII__xCustomGPoint_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -574,7 +574,7 @@ f_AllMotionRecognizer__m_processDraggedMotionEvent_4__pIIII: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_processDraggedMotionEvent_3__hOII ; jsig IIII>I
+    call f_jm_processDraggedMotionEvent_3__hOII__xCustomGPoint_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -698,7 +698,7 @@ f_AllMotionRecognizer__m_processMovedMotionEvent_4__pIIII: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_processMovedMotionEvent_3__hOII ; jsig IIII>I
+    call f_jm_processMovedMotionEvent_3__hOII__xCustomGPoint_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -780,7 +780,7 @@ f_AllMotionRecognizer__m_processScrolledMotionEvent_4__pIIII: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_processScrolledMotionEvent_3__hOII ; jsig IIII>I
+    call f_jm_processScrolledMotionEvent_3__hOII__xCustomGPoint_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

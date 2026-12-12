@@ -233,7 +233,7 @@ f_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -446,7 +446,7 @@ f_RaceTrackDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_isDropAllowedAt_1__hO ; jsig II>I
+    call f_jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -480,7 +480,7 @@ f_RaceTrackDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -591,7 +591,7 @@ f_RaceTrackDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-80]
-    call f_jm_drop_2__hOI ; jsig III>I
+    call f_jm_drop_2__hOI__xAllBinaryGameLayerManager_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -667,7 +667,7 @@ f_RaceTrackDropCellPositionGenerator__m_processTick_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_drop_2__hOI ; jsig III>I
+    call f_jm_drop_2__hOI__xAllBinaryLayerManager_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

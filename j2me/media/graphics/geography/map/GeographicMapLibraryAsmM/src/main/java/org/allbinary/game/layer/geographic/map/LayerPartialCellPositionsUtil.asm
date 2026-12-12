@@ -295,7 +295,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     jz .L5
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -337,7 +337,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     jz .L8
     push qword [rbp-24]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -365,7 +365,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     jz .L10
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -381,7 +381,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     jz .L11
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -409,7 +409,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     jz .L13
     push qword [rbp-24]
     push qword [rbp-56]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -425,7 +425,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     jz .L14
     push qword [rbp-24]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -657,7 +657,7 @@ f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
     jz .L5
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -699,7 +699,7 @@ f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
     jz .L8
     push qword [rbp-40]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -727,7 +727,7 @@ f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
     jz .L10
     push qword [rbp-40]
     push qword [rbp-64]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -743,7 +743,7 @@ f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
     jz .L11
     push qword [rbp-40]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -771,7 +771,7 @@ f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
     jz .L13
     push qword [rbp-40]
     push qword [rbp-72]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -787,7 +787,7 @@ f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
     jz .L14
     push qword [rbp-40]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

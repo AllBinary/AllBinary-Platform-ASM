@@ -140,7 +140,7 @@ f_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: ; jsig IIIIIII>I
     call f_TrackingEventCircularStaticPool__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getNextInstance_1__hO ; jsig II>I
+    call f_jm_getNextInstance_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_fireEvent_1__hU ; jsig II>I

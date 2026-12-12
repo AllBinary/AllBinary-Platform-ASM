@@ -146,7 +146,7 @@ f_CommonGameInitialization__m_init_3__pOOI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_BaseGameInitialization__m_init_3__hOOI ; jsig IIII>I
+    call f_BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

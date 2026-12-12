@@ -494,7 +494,7 @@ f_UnitWaypointBehavior__m_onWaypointEvent_1__pO: ; jsig II>I
     jz .L2
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_addWaypointFromUser_1__hO ; jsig II>I
+    call f_jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -518,7 +518,7 @@ f_UnitWaypointBehavior__m_onWaypointEvent_1__pO: ; jsig II>I
     jz .L5
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_addWaypointFromBuilding_1__hO ; jsig II>I
+    call f_jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -604,7 +604,7 @@ f_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -679,7 +679,7 @@ f_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -752,7 +752,7 @@ f_UnitWaypointBehavior__m_insertWaypoint_2__pIO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_canInsertWaypoint_2__hIO ; jsig III>I
+    call f_jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -830,7 +830,7 @@ f_UnitWaypointBehavior__m_insertWaypoint_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_addAt_2__hIO ; jsig III>I
+    call f_jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1007,7 +1007,7 @@ f_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: ; jsig II>I
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getRandom_1__hO ; jsig II>I
+    call f_jm_getRandom_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1022,7 +1022,7 @@ f_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_setGeographicMapCellHistoryPath_1__hO ; jsig II>I
+    call f_jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1200,7 +1200,7 @@ f_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1279,7 +1279,7 @@ f_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1327,7 +1327,7 @@ f_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: ; jsig II>I
     call f_UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCurrentTargetLayerInterface_1__hO ; jsig II>I
+    call f_jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1341,7 +1341,7 @@ f_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getMoveOutOfBuildAreaPath_1__hO ; jsig II>I
+    call f_jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1359,7 +1359,7 @@ f_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_setClosestGeographicMapCellHistory_1__hO ; jsig II>I
+    call f_jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

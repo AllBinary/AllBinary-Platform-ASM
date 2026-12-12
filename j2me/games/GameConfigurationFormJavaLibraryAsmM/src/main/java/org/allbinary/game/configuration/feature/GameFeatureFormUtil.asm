@@ -221,7 +221,7 @@ f_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: ; jsig IIII>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -391,7 +391,7 @@ f_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: ; jsig IIII>I
 .L12:
     push qword [rbp-56]
     push qword [rbp-104]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -485,7 +485,7 @@ f_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: ; jsig IIII>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -600,7 +600,7 @@ f_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-72]
     push qword [rbp-24]
-    call f_jm_getChoiceGroup_3__hOSI ; jsig IIII>I
+    call f_jm_getChoiceGroup_3__hOSI__xABHashtable_String_int ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_appendItem_2__hOO ; jsig III>I
@@ -713,7 +713,7 @@ f_GameFeatureFormUtil__m_setDefault_1__pO: ; jsig II>I
     call f_GameConfigurationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_setDefault_1__hO ; jsig II>I
+    call f_jm_setDefault_1__hO__xGameConfigurationGauge ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -741,7 +741,7 @@ f_GameFeatureFormUtil__m_setDefault_1__pO: ; jsig II>I
     call f_GameFeatureUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_setDefault_1__hO ; jsig II>I
+    call f_jm_setDefault_1__hO__xChoiceGroup ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

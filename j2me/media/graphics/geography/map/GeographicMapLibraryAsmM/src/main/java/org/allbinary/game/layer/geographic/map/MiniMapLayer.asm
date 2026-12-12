@@ -381,7 +381,7 @@ f_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xColorCompositeInterface ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -628,7 +628,7 @@ f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xColorCompositeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -659,7 +659,7 @@ f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -676,7 +676,7 @@ f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -718,7 +718,7 @@ f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     push rax
     push qword [rbp-24]
     push qword [rbp-72]
-    call f_jm_set_2__hIO ; jsig III>I
+    call f_jm_set_2__hIO__xint_GPoint ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -843,7 +843,7 @@ f_MiniMapLayer__m_paintDots_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -928,7 +928,7 @@ f_MiniMapLayer__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -942,7 +942,7 @@ f_MiniMapLayer__m_paint_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_paintDots_1__hO ; jsig II>I
+    call f_jm_paintDots_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

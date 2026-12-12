@@ -169,7 +169,7 @@ f_TrackingEventCircularStaticPool__m_init_0: ; jsig I>I
     push rax
     call f_TrackingEventFactory__new_0 ; jsig >I
     push rax
-    call f_jm_initAllBinaryEventCircularPool_1__hO ; jsig II>I
+    call f_jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -213,7 +213,7 @@ f_TrackingEventCircularStaticPool__m_getNextInstance_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setLayerInterfaceForCircularStaticPool_1__hO ; jsig II>I
+    call f_jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

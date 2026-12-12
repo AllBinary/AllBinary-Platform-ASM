@@ -245,7 +245,7 @@ f_AdvancedRTSGameLayer__init_18: ; jsig IIIIIIIIIIIIIIIIIII>I
     push qword [rbp+160]
     call f_WaypointBehaviorBase__new_0 ; jsig >I
     push rax
-    call f_jm_setWaypointBehavior_1__hO ; jsig II>I
+    call f_jm_setWaypointBehavior_1__hO__xWaypointBehaviorBase ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -280,7 +280,7 @@ f_AdvancedRTSGameLayer__init_18: ; jsig IIIIIIIIIIIIIIIIIII>I
     add rsp, 16
     push qword [rbp+160]
     push qword [rbp-16]
-    call f_jm_setParentLayer_1__hO ; jsig II>I
+    call f_jm_setParentLayer_1__hO__xPathFindingLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -355,7 +355,7 @@ f_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSLayer__m_updateWaypointBehavior_1__hO ; jsig II>I
+    call f_RTSLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -481,7 +481,7 @@ f_AdvancedRTSGameLayer__m_construct_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSLayer__m_construct_1__hO ; jsig II>I
+    call f_RTSLayer__m_construct_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -495,7 +495,7 @@ f_AdvancedRTSGameLayer__m_construct_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_initVisibility_1__hO ; jsig II>I
+    call f_jm_initVisibility_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -848,7 +848,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO ; jsig III>I
+    call f_jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1652,7 +1652,7 @@ f_AdvancedRTSGameLayer__m_getSurroundingGeographicMapCellPositionList_0: ; jsig 
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

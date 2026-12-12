@@ -197,7 +197,7 @@ f_BasicGeographicMapExtractedPathCacheFactory__m_init_2__pII: ; jsig III>I
     call f_BasicArrayListS__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayListS ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -303,7 +303,7 @@ f_BasicGeographicMapExtractedPathCacheFactory__m_release_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

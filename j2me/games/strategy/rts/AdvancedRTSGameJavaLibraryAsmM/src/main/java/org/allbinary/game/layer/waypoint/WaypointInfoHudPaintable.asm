@@ -154,7 +154,7 @@ f_WaypointInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_updateMeasurement_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -325,7 +325,7 @@ f_WaypointInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_paint_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -346,7 +346,7 @@ f_WaypointInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     call f_WaypointInfoHudPaintable__uget_textLine2Y ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paint_2__hOI ; jsig III>I
+    call f_jm_paint_2__hOI__xGraphics_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

@@ -298,7 +298,7 @@ f_OpenGLImageCache__m_update_1__pO: ; jsig II>I
     jz .L5
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xGL10 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -406,7 +406,7 @@ f_OpenGLImageCache__m_createImage_3__pSII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_encapsulate_1__hO ; jsig II>I
+    call f_jm_encapsulate_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -437,7 +437,7 @@ f_OpenGLImageCache__m_createImage_3__pSII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -472,7 +472,7 @@ f_OpenGLImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getWithKey_1__hO ; jsig II>I
+    call f_jm_getWithKey_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -490,7 +490,7 @@ f_OpenGLImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_encapsulate_1__hO ; jsig II>I
+    call f_jm_encapsulate_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -521,7 +521,7 @@ f_OpenGLImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -569,7 +569,7 @@ f_OpenGLImageCache__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xImage ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -595,7 +595,7 @@ f_OpenGLImageCache__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -611,7 +611,7 @@ f_OpenGLImageCache__m_init_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

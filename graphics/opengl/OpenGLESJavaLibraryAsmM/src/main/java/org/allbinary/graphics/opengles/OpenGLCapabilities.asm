@@ -1484,7 +1484,7 @@ f_OpenGLCapabilities__m_initCapabilities_1__pO: ; jsig II>I
     push qword [rbp-40]
     call f_OpenGLESGL11VBOImageFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setImageFactory_1__hO ; jsig II>I
+    call f_jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1571,7 +1571,7 @@ f_OpenGLCapabilities__m_initCapabilities_1__pO: ; jsig II>I
     push qword [rbp-40]
     call f_OpenGLESGL10ImageFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setImageFactory_1__hO ; jsig II>I
+    call f_jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1642,7 +1642,7 @@ f_OpenGLCapabilities__m_initCapabilities_1__pO: ; jsig II>I
     push qword [rbp-40]
     call f_OpenGLESGL10ImageFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setImageFactory_1__hO ; jsig II>I
+    call f_jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2491,7 +2491,7 @@ f_OpenGLCapabilities__m_toString_0: ; jsig I>I
     push rax
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]

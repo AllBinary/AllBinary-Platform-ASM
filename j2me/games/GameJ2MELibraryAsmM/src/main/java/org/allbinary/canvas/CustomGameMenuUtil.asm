@@ -123,7 +123,7 @@ f_CustomGameMenuUtil__s_add_1__pO: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_AppletUtil__s_isAppletLoader_1__hO ; jsig I>I
+    call f_AppletUtil__s_isAppletLoader_1__hO__xMyCanvas ; jsig I>I
     add rsp, 8
     test rax, rax
     setne al

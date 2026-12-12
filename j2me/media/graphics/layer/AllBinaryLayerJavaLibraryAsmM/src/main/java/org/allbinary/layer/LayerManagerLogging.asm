@@ -606,7 +606,7 @@ f_LayerManagerLogging__m_remove_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -788,7 +788,7 @@ f_LayerManagerLogging__m_removeResult_3__pOOZ: ; jsig IIII>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1056,7 +1056,7 @@ f_LayerManagerLogging__m_log_1__pO: ; jsig II>I
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_hashCode_1__hO ; jsig II>I
+    call f_jm_hashCode_1__hO__xLayerManager ; jsig II>I
     add rsp, 16
     push rax
     call f_Integer__s_toHexString_1__hI ; jsig I>I

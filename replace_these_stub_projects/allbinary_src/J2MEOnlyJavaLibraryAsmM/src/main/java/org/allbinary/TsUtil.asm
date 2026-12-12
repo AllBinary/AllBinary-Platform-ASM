@@ -314,7 +314,7 @@ f_TsUtil__m_equalsNotstring_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_equals_1__hO ; jsig II>I
+    call f_jm_equals_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

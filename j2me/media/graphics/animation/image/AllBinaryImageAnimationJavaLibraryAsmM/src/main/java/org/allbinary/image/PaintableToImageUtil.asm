@@ -178,7 +178,7 @@ f_PaintableToImageUtil__s_getImage_3__pOII: ; jsig III>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

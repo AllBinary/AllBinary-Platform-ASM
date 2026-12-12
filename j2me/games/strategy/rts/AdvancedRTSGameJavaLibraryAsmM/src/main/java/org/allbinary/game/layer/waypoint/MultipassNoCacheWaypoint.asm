@@ -140,7 +140,7 @@ f_MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WaypointBase__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -180,7 +180,7 @@ f_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_getEndGeographicMapCellPosition_1__hO ; jsig II>I
+    call f_jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -512,7 +512,7 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     push qword [rbp-16]
     push 2
     push qword [rbp-24]
-    call f_jm_createN_4__hOOIO ; jsig IIIII>I
+    call f_jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState ; jsig IIIII>I
     add rsp, 40
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -701,7 +701,7 @@ f_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO: ; jsig II>I
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getRandom_1__hO ; jsig II>I
+    call f_jm_getRandom_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1004,7 +1004,7 @@ f_MultipassNoCacheWaypoint__m_visit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1036,7 +1036,7 @@ f_MultipassNoCacheWaypoint__m_visit_1__pO: ; jsig II>I
     push qword [rbp-24]
     push 0
     push qword [rbp-32]
-    call f_jm_insertWaypoint_2__hIO ; jsig III>I
+    call f_jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

@@ -193,7 +193,7 @@ f_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_GeographicMapCellPositionTracking__uset_currentCellType ; jsig II>I

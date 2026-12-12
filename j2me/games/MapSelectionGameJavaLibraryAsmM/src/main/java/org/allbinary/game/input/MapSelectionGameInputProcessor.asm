@@ -299,7 +299,7 @@ f_MapSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
     jmp .L1
 .L5:
     push qword [rbp-40]
-    call f_GameKeyEventUtil__s_getKey_1__hO ; jsig I>I
+    call f_GameKeyEventUtil__s_getKey_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -523,7 +523,7 @@ f_MapSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
     call f_MapSelectionGameInputProcessor__uget_abRunnable ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_processThread_1__hO ; jsig II>I
+    call f_jm_processThread_1__hO__xABRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -636,7 +636,7 @@ f_MapSelectionGameInputProcessor__m_getPlayerGameInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass MapSelectionRunnable extends Processor
+; jclass MapSelectionRunnable extends ABRunnable
 ; jfield MapSelectionRunnable jouter inputProcessor
 ; jouter MapSelectionRunnable MapSelectionGameInputProcessor
 f_MapSelectionRunnable__clinit: ; jsig >I
@@ -653,7 +653,7 @@ f_MapSelectionRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_MapSelectionRunnable__sinit], 1
-    call f_Processor__clinit ; jsig >I
+    call f_ABRunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -671,14 +671,18 @@ f_MapSelectionRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MapSelectionGameInputProcessor__init_1: ; jsig II>I
+f_MapSelectionRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_MapSelectionRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_Processor__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_ABRunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -690,12 +694,12 @@ f_MapSelectionGameInputProcessor__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_MapSelectionGameInputProcessor__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_MapSelectionRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_MapSelectionGameInputProcessor__uset_inputProcessor ; jsig II>I
+    call f_MapSelectionRunnable__uset_inputProcessor ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -704,20 +708,21 @@ f_MapSelectionGameInputProcessor__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MapSelectionGameInputProcessor__new_1: ; jsig I>I
+f_MapSelectionRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_MapSelectionGameInputProcessor__clinit ; jsig >I
-    push jcid_MapSelectionGameInputProcessor
-    push jsize_MapSelectionGameInputProcessor
+    call f_MapSelectionRunnable__clinit ; jsig >I
+    push jcid_MapSelectionRunnable
+    push jsize_MapSelectionRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_MapSelectionGameInputProcessor__init_1 ; jsig II>I
-    add rsp, 16
+    call f_MapSelectionRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -735,7 +740,7 @@ f_MapSelectionGameInputProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MapSelectionGameInputProcessor__m_run_0: ; jsig I>I
+f_MapSelectionRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -769,7 +774,7 @@ f_MapSelectionGameInputProcessor__m_run_0: ; jsig I>I
     jmp .L0
 .L3:
     push qword [rbp+16]
-    call f_MapSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_MapSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_preGameSelectorPaintable ; jsig I>I
@@ -796,7 +801,7 @@ f_MapSelectionGameInputProcessor__m_run_0: ; jsig I>I
     jmp .L0
 .L4:
     push qword [rbp+16]
-    call f_MapSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_MapSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_raceTrackGeographicMapInterfaceFactoryInterface ; jsig I>I
@@ -816,7 +821,7 @@ f_MapSelectionGameInputProcessor__m_run_0: ; jsig I>I
     jmp .L0
 .L5:
     push qword [rbp+16]
-    call f_MapSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_MapSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_gameCanvas ; jsig I>I
@@ -841,7 +846,7 @@ f_MapSelectionGameInputProcessor__m_run_0: ; jsig I>I
     jmp .L0
 .L6:
     push qword [rbp+16]
-    call f_MapSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_MapSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_gameCanvas ; jsig I>I
@@ -862,7 +867,7 @@ f_MapSelectionGameInputProcessor__m_run_0: ; jsig I>I
     call f_GameKeyEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
-    call f_MapSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_MapSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getPlayerGameInput_0 ; jsig I>I

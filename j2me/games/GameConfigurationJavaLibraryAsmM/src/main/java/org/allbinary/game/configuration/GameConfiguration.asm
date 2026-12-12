@@ -226,7 +226,7 @@ f_GameConfiguration__init_4: ; jsig IIIII>I
 .L1:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_setDefaultValue_1__hO ; jsig II>I
+    call f_jm_setDefaultValue_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -257,7 +257,7 @@ f_GameConfiguration__init_4: ; jsig IIIII>I
 .L3:
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_jm_setMinValue_1__hO ; jsig II>I
+    call f_jm_setMinValue_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -271,7 +271,7 @@ f_GameConfiguration__init_4: ; jsig IIIII>I
 .L4:
     push qword [rbp+48]
     push qword [rbp-32]
-    call f_jm_setMaxValue_1__hO ; jsig II>I
+    call f_jm_setMaxValue_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -425,7 +425,7 @@ f_GameConfiguration__m_setValue_1__pO: ; jsig II>I
     call f_GameFeatureEvent__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameFeatureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

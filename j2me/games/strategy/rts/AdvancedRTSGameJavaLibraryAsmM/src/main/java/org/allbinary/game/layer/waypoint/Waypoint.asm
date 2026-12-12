@@ -195,7 +195,7 @@ f_Waypoint__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WaypointBase__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -444,7 +444,7 @@ f_Waypoint__m_releaseCachedPaths_0: ; jsig I>I
     call f_BasicGeographicMapExtractedPathsCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_release_1__hO ; jsig II>I
+    call f_jm_release_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -571,7 +571,7 @@ f_Waypoint__m_getPathsListRunnable_1__pO: ; jsig II>I
     jz .L1
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_createPaths_1__hO ; jsig II>I
+    call f_jm_createPaths_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -784,7 +784,7 @@ f_Waypoint__m_createPaths_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getEndGeographicMapCellPosition_1__hO ; jsig II>I
+    call f_jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1037,7 +1037,7 @@ f_Waypoint__m_createPaths_1__pO: ; jsig II>I
     push qword [rbp-32]
     push qword [rbp-72]
     push 2
-    call f_jm_getInstanceNoCache_3__hOOI ; jsig IIII>I
+    call f_jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1431,7 +1431,7 @@ f_Waypoint__m_visit_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1463,7 +1463,7 @@ f_Waypoint__m_visit_1__pO: ; jsig II>I
     push qword [rbp-24]
     push 0
     push qword [rbp-32]
-    call f_jm_insertWaypoint_2__hIO ; jsig III>I
+    call f_jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

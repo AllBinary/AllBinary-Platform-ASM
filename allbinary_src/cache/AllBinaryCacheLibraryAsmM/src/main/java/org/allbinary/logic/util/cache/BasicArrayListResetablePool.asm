@@ -173,7 +173,7 @@ f_BasicArrayListResetablePool__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
 .L2:

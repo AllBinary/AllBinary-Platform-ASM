@@ -195,7 +195,7 @@ f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromColle
     push qword [rbp-8]
     call f_BasicAI__sget_ID ; jsig >I
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -269,7 +269,7 @@ f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO: ; jsig II
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xArtificialIntelligenceInterfaceFactoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

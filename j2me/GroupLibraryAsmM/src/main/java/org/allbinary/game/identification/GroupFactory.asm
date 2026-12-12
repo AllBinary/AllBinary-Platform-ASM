@@ -476,7 +476,7 @@ f_GroupFactory__m_init_2__pIA: ; jsig III>I
     call f_Group__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGroup ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

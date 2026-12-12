@@ -152,7 +152,7 @@ f_CommandTextItemArrayFactory__m_getInstance_3__pOOO: ; jsig IIII>I
 .L0:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_getSize_1__hO ; jsig II>I
+    call f_jm_getSize_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -330,7 +330,7 @@ f_CommandTextItemArrayFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-88]
-    call f_jm_elementAt_2__hOI ; jsig III>I
+    call f_jm_elementAt_2__hOI__xAny_int ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -359,7 +359,7 @@ f_CommandTextItemArrayFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -406,7 +406,7 @@ f_CommandTextItemArrayFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCommandTextItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

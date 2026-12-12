@@ -191,7 +191,7 @@ f_DownKeyEventHandlerBase__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPlayerGameInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -206,7 +206,7 @@ f_DownKeyEventHandlerBase__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPlayerGameInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -276,7 +276,7 @@ f_DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -290,7 +290,7 @@ f_DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicEventHandler__m_removeListenerSingleThreaded_1__hO ; jsig II>I
+    call f_BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -320,7 +320,7 @@ f_DownKeyEventHandlerBase__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -334,7 +334,7 @@ f_DownKeyEventHandlerBase__m_removeListener_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicEventHandler__m_removeListener_1__hO ; jsig II>I
+    call f_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -411,7 +411,7 @@ f_DownKeyEventHandlerBase__m_fireEventI_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_onDownKey_1__hO ; jsig II>I
+    call f_jm_onDownKey_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -536,7 +536,7 @@ f_DownKeyEventHandlerBase__m_fireEventI_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_processI_2__hOO ; jsig III>I
+    call f_jm_processI_2__hOO__xInteger_EventListenerInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -701,7 +701,7 @@ f_DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: ; jsig II>I
 .L6:
     push qword [rbp-40]
     push qword [rbp-8]
-    call f_jm_onDownKeyEvent_1__hO ; jsig II>I
+    call f_jm_onDownKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -826,7 +826,7 @@ f_DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_processEvent_2__hOO ; jsig III>I
+    call f_jm_processEvent_2__hOO__xGameKeyEvent_EventListenerInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -933,7 +933,7 @@ f_DownKeyEventHandlerBase__m_processI_2__pOO: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_onDownKey_1__hO ; jsig II>I
+    call f_jm_onDownKey_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -964,7 +964,7 @@ f_DownKeyEventHandlerBase__m_processEvent_2__pOO: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_onDownKeyEvent_1__hO ; jsig II>I
+    call f_jm_onDownKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

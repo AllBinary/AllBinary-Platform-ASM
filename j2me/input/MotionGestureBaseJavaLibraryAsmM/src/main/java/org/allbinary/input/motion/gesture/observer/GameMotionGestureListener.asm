@@ -245,7 +245,7 @@ f_GameMotionGestureListener__m_onUpMotionGestureEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -272,7 +272,7 @@ f_GameMotionGestureListener__m_onDownMotionGestureEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -299,7 +299,7 @@ f_GameMotionGestureListener__m_onLeftMotionGestureEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -326,7 +326,7 @@ f_GameMotionGestureListener__m_onRightMotionGestureEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -353,7 +353,7 @@ f_GameMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO: ; js
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -380,7 +380,7 @@ f_GameMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO: ; jsi
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -407,7 +407,7 @@ f_GameMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO: ; jsig
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -434,7 +434,7 @@ f_GameMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO: ; jsig 
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -717,7 +717,7 @@ f_GameMotionGestureListener__m_onMotionGestureEvent_1__pO: ; jsig II>I
     jz .L3
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onPressedMotionGestureEvent_1__hO ; jsig II>I
+    call f_jm_onPressedMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -748,7 +748,7 @@ f_GameMotionGestureListener__m_onMotionGestureEvent_1__pO: ; jsig II>I
     jz .L6
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_released_1__hO ; jsig II>I
+    call f_jm_released_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -766,7 +766,7 @@ f_GameMotionGestureListener__m_onMotionGestureEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

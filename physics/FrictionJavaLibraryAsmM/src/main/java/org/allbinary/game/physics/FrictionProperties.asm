@@ -118,7 +118,7 @@ f_FrictionProperties__m_friction_2__pOI: ; jsig III>I
     push qword [rbp-16]
     call f_FrictionData__s_getFrictionDenominator_0 ; jsig >I
     push rax
-    call f_jm_reduce_3__hOII ; jsig IIII>I
+    call f_jm_reduce_3__hOII__xVelocityProperties_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

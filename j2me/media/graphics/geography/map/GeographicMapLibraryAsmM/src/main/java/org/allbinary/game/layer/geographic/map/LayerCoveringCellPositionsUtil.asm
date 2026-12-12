@@ -193,7 +193,7 @@ f_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO: ; jsig IIIIII>I
     push qword [rbp-48]
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_getAll_4__hOOOO ; jsig IIIII>I
+    call f_jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -309,7 +309,7 @@ f_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp-48]
     push qword [rbp-32]
-    call f_jm_getAll_5__hOOIIO ; jsig IIIIII>I
+    call f_jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0

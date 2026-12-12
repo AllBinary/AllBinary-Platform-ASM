@@ -189,7 +189,7 @@ f_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -422,7 +422,7 @@ f_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO ; jsig III>I
+    call f_BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -447,7 +447,7 @@ f_BuildingAdvancedRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setRtsLayer_1__hO ; jsig II>I
+    call f_jm_setRtsLayer_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -508,7 +508,7 @@ f_BuildingAdvancedRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_BuildingRTSFormInput__m_add_3__hOOO ; jsig IIII>I
+    call f_BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

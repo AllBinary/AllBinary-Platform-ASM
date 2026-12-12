@@ -175,7 +175,7 @@ f_DestroyEventCircularStaticPool__m_init_1__pO: ; jsig II>I
     call f_DestroyEventFactory__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_initAllBinaryEventCircularPool_1__hO ; jsig II>I
+    call f_jm_initAllBinaryEventCircularPool_1__hO__xDestroyEventFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -219,7 +219,7 @@ f_DestroyEventCircularStaticPool__m_getInstanceForLayer_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setLayerInterfaceForCircularStaticPool_1__hO ; jsig II>I
+    call f_jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

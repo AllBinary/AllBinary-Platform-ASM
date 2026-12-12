@@ -134,7 +134,7 @@ f_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pO
 .L0:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_isCollidable_1__hO ; jsig II>I
+    call f_jm_isCollidable_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -238,7 +238,7 @@ f_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pO
 .L9:
     push qword [rbp-72]
     push qword [rbp-32]
-    call f_jm_isCollidable_1__hO ; jsig II>I
+    call f_jm_isCollidable_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -248,7 +248,7 @@ f_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pO
     push qword [rbp-40]
     push qword [rbp-32]
     push qword [rbp-64]
-    call f_jm_isCollision_2__hOO ; jsig III>I
+    call f_jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -262,7 +262,7 @@ f_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pO
     push qword [rbp-40]
     push qword [rbp-32]
     push qword [rbp-64]
-    call f_jm_collide_2__hOO ; jsig III>I
+    call f_jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -276,7 +276,7 @@ f_OptimizedAllBinaryCollisionLayerProcessorForCollidableLayer__m_processAt_3__pO
     push qword [rbp-72]
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_collide_2__hOO ; jsig III>I
+    call f_jm_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

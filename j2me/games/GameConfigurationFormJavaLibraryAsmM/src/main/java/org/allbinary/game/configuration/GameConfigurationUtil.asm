@@ -254,7 +254,7 @@ f_GameConfigurationUtil__m_change_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xGameConfigurationGauge ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -299,7 +299,7 @@ f_GameConfigurationUtil__m_change_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_updateChallange_2__hOO ; jsig III>I
+    call f_jm_updateChallange_2__hOO__xGameOptionsForm_GameConfiguration ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -544,7 +544,7 @@ f_GameConfigurationUtil__m_update_1__pO: ; jsig II>I
 .L11:
     push qword [rbp-24]
     push qword [rbp-40]
-    call f_jm_setValue_1__hO ; jsig II>I
+    call f_jm_setValue_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

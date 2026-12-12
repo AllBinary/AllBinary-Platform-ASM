@@ -120,7 +120,7 @@ f_OptimizedTickableLayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
     mov [rbp-32], rax
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_processTick_1__hO ; jsig II>I
+    call f_jm_processTick_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

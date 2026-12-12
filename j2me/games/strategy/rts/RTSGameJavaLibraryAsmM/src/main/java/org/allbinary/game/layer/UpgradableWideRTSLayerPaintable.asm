@@ -136,7 +136,7 @@ f_UpgradableWideRTSLayerPaintable__m_update_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSLayerCompositePaintable__m_update_1__hO ; jsig II>I
+    call f_RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

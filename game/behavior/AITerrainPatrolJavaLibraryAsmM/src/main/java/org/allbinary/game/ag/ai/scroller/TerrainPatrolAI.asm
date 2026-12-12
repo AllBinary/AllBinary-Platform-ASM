@@ -132,7 +132,7 @@ f_TerrainPatrolAI__init_3: ; jsig IIII>I
     call f_TerrainPatrolAI__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp-16]
-    call f_TerrainEventHandler__s_getInstance_1__hO ; jsig I>I
+    call f_TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+40]

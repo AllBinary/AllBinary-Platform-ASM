@@ -155,7 +155,7 @@ f_InputMappingEventHandler__m_process_2__pOO: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_onInputMappingEvent_1__hO ; jsig II>I
+    call f_jm_onInputMappingEvent_1__hO__xInputMappingEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

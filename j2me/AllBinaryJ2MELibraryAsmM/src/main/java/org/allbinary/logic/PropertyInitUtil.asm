@@ -184,7 +184,7 @@ f_PropertyInitUtil__s_getInstance_1__pI: ; jsig I>I
     call f_jgetf_CONSTRUCTOR ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
+    call f_jm_putF_3__hSOS__xString_LogUtil_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

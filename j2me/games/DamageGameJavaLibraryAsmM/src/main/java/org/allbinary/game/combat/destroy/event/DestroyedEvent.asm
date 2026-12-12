@@ -105,7 +105,7 @@ f_DestroyedEvent__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setAllBinaryGameCanvas_1__hO ; jsig II>I
+    call f_jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

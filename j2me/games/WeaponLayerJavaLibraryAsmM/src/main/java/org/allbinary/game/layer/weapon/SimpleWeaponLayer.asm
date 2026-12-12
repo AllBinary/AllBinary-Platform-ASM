@@ -127,7 +127,7 @@ f_SimpleWeaponLayer__init_8: ; jsig IIIIIIIII>I
     call f_CollidableWeaponBehavior__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCollidableInferface_1__hO ; jsig II>I
+    call f_jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -397,7 +397,7 @@ f_ImageSwtRotationUtil__m_rotateImage_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_getRotatedImage2_4__hOOOI ; jsig IIIII>I
+    call f_jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -424,7 +424,7 @@ f_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_getRotatedImage2_4__hOOOI ; jsig IIIII>I
+    call f_jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -510,7 +510,7 @@ f_ImageSwtRotationUtil__m_getRotatedImages_3__pOII: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_getRotatedImage_2__hOI ; jsig III>I
+    call f_jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_aset ; jsig III>I

@@ -196,7 +196,7 @@ f_GameOptionsForm__init_4: ; jsig IIIII>I
 .L5:
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_jm_initCommands_1__hO ; jsig II>I
+    call f_jm_initCommands_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -213,7 +213,7 @@ f_GameOptionsForm__init_4: ; jsig IIIII>I
     call f_GameFeatureItemStateListener__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setItemStateListener_1__hO ; jsig II>I
+    call f_jm_setItemStateListener_1__hO__xGameFeatureItemStateListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -300,7 +300,7 @@ f_GameOptionsForm__m_closeClientInformation_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -459,7 +459,7 @@ f_GameOptionsForm__m_addTextFields_0: ; jsig I>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -513,7 +513,7 @@ f_GameOptionsForm__m_addTextFields_0: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -772,7 +772,7 @@ f_GameOptionsForm__m_addConfiguration_0: ; jsig I>I
 .L11:
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_setDefaultCommand_1__hO ; jsig II>I
+    call f_jm_setDefaultCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -788,7 +788,7 @@ f_GameOptionsForm__m_addConfiguration_0: ; jsig I>I
     call f_GameFeatureItemCommandListener__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setItemCommandListener_1__hO ; jsig II>I
+    call f_jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -902,7 +902,7 @@ f_GameOptionsForm__m_initCommands_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1003,7 +1003,7 @@ f_GameOptionsForm__m_save_1__pO: ; jsig II>I
     call f_GameConfigurationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xGameConfigurationGauge ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1029,7 +1029,7 @@ f_GameOptionsForm__m_save_1__pO: ; jsig II>I
     test rax, rax
     jz .L9
     push qword [rbp-24]
-    call f_GameConfigurationTextInput__s_update_1__hO ; jsig I>I
+    call f_GameConfigurationTextInput__s_update_1__hO__xTextField ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1152,7 +1152,7 @@ f_GameOptionsForm__m_save_1__pO: ; jsig II>I
 .L17:
     push qword [rbp-64]
     push qword [rbp-8]
-    call f_jm_loadAll_1__hO ; jsig II>I
+    call f_jm_loadAll_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1181,7 +1181,7 @@ f_GameOptionsForm__m_save_1__pO: ; jsig II>I
     push qword [rbp-64]
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_save_2__hOO ; jsig III>I
+    call f_jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1263,7 +1263,7 @@ f_GameOptionsForm__m_save_1__pO: ; jsig II>I
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hOI ; jsig III>I
+    call f_jm_delete_2__hOI__xAbeClientInformationInterface_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

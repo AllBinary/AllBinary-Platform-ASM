@@ -170,7 +170,7 @@ f_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO: ; jsig II>I
     call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceType_2__hOI ; jsig III>I
+    call f_jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -192,7 +192,7 @@ f_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO: ; jsig II>I
     call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceType_2__hOI ; jsig III>I
+    call f_jm_getInstanceType_2__hOI__xABRunnable_int ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -287,7 +287,7 @@ f_ThreadFactoryUtil__m_getInstanceType_2__pOI: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -327,7 +327,7 @@ f_ThreadFactoryUtil__m_getInstanceType_2__pOI: ; jsig III>I
 .L6:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -354,7 +354,7 @@ f_ThreadFactoryUtil__m_getInstanceType_2__pOI: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -394,7 +394,7 @@ f_ThreadFactoryUtil__m_getInstanceType_2__pOI: ; jsig III>I
 .L10:
     push qword [rbp-40]
     push qword [rbp-8]
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -175,7 +175,7 @@ f_PickupLayer__init_7: ; jsig IIIIIIII>I
     push qword [rbp+72]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_init_2__hOO ; jsig III>I
+    call f_jm_init_2__hOO__xPickedUpLayerInterfaceFactoryInterface_Animation ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -356,7 +356,7 @@ f_PickupLayer__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -431,7 +431,7 @@ f_PickupLayer__m_paintThreed_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-32]
     push 3
-    call f_jm_paintThreedXYZ_4__hOIII ; jsig IIIII>I
+    call f_jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -585,7 +585,7 @@ f_PickupLayer__m_set_1__pO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xGL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

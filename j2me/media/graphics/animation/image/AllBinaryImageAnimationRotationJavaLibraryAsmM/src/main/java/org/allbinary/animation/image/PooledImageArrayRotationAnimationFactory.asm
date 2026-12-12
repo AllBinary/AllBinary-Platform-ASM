@@ -291,7 +291,7 @@ f_PooledImageArrayRotationAnimationFactory__init_7: ; jsig IIIIIIII>I
     push qword [rbp-8]
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_generate_3__hOII ; jsig IIII>I
+    call f_jm_generate_3__hOII__xImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-72], rax
     mov rax, [g_jexc]

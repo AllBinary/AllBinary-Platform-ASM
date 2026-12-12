@@ -204,7 +204,7 @@ f_AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII: ; jsig IIIII>I
 .L1:
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_SpriteIndexedAnimation__m_paint_1__hO ; jsig II>I
+    call f_SpriteIndexedAnimation__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -275,7 +275,7 @@ f_AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
 .L0:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_SpriteIndexedAnimation__m_paint_1__hO ; jsig II>I
+    call f_SpriteIndexedAnimation__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -326,7 +326,7 @@ f_AdjustedSpriteIndexedAnimation__m_paint_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SpriteIndexedAnimation__m_paint_1__hO ; jsig II>I
+    call f_SpriteIndexedAnimation__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -118,7 +118,7 @@ f_ComparableObject__m_compareTo_1__pO: ; jsig II>I
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_hashCode_1__hO ; jsig II>I
+    call f_jm_hashCode_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -143,7 +143,7 @@ f_ComparableObject__m_compareTo_1__pO: ; jsig II>I
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_hashCode_1__hO ; jsig II>I
+    call f_jm_hashCode_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax

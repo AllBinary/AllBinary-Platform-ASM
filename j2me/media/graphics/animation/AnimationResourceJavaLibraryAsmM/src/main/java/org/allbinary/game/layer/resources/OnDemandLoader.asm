@@ -180,7 +180,7 @@ f_OnDemandLoader__m_init_3__pOIS: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_initAll_2__hOS ; jsig III>I
+    call f_jm_initAll_2__hOS__xImageCache_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -235,7 +235,7 @@ f_OnDemandLoader__m_init_3__pOIS: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_initLevel_4__hOOIS ; jsig IIIII>I
+    call f_jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

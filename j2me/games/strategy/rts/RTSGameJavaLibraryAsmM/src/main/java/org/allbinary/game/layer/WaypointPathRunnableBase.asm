@@ -266,7 +266,7 @@ f_WaypointPathRunnableBase__m_setPriority_0: ; jsig I>I
     push rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_getDistance_2__hOO ; jsig III>I
+    call f_jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]

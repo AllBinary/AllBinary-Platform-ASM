@@ -539,7 +539,7 @@ f_BasicGeographicMapCellPositionFactory__m_visit_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_visit_2__hOO ; jsig III>I
+    call f_jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

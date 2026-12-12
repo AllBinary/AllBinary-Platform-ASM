@@ -193,7 +193,7 @@ f_IndexedAnimationToImageArrayUtil__s_getInstance_3__pIIO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getInstanceWH_3__hIIO ; jsig IIII>I
+    call f_jm_getInstanceWH_3__hIIO__xint_int_IndexedAnimation ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jr_aset ; jsig III>I

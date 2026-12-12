@@ -360,7 +360,7 @@ f_DemoGameMidlet__m_setDemo_0: ; jsig I>I
     call f_DemoRunnable__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xDemoRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -478,7 +478,7 @@ f_DemoGameMidlet__m_createGame_0: ; jsig I>I
     call f_CreateGameRunnable__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xCreateGameRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

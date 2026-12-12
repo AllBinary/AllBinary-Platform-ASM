@@ -692,7 +692,7 @@ f_AbFile__m_listWithFilter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_list_1__hO ; jsig II>I
+    call f_jm_list_1__hO__xFilenameFilter ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -730,7 +730,7 @@ f_AbFile__m_listFilesFileNameFilter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_listFiles_1__hO ; jsig II>I
+    call f_jm_listFiles_1__hO__xFilenameFilter ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -751,7 +751,7 @@ f_AbFile__m_listFilesFileFilter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_listFiles_1__hO ; jsig II>I
+    call f_jm_listFiles_1__hO__xFileFilter ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1071,7 +1071,7 @@ f_AbFile__m_compareTo_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_compareTo_1__hO ; jsig II>I
+    call f_jm_compareTo_1__hO__xFile ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

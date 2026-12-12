@@ -680,7 +680,7 @@ f_MultipassWaypointPathRunnable__m_processFirstRunnable_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getPathFindingInfo_1__hO ; jsig II>I
+    call f_jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_MultipassWaypointPathRunnable__uset_pathFindingInfo ; jsig II>I
@@ -1231,7 +1231,7 @@ f_MultipassWaypointPathRunnable__m_processEndRunnable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass FirstRunnable extends WaypointPathRunnableBase
+; jclass FirstRunnable extends ARunnable
 ; jfield FirstRunnable jouter multipassWaypointPathRunnable
 ; jouter FirstRunnable MultipassWaypointPathRunnable
 f_FirstRunnable__clinit: ; jsig >I
@@ -1248,7 +1248,7 @@ f_FirstRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_FirstRunnable__sinit], 1
-    call f_WaypointPathRunnableBase__clinit ; jsig >I
+    call f_ARunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1266,14 +1266,18 @@ f_FirstRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
+f_FirstRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_FirstRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_WaypointPathRunnableBase__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_ARunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1285,12 +1289,12 @@ f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_MultipassWaypointPathRunnable__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_FirstRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable ; jsig II>I
+    call f_FirstRunnable__uset_multipassWaypointPathRunnable ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1299,20 +1303,21 @@ f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__new_1: ; jsig I>I
+f_FirstRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_MultipassWaypointPathRunnable__clinit ; jsig >I
-    push jcid_MultipassWaypointPathRunnable
-    push jsize_MultipassWaypointPathRunnable
+    call f_FirstRunnable__clinit ; jsig >I
+    push jcid_FirstRunnable
+    push jsize_FirstRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_MultipassWaypointPathRunnable__init_1 ; jsig II>I
-    add rsp, 16
+    call f_FirstRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1330,11 +1335,11 @@ f_MultipassWaypointPathRunnable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__m_run_0: ; jsig I>I
+f_FirstRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable ; jsig I>I
+    call f_FirstRunnable__uget_multipassWaypointPathRunnable ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_processFirstRunnable_0 ; jsig I>I
@@ -1356,7 +1361,7 @@ f_MultipassWaypointPathRunnable__m_run_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass SecondRunnable extends WaypointPathRunnableBase
+; jclass SecondRunnable extends ARunnable
 ; jfield SecondRunnable jouter multipassWaypointPathRunnable
 ; jouter SecondRunnable MultipassWaypointPathRunnable
 f_SecondRunnable__clinit: ; jsig >I
@@ -1373,7 +1378,7 @@ f_SecondRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_SecondRunnable__sinit], 1
-    call f_WaypointPathRunnableBase__clinit ; jsig >I
+    call f_ARunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1391,14 +1396,18 @@ f_SecondRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
+f_SecondRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_SecondRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_WaypointPathRunnableBase__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_ARunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1410,12 +1419,12 @@ f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_MultipassWaypointPathRunnable__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_SecondRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable ; jsig II>I
+    call f_SecondRunnable__uset_multipassWaypointPathRunnable ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1424,20 +1433,21 @@ f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__new_1: ; jsig I>I
+f_SecondRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_MultipassWaypointPathRunnable__clinit ; jsig >I
-    push jcid_MultipassWaypointPathRunnable
-    push jsize_MultipassWaypointPathRunnable
+    call f_SecondRunnable__clinit ; jsig >I
+    push jcid_SecondRunnable
+    push jsize_SecondRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_MultipassWaypointPathRunnable__init_1 ; jsig II>I
-    add rsp, 16
+    call f_SecondRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1455,11 +1465,11 @@ f_MultipassWaypointPathRunnable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__m_run_0: ; jsig I>I
+f_SecondRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable ; jsig I>I
+    call f_SecondRunnable__uget_multipassWaypointPathRunnable ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_processSecondRunnable_0 ; jsig I>I
@@ -1481,7 +1491,7 @@ f_MultipassWaypointPathRunnable__m_run_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass EndRunnable extends WaypointPathRunnableBase
+; jclass EndRunnable extends ARunnable
 ; jfield EndRunnable jouter multipassWaypointPathRunnable
 ; jouter EndRunnable MultipassWaypointPathRunnable
 f_EndRunnable__clinit: ; jsig >I
@@ -1498,7 +1508,7 @@ f_EndRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_EndRunnable__sinit], 1
-    call f_WaypointPathRunnableBase__clinit ; jsig >I
+    call f_ARunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1516,14 +1526,18 @@ f_EndRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
+f_EndRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_EndRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_WaypointPathRunnableBase__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_ARunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1535,12 +1549,12 @@ f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_MultipassWaypointPathRunnable__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_EndRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable ; jsig II>I
+    call f_EndRunnable__uset_multipassWaypointPathRunnable ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1549,20 +1563,21 @@ f_MultipassWaypointPathRunnable__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__new_1: ; jsig I>I
+f_EndRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_MultipassWaypointPathRunnable__clinit ; jsig >I
-    push jcid_MultipassWaypointPathRunnable
-    push jsize_MultipassWaypointPathRunnable
+    call f_EndRunnable__clinit ; jsig >I
+    push jcid_EndRunnable
+    push jsize_EndRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_MultipassWaypointPathRunnable__init_1 ; jsig II>I
-    add rsp, 16
+    call f_EndRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1580,11 +1595,11 @@ f_MultipassWaypointPathRunnable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassWaypointPathRunnable__m_run_0: ; jsig I>I
+f_EndRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable ; jsig I>I
+    call f_EndRunnable__uget_multipassWaypointPathRunnable ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_processEndRunnable_0 ; jsig I>I

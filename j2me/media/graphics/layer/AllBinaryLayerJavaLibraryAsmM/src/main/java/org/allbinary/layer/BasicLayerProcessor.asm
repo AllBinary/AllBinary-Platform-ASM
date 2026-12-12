@@ -172,7 +172,7 @@ f_BasicLayerProcessor__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -187,7 +187,7 @@ f_BasicLayerProcessor__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

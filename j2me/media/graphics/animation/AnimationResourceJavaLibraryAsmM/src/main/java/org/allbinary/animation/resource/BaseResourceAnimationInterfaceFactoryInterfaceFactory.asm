@@ -291,7 +291,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO: ; jsig II
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_containsKey_1__hO ; jsig II>I
+    call f_jm_containsKey_1__hO__xAny ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -337,7 +337,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO: ; jsig II
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -462,7 +462,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO: 
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Rectangle ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

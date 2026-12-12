@@ -100,7 +100,7 @@ f_Line__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setP1_1__hO ; jsig II>I
+    call f_jm_setP1_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -114,7 +114,7 @@ f_Line__init_2: ; jsig III>I
 .L2:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setP2_1__hO ; jsig II>I
+    call f_jm_setP2_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

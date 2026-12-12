@@ -458,7 +458,7 @@ f_PathAnimation__m_paintXY_3__pOII: ; jsig IIII>I
 .L14:
     push qword [rbp-40]
     push qword [rbp-88]
-    call f_jm_isVisited_1__hO ; jsig II>I
+    call f_jm_isVisited_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -617,7 +617,7 @@ f_PathAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     push qword [rbp-104]
     push qword [rbp-96]
     push qword [rbp-80]
-    call f_jm_paint_4__hOOOO ; jsig IIIII>I
+    call f_jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

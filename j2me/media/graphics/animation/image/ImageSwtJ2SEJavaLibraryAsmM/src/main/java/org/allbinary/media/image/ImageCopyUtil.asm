@@ -375,7 +375,7 @@ f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     jmp .ret
 .L2:
@@ -480,7 +480,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     test rax, rax
     jz .L3
     push qword [rbp-8]
-    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -494,7 +494,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     jmp .ret
 .L4:
     push qword [rbp-24]
-    call f_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -700,7 +700,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_createImage2_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createImage2_4__hOIIZ__xImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     jmp .ret
 .L3:
@@ -720,7 +720,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     test rax, rax
     jz .L4
     push qword [rbp-8]
-    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -734,7 +734,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     jmp .ret
 .L5:
     push qword [rbp-48]
-    call f_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getBitmapImage_1__hO__xOpenGLESImage ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -817,7 +817,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     jmp .ret
 .L11:
     push qword [rbp-80]
-    call f_SwtDeviceComponent__s_createImage_1__hO ; jsig I>I
+    call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
     call f_SwtMutableImage__new_1 ; jsig I>I
@@ -935,7 +935,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_SwtDeviceComponent__s_createImage_1__hO ; jsig I>I
+    call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
     call f_SwtImmutableImage__new_2 ; jsig II>I
@@ -1169,7 +1169,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     test rax, rax
     jz .L4
     push qword [rbp-8]
-    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1402,7 +1402,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     add rsp, 16
 .L8:
     push qword [rbp-64]
-    call f_SwtOpenGLESImageBridge__s_asImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1829,7 +1829,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
 .L23:
 .L18:
     push qword [rbp-64]
-    call f_SwtOpenGLESImageBridge__s_asImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_asImage_1__hO__xOpenGLESImage ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1911,7 +1911,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     jmp .ret
 .L30:
     push qword [rbp-120]
-    call f_SwtDeviceComponent__s_createImage_1__hO ; jsig I>I
+    call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
     call f_SwtMutableImage__new_1 ; jsig I>I
@@ -2005,7 +2005,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-120]
-    call f_SwtDeviceComponent__s_createImage_1__hO ; jsig I>I
+    call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
     call f_SwtImmutableImage__new_2 ; jsig II>I
@@ -2236,7 +2236,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-40]
     push 1
-    call f_jm_createImageWH_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createImageWH_4__hOIIZ__xImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     mov [rbp-48], rax
     mov rax, [g_jexc]

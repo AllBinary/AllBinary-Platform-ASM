@@ -281,7 +281,7 @@ f_BasicHud__init_4: ; jsig IIIII>I
 .L4:
     push qword [rbp+48]
     push qword [rbp-32]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1209,7 +1209,7 @@ f_BasicHud__m_paintSSO_4__pOSSI: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1331,7 +1331,7 @@ f_BasicHud__m_paintSSOO_5__pOSSII: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1462,7 +1462,7 @@ f_BasicHud__m_paintDXY_9__pOAIIAIIII: ; jsig IIIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1607,7 +1607,7 @@ f_BasicHud__m_paintDX_8__pOAIIAIII: ; jsig IIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1739,7 +1739,7 @@ f_BasicHud__m_paintOffsetAndLength_4__pOAII: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1834,7 +1834,7 @@ f_BasicHud__m_paintString_2__pOS: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -193,7 +193,7 @@ f_WeaponLayer__init_8: ; jsig IIIIIIIII>I
     add rsp, 16
     push qword [rbp+80]
     push qword [rbp-40]
-    call f_jm_setAnimationInterface_1__hO ; jsig II>I
+    call f_jm_setAnimationInterface_1__hO__xAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -270,7 +270,7 @@ f_WeaponLayer__m_setCollidableInferface_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MultiPlayerGameLayer__m_setCollidableInferface_1__hO ; jsig II>I
+    call f_MultiPlayerGameLayer__m_setCollidableInferface_1__hO__xCollidableBaseBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -351,7 +351,7 @@ f_WeaponLayer__m_init_5__pOIIOO: ; jsig IIIIII>I
     mov [rbp-40], rax
     push qword [rbp+56]
     push qword [rbp-32]
-    call f_jm_setWeaponPropertiesP_1__hO ; jsig II>I
+    call f_jm_setWeaponPropertiesP_1__hO__xWeaponProperties ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -396,7 +396,7 @@ f_WeaponLayer__m_init_5__pOIIOO: ; jsig IIIIII>I
 .L2:
     push qword [rbp+56]
     push qword [rbp-8]
-    call f_jm_setOwnerLayerInterface_1__hO ; jsig II>I
+    call f_jm_setOwnerLayerInterface_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -413,7 +413,7 @@ f_WeaponLayer__m_init_5__pOIIOO: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1298,7 +1298,7 @@ f_WeaponLayer__m_paint_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1384,7 +1384,7 @@ f_WeaponLayer__m_paintThreed_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paintThreedXYZ_4__hOIII ; jsig IIIII>I
+    call f_jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1527,7 +1527,7 @@ f_WeaponLayer__m_set_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xGL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -2120,7 +2120,7 @@ f_DisplayInfoSingleton__m_add_1__pS: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_toStringAppend_1__hO ; jsig II>I
+    call f_jm_toStringAppend_1__hO__xStringMaker ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
@@ -3609,7 +3609,7 @@ f_DisplayInfoSingleton__m_toString_0: ; jsig I>I
 .L0:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_toStringAppend_1__hO ; jsig II>I
+    call f_jm_toStringAppend_1__hO__xStringMaker ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

@@ -170,7 +170,7 @@ f_GeographicMapEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -185,7 +185,7 @@ f_GeographicMapEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -255,7 +255,7 @@ f_GeographicMapEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -269,7 +269,7 @@ f_GeographicMapEventHandler__m_removeListener_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicEventHandler__m_removeListener_1__hO ; jsig II>I
+    call f_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

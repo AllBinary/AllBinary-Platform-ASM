@@ -140,7 +140,7 @@ f_DefaultGameInitializationListener__init_0: ; jsig I>I
 .L2:
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_jm_addListenerInterface_1__hO ; jsig II>I
+    call f_jm_addListenerInterface_1__hO__xGameInitializedListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

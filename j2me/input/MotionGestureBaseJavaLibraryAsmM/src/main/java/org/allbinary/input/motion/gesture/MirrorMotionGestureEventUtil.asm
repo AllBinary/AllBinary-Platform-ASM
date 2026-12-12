@@ -280,7 +280,7 @@ f_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI: ; jsig III>I
 .L5:
     push qword [rbp-24]
     push qword [rbp-56]
-    call f_jm_setPreviousPoint_1__hO ; jsig II>I
+    call f_jm_setPreviousPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -294,7 +294,7 @@ f_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI: ; jsig III>I
 .L6:
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_setCurrentPoint_1__hO ; jsig II>I
+    call f_jm_setCurrentPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

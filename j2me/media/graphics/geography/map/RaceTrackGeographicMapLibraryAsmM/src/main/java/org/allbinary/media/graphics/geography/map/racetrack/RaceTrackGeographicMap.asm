@@ -73,7 +73,7 @@ f_RaceTrackGeographicMap__init_7: ; jsig IIIIIIII>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData ; jsig III>I
     add rsp, 24
     push rax
     call f_BasicGeographicMapFactory__new_0 ; jsig >I
@@ -83,7 +83,7 @@ f_RaceTrackGeographicMap__init_7: ; jsig IIIIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-48]
-    call f_jm_getInstance_5__hOOOOO ; jsig IIIIII>I
+    call f_jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp-32]

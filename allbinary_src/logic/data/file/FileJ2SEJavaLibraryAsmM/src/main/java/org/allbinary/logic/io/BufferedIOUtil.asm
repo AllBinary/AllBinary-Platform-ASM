@@ -128,7 +128,7 @@ f_BufferedIOUtil__s_copy_2__pOO: ; jsig II>I
     jmp .ret
 .L0:
     push qword [rbp-16]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_FileWriter__new_1 ; jsig I>I
@@ -148,7 +148,7 @@ f_BufferedIOUtil__s_copy_2__pOO: ; jsig II>I
     jmp .ret
 .L1:
     push qword [rbp-8]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_FileReader__new_1 ; jsig I>I

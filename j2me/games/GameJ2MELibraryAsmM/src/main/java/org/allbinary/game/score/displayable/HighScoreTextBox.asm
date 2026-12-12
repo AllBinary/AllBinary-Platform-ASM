@@ -350,7 +350,7 @@ f_HighScoreTextBox__m_initCommands_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -639,7 +639,7 @@ f_HighScoreTextBox__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CustomTextBox__m_paint_1__hO ; jsig II>I
+    call f_CustomTextBox__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -656,7 +656,7 @@ f_HighScoreTextBox__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

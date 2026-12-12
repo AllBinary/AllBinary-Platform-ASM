@@ -153,7 +153,7 @@ f_CollidableUnitBehavior__m_collideNone_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_chase_2__hOO ; jsig III>I
+    call f_jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -185,7 +185,7 @@ f_CollidableUnitBehavior__m_collideNone_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_collideUnit_2__hOO ; jsig III>I
+    call f_jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -416,7 +416,7 @@ f_CollidableUnitBehavior__m_chase_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -434,7 +434,7 @@ f_CollidableUnitBehavior__m_chase_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -663,7 +663,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     push rax
     push 0
     push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO ; jsig IIIIII>I
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -677,7 +677,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
 .L8:
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -727,7 +727,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapX_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -747,7 +747,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapY_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -789,7 +789,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     push qword [rbp-88]
     push 0
     push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO ; jsig IIIIII>I
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -803,7 +803,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
 .L15:
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -853,7 +853,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapX_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -873,7 +873,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapY_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -979,7 +979,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO ; jsig IIIIII>I
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -993,7 +993,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
 .L25:
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1043,7 +1043,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapX_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1063,7 +1063,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapY_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -1105,7 +1105,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     push 0
     push qword [rbp-88]
     push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO ; jsig IIIIII>I
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1119,7 +1119,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
 .L32:
     push qword [rbp-64]
     push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1169,7 +1169,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapX_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1189,7 +1189,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_keepOnMapY_3__hOII ; jsig IIII>I
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -1230,7 +1230,7 @@ f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass SimpleSteeringVisitor extends CollidableRTSBehavior
+; jclass SimpleSteeringVisitor extends SteeringVisitor
 ; jfield SimpleSteeringVisitor jouter
 ; jouter SimpleSteeringVisitor CollidableUnitBehavior
 f_SimpleSteeringVisitor__clinit: ; jsig >I
@@ -1247,7 +1247,7 @@ f_SimpleSteeringVisitor__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_SimpleSteeringVisitor__sinit], 1
-    call f_CollidableRTSBehavior__clinit ; jsig >I
+    call f_SteeringVisitor__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1273,7 +1273,7 @@ f_SimpleSteeringVisitor__init_1: ; jsig II>I
     call f_SimpleSteeringVisitor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    call f_CollidableRTSBehavior__init_0 ; jsig I>I
+    call f_SteeringVisitor__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1326,7 +1326,7 @@ f_SimpleSteeringVisitor__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_CollidableUnitBehavior__m_visit_1__pO: ; jsig II>I
+f_SimpleSteeringVisitor__m_visit_1__pO: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1380,9 +1380,12 @@ f_CollidableUnitBehavior__m_visit_1__pO: ; jsig II>I
     jmp .L1
 .L4:
     push qword [rbp+24]
+    call f_SimpleSteeringVisitor__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_steer_2__hOO ; jsig III>I
+    call f_jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]

@@ -314,7 +314,7 @@ f_StreamUtil__m_getByteArray_3__pOOA: ; jsig IIII>I
     mov qword [g_jexc], 0
     push qword [rbp+40]
     push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xByteArrayOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

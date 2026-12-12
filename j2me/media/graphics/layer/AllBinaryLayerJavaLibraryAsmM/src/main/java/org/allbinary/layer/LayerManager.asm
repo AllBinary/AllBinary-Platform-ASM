@@ -231,7 +231,7 @@ f_LayerManager__m_contains_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -252,7 +252,7 @@ f_LayerManager__m_update_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -361,7 +361,7 @@ f_LayerManager__m_update_1__pO: ; jsig II>I
     push rax
     push qword [rbp-40]
     push qword [rbp-8]
-    call f_jm_addAt_2__hIO ; jsig III>I
+    call f_jm_addAt_2__hIO__xint_AllBinaryLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -392,7 +392,7 @@ f_LayerManager__m_update_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -505,7 +505,7 @@ f_LayerManager__m_insert_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_appendAt_2__hOI ; jsig III>I
+    call f_jm_appendAt_2__hOI__xAllBinaryLayer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -533,7 +533,7 @@ f_LayerManager__m_insert_1__pO: ; jsig II>I
 .L8:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_append_1__hO ; jsig II>I
+    call f_jm_append_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -563,7 +563,7 @@ f_LayerManager__m_append_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_append_1__hO ; jsig II>I
+    call f_jm_append_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -580,7 +580,7 @@ f_LayerManager__m_append_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -613,7 +613,7 @@ f_LayerManager__m_appendAt_2__pOI: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_appendAt_2__hOI ; jsig III>I
+    call f_jm_appendAt_2__hOI__xAllBinaryLayer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -631,7 +631,7 @@ f_LayerManager__m_appendAt_2__pOI: ; jsig III>I
     push rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_addAt_2__hIO ; jsig III>I
+    call f_jm_addAt_2__hIO__xint_AllBinaryLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -661,7 +661,7 @@ f_LayerManager__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -678,7 +678,7 @@ f_LayerManager__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -917,7 +917,7 @@ f_LayerManager__m_paint_3__pOII: ; jsig IIII>I
     jz .L5
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

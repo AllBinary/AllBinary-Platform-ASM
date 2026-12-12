@@ -152,7 +152,7 @@ f_InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_updateMenuFromEvent_1__hO ; jsig II>I
+    call f_jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -182,7 +182,7 @@ f_InGameMenuBehavior__m_initSpecialPaint_1__pO: ; jsig II>I
     call f_GameCanvasNonBotPaintable__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setNonBotPaintableP_1__hO ; jsig II>I
+    call f_jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

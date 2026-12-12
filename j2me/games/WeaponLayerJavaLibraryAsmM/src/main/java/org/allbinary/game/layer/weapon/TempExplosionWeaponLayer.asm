@@ -233,7 +233,7 @@ f_TempExplosionWeaponLayer__m_processTick_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SimpleWeaponLayer__m_processTick_1__hO ; jsig II>I
+    call f_SimpleWeaponLayer__m_processTick_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

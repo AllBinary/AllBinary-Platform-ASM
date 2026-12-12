@@ -151,7 +151,7 @@ f_PostGameCommandFactory__m_addCommands_1__pO: ; jsig II>I
     call f_MultiPlayerGameFeatureFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_addCommands_1__hO ; jsig II>I
+    call f_jm_addCommands_1__hO__xMyCanvas ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

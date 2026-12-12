@@ -294,7 +294,7 @@ f_AnyRandomDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
 .L9:
     push qword [rbp+32]
     push qword [rbp-72]
-    call f_jm_isDropAllowedAt_1__hO ; jsig II>I
+    call f_jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -306,7 +306,7 @@ f_AnyRandomDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

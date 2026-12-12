@@ -174,7 +174,7 @@ f_PathFindingThreadPool__m_runTaskWithPriority_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ThreadPool__m_runTaskWithPriority_1__hO ; jsig II>I
+    call f_ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -201,7 +201,7 @@ f_PathFindingThreadPool__m_runTask_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ThreadPool__m_runTask_1__hO ; jsig II>I
+    call f_ThreadPool__m_runTask_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

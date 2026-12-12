@@ -225,7 +225,7 @@ f_GameInitializationUtil__m_initDemo_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_initGame_3__hOOO ; jsig IIII>I
+    call f_jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

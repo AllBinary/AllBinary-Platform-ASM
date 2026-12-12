@@ -510,7 +510,7 @@ f_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1473,7 +1473,7 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1488,7 +1488,7 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1633,7 +1633,7 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1778,7 +1778,7 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

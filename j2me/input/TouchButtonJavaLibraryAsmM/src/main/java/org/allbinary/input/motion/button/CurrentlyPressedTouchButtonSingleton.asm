@@ -208,7 +208,7 @@ f_CurrentlyPressedTouchButtonSingleton__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -253,7 +253,7 @@ f_CurrentlyPressedTouchButtonSingleton__m_contains_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -274,7 +274,7 @@ f_CurrentlyPressedTouchButtonSingleton__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

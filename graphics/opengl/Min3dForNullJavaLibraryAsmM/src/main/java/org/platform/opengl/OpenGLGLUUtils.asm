@@ -157,7 +157,7 @@ f_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ: ; jsig IIIIIIIII>I
+f_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLESImage_int_boolean: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -198,7 +198,7 @@ f_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ: ; jsig IIIIIIIII>I
+f_OpenGLGLUUtils__m_texImage2D_8__pOSIIZOIZ__xGL10_String_int_int_boolean_OpenGLBitmap_int_boolean: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

@@ -261,7 +261,7 @@ f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -376,7 +376,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     call f_ImageCopyUtil__uget_anchor ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_4__hOIII ; jsig IIIII>I
+    call f_jm_drawImage_4__hOIII__xImage_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -681,7 +681,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     call f_ImageCopyUtil__uget_anchor ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_4__hOIII ; jsig IIIII>I
+    call f_jm_drawImage_4__hOIII__xImage_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

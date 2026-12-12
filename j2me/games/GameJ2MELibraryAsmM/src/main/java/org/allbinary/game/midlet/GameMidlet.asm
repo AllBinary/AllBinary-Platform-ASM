@@ -1936,7 +1936,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     jz .L10
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_jm_setDisplay_1__hO ; jsig II>I
+    call f_jm_setDisplay_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1994,7 +1994,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
 .L15:
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_jm_setDisplay_1__hO ; jsig II>I
+    call f_jm_setDisplay_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2076,7 +2076,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     call f_DemoGameMidletEvent__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xDemoGameMidletEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2450,7 +2450,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     jz .L48
     push qword [rbp-72]
     push qword [rbp-88]
-    call f_jm_isPurchased_1__hO ; jsig II>I
+    call f_jm_isPurchased_1__hO__xLockableFeature ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -2466,7 +2466,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     jz .L49
     push qword [rbp-72]
     push qword [rbp-88]
-    call f_jm_purchase_1__hO ; jsig II>I
+    call f_jm_purchase_1__hO__xLockableFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2701,7 +2701,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
 .L69:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setDisplay_1__hO ; jsig II>I
+    call f_jm_setDisplay_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2758,7 +2758,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
 .L74:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setDisplay_1__hO ; jsig II>I
+    call f_jm_setDisplay_1__hO__xDisplayable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2961,7 +2961,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     call f_GameFeatureFormUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-104]
-    call f_jm_setDefault_1__hO ; jsig II>I
+    call f_jm_setDefault_1__hO__xCommandForm ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3042,7 +3042,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     call f_HighScoreCommandsFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_isHighScoreCommand_1__hO ; jsig II>I
+    call f_jm_isHighScoreCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -3067,7 +3067,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     mov [rbp-120], rax
     push qword [rbp-120]
     push qword [rbp-8]
-    call f_jm_updateCommand_1__hO ; jsig II>I
+    call f_jm_updateCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3385,7 +3385,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
 .L125:
     push qword [rbp-152]
     push qword [rbp-48]
-    call f_jm_setItemStateListener_1__hO ; jsig II>I
+    call f_jm_setItemStateListener_1__hO__xGameCanvasRunnableInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3445,7 +3445,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     call f_GameFeatureFormUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-152]
-    call f_jm_setDefault_1__hO ; jsig II>I
+    call f_jm_setDefault_1__hO__xInGameOptionsForm ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3913,7 +3913,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     call f_LoadGameForm__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setLoadGameForm_1__hO ; jsig II>I
+    call f_jm_setLoadGameForm_1__hO__xLoadGameForm ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5813,7 +5813,7 @@ f_GameMidlet__m_getCurrentStateHashtable_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -5825,7 +5825,7 @@ f_GameMidlet__m_getCurrentStateHashtable_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -5841,7 +5841,7 @@ f_GameMidlet__m_getCurrentStateHashtable_0: ; jsig I>I
     push qword [rbp-32]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_put_2__hOU ; jsig III>I

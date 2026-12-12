@@ -351,7 +351,7 @@ f_DatabaseEncoder__s_decode_1__pS: ; jsig I>I
     push qword [rbp-8]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]

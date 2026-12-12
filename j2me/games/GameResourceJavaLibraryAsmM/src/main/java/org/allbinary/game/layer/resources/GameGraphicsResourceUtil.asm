@@ -443,7 +443,7 @@ f_GameGraphicsResourceUtil__m_getString_0: ; jsig I>I
 .L3:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_getStringForFeature_1__hO ; jsig II>I
+    call f_jm_getStringForFeature_1__hO__xGraphicsFeature ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

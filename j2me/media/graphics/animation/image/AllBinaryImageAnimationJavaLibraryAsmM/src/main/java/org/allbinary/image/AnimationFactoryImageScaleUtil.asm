@@ -365,7 +365,7 @@ f_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     push qword [rbp-8]
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_jm_scale_3__hOII ; jsig IIII>I
+    call f_jm_scale_3__hOII__xImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rax, [g_jexc]

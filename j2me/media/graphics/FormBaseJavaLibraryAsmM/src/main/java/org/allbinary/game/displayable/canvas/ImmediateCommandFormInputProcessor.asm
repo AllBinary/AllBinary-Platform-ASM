@@ -152,7 +152,7 @@ f_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO ; jsig II>I
+    call f_CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -287,7 +287,7 @@ f_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO ; jsig II>I
+    call f_CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -422,7 +422,7 @@ f_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO ; jsig II>I
+    call f_CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -558,7 +558,7 @@ f_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO ; jsig II>I
+    call f_CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

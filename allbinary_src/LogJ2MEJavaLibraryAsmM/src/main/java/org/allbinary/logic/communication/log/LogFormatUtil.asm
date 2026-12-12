@@ -402,7 +402,7 @@ f_LogFormatUtil__m_get_4__pSSSO: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp+48]
     push qword [rbp-32]
-    call f_jm_getO_1__hO ; jsig II>I
+    call f_jm_getO_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I
@@ -820,7 +820,7 @@ f_LogFormatUtil__m_getO_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getStackTrace_1__hO ; jsig II>I
+    call f_jm_getStackTrace_1__hO__xThrowable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

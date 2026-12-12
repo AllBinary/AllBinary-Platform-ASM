@@ -656,7 +656,7 @@ f_DrawStringUtil__m_drawCenterStrings_6__pOAIIII: ; jsig IIIIIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawCenterString_6__hOSIIII ; jsig IIIIIII>I
+    call f_jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0

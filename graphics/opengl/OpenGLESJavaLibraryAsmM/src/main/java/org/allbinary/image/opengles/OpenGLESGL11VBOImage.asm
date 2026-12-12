@@ -600,7 +600,7 @@ f_OpenGLESGL11VBOImage__m_set_1__pO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_OpenGLESImage__m_initTexture_1__hO ; jsig II>I
+    call f_OpenGLESImage__m_initTexture_1__hO__xGL10 ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

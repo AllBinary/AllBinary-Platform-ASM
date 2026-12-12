@@ -123,7 +123,7 @@ f_Special3GameInputProcessor__m_processEvent_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_special3_2__hOO ; jsig III>I
+    call f_jm_special3_2__hOO__xAllBinaryLayerManager_GameKeyEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

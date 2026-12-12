@@ -126,7 +126,7 @@ f_SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI: ; jsig I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_rightTrigger_3__hOOI ; jsig IIII>I
+    call f_jm_rightTrigger_3__hOOI__xAllBinaryLayerManager_GameKeyEvent_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

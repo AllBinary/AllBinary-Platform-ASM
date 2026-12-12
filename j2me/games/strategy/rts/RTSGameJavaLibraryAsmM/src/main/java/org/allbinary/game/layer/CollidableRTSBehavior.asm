@@ -134,7 +134,7 @@ f_CollidableRTSBehavior__m_isCollision_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getCollisionTypeWith_1__hO ; jsig II>I
+    call f_jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -182,7 +182,7 @@ f_CollidableRTSBehavior__m_isCollision_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO ; jsig III>I
+    call f_CollidableDestroyableDamageableBehavior__m_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     jmp .ret
     jmp .L5
@@ -310,7 +310,7 @@ f_CollidableRTSBehavior__m_collide_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getCollisionTypeWith_1__hO ; jsig II>I
+    call f_jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -358,7 +358,7 @@ f_CollidableRTSBehavior__m_collide_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_CollidableDestroyableDamageableBehavior__m_collide_2__hOO ; jsig III>I
+    call f_CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -375,7 +375,7 @@ f_CollidableRTSBehavior__m_collide_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_collideNone_2__hOO ; jsig III>I
+    call f_jm_collideNone_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

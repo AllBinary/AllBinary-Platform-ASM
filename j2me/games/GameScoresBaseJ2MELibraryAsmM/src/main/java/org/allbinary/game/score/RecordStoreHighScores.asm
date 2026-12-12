@@ -294,7 +294,7 @@ f_RecordStoreHighScores__s_getInstance_6__pOOSSSO: ; jsig IIIIII>I
     call f_RecordStoreHighScores__sget_hashTable ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -343,7 +343,7 @@ f_RecordStoreHighScores__s_getInstance_6__pOOSSSO: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_HighScores ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -405,7 +405,7 @@ f_RecordStoreHighScores__m_getRecordId_1__pO: ; jsig II>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getRecordId_2__hOS ; jsig III>I
+    call f_jm_getRecordId_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -993,7 +993,7 @@ f_RecordStoreHighScores__m_removeLowestHighScore_0: ; jsig I>I
     push rax
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_getRecord_2__hOI ; jsig III>I
+    call f_jm_getRecord_2__hOI__xRecordStore_int ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -1466,7 +1466,7 @@ f_RecordStoreHighScores__m_load_0: ; jsig I>I
     push qword [rbp+16]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_setList_1__hO ; jsig II>I
+    call f_jm_setList_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1529,7 +1529,7 @@ f_RecordStoreHighScores__m_load_0: ; jsig I>I
     push rax
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_getRecord_2__hOI ; jsig III>I
+    call f_jm_getRecord_2__hOI__xRecordStore_int ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1741,7 +1741,7 @@ f_RecordStoreHighScores__m_load_0: ; jsig I>I
     push qword [rbp-80]
     push qword [rbp-96]
     push qword [rbp-72]
-    call f_jm_addAt_2__hIO ; jsig III>I
+    call f_jm_addAt_2__hIO__xint_HighScore ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

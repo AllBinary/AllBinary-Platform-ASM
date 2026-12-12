@@ -192,7 +192,7 @@ f_PCGameInputMapping__m_init_1__pO: ; jsig II>I
 .L4:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_PersistentInputMapping__m_init_1__hO ; jsig II>I
+    call f_PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -250,7 +250,7 @@ f_PCGameInputMapping__m_init_1__pO: ; jsig II>I
 .L8:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

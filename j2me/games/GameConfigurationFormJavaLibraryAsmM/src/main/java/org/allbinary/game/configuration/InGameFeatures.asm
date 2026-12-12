@@ -134,7 +134,7 @@ f_InGameFeatures__m_init_0: ; jsig I>I
     call f_jgetf_ORIENTATION_SENSOR_INPUT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -177,7 +177,7 @@ f_InGameFeatures__m_init_0: ; jsig I>I
     call f_jgetf_ORIENTATION_SENSOR_INPUT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -382,7 +382,7 @@ f_InGameFeatures__m_init_0: ; jsig I>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -473,7 +473,7 @@ f_InGameFeatures__m_addToInGameMenu_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -577,7 +577,7 @@ f_InGameFeatures__m_isAny_0: ; jsig I>I
     call f_jgetf_ORIENTATION_SENSOR_INPUT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

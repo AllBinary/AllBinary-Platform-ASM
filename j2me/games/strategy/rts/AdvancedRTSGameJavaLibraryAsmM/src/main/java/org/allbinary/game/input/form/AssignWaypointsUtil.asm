@@ -272,7 +272,7 @@ f_AssignWaypointsUtil__m_set_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_setRtsLayer_1__hO ; jsig II>I
+    call f_jm_setRtsLayer_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -342,7 +342,7 @@ f_AssignWaypointsUtil__m_set_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_setRtsLayer_1__hO ; jsig II>I
+    call f_jm_setRtsLayer_1__hO__xPathFindingLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

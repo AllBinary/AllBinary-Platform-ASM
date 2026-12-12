@@ -134,7 +134,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_fixStart_2__hOO ; jsig III>I
+    call f_jm_fixStart_2__hOO__xAny_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -149,7 +149,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_fixEnd_2__hOO ; jsig III>I
+    call f_jm_fixEnd_2__hOO__xAny_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -163,7 +163,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_fixOverPassEdges_1__hO ; jsig II>I
+    call f_jm_fixOverPassEdges_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

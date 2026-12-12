@@ -442,7 +442,7 @@ f_AbFileSystem__m_readAsString_2__pSA: ; jsig III>I
     mov qword [g_jexc], 0
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

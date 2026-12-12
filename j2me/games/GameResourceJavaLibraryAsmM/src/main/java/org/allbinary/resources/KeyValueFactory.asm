@@ -172,7 +172,7 @@ f_KeyValueFactory__m_get_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_containsKey_1__hO ; jsig II>I
+    call f_jm_containsKey_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -190,7 +190,7 @@ f_KeyValueFactory__m_get_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

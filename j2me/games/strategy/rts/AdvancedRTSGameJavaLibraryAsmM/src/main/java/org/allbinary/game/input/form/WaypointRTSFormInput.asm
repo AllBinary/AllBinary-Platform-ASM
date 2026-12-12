@@ -398,7 +398,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -571,7 +571,7 @@ f_WaypointRTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     mov [rbp-32], rax
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_RTSFormInput__m_process_1__hO ; jsig II>I
+    call f_RTSFormInput__m_process_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -735,7 +735,7 @@ f_WaypointRTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_jm_processCellPosition_3__hOOO ; jsig IIII>I
+    call f_jm_processCellPosition_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -976,7 +976,7 @@ f_WaypointRTSFormInput__m_processCellPosition_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1001,7 +1001,7 @@ f_WaypointRTSFormInput__m_processCellPosition_3__pOOO: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_attemptBuild_4__hOOOI ; jsig IIIII>I
+    call f_jm_attemptBuild_4__hOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1072,7 +1072,7 @@ f_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI: ; jsig IIIIII>I
 .L0:
     push qword [rbp+56]
     push qword [rbp-32]
-    call f_jm_setSelectedStickyItem_1__hO ; jsig II>I
+    call f_jm_setSelectedStickyItem_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1259,7 +1259,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     call f_DropCellPositionHistory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-48]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1269,7 +1269,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     call f_WaypointCellPositionHistory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-48]
-    call f_jm_anyCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1396,7 +1396,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1410,7 +1410,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
 .L14:
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_jm_isPath_1__hO ; jsig II>I
+    call f_jm_isPath_1__hO__xGeographicMapCellType ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1660,7 +1660,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     jz .L30
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_construct_1__hO ; jsig II>I
+    call f_jm_construct_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1709,7 +1709,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push rax
     push qword [rbp-48]
     push qword [rbp-24]
-    call f_jm_addList_2__hOO ; jsig III>I
+    call f_jm_addList_2__hOO__xBasicArrayList_RTSLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1747,7 +1747,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     mov [rbp-136], rax
     push qword [rbp+48]
     push qword [rbp-136]
-    call f_jm_addWayPoint_1__hO ; jsig II>I
+    call f_jm_addWayPoint_1__hO__xWaypointLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1776,7 +1776,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-144]
     push qword [rbp-24]
     push qword [rbp-128]
-    call f_jm_setSelectedRTSLayer_2__hOO ; jsig III>I
+    call f_jm_setSelectedRTSLayer_2__hOO__xRTSLayer_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1795,7 +1795,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_addWaypoint_1__hO ; jsig II>I
+    call f_jm_addWaypoint_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1968,7 +1968,7 @@ f_WaypointRTSFormInput__m_addWayPoint_1__pO: ; jsig II>I
     call f_RTSLayerUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_destroyAndClear_1__hO ; jsig II>I
+    call f_jm_destroyAndClear_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1982,7 +1982,7 @@ f_WaypointRTSFormInput__m_addWayPoint_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xWaypointLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2005,7 +2005,7 @@ f_WaypointRTSFormInput__m_addWayPoint_1__pO: ; jsig II>I
     call f_PrimaryWaypointHelper__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_setWaypointLayer_1__hO ; jsig II>I
+    call f_jm_setWaypointLayer_1__hO__xWaypointLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2023,7 +2023,7 @@ f_WaypointRTSFormInput__m_addWayPoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setRtsLayer_1__hO ; jsig II>I
+    call f_jm_setRtsLayer_1__hO__xWaypointLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

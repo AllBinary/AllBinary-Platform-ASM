@@ -195,7 +195,7 @@ f_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_init_4__hOOOO ; jsig IIIII>I
+    call f_jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

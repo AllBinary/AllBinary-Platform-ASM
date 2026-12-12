@@ -116,7 +116,7 @@ f_DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     call f_BasicAI__sget_AI_VISITOR ; jsig >I
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -189,7 +189,7 @@ f_DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-40]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getInstance_3__hOOO ; jsig IIII>I
+    call f_jm_getInstance_3__hOOO__xABHashtable_AllBinaryLayer_GameInput ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rax, [g_jexc]

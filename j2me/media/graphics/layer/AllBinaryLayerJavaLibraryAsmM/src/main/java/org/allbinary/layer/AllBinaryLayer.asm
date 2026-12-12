@@ -553,7 +553,7 @@ f_AllBinaryLayer__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Layer__m_paint_1__hO ; jsig II>I
+    call f_Layer__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1291,7 +1291,7 @@ f_AllBinaryLayer__m_toString_0: ; jsig I>I
 .L0:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_toStringAppend_1__hO ; jsig II>I
+    call f_jm_toStringAppend_1__hO__xStringMaker ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

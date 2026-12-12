@@ -161,7 +161,7 @@ f_OpenGLESImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_translate_3__hODD ; jsig IIII>I
+    call f_jm_translate_3__hODD__xGL10_float_float ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

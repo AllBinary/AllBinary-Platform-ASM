@@ -160,7 +160,7 @@ f_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO: ; jsig IIIIIII
     push qword [rbp-48]
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_init_5__hOIIOO ; jsig IIIIII>I
+    call f_jm_init_5__hOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0

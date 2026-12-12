@@ -185,7 +185,7 @@ f_RTSLayerHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_updateMeasurement_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -411,7 +411,7 @@ f_RTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_paint_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

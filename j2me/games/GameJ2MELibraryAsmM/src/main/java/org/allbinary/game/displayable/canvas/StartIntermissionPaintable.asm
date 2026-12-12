@@ -276,7 +276,7 @@ f_StartIntermissionPaintable__init_4: ; jsig IIIII>I
 .L1:
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -437,7 +437,7 @@ f_StartIntermissionPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -698,7 +698,7 @@ f_StartIntermissionPaintable__m_paint_1__pO: ; jsig II>I
     push rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setFont_2__hOO ; jsig III>I
+    call f_jm_setFont_2__hOO__xFont_Graphics ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

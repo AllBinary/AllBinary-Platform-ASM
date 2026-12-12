@@ -209,7 +209,7 @@ f_CountedLayerInterfaceFactoryPart__init_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_init_2__hIO ; jsig III>I
+    call f_jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -355,7 +355,7 @@ f_CountedLayerInterfaceFactoryPart__m_init_2__pIO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setCountedPickedUpLayerInterfaceFactory_1__hO ; jsig II>I
+    call f_jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -433,7 +433,7 @@ f_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_getNextInstance_4__hOIII ; jsig IIIII>I
+    call f_jm_getNextInstance_4__hOIII__xABHashtable_int_int_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     jmp .L2
@@ -536,7 +536,7 @@ f_CountedLayerInterfaceFactoryPart__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

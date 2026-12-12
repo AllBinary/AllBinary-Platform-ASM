@@ -571,7 +571,7 @@ f_CommandFormInputProcessor__m_processCommand_0: ; jsig I>I
     call f_CommandRunnable__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xCommandRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -940,7 +940,7 @@ f_CommandFormInputProcessor__m_processMotionInputs_0: ; jsig I>I
 .L2:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_processMotionInput_1__hO ; jsig II>I
+    call f_jm_processMotionInput_1__hO__xMotionGestureEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1045,7 +1045,7 @@ f_CommandFormInputProcessor__m_processMotionInput_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_isInForm_1__hO ; jsig II>I
+    call f_jm_isInForm_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1057,7 +1057,7 @@ f_CommandFormInputProcessor__m_processMotionInput_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_getSelectedIndexForPoint_1__hO ; jsig II>I
+    call f_jm_getSelectedIndexForPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

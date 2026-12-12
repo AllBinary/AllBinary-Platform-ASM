@@ -259,7 +259,7 @@ f_HighScoreRunnable__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_onChangeRepaint_1__hO ; jsig II>I
+    call f_jm_onChangeRepaint_1__hO__xHighScoresCanvas ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

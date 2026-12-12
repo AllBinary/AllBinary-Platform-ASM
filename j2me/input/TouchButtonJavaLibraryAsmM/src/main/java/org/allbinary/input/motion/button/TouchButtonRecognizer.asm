@@ -258,7 +258,7 @@ f_TouchButtonRecognizer__m_processRelease_2__pOI: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_release_2__hOI ; jsig III>I
+    call f_jm_release_2__hOI__xTouchButtonInput_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -289,7 +289,7 @@ f_TouchButtonRecognizer__m_processRelease_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -310,7 +310,7 @@ f_TouchButtonRecognizer__m_processRelease_2__pOI: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -327,7 +327,7 @@ f_TouchButtonRecognizer__m_processRelease_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -365,7 +365,7 @@ f_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -393,7 +393,7 @@ f_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_processRelease_2__hOI ; jsig III>I
+    call f_jm_processRelease_2__hOI__xTouchButtonInput_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -556,7 +556,7 @@ f_TouchButtonRecognizer__m_releaseTouchButtonInput_3__pIII: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_processRelease_2__hOI ; jsig III>I
+    call f_jm_processRelease_2__hOI__xTouchButtonInput_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -755,7 +755,7 @@ f_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -771,7 +771,7 @@ f_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII: ; jsig IIII>I
     push rax
     push qword [rbp-64]
     push qword [rbp-24]
-    call f_jm_release_2__hOI ; jsig III>I
+    call f_jm_release_2__hOI__xTouchButtonInput_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -791,7 +791,7 @@ f_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -820,7 +820,7 @@ f_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -840,7 +840,7 @@ f_TouchButtonRecognizer__m_pressTouchButtonInput_3__pIII: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-72]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

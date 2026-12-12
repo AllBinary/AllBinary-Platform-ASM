@@ -149,7 +149,7 @@ f_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

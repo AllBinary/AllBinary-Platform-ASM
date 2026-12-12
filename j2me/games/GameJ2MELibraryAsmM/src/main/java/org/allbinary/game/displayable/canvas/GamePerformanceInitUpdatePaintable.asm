@@ -362,7 +362,7 @@ f_GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-16]
     push 2
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     push rax
     call f_GamePerformanceInitUpdatePaintable__uset_defaultStringWidth ; jsig II>I
@@ -448,7 +448,7 @@ f_GamePerformanceInitUpdatePaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

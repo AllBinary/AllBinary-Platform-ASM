@@ -380,7 +380,7 @@ f_HighScoresCanvasLevelChangeInputProcessor__m_update_0: ; jsig I>I
     jmp .L2
 .L6:
     push qword [rbp-40]
-    call f_GameKeyEventUtil__s_getKey_1__hO ; jsig I>I
+    call f_GameKeyEventUtil__s_getKey_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -516,7 +516,7 @@ f_HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

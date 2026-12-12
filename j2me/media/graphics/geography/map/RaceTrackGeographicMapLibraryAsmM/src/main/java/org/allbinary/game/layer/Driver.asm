@@ -175,7 +175,7 @@ f_Driver__init_3: ; jsig IIII>I
     add rsp, 8
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_setTurnSpeed_1__hO ; jsig II>I
+    call f_jm_setTurnSpeed_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -189,7 +189,7 @@ f_Driver__init_3: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setTrackPathSelectionSkill_1__hO ; jsig II>I
+    call f_jm_setTrackPathSelectionSkill_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

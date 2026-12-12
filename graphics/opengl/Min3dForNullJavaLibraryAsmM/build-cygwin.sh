@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the x86-64 assembly (NASM, win64) files the ASM converter generated. The files are the Goose converter's output
+# Own converter and runtime (2026-12): the ASM files now come from the ASM converter's own XSL (converter/asm),
+# not from the Goose output translated as said below, and the runtime class files in workasm J2SEForAsmLibraryAsmM are
+# ASM source (the Goose route that first made them is retired: planned_language_build/asm/retired_goose_route).
+# Checks the x86-64 assembly (NASM, win64) files the ASM converter generated. The files were once the Goose converter's output
 # translated to NASM, so a project is one program like Goose: the runtime (allbinary_java.asm and the class files), the
 # assembly of the dependencies (META-INF/asm/src of their jars) and this project are copied to one tree and
 # AsmProgramGenerator writes jprogram.asm (class id constants, every file, method dispatchers, field accessors, jisa,
@@ -14,6 +17,11 @@
 # - the executable runs every static initializer (-clinits, timeout 120 s): a crash, a nonzero exit, a timeout or a missing
 #   "ASM static initializers run: N (K left an exception)" line fails; an exception an initializer leaves is printed
 #   ("ASM static initializer X__clinit left exception E (reset)") and reset. The executable is removed.
+#   ASM integration s1 (Cyber/V/Lobster s1 precedent): CR is dropped from the generator and run output (Java and the
+#   program write CR LF; the poms' Cygwin bash keeps CR in $(...)), and the LAST two non-empty run lines must be exactly
+#   the "ASM static initializers key: R" line of this generation (a random key) and "ASM static initializers run: N (K left
+#   an exception)" with the generator's N ("ASM static initializers to run: N") and K = the number of exception reports
+#   printed. So a fake count line printed by an initializer, or output after the count line, fails. No step is retried.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -111,10 +119,20 @@ short_tree="$(mktemp -d /tmp/asmXXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.asm -clinits)" || { echo "$generated"; exit 1; }
-echo "$generated" | grep -v '^Asm program: same name interface'
+generated="$(java "$generator" . jprogram.asm -clinits 2>&1)"
+generator_status=$?
+generated="$(echo "$generated" | tr -d '\r')"
+if [ "$generator_status" != "0" ]; then
+    echo "$generated"
+    echo "ASM generator failed: exit $generator_status"
+    echo "ASM build failed: $artifact" >&2
+    exit 1
+fi
+echo "$generated" | grep -v -E '^(Asm program: same name interface|ASM static initializers key: )'
+to_run="$(echo "$generated" | grep -E '^ASM static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$')"
+key_line="$(echo "$generated" | grep -E '^ASM static initializers key: [0-9a-f]+$')"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^; j(class|interface) [A-Za-z0-9_]+" -r --include='*.asm' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^; j(class|interface) [A-Za-z0-9_]+" -r --include='*.asm' . | grep -o -E '[A-Za-z0-9_]+$' | sort -u > "$object_dir/defined.txt"
 cp jprogram.asm "$object_dir/"
 
 # nasm: the whole program to one win64 object file (-O0: no jump size passes; near jumps everywhere)
@@ -142,18 +160,27 @@ if [ "$status" = "0" ] && [ -f jprogram.obj ]; then
         run_output="$(timeout 120 "./$exe" < /dev/null 2>&1)"
         run_status=$?
         run_output="$(echo "$run_output" | tr -d '\r')"
-        echo "$run_output" | grep -E '^ASM static initializer .* left exception '
-        count_line="$(echo "$run_output" | grep -E '^ASM static initializers run: [0-9]+ \([0-9]+ left an exception\)$')"
+        reports="$(echo "$run_output" | grep -E '^ASM static initializer .* left exception ')"
+        echo "$reports" | grep -v '^$'
+        report_count="$(echo "$reports" | grep -c -v '^$')"
+        last_line="$(echo "$run_output" | grep -v -E '^[[:space:]]*$' | tail -1)"
+        before_last="$(echo "$run_output" | grep -v -E '^[[:space:]]*$' | tail -2 | head -1)"
+        run_problem=""
         if [ "$run_status" != "0" ]; then
-            echo "$run_output" | grep -v -E '^ASM static initializer' | tail -20
-            echo "ASM run failed: exit $run_status$([ "$run_status" = "124" ] && echo ' (timeout 120 s)')"
-            errors=$((errors + 1))
+            run_problem="ASM run failed: exit $run_status$([ "$run_status" = "124" ] && echo ' (timeout 120 s)')"
+        elif [ -z "$to_run" ] || [ -z "$key_line" ]; then
+            run_problem="ASM generator printed no 'ASM static initializers to run: N' or key line"
+        elif [ "$last_line" != "ASM static initializers run: $to_run ($report_count left an exception)" ]; then
+            run_problem="ASM the last run line is not 'ASM static initializers run: $to_run ($report_count left an exception)'"
+        elif [ "$before_last" != "$key_line" ]; then
+            run_problem="ASM the line before the count line is not this build's key line"
         fi
-        if [ -z "$count_line" ]; then
-            echo "ASM static initializers count line missing"
+        if [ -n "$run_problem" ]; then
+            echo "$run_output" | grep -v -E '^(ASM static initializer .* left exception |ASM static initializers key: )' | tail -20
+            echo "$run_problem"
             errors=$((errors + 1))
         else
-            echo "$count_line"
+            echo "$last_line"
         fi
     fi
     rm -f "$exe"

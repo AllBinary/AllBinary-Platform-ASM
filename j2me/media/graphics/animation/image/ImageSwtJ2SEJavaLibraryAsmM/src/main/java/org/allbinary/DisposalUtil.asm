@@ -192,7 +192,7 @@ f_DisposalUtil__m_disposeImage_1__pO: ; jsig II>I
     call f_jm_getImage_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_disposeResource_1__hO ; jsig II>I
+    call f_jm_disposeResource_1__hO__xResource ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

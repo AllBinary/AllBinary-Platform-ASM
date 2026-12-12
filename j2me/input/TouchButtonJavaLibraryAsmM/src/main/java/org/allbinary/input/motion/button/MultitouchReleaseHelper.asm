@@ -120,7 +120,7 @@ f_MultitouchReleaseHelper__m_release_2__pOI: ; jsig III>I
     call f_CancelTouchButtonInputFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getCancel_1__hO ; jsig II>I
+    call f_jm_getCancel_1__hO__xTouchButtonInput ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -232,7 +232,7 @@ f_MultitouchReleaseHelper__m_release_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -255,7 +255,7 @@ f_MultitouchReleaseHelper__m_release_2__pOI: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

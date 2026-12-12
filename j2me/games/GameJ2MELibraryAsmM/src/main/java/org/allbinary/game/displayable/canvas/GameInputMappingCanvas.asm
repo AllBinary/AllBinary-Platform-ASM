@@ -570,7 +570,7 @@ f_GameInputMappingCanvas__m_initCommands_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -810,7 +810,7 @@ f_GameInputMappingCanvas__m_addGameKey_2__pIZ: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_processInputMapping_2__hOO ; jsig III>I
+    call f_jm_processInputMapping_2__hOO__xGameKey_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -934,7 +934,7 @@ f_GameInputMappingCanvas__m_processInputMapping_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -973,7 +973,7 @@ f_GameInputMappingCanvas__m_processInputMapping_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1036,7 +1036,7 @@ f_GameInputMappingCanvas__m_processInputMapping_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_gameActionCrud_2__hOO ; jsig III>I
+    call f_jm_gameActionCrud_2__hOO__xGameKey_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1052,7 +1052,7 @@ f_GameInputMappingCanvas__m_processInputMapping_2__pOO: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setSelectedAction_1__hO ; jsig II>I
+    call f_jm_setSelectedAction_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1099,7 +1099,7 @@ f_GameInputMappingCanvas__m_setSelectedAction_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1363,7 +1363,7 @@ f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
 .L7:
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -1401,7 +1401,7 @@ f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1478,7 +1478,7 @@ f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_addNewMapping_2__hOO ; jsig III>I
+    call f_jm_addNewMapping_2__hOO__xGameKey_Input ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1498,7 +1498,7 @@ f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_isDelete_1__hO ; jsig II>I
+    call f_jm_isDelete_1__hO__xInput ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1522,7 +1522,7 @@ f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
 .L16:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setSelectedAction_1__hO ; jsig II>I
+    call f_jm_setSelectedAction_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1593,7 +1593,7 @@ f_GameInputMappingCanvas__m_addNewMapping_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_isMapped_1__hO ; jsig II>I
+    call f_jm_isMapped_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1619,7 +1619,7 @@ f_GameInputMappingCanvas__m_addNewMapping_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_isSystemInput_1__hO ; jsig II>I
+    call f_jm_isSystemInput_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1819,7 +1819,7 @@ f_GameInputMappingCanvas__m_addNewMapping_2__pOO: ; jsig III>I
 .L13:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setSelectedAction_1__hO ; jsig II>I
+    call f_jm_setSelectedAction_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2258,7 +2258,7 @@ f_GameInputMappingCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2275,7 +2275,7 @@ f_GameInputMappingCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2292,7 +2292,7 @@ f_GameInputMappingCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2306,7 +2306,7 @@ f_GameInputMappingCanvas__m_paint_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GameCommandCanvas__m_paint_1__hO ; jsig II>I
+    call f_GameCommandCanvas__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

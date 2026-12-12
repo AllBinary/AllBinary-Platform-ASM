@@ -1836,7 +1836,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_encapsulate_1__hO ; jsig II>I
+    call f_jm_encapsulate_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_TrueTypeFontUtil__uset_fontImage ; jsig II>I
@@ -1906,7 +1906,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_encapsulate_1__hO ; jsig II>I
+    call f_jm_encapsulate_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_TrueTypeFontUtil__uset_fontImage ; jsig II>I
@@ -1967,7 +1967,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_encapsulate_1__hO ; jsig II>I
+    call f_jm_encapsulate_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_TrueTypeFontUtil__uset_fontImage ; jsig II>I

@@ -398,7 +398,7 @@ f_SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -155,7 +155,7 @@ f_BoundsChangeEventHandler__m_process_2__pOO: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_onBoundsChangeEvent_1__hO ; jsig II>I
+    call f_jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

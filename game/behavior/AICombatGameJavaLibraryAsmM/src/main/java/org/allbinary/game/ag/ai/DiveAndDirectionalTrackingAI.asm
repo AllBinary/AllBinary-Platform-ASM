@@ -463,7 +463,7 @@ f_DiveAndDirectionalTrackingAI__m_processAI_1__pO: ; jsig II>I
     jz .L3
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_target_1__hO ; jsig II>I
+    call f_jm_target_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1103,7 +1103,7 @@ f_DiveAndDirectionalTrackingAI__m_target_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_processAI_1__hO ; jsig II>I
+    call f_jm_processAI_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2140,7 +2140,7 @@ f_DiveAndDirectionalTrackingAI__m_onMovement_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTrackingEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

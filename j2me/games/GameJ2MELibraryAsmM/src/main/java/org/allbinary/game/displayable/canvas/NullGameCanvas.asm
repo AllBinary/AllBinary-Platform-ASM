@@ -537,7 +537,7 @@ f_NullGameCanvas__m_initCommands_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

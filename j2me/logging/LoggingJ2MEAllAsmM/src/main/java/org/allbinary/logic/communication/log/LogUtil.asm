@@ -245,7 +245,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    call f_jm_put_4__hSOSO__xString_Any_String_Any ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -321,7 +321,7 @@ f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_hashCode_1__hO ; jsig II>I
+    call f_jm_hashCode_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_Integer__s_toHexString_1__hI ; jsig I>I
@@ -511,7 +511,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_hashCode_1__hO ; jsig II>I
+    call f_jm_hashCode_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -584,7 +584,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_get_4__hSSSO ; jsig IIIII>I
+    call f_jm_get_4__hSSSO__xString_String_String_Any ; jsig IIIII>I
     add rsp, 40
     mov [rbp-64], rax
     mov rax, [g_jexc]

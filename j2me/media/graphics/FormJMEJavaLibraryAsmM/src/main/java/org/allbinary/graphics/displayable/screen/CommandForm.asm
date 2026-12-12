@@ -498,7 +498,7 @@ f_CommandForm__m_addCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_push_1__hO ; jsig II>I
+    call f_jm_push_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -512,7 +512,7 @@ f_CommandForm__m_addCommand_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Form__m_addCommand_1__hO ; jsig II>I
+    call f_Form__m_addCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -591,7 +591,7 @@ f_CommandForm__m_removeAllCommands_0: ; jsig I>I
     call f_jm_pop_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Form__m_removeCommand_1__hO ; jsig II>I
+    call f_Form__m_removeCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

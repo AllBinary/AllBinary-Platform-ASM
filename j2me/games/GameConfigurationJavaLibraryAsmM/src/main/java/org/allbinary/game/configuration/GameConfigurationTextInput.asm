@@ -326,7 +326,7 @@ f_GameConfigurationTextInput__s_update_1__pO: ; jsig I>I
     call f_GameConfigurationTextInput__sget_hashtable ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

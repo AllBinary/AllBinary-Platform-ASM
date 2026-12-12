@@ -117,7 +117,7 @@ f_WaypointLayer__init_10: ; jsig IIIIIIIIIII>I
     call f_CollidableWaypointBehavior__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCollidableInferface_1__hO ; jsig II>I
+    call f_jm_setCollidableInferface_1__hO__xCollidableWaypointBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -139,7 +139,7 @@ f_WaypointLayer__init_10: ; jsig IIIIIIIIIII>I
     call f_Waypoint__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setWaypoint_1__hO ; jsig II>I
+    call f_jm_setWaypoint_1__hO__xWaypoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -227,7 +227,7 @@ f_WaypointLayer__m_construct_1__pO: ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_initVisibility_1__hO ; jsig II>I
+    call f_jm_initVisibility_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -262,7 +262,7 @@ f_WaypointLayer__m_paint_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_paint_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -249,7 +249,7 @@ f_BasicHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push 1
-    call f_jm_fetchHighScoresPreload_3__hOOZ ; jsig IIII>I
+    call f_jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

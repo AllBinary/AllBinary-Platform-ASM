@@ -438,7 +438,7 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: ; jsig IIIII>I
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI ; jsig III>I
+    call f_jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int ; jsig III>I
     add rsp, 24
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -612,7 +612,7 @@ f_VectorRotationGenerator__m_getListAtAngle_4__pIIOO: ; jsig IIIII>I
 .L2:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_rotateToAngle_1__hO ; jsig II>I
+    call f_jm_rotateToAngle_1__hO__xAngle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

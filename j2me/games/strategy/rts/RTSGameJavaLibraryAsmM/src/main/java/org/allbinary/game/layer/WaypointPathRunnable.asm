@@ -222,7 +222,7 @@ f_WaypointPathRunnable__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getPathsListRunnable_1__hO ; jsig II>I
+    call f_jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setWaypointPathsList_1__hU ; jsig II>I

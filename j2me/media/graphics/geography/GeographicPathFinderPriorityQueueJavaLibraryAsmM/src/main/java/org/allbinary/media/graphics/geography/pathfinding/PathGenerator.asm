@@ -172,7 +172,7 @@ f_PathGenerator__m_getInstanceNoCache_3__pOOI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_create_3__hOOI ; jsig IIII>I
+    call f_jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -283,7 +283,7 @@ f_PathGenerator__m_create_3__pOOI: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-40]
     push qword [rbp-24]
-    call f_jm_searchTotalPath_3__hOOI ; jsig IIII>I
+    call f_jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -364,7 +364,7 @@ f_PathGenerator__m_createN_4__pOOIO: ; jsig IIIII>I
     push qword [rbp-48]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_searchTotalPathN_4__hOOIO ; jsig IIIII>I
+    call f_jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState ; jsig IIIII>I
     add rsp, 40
     mov [rbp-64], rax
     mov rax, [g_jexc]

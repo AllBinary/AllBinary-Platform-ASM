@@ -248,7 +248,7 @@ f_FormInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     call f_jgetf_SPACE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+32]
@@ -330,7 +330,7 @@ f_FormInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_fireEventForGameKeyEvent_1__hO ; jsig II>I
+    call f_jm_fireEventForGameKeyEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -443,7 +443,7 @@ f_FormInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_isEnter_1__hO ; jsig II>I
+    call f_jm_isEnter_1__hO__xInput ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -471,7 +471,7 @@ f_FormInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     call f_jgetf_SPACE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+40]
@@ -532,7 +532,7 @@ f_FormInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     push rax
     push qword [rbp-48]
     push qword [rbp-40]
-    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
+    call f_jm_getInstanceForInput_2__hOO__xGameKeyEventSourceInterface_GameKey ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -549,7 +549,7 @@ f_FormInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -569,7 +569,7 @@ f_FormInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-56]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

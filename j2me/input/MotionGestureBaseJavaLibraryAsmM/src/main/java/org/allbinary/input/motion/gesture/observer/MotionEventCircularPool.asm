@@ -158,7 +158,7 @@ f_MotionEventCircularPool__init_1: ; jsig II>I
     call f_MotionEventFactory__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_initAllBinaryEventCircularPool_1__hO ; jsig II>I
+    call f_jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

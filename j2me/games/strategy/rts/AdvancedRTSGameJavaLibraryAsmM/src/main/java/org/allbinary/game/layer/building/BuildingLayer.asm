@@ -220,7 +220,7 @@ f_BuildingLayer__init_17: ; jsig IIIIIIIIIIIIIIIIII>I
     call f_CollidableRTSBehavior__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCollidableInferface_1__hO ; jsig II>I
+    call f_jm_setCollidableInferface_1__hO__xCollidableRTSBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -242,7 +242,7 @@ f_BuildingLayer__init_17: ; jsig IIIIIIIIIIIIIIIIII>I
     call f_Waypoint__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setWaypoint_1__hO ; jsig II>I
+    call f_jm_setWaypoint_1__hO__xWaypoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -511,7 +511,7 @@ f_BuildingLayer__m_initVisibility_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_initVisibility_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_initVisibility_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -538,7 +538,7 @@ f_BuildingLayer__m_construct_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_construct_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -982,7 +982,7 @@ f_BuildingLayer__m_processBuiltTick_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_processBuiltTick_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1728,7 +1728,7 @@ f_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: ; jsig I>I
     push qword [rbp-32]
     push qword [rbp-56]
     push qword [rbp-48]
-    call f_jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO ; jsig III>I
+    call f_jm_getEightDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rcx, [rbp-24]
     cmp rax, rcx
@@ -1754,7 +1754,7 @@ f_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: ; jsig I>I
 .L16:
     push qword [rbp-64]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1767,7 +1767,7 @@ f_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: ; jsig I>I
 .L17:
     push qword [rbp-40]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1796,7 +1796,7 @@ f_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: ; jsig I>I
     push rax
     push qword [rbp-48]
     push qword [rbp-40]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xGeographicMapCellPosition_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1837,7 +1837,7 @@ f_BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1904,7 +1904,7 @@ f_BuildingLayer__m_paint_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AdvancedRTSGameLayer__m_paint_1__hO ; jsig II>I
+    call f_AdvancedRTSGameLayer__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1921,7 +1921,7 @@ f_BuildingLayer__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1938,7 +1938,7 @@ f_BuildingLayer__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2073,7 +2073,7 @@ f_BuildingLayer__m_addVisibility_0: ; jsig I>I
     call f_VisibleCellPositionsSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_addStationaryCellPositions_1__hO ; jsig II>I
+    call f_jm_addStationaryCellPositions_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2102,7 +2102,7 @@ f_BuildingLayer__m_addVisibility_0: ; jsig I>I
     call f_VisibleCellPositionsSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_addStationaryCellPositions_1__hO ; jsig II>I
+    call f_jm_addStationaryCellPositions_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2145,7 +2145,7 @@ f_BuildingLayer__m_removeVisibility_0: ; jsig I>I
     call f_VisibleCellPositionsSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_removeStationaryCellPositions_1__hO ; jsig II>I
+    call f_jm_removeStationaryCellPositions_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2177,7 +2177,7 @@ f_BuildingLayer__m_removeVisibility_0: ; jsig I>I
     call f_VisibleCellPositionsSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_removeStationaryCellPositions_1__hO ; jsig II>I
+    call f_jm_removeStationaryCellPositions_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

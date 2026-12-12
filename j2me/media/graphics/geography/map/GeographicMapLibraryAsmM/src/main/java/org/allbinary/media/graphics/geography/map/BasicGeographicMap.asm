@@ -684,7 +684,7 @@ f_BasicGeographicMap__m_isOfFourDirections_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_getCellPositionNoThrow_2__hIO ; jsig III>I
+    call f_jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rcx, rax
     pop rax
@@ -1615,7 +1615,7 @@ f_BasicGeographicMap__m_getCellTypeAtXY_2__pII: ; jsig III>I
 .L0:
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_jm_getCellTypeAt_1__hO ; jsig II>I
+    call f_jm_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1758,7 +1758,7 @@ f_BasicGeographicMap__m_getCellTypeAt_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SimpleGeographicMap__m_getCellTypeAt_1__hO ; jsig II>I
+    call f_SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

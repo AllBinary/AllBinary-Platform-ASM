@@ -122,7 +122,7 @@ f_RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_addForRemoval_1__hO ; jsig II>I
+    call f_jm_addForRemoval_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

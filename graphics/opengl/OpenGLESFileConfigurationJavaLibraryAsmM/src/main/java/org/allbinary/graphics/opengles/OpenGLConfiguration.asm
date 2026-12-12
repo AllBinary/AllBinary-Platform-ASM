@@ -1457,7 +1457,7 @@ f_OpenGLConfiguration__m_write_0: ; jsig I>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xCloseable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2089,7 +2089,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L2
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2187,7 +2187,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L10
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2211,7 +2211,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L12
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setType_1__hO ; jsig II>I
+    call f_jm_setType_1__hO__xOpenGLFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2282,7 +2282,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L16
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2303,7 +2303,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L18
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setImageColor_1__hO ; jsig II>I
+    call f_jm_setImageColor_1__hO__xOpenGLFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2484,7 +2484,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L31
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2505,7 +2505,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L33
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setColor_1__hO ; jsig II>I
+    call f_jm_setColor_1__hO__xOpenGLFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2557,7 +2557,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L36
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2566,7 +2566,7 @@ f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
     jz .L37
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setVersionSelector_1__hO ; jsig II>I
+    call f_jm_setVersionSelector_1__hO__xOpenGLFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

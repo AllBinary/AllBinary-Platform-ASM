@@ -377,7 +377,7 @@ f_DamageUtil__m_debugDamage_2__pOO: ; jsig III>I
     call f_DamageUtil__uget_COLLIDE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
+    call f_jm_putF_3__hSOS__xString_CollidableCompositeLayer_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

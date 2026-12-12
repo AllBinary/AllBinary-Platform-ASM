@@ -157,7 +157,7 @@ f_PaintableLayerComposite__m_paint_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -243,7 +243,7 @@ f_PaintableLayerComposite__m_paintThreed_1__pO: ; jsig II>I
 .L3:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_paintThreed_1__hO ; jsig II>I
+    call f_jm_paintThreed_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

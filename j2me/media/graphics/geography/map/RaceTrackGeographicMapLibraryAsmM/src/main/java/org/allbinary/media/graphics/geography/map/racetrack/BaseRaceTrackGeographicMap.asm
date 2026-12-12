@@ -583,7 +583,7 @@ f_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicGeographicMap__m_getCellTypeAt_1__hO ; jsig II>I
+    call f_BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

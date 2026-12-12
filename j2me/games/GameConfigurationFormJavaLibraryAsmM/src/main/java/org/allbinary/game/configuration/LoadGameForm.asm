@@ -142,7 +142,7 @@ f_LoadGameForm__init_4: ; jsig IIIII>I
 .L2:
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_jm_initCommands_1__hO ; jsig II>I
+    call f_jm_initCommands_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -279,7 +279,7 @@ f_LoadGameForm__m_initCommands_1__pO: ; jsig II>I
 .L4:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -353,7 +353,7 @@ f_LoadGameForm__m_update_0: ; jsig I>I
     push rax
     call f_Choice__sget_EXCLUSIVE ; jsig >I
     push rax
-    call f_jm_add_3__hOSI ; jsig IIII>I
+    call f_jm_add_3__hOSI__xBasicArrayList_String_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -442,7 +442,7 @@ f_LoadGameForm__m_add_3__pOSI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getChoiceGroup_3__hOSI ; jsig IIII>I
+    call f_jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]

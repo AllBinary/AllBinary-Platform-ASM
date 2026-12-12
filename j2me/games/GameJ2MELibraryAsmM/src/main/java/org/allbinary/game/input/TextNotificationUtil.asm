@@ -363,7 +363,7 @@ f_TextNotificationUtil__m_fire_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameNotificationEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

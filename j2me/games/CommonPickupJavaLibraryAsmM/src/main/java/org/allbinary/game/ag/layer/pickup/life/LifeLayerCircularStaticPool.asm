@@ -75,7 +75,7 @@ f_LifeLayerCircularStaticPool__init_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI ; jsig III>I
+    call f_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -164,7 +164,7 @@ f_LifeLayerCircularStaticPool__m_visit_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xLife ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

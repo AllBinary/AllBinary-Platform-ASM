@@ -201,7 +201,7 @@ f_FileStreamFactory__m_getFileInputStreamInstance_2__pSS: ; jsig III>I
     jmp .ret
 .L0:
     push qword [rbp-24]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -215,7 +215,7 @@ f_FileStreamFactory__m_getFileInputStreamInstance_2__pSS: ; jsig III>I
     jmp .ret
 .L1:
     push qword [rbp-32]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -249,7 +249,7 @@ f_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS: ; jsig III>I
     jmp .ret
 .L0:
     push qword [rbp-24]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -298,7 +298,7 @@ f_FileStreamFactory__m_getFileOutputStreamInstance_2__pSS: ; jsig III>I
 .L4:
 .L2:
     push qword [rbp-32]
-    call f_AbFileOutputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -332,7 +332,7 @@ f_FileStreamFactory__m_delete_2__pSS: ; jsig III>I
     jmp .ret
 .L0:
     push qword [rbp-24]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]

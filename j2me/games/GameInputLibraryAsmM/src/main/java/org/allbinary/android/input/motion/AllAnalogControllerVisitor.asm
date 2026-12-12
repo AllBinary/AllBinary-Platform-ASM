@@ -183,7 +183,7 @@ f_AllAnalogControllerVisitor__m_process_2__pOO: ; jsig III>I
     push qword [rbp-16]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_process_2__hOO ; jsig III>I
+    call f_jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

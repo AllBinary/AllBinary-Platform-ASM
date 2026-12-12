@@ -474,7 +474,7 @@ f_HighScoresCanvas__init_6: ; jsig IIIIIII>I
     call f_HighScoreRunnable__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xHighScoreRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -568,7 +568,7 @@ f_HighScoresCanvas__m_initCommands_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -676,7 +676,7 @@ f_HighScoresCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -693,7 +693,7 @@ f_HighScoresCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -727,7 +727,7 @@ f_HighScoresCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -742,7 +742,7 @@ f_HighScoresCanvas__m_paint_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GameCommandCanvas__m_paint_1__hO ; jsig II>I
+    call f_GameCommandCanvas__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1110,7 +1110,7 @@ f_HighScoresCanvas__m_updateCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xCommand ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1156,7 +1156,7 @@ f_HighScoresCanvas__m_updateCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isHighScoreCommand_1__hO ; jsig II>I
+    call f_jm_isHighScoreCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1168,7 +1168,7 @@ f_HighScoresCanvas__m_updateCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getIndex_1__hO ; jsig II>I
+    call f_jm_getIndex_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

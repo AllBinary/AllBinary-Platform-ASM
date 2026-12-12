@@ -350,7 +350,7 @@ f_CollidableCompositeLayer__m_toStringAppend_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AllBinaryGameLayer__m_toStringAppend_1__hO ; jsig II>I
+    call f_AllBinaryGameLayer__m_toStringAppend_1__hO__xStringMaker ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -424,7 +424,7 @@ f_CollidableCompositeLayer__m_toString_0: ; jsig I>I
 .L0:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_toStringAppend_1__hO ; jsig II>I
+    call f_jm_toStringAppend_1__hO__xStringMaker ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

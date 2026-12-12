@@ -113,7 +113,7 @@ f_PathFindingNode__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setGeographicMapCellPositionP_1__hO ; jsig II>I
+    call f_jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

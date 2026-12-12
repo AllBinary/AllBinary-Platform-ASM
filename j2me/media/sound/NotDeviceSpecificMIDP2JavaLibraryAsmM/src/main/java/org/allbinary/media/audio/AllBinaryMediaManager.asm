@@ -402,7 +402,7 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createPlayerFromInputStream_2__hOS ; jsig III>I
+    call f_jm_createPlayerFromInputStream_2__hOS__xInputStream_String ; jsig III>I
     add rsp, 24
     jmp .ret
 .L2:

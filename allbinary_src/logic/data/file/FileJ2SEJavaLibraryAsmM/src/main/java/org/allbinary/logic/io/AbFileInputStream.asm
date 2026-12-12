@@ -117,7 +117,7 @@ f_AbFileInputStream__s_createFromAbFile_1__pO: ; jsig I>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getPath_0 ; jsig I>I

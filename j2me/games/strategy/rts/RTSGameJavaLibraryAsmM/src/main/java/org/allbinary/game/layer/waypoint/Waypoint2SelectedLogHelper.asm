@@ -517,7 +517,7 @@ f_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ: ; jsig IIIIIII
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_isInSensorRange_2__hOI ; jsig III>I
+    call f_jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -2020,7 +2020,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -2863,7 +2863,7 @@ f_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

@@ -299,7 +299,7 @@ f_PreGameSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
     jmp .L1
 .L5:
     push qword [rbp-40]
-    call f_GameKeyEventUtil__s_getKey_1__hO ; jsig I>I
+    call f_GameKeyEventUtil__s_getKey_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -523,7 +523,7 @@ f_PreGameSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
     call f_PreGameSelectionGameInputProcessor__uget_abRunnable ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_processThread_1__hO ; jsig II>I
+    call f_jm_processThread_1__hO__xABRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -651,7 +651,7 @@ f_PreGameSelectionGameInputProcessor__m_getPlayerGameInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass PreGameSelectionRunnable extends Processor
+; jclass PreGameSelectionRunnable extends ABRunnable
 ; jfield PreGameSelectionRunnable jouter inputProcessor
 ; jouter PreGameSelectionRunnable PreGameSelectionGameInputProcessor
 f_PreGameSelectionRunnable__clinit: ; jsig >I
@@ -668,7 +668,7 @@ f_PreGameSelectionRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_PreGameSelectionRunnable__sinit], 1
-    call f_Processor__clinit ; jsig >I
+    call f_ABRunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -686,14 +686,18 @@ f_PreGameSelectionRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreGameSelectionGameInputProcessor__init_1: ; jsig II>I
+f_PreGameSelectionRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_PreGameSelectionRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_Processor__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_ABRunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -705,12 +709,12 @@ f_PreGameSelectionGameInputProcessor__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_PreGameSelectionGameInputProcessor__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_PreGameSelectionRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_PreGameSelectionGameInputProcessor__uset_inputProcessor ; jsig II>I
+    call f_PreGameSelectionRunnable__uset_inputProcessor ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -719,20 +723,21 @@ f_PreGameSelectionGameInputProcessor__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreGameSelectionGameInputProcessor__new_1: ; jsig I>I
+f_PreGameSelectionRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_PreGameSelectionGameInputProcessor__clinit ; jsig >I
-    push jcid_PreGameSelectionGameInputProcessor
-    push jsize_PreGameSelectionGameInputProcessor
+    call f_PreGameSelectionRunnable__clinit ; jsig >I
+    push jcid_PreGameSelectionRunnable
+    push jsize_PreGameSelectionRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_PreGameSelectionGameInputProcessor__init_1 ; jsig II>I
-    add rsp, 16
+    call f_PreGameSelectionRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -750,7 +755,7 @@ f_PreGameSelectionGameInputProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreGameSelectionGameInputProcessor__m_run_0: ; jsig I>I
+f_PreGameSelectionRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -784,14 +789,14 @@ f_PreGameSelectionGameInputProcessor__m_run_0: ; jsig I>I
     jmp .L0
 .L3:
     push qword [rbp+16]
-    call f_PreGameSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_PreGameSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_gameCanvas ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_PreGameSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_PreGameSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_nextGameState ; jsig I>I
@@ -811,7 +816,7 @@ f_PreGameSelectionGameInputProcessor__m_run_0: ; jsig I>I
     call f_GameKeyEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
-    call f_PreGameSelectionGameInputProcessor__uget_inputProcessor ; jsig I>I
+    call f_PreGameSelectionRunnable__uget_inputProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getPlayerGameInput_0 ; jsig I>I

@@ -237,7 +237,7 @@ f_OpenGLESDeviceImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
     call f_jd2f ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_translate_3__hODD ; jsig IIII>I
+    call f_jm_translate_3__hODD__xGL10_float_float ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -277,7 +277,7 @@ f_OpenGLESDeviceImageTranslate__m_translate2_2__pOO: ; jsig III>I
     call f_OpenGLESDeviceImageTranslate__uget_translateY2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_translate_3__hODD ; jsig IIII>I
+    call f_jm_translate_3__hODD__xGL10_float_float ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

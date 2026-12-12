@@ -257,7 +257,7 @@ f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 1
-    call f_jm_createImageWH_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createImageWH_4__hOIIZ__xImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     mov [rbp-32], rax
     mov rax, [g_jexc]

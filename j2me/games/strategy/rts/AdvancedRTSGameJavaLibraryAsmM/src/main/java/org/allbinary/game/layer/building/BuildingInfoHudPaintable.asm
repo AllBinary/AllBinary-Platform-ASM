@@ -528,7 +528,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     push rax
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_MyFontProcessor__s_defaultStringWidth_2__hOI ; jsig II>I
+    call f_MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
@@ -579,7 +579,7 @@ f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_setBasicColorP_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -596,7 +596,7 @@ f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -613,7 +613,7 @@ f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -630,7 +630,7 @@ f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -647,7 +647,7 @@ f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -674,7 +674,7 @@ f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_paint_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -691,7 +691,7 @@ f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -708,7 +708,7 @@ f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -725,7 +725,7 @@ f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -742,7 +742,7 @@ f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -759,7 +759,7 @@ f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -983,7 +983,7 @@ f_BuildingInfoHudPaintable__m_setRtsLayer_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass BuildingNumberHud extends SelectionHudPaintable
+; jclass BuildingNumberHud extends NumberStringHud
 ; jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 ; jouter BuildingNumberHud BuildingInfoHudPaintable
 f_BuildingNumberHud__clinit: ; jsig >I
@@ -1000,7 +1000,7 @@ f_BuildingNumberHud__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_BuildingNumberHud__sinit], 1
-    call f_SelectionHudPaintable__clinit ; jsig >I
+    call f_NumberStringHud__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1018,7 +1018,7 @@ f_BuildingNumberHud__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__init_9: ; jsig IIIIIIIIII>I
+f_BuildingNumberHud__init_9: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1053,7 +1053,7 @@ f_BuildingInfoHudPaintable__init_9: ; jsig IIIIIIIIII>I
     push rax
     push 0
     push qword [rbp-32]
-    call f_SelectionHudPaintable__init_6 ; jsig IIIIIII>I
+    call f_NumberStringHud__init_6 ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1066,27 +1066,27 @@ f_BuildingInfoHudPaintable__init_9: ; jsig IIIIIIIIII>I
     jmp .ret
 .L0:
     push qword [rbp+88]
-    call f_BuildingInfoHudPaintable__initFields ; jsig I>I
+    call f_BuildingNumberHud__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp+88]
     push qword [rbp-40]
-    call f_BuildingInfoHudPaintable__uset_baseTextX ; jsig II>I
+    call f_BuildingNumberHud__uset_baseTextX ; jsig II>I
     add rsp, 16
     push qword [rbp+88]
     push qword [rbp-48]
-    call f_BuildingInfoHudPaintable__uset_baseY ; jsig II>I
+    call f_BuildingNumberHud__uset_baseY ; jsig II>I
     add rsp, 16
     push qword [rbp+88]
     push qword [rbp-56]
-    call f_BuildingInfoHudPaintable__uset_row ; jsig II>I
+    call f_BuildingNumberHud__uset_row ; jsig II>I
     add rsp, 16
     push qword [rbp+88]
     push qword [rbp-64]
-    call f_BuildingInfoHudPaintable__uset_prefixLength ; jsig II>I
+    call f_BuildingNumberHud__uset_prefixLength ; jsig II>I
     add rsp, 16
     push qword [rbp+88]
     push qword [rbp-72]
-    call f_BuildingInfoHudPaintable__uset_positionBeforeMeasurement ; jsig II>I
+    call f_BuildingNumberHud__uset_positionBeforeMeasurement ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1095,13 +1095,13 @@ f_BuildingInfoHudPaintable__init_9: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__new_9: ; jsig IIIIIIIII>I
+f_BuildingNumberHud__new_9: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_BuildingInfoHudPaintable__clinit ; jsig >I
-    push jcid_BuildingInfoHudPaintable
-    push jsize_BuildingInfoHudPaintable
+    call f_BuildingNumberHud__clinit ; jsig >I
+    push jcid_BuildingNumberHud
+    push jsize_BuildingNumberHud
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
@@ -1115,7 +1115,7 @@ f_BuildingInfoHudPaintable__new_9: ; jsig IIIIIIIII>I
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
-    call f_BuildingInfoHudPaintable__init_9 ; jsig IIIIIIIIII>I
+    call f_BuildingNumberHud__init_9 ; jsig IIIIIIIIII>I
     add rsp, 80
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1134,14 +1134,14 @@ f_BuildingInfoHudPaintable__new_9: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_BuildingNumberHud__m_updateMeasurement_1__pO: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp+24]
-    call f_BuildingInfoHudPaintable__uget_positionBeforeMeasurement ; jsig I>I
+    call f_BuildingNumberHud__uget_positionBeforeMeasurement ; jsig I>I
     add rsp, 8
     push rax
     call f_jnot ; jsig I>I
@@ -1153,7 +1153,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_updateMeasurement_1__hO ; jsig II>I
+    call f_NumberStringHud__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1182,11 +1182,11 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp+24]
-    call f_BuildingInfoHudPaintable__uget_baseTextX ; jsig I>I
+    call f_BuildingNumberHud__uget_baseTextX ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_BuildingInfoHudPaintable__uget_prefixLength ; jsig I>I
+    call f_BuildingNumberHud__uget_prefixLength ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
@@ -1205,7 +1205,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_BuildingInfoHudPaintable__uset_updateMaxWidth ; jsig II>I
+    call f_BuildingNumberHud__uset_updateMaxWidth ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1219,11 +1219,11 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp+24]
-    call f_BuildingInfoHudPaintable__uget_baseY ; jsig I>I
+    call f_BuildingNumberHud__uget_baseY ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_BuildingInfoHudPaintable__uget_row ; jsig I>I
+    call f_BuildingNumberHud__uget_row ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
@@ -1242,7 +1242,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_BuildingInfoHudPaintable__uset_updateMaxHeight ; jsig II>I
+    call f_BuildingNumberHud__uset_updateMaxHeight ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1255,7 +1255,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     jmp .ret
 .L4:
     push qword [rbp+24]
-    call f_BuildingInfoHudPaintable__uget_positionBeforeMeasurement ; jsig I>I
+    call f_BuildingNumberHud__uget_positionBeforeMeasurement ; jsig I>I
     add rsp, 8
     test rax, rax
     setne al
@@ -1264,7 +1264,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     jz .L5
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_updateMeasurement_1__hO ; jsig II>I
+    call f_NumberStringHud__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

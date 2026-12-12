@@ -816,7 +816,7 @@ f_TitleAnimation__m_paintFrameXY_4__pOIII: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1040,7 +1040,7 @@ f_TitleAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

@@ -143,7 +143,7 @@ f_CompleteMotionGestureInputEvent__init_2: ; jsig III>I
 .L3:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setMotionGestureInput_1__hO ; jsig II>I
+    call f_jm_setMotionGestureInput_1__hO__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

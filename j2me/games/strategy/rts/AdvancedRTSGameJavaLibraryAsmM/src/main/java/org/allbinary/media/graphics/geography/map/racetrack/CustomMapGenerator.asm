@@ -524,7 +524,7 @@ f_CustomMapGenerator__m_getCustomType_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_isCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_isCellPositionWithDrop_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -536,7 +536,7 @@ f_CustomMapGenerator__m_getCustomType_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_getLayerInterface_1__hO ; jsig II>I
+    call f_jm_getLayerInterface_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]

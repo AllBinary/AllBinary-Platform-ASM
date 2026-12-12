@@ -116,7 +116,7 @@ f_AllBinaryTiledLayerFactory__m_getInstance_2__pOO: ; jsig III>I
     call f_TiledLayerFactory__new_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xRaceTrackData ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -206,7 +206,7 @@ f_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO: ; jsig II>I
     call f_TiledLayerFactory__new_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getMiniInstance_1__hO ; jsig II>I
+    call f_jm_getMiniInstance_1__hO__xRaceTrackData ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

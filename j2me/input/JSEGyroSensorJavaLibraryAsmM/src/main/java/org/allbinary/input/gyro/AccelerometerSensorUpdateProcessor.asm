@@ -137,7 +137,7 @@ f_AccelerometerSensorUpdateProcessor__m_process_0: ; jsig I>I
     push rax
     call f_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ; jsig >I
     push rax
-    call f_jm_setCompleteMotionGestureInputEventListener_1__hO ; jsig II>I
+    call f_jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -168,7 +168,7 @@ f_AccelerometerSensorUpdateProcessor__m_process_0: ; jsig I>I
     push rax
     call f_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0 ; jsig >I
     push rax
-    call f_jm_setCompleteMotionGestureInputEventListener_1__hO ; jsig II>I
+    call f_jm_setCompleteMotionGestureInputEventListener_1__hO__xSingleKeyPressGameKeyFromMotionGestureEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

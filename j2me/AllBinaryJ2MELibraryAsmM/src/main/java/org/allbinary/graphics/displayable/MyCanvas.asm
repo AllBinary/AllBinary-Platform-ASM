@@ -441,7 +441,7 @@ f_MyCanvas__m_isCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xCommand ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -462,7 +462,7 @@ f_MyCanvas__m_addCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xCommand ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -477,7 +477,7 @@ f_MyCanvas__m_addCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_push_1__hO ; jsig II>I
+    call f_jm_push_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -491,7 +491,7 @@ f_MyCanvas__m_addCommand_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Canvas__m_addCommand_1__hO ; jsig II>I
+    call f_Canvas__m_addCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -522,7 +522,7 @@ f_MyCanvas__m_removeCommand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_removeElement_1__hO ; jsig II>I
+    call f_jm_removeElement_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -536,7 +536,7 @@ f_MyCanvas__m_removeCommand_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Canvas__m_removeCommand_1__hO ; jsig II>I
+    call f_Canvas__m_removeCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -615,7 +615,7 @@ f_MyCanvas__m_removeAllCommands_0: ; jsig I>I
     call f_jm_pop_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Canvas__m_removeCommand_1__hO ; jsig II>I
+    call f_Canvas__m_removeCommand_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -653,7 +653,7 @@ f_MyCanvas__m_setCommandListener_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Canvas__m_setCommandListener_1__hO ; jsig II>I
+    call f_Canvas__m_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

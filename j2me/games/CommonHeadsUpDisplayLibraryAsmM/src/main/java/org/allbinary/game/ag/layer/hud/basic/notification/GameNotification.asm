@@ -247,7 +247,7 @@ f_GameNotification__m_add_3__pSOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -264,7 +264,7 @@ f_GameNotification__m_add_3__pSOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -624,7 +624,7 @@ f_CellPositionsUtil__m_getAll_5__pOOIIO: ; jsig IIIIII>I
 .L16:
     push qword [rbp-40]
     push qword [rbp-104]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -815,7 +815,7 @@ f_CellPositionsUtil__m_getAllSurrounding_3__pOOO: ; jsig IIII>I
 .L11:
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -827,7 +827,7 @@ f_CellPositionsUtil__m_getAllSurrounding_3__pOOO: ; jsig IIII>I
     jz .L12
     push qword [rbp-16]
     push qword [rbp-80]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -843,7 +843,7 @@ f_CellPositionsUtil__m_getAllSurrounding_3__pOOO: ; jsig IIII>I
     jz .L13
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1062,7 +1062,7 @@ f_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO: ; jsig IIII>I
 .L10:
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

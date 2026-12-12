@@ -323,7 +323,7 @@ f_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: ; jsig
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -439,7 +439,7 @@ f_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: ; jsig IIIIII>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1747,7 +1747,7 @@ f_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO: ; jsig IIIII>I
     push rax
     push qword [rbp-40]
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1763,7 +1763,7 @@ f_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO: ; jsig IIIII>I
     push rax
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

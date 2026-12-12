@@ -230,7 +230,7 @@ f_ScrollCurrentSelectionForm__m_init_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_ScrollSelectionForm__m_init_2__hOO ; jsig III>I
+    call f_ScrollSelectionForm__m_init_2__hOO__xRectangle_FormType ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1066,7 +1066,7 @@ f_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII: ; jsig IIIII>I
     mov [rbp-32], rax
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_getDiffX_1__hO ; jsig II>I
+    call f_jm_getDiffX_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1111,7 +1111,7 @@ f_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII: ; jsig IIIII>I
     mov [rbp-32], rax
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_getDiffX_1__hO ; jsig II>I
+    call f_jm_getDiffX_1__hO__xABCustomItem ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+48]
@@ -1325,7 +1325,7 @@ f_ScrollCurrentSelectionForm__m_paint_1__pO: ; jsig II>I
     call f_ScrollCurrentSelectionForm__uget_dy ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getDx_4__hIOII ; jsig IIIII>I
+    call f_jm_getDx_4__hIOII__xint_ABCustomItem_int_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1364,7 +1364,7 @@ f_ScrollCurrentSelectionForm__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_paintItem_5__hOIOII ; jsig IIIIII>I
+    call f_jm_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ; jsig IIIIII>I
     add rsp, 48
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1390,7 +1390,7 @@ f_ScrollCurrentSelectionForm__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_paint_4__hOIII ; jsig IIIII>I
+    call f_jm_paint_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1415,7 +1415,7 @@ f_ScrollCurrentSelectionForm__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_paintUnselectedItem_5__hOIOII ; jsig IIIIII>I
+    call f_jm_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int ; jsig IIIIII>I
     add rsp, 48
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1441,7 +1441,7 @@ f_ScrollCurrentSelectionForm__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_paint_4__hOIII ; jsig IIIII>I
+    call f_jm_paint_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

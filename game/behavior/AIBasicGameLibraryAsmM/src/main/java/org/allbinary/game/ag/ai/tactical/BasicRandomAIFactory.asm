@@ -117,7 +117,7 @@ f_BasicRandomAIFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     call f_BasicAI__sget_AI_VISITOR ; jsig >I
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -164,7 +164,7 @@ f_BasicRandomAIFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     call f_InputProbability__sget_INPUT_PROBABILITY ; jsig >I
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

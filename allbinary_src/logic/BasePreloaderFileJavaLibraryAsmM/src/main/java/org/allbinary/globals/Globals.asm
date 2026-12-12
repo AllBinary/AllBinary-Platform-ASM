@@ -210,7 +210,7 @@ f_Globals__m_init_2__pOS: ; jsig III>I
     jmp .ret
 .L2:
     push qword [rbp-32]
-    call f_URLGLOBALS__s_init_1__hO ; jsig I>I
+    call f_URLGLOBALS__s_init_1__hO__xAppUrlGlobals ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -223,7 +223,7 @@ f_Globals__m_init_2__pOS: ; jsig III>I
     jmp .ret
 .L3:
     push qword [rbp-8]
-    call f_WebappClassLoaderInfo__s_setLoader_1__hO ; jsig I>I
+    call f_WebappClassLoaderInfo__s_setLoader_1__hO__xClassLoader ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

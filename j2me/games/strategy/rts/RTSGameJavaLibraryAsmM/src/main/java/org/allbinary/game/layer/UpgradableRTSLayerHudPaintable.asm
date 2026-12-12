@@ -204,7 +204,7 @@ f_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_updateMeasurement_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -249,7 +249,7 @@ f_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     push rax
     call f_UpgradableRTSLayerHudPaintable__uset_charWidth ; jsig II>I
@@ -462,7 +462,7 @@ f_UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -651,7 +651,7 @@ f_UpgradableRTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_SelectionHudPaintable__m_paint_1__hO ; jsig II>I
+    call f_SelectionHudPaintable__m_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -668,7 +668,7 @@ f_UpgradableRTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

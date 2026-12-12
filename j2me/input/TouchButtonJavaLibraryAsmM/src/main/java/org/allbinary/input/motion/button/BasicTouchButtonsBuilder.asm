@@ -340,7 +340,7 @@ f_BasicTouchButtonsBuilder__m_getList_0: ; jsig I>I
 .L10:
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButton ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -353,7 +353,7 @@ f_BasicTouchButtonsBuilder__m_getList_0: ; jsig I>I
 .L11:
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButton ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -366,7 +366,7 @@ f_BasicTouchButtonsBuilder__m_getList_0: ; jsig I>I
 .L12:
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButton ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -379,7 +379,7 @@ f_BasicTouchButtonsBuilder__m_getList_0: ; jsig I>I
 .L13:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTouchButton ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

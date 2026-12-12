@@ -153,7 +153,7 @@ f_ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGameConfiguration ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

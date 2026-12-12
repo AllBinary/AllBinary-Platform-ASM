@@ -214,7 +214,7 @@ f_DemoCanvasBasicStartInputProcessor__m_processInputList_0: ; jsig I>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

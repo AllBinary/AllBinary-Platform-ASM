@@ -149,7 +149,7 @@ f_BasicGeographicMapFactory__m_getInstance_5__pOOOOO: ; jsig IIIIII>I
     push rax
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_getMiniInstance_1__hO ; jsig II>I
+    call f_jm_getMiniInstance_1__hO__xRaceTrackData ; jsig II>I
     add rsp, 16
     push rax
     call f_BasicColorFactory__s_getInstance_0 ; jsig >I

@@ -259,7 +259,7 @@ f_SelectAdvancedRTSLayerVisitor__m_visit_1__pO: ; jsig II>I
     mov [rbp-56], rax
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_jm_setParentLayer_1__hO ; jsig II>I
+    call f_jm_setParentLayer_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -273,7 +273,7 @@ f_SelectAdvancedRTSLayerVisitor__m_visit_1__pO: ; jsig II>I
     push qword [rbp-32]
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_jm_set_2__hOO ; jsig III>I
+    call f_jm_set_2__hOO__xUnitLayer_AdvancedRTSGameLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

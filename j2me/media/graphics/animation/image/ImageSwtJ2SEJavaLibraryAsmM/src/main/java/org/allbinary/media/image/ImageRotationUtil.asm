@@ -223,7 +223,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     test rax, rax
     jz .L1
     push qword [rbp-16]
-    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -361,7 +361,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     push qword [rbp-64]
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_jm_rotateImage_4__hOOOI ; jsig IIIII>I
+    call f_jm_rotateImage_4__hOOOI__xImage_Image_GC_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

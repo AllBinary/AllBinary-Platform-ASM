@@ -714,7 +714,7 @@ f_InputMappingHelpPaintable__m_updateMeasurement_1__pO: ; jsig II>I
 .L14:
     push qword [rbp+24]
     push qword [rbp-56]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1281,7 +1281,7 @@ f_InputMappingHelpPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HelpPaintable__m_updateMeasurement_1__hO ; jsig II>I
+    call f_HelpPaintable__m_updateMeasurement_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1350,7 +1350,7 @@ f_InputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1369,7 +1369,7 @@ f_InputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1548,7 +1548,7 @@ f_InputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_getMappedInput_1__hO ; jsig II>I
+    call f_jm_getMappedInput_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1698,7 +1698,7 @@ f_InputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1745,7 +1745,7 @@ f_InputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
 .L25:
     push qword [rbp-96]
     push qword [rbp-16]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xInput ; jsig II>I
     add rsp, 16
     mov [rbp-144], rax
     mov rax, [g_jexc]
@@ -1802,7 +1802,7 @@ f_InputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -2188,7 +2188,7 @@ f_InputMappingHelpPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

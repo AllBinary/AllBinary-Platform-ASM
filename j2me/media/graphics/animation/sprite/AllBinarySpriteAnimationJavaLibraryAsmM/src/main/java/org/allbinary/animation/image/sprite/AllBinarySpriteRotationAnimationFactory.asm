@@ -149,7 +149,7 @@ f_AllBinarySpriteRotationAnimationFactory__s_createWH_2__pOO: ; jsig II>I
     push 0
     push 0
     push qword [rbp-16]
-    call f_AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO ; jsig IIII>I
+    call f_AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

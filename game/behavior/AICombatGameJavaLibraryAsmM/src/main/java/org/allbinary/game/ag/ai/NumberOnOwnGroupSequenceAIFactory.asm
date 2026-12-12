@@ -205,7 +205,7 @@ f_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO: ; jsig IIIII>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -231,7 +231,7 @@ f_NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO: ; jsig IIIII>I
 .L7:
     push qword [rbp-48]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

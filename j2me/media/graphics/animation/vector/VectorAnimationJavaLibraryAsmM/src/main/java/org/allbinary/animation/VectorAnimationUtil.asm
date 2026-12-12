@@ -235,7 +235,7 @@ f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2
 .L6:
     push qword [rbp+32]
     push qword [rbp-40]
-    call f_jm_toFrameArrayFromPointBasicArrayList_1__hO ; jsig II>I
+    call f_jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -465,7 +465,7 @@ f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-32]
-    call f_jm_toFrameArrayFromPointBasicArrayList_1__hO ; jsig II>I
+    call f_jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

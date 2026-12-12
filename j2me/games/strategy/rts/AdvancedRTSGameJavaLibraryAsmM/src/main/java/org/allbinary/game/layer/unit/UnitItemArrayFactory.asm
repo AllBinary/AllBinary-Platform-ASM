@@ -238,7 +238,7 @@ f_UnitItemArrayFactory__m_createFlagItem_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_createNamedFlagItem_3__hOSO ; jsig IIII>I
+    call f_jm_createNamedFlagItem_3__hOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

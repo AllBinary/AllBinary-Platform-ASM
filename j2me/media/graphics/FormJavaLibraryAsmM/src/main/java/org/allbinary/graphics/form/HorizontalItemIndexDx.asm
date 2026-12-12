@@ -133,7 +133,7 @@ f_HorizontalItemIndexDx__m_getDx_4__pIOII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_getXHorizontalForm_4__hIOII ; jsig IIIII>I
+    call f_jm_getXHorizontalForm_4__hIOII__xint_ABCustomItem_int_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0

@@ -207,7 +207,7 @@ f_BasicArrayListUtil__m_getRandom_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getRandomIndex_1__hO ; jsig II>I
+    call f_jm_getRandomIndex_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -372,7 +372,7 @@ f_BasicArrayListUtil__m_reverse_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_addAt_2__hIO ; jsig III>I
+    call f_jm_addAt_2__hIO__xint_Any ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -778,7 +778,7 @@ f_BasicArrayListUtil__s_main_1__pA: ; jsig I>I
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_reverse_1__hO ; jsig II>I
+    call f_jm_reverse_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -391,7 +391,7 @@ f_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addImage_1__hO ; jsig II>I
+    call f_jm_addImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -408,7 +408,7 @@ f_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     push qword [rbp-64]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_createSprite_3__hOII ; jsig IIII>I
+    call f_jm_createSprite_3__hOII__xImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -428,7 +428,7 @@ f_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isCustomScaling_1__hO ; jsig II>I
+    call f_jm_isCustomScaling_1__hO__xImage ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -679,7 +679,7 @@ f_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     call f_jr_d2i ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createSprite_3__hOII ; jsig IIII>I
+    call f_jm_createSprite_3__hOII__xImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -700,7 +700,7 @@ f_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addImage_1__hO ; jsig II>I
+    call f_jm_addImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -717,7 +717,7 @@ f_AnimationFactorySpriteScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     push qword [rbp-64]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_createSprite_3__hOII ; jsig IIII>I
+    call f_jm_createSprite_3__hOII__xImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]

@@ -15,7 +15,7 @@ section .text
 ;  
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.media.audio
-; jclass NullJ2SEControl extends Control
+; jclass NullJ2SEControl extends SoundControl
 f_NullJ2SEControl__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
@@ -30,7 +30,7 @@ f_NullJ2SEControl__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_NullJ2SEControl__sinit], 1
-    call f_Control__clinit ; jsig >I
+    call f_SoundControl__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -56,7 +56,7 @@ f_NullJ2SEControl__init_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Control__init_1 ; jsig II>I
+    call f_SoundControl__init_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

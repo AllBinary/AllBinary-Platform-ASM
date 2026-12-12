@@ -122,7 +122,7 @@ f_GameInputMapping__init_2: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setGameKey_1__hO ; jsig II>I
+    call f_jm_setGameKey_1__hO__xGameKey ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

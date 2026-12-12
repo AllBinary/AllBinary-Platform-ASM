@@ -307,7 +307,7 @@ f_BasicGraphicsPipeline__m_translate_2__pII: ; jsig III>I
 .L8:
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -627,7 +627,7 @@ f_BasicGraphicsPipeline__m_rotate_1__pI: ; jsig II>I
 .L14:
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -642,7 +642,7 @@ f_BasicGraphicsPipeline__m_rotate_1__pI: ; jsig II>I
 .L8:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -889,7 +889,7 @@ f_BasicGraphicsPipeline__m_mirror_1__pI: ; jsig II>I
 .L13:
     push qword [rbp-32]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -904,7 +904,7 @@ f_BasicGraphicsPipeline__m_mirror_1__pI: ; jsig II>I
 .L8:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

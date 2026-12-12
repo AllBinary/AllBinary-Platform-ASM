@@ -260,7 +260,7 @@ f_LayerInterfaceFactory__m_getNexInstance_4__pOIII: ; jsig IIIII>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -289,7 +289,7 @@ f_LayerInterfaceFactory__m_getNexInstance_4__pOIII: ; jsig IIIII>I
     push qword [rbp-8]
     call f_Layer__sget_ID ; jsig >I
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -336,7 +336,7 @@ f_LayerInterfaceFactory__m_getNexInstance_4__pOIII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_getNextInstance_4__hOIII ; jsig IIIII>I
+    call f_jm_getNextInstance_4__hOIII__xABHashtable_int_int_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -357,7 +357,7 @@ f_LayerInterfaceFactory__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xLayerInterfaceFactoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -134,7 +134,7 @@ f_SingleLayerLayerProcessor__m_process_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_processAt_3__hOOI ; jsig IIII>I
+    call f_jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

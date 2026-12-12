@@ -831,7 +831,7 @@ f_GameConfigurationCentral__m_load_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_loadAll_1__hO ; jsig II>I
+    call f_jm_loadAll_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -899,7 +899,7 @@ f_GameConfigurationCentral__m_load_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]

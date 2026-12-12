@@ -347,7 +347,7 @@ f_ImageUtil__m_create_2__pII: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Image__new_3 ; jsig III>I
+    call f_SwtGraphicsImage__new_3 ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -480,7 +480,7 @@ f_ImageUtil__m_createBufferedImage_3__pAIZ: ; jsig IIII>I
     push qword [rbp-80]
     push qword [rbp-88]
     push qword [rbp-24]
-    call f_jm_createBufferedImage5_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jr_aset ; jsig III>I
@@ -654,7 +654,7 @@ f_ImageUtil__m_createBufferedImage2_3__pADZ: ; jsig IIII>I
     push qword [rbp-80]
     push qword [rbp-88]
     push qword [rbp-24]
-    call f_jm_createBufferedImage5_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jr_aset ; jsig III>I
@@ -811,7 +811,7 @@ f_ImageUtil__m_createBufferedImage4_3__pOII: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 1
-    call f_jm_createBufferedImage5_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -839,7 +839,7 @@ f_ImageUtil__m_createBufferedImage5_4__pOIIZ: ; jsig IIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push 0
-    call f_jm_createBufferedImage6_5__hOIIZZ ; jsig IIIIII>I
+    call f_jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0
@@ -1174,7 +1174,7 @@ f_ImageUtil__m_createBufferedImage6_5__pOIIZZ: ; jsig IIIIII>I
     push rax
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_Image__new_3 ; jsig III>I
+    call f_SwtGraphicsImage__new_3 ; jsig III>I
     add rsp, 24
     mov [rbp-136], rax
     mov rax, [g_jexc]
@@ -1250,7 +1250,7 @@ f_ImageUtil__m_createBufferedImage6_5__pOIIZZ: ; jsig IIIIII>I
 .L10:
     push qword [rbp-144]
     push qword [rbp-152]
-    call f_jm_setTransform_1__hO ; jsig II>I
+    call f_jm_setTransform_1__hO__xTransform ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1314,7 +1314,7 @@ f_ImageUtil__m_createBufferedImage6_5__pOIIZZ: ; jsig IIIIII>I
     push 0
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_drawImage_9__hOIIUIIIII ; jsig IIIIIIIIII>I
+    call f_jm_drawImage_9__hOIIUUIIII ; jsig IIIIIIIIII>I
     add rsp, 80
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1367,7 +1367,7 @@ f_ImageUtil__m_drawTransformedImage_6__pOOIIII: ; jsig IIIIIII>I
     push qword [rbp-16]
     call f_SWT__sget_NONE ; jsig >I
     push rax
-    call f_Canvas__new_2 ; jsig II>I
+    call f_SwtWidgetsCanvas__new_2 ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1390,7 +1390,7 @@ f_ImageUtil__m_drawTransformedImage_6__pOOIIII: ; jsig IIIIIII>I
     call f_ImageUtil_1__new_6 ; jsig IIIIII>I
     add rsp, 48
     push rax
-    call f_jm_addPaintListener_1__hO ; jsig II>I
+    call f_jm_addPaintListener_1__hO__xPaintListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1793,7 +1793,7 @@ f_ImageUtil_1__m_paintControl_1__pO: ; jsig II>I
     call f_ImageUtil_1__uget_c_height ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_9__hOIIUIIIII ; jsig IIIIIIIIII>I
+    call f_jm_drawImage_9__hOIIUUIIII ; jsig IIIIIIIIII>I
     add rsp, 80
     mov rax, [g_jexc]
     mov rcx, 0

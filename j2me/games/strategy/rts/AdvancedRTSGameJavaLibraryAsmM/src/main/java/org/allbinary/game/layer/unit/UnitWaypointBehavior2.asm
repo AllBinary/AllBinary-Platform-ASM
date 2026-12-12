@@ -637,7 +637,7 @@ f_UnitWaypointBehavior2__m_processTick_1__pO: ; jsig II>I
     call f_jm_getTargetLayer_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setWaypointPath_1__hO ; jsig II>I
+    call f_jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -857,7 +857,7 @@ f_UnitWaypointBehavior2__m_onEnemyMovement_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processPossibleTarget_2__hOI ; jsig III>I
+    call f_jm_processPossibleTarget_2__hOI__xAdvancedRTSGameLayer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -978,7 +978,7 @@ f_UnitWaypointBehavior2__m_processPossibleTarget_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_isInSensorRange_2__hOI ; jsig III>I
+    call f_jm_isInSensorRange_2__hOI__xAdvancedRTSGameLayer_int ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -1038,7 +1038,7 @@ f_UnitWaypointBehavior2__m_processPossibleTarget_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_setTarget_2__hOI ; jsig III>I
+    call f_jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1055,7 +1055,7 @@ f_UnitWaypointBehavior2__m_processPossibleTarget_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_isCloseRange_2__hOI ; jsig III>I
+    call f_jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -1111,7 +1111,7 @@ f_UnitWaypointBehavior2__m_processPossibleTarget_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_setTarget_2__hOI ; jsig III>I
+    call f_jm_setTarget_2__hOI__xAdvancedRTSGameLayer_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1261,7 +1261,7 @@ f_UnitWaypointBehavior2__m_teleportIfNoProgress_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_teleportTo_1__hO ; jsig II>I
+    call f_jm_teleportTo_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1380,7 +1380,7 @@ f_UnitWaypointBehavior2__m_setTarget_2__pOI: ; jsig III>I
 .L3:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setCurrentTargetLayerInterface_1__hO ; jsig II>I
+    call f_jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1425,7 +1425,7 @@ f_UnitWaypointBehavior2__m_setTarget_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_isCloseRange_2__hOI ; jsig III>I
+    call f_jm_isCloseRange_2__hOI__xAdvancedRTSGameLayer_int ; jsig III>I
     add rsp, 24
     push rax
     call f_jnot ; jsig I>I
@@ -1492,7 +1492,7 @@ f_UnitWaypointBehavior2__m_setTarget_2__pOI: ; jsig III>I
 .L10:
     push qword [rbp-40]
     push qword [rbp-24]
-    call f_jm_getPathsListFromCacheOnly_1__hO ; jsig II>I
+    call f_jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1507,7 +1507,7 @@ f_UnitWaypointBehavior2__m_setTarget_2__pOI: ; jsig III>I
 .L11:
     push qword [rbp+32]
     push qword [rbp-48]
-    call f_jm_setWaypointPathsList_1__hO ; jsig II>I
+    call f_jm_setWaypointPathsList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1795,7 +1795,7 @@ f_UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO: ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO ; jsig II>I
+    call f_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1939,7 +1939,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
     call f_jgetf_WAYPOINT_DESTROYED ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_removeWaypoint_2__hOS ; jsig III>I
+    call f_jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2004,7 +2004,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
 .L10:
     push qword [rbp+16]
     push qword [rbp-24]
-    call f_jm_visitIfAtMidPoint_1__hO ; jsig II>I
+    call f_jm_visitIfAtMidPoint_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2138,7 +2138,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
     call f_jgetf_ALL_VISITED ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_removeWaypoint_2__hOS ; jsig III>I
+    call f_jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2185,7 +2185,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getPathsListFromCacheOnly_1__hO ; jsig II>I
+    call f_jm_getPathsListFromCacheOnly_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -2200,7 +2200,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
 .L21:
     push qword [rbp+16]
     push qword [rbp-40]
-    call f_jm_setWaypointPathsList_1__hO ; jsig II>I
+    call f_jm_setWaypointPathsList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2263,7 +2263,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
 .L24:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_runWaypointPathTask_1__hO ; jsig II>I
+    call f_jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2280,7 +2280,7 @@ f_UnitWaypointBehavior2__m_processWaypoint_0: ; jsig I>I
 .L23:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setWaypointPath_1__hO ; jsig II>I
+    call f_jm_setWaypointPath_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2775,7 +2775,7 @@ f_UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     jmp .ret
 .L16:
@@ -2879,7 +2879,7 @@ f_UnitWaypointBehavior2__m_processTargetList_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2894,7 +2894,7 @@ f_UnitWaypointBehavior2__m_processTargetList_0: ; jsig I>I
 .L6:
     push qword [rbp+16]
     push qword [rbp-24]
-    call f_jm_onEnemyMovement_1__hO ; jsig II>I
+    call f_jm_onEnemyMovement_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2975,7 +2975,7 @@ f_UnitWaypointBehavior2__m_processTargetList_0: ; jsig I>I
     call f_UnitWaypointBehavior2__uget_currentTargetLayerInterfaceP ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_runWaypointPathTask_1__hO ; jsig II>I
+    call f_jm_runWaypointPathTask_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3696,7 +3696,7 @@ f_UnitWaypointBehavior2__m_setWaypointPath_1__pO: ; jsig II>I
     jz .L0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCurrentTargetLayerInterface_1__hO ; jsig II>I
+    call f_jm_setCurrentTargetLayerInterface_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3808,7 +3808,7 @@ f_UnitWaypointBehavior2__m_setWaypointPath_1__pO: ; jsig II>I
     call f_jgetf_ALREADY_THERE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_removeWaypoint_2__hOS ; jsig III>I
+    call f_jm_removeWaypoint_2__hOS__xAdvancedRTSGameLayer_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3924,7 +3924,7 @@ f_UnitWaypointBehavior2__m_runWaypointPathTask_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setTargetLayer_1__hO ; jsig II>I
+    call f_jm_setTargetLayer_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4002,7 +4002,7 @@ f_UnitWaypointBehavior2__m_removeWaypoint_2__pOS: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4634,7 +4634,7 @@ f_UnitWaypointBehavior2__m_addWaypointFromUser_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAdvancedRTSGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4682,7 +4682,7 @@ f_UnitWaypointBehavior2__m_addBuildingChase_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -4700,7 +4700,7 @@ f_UnitWaypointBehavior2__m_addBuildingChase_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4720,7 +4720,7 @@ f_UnitWaypointBehavior2__m_addBuildingChase_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4793,7 +4793,7 @@ f_UnitWaypointBehavior2__m_buildingChase_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_buildingChase_2__hOO ; jsig III>I
+    call f_jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -4803,7 +4803,7 @@ f_UnitWaypointBehavior2__m_buildingChase_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass BuildingSteeringVisitor extends UnitWaypointBehavior
+; jclass BuildingSteeringVisitor extends SteeringVisitor
 ; jfield BuildingSteeringVisitor jouter positionList
 ; jouter BuildingSteeringVisitor UnitWaypointBehavior2
 f_BuildingSteeringVisitor__clinit: ; jsig >I
@@ -4820,7 +4820,7 @@ f_BuildingSteeringVisitor__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_BuildingSteeringVisitor__sinit], 1
-    call f_UnitWaypointBehavior__clinit ; jsig >I
+    call f_SteeringVisitor__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -4861,7 +4861,7 @@ f_BuildingSteeringVisitor__init_1: ; jsig II>I
     call f_BuildingSteeringVisitor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    call f_UnitWaypointBehavior__init_0 ; jsig I>I
+    call f_SteeringVisitor__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4914,7 +4914,7 @@ f_BuildingSteeringVisitor__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_UnitWaypointBehavior2__m_visit_1__pO: ; jsig II>I
+f_BuildingSteeringVisitor__m_visit_1__pO: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -4983,9 +4983,12 @@ f_UnitWaypointBehavior2__m_visit_1__pO: ; jsig II>I
     jmp .L1
 .L5:
     push qword [rbp+24]
+    call f_BuildingSteeringVisitor__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_buildingChase_2__hOO ; jsig III>I
+    call f_jm_buildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -5019,7 +5022,7 @@ f_UnitWaypointBehavior2__m_visit_1__pO: ; jsig II>I
     jmp .L1
 .L8:
     push qword [rbp+24]
-    call f_UnitWaypointBehavior2__uget_positionList ; jsig I>I
+    call f_BuildingSteeringVisitor__uget_positionList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
@@ -5128,11 +5131,11 @@ f_UnitWaypointBehavior2__m_visit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_getPositionList_0: ; jsig I>I
+f_BuildingSteeringVisitor__m_getPositionList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_UnitWaypointBehavior2__uget_positionList ; jsig I>I
+    call f_BuildingSteeringVisitor__uget_positionList ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

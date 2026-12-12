@@ -169,7 +169,7 @@ f_TerrainEventCircularStaticPool__m_init_0: ; jsig I>I
     push rax
     call f_TerrainEventFactory__new_0 ; jsig >I
     push rax
-    call f_jm_initAllBinaryEventCircularPool_1__hO ; jsig II>I
+    call f_jm_initAllBinaryEventCircularPool_1__hO__xTerrainEventFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -213,7 +213,7 @@ f_TerrainEventCircularStaticPool__m_getNext_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setBasicTerrainInfoForCircularStaticPool_1__hO ; jsig II>I
+    call f_jm_setBasicTerrainInfoForCircularStaticPool_1__hO__xBasicTerrainInfo ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

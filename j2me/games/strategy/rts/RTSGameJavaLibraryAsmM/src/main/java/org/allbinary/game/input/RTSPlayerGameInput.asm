@@ -411,7 +411,7 @@ f_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -443,7 +443,7 @@ f_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -977,7 +977,7 @@ f_RTSPlayerGameInput__m_processInput_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_processMotionInput_1__hO ; jsig II>I
+    call f_jm_processMotionInput_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1109,7 +1109,7 @@ f_RTSPlayerGameInput__m_processInput_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_processEvent_2__hOO ; jsig III>I
+    call f_jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1130,7 +1130,7 @@ f_RTSPlayerGameInput__m_processInput_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_processEvent_2__hOO ; jsig III>I
+    call f_jm_processEvent_2__hOO__xAllBinaryLayerManager_GameKeyEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1438,7 +1438,7 @@ f_RTSPlayerGameInput__m_select_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_getLayerInterface_1__hO ; jsig II>I
+    call f_jm_getLayerInterface_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1506,7 +1506,7 @@ f_RTSPlayerGameInput__m_select_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-80]
     push qword [rbp-64]
-    call f_jm_setSelectedRTSLayer_2__hOO ; jsig III>I
+    call f_jm_setSelectedRTSLayer_2__hOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1616,7 +1616,7 @@ f_RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setSelectedRTSLayer_1__hO ; jsig II>I
+    call f_jm_setSelectedRTSLayer_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2065,7 +2065,7 @@ f_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xRTSFormInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

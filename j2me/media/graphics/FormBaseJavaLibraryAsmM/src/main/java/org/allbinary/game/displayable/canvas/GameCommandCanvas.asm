@@ -404,7 +404,7 @@ f_GameCommandCanvas__init_4: ; jsig IIIII>I
 .L3:
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_jm_initCommands_1__hO ; jsig II>I
+    call f_jm_initCommands_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -590,7 +590,7 @@ f_GameCommandCanvas__m_updateMeasurement_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_appendint_1__hI ; jsig II>I
@@ -925,7 +925,7 @@ f_GameCommandCanvas__m_initCommands_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO ; jsig II>I
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -988,7 +988,7 @@ f_GameCommandCanvas__m_initMenu_0: ; jsig I>I
     call f_ImmediateCommandFormInputProcessor__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMenuInputProcessor_1__hO ; jsig II>I
+    call f_jm_setMenuInputProcessor_1__hO__xImmediateCommandFormInputProcessor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1747,7 +1747,7 @@ f_GameCommandCanvas__m_addGameKeyEvent_3__pIIZ: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1767,7 +1767,7 @@ f_GameCommandCanvas__m_addGameKeyEvent_3__pIIZ: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1961,7 +1961,7 @@ f_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1981,7 +1981,7 @@ f_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2115,7 +2115,7 @@ f_GameCommandCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2132,7 +2132,7 @@ f_GameCommandCanvas__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_paint_1__hO ; jsig II>I
+    call f_jm_paint_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

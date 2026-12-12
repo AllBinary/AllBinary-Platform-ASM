@@ -298,7 +298,7 @@ f_BaseChangedGameFeatureListener__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -328,7 +328,7 @@ f_BaseChangedGameFeatureListener__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -407,7 +407,7 @@ f_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xFeature ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -454,7 +454,7 @@ f_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xFeature ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -491,7 +491,7 @@ f_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: ; jsig II>I
     call f_Features__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_isFeature_1__hO ; jsig II>I
+    call f_jm_isFeature_1__hO__xFeature ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendboolean_1__hZ ; jsig II>I

@@ -274,7 +274,7 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     jmp .L5
 .L9:
     push qword [rbp-48]
-    call f_GameKeyEventUtil__s_getKey_1__hO ; jsig I>I
+    call f_GameKeyEventUtil__s_getKey_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]

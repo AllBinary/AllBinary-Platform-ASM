@@ -483,7 +483,7 @@ f_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     call f_jgetf_scaleHeight ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createImage_5__hOIIII ; jsig IIIIII>I
+    call f_jm_createImage_5__hOIIII__xImage_int_int_int_int ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jr_aset ; jsig III>I

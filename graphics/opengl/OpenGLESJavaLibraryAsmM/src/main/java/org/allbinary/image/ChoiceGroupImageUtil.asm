@@ -300,7 +300,7 @@ f_ChoiceGroupImageUtil__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ChoiceGroupImageUtil__m_update_1__pO: ; jsig II>I
+f_ChoiceGroupImageUtil__m_update_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -456,7 +456,7 @@ f_ChoiceGroupImageUtil__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ChoiceGroupImageUtil__m_update_1__pO: ; jsig II>I
+f_ChoiceGroupImageUtil__m_update_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

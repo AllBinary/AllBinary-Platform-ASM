@@ -220,7 +220,7 @@ f_CombatGameCanvas__m_initApp_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AllBinaryGameCanvas__m_initApp_1__hO ; jsig II>I
+    call f_AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

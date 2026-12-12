@@ -102,7 +102,7 @@ f_TrackingEvent__init_1: ; jsig II>I
     jz .L1
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setLayerInterface_1__hO ; jsig II>I
+    call f_jm_setLayerInterface_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -161,7 +161,7 @@ f_TrackingEvent__m_init_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setSource_1__hO ; jsig II>I
+    call f_jm_setSource_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

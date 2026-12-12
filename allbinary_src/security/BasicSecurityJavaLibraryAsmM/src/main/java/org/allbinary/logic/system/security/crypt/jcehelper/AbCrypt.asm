@@ -166,7 +166,7 @@ f_AbCrypt__m_init_1__pS: ; jsig II>I
 .L4:
     call f_BouncyCastleProvider__new_0 ; jsig >I
     push rax
-    call f_Security__s_addProvider_1__hO ; jsig I>I
+    call f_Security__s_addProvider_1__hO__xBouncyCastleProvider ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -281,7 +281,7 @@ f_AbCrypt__m_init_1__pS: ; jsig II>I
 .L12:
     push qword [rbp-48]
     push qword [rbp-40]
-    call f_jm_generateSecret_1__hO ; jsig II>I
+    call f_jm_generateSecret_1__hO__xKeySpec ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]

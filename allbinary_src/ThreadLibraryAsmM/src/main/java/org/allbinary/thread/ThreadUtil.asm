@@ -229,7 +229,7 @@ f_ThreadUtil__m_join_1__pO: ; jsig II>I
     call f_ThreadUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_isRunning_1__hO ; jsig II>I
+    call f_jm_isRunning_1__hO__xThread ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

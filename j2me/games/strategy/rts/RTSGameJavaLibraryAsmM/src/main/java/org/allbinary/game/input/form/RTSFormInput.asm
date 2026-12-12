@@ -365,7 +365,7 @@ f_RTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_getIndexAt_2__hOO ; jsig III>I
+    call f_jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -439,7 +439,7 @@ f_RTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     push qword [rbp-24]
     push qword [rbp-56]
     push qword [rbp-40]
-    call f_jm_processGameSpecific_5__hOOOOI ; jsig IIIIII>I
+    call f_jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -466,7 +466,7 @@ f_RTSFormInput__m_process_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setAllBinaryGameLayerManager_1__hO ; jsig II>I
+    call f_jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -521,7 +521,7 @@ f_RTSFormInput__m_processSticky_4__pOOOO: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_getIndexAt_2__hOO ; jsig III>I
+    call f_jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -595,7 +595,7 @@ f_RTSFormInput__m_processSticky_4__pOOOO: ; jsig IIIII>I
     push qword [rbp-24]
     push qword [rbp-56]
     push qword [rbp-40]
-    call f_jm_processStickyGameSpecific_5__hOOOOI ; jsig IIIIII>I
+    call f_jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -664,7 +664,7 @@ f_RTSFormInput__m_getItemAt_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -707,7 +707,7 @@ f_RTSFormInput__m_getItemAt_2__pOO: ; jsig III>I
 .L1:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_getSelectedItem_1__hO ; jsig II>I
+    call f_jm_getSelectedItem_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -744,7 +744,7 @@ f_RTSFormInput__m_getIndexAt_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -787,7 +787,7 @@ f_RTSFormInput__m_getIndexAt_2__pOO: ; jsig III>I
 .L1:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_getSelectedIndexForPoint_1__hO ; jsig II>I
+    call f_jm_getSelectedIndexForPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

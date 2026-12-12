@@ -655,7 +655,7 @@ f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_putL_1__hO ; jsig II>I
+    call f_jm_putL_1__hO__xLog ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -199,7 +199,7 @@ f_RaceTrackPickupLayer__m_setTiledLayer_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_setTiledLayer_1__hO ; jsig II>I
+    call f_jm_setTiledLayer_1__hO__xAllBinaryTiledLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -216,7 +216,7 @@ f_RaceTrackPickupLayer__m_setTiledLayer_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jm_addListener_1__hO ; jsig II>I
+    call f_jm_addListener_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

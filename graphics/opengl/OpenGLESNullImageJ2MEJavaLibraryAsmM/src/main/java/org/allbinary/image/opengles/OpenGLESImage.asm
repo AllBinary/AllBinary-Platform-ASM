@@ -192,7 +192,7 @@ f_OpenGLESImage__init_3: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_createBitmap_1__hO ; jsig II>I
+    call f_jm_createBitmap_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_OpenGLESImage__uset_openGLBitmap ; jsig II>I

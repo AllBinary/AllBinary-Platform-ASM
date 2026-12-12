@@ -186,7 +186,7 @@ f_WaypointCellPositionHistory__m_add_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -203,7 +203,7 @@ f_WaypointCellPositionHistory__m_add_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -275,7 +275,7 @@ f_WaypointCellPositionHistory__m_addList_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_jm_add_2__hOO ; jsig III>I
+    call f_jm_add_2__hOO__xCellPosition_AllBinaryLayer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -316,7 +316,7 @@ f_WaypointCellPositionHistory__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -405,7 +405,7 @@ f_WaypointCellPositionHistory__m_removeLayer_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -532,7 +532,7 @@ f_WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -592,7 +592,7 @@ f_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_isCellPositionWithDrop_1__hO ; jsig II>I
+    call f_jm_isCellPositionWithDrop_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -634,7 +634,7 @@ f_WaypointCellPositionHistory__m_getLayerInterface_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

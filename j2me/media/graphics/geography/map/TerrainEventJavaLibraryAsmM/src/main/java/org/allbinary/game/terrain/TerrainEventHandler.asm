@@ -131,7 +131,7 @@ f_TerrainEventHandler__s_getInstance_1__pO: ; jsig I>I
     call f_TerrainEventHandler__sget_hashtable ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -170,7 +170,7 @@ f_TerrainEventHandler__s_getInstance_1__pO: ; jsig I>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xAny_Any ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -259,7 +259,7 @@ f_TerrainEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xTerrainEventListener ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -274,7 +274,7 @@ f_TerrainEventHandler__m_addListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTerrainEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -344,7 +344,7 @@ f_TerrainEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -358,7 +358,7 @@ f_TerrainEventHandler__m_removeListener_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicEventHandler__m_removeListener_1__hO ; jsig II>I
+    call f_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -432,7 +432,7 @@ f_TerrainEventHandler__m_fireEvent_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_onTerrainEvent_1__hO ; jsig II>I
+    call f_jm_onTerrainEvent_1__hO__xTerrainEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -515,7 +515,7 @@ f_TerrainEventHandler__m_fireEvent_1__pO: ; jsig II>I
 .L11:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicEventHandler__m_fireEvent_1__hO ; jsig II>I
+    call f_BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -546,7 +546,7 @@ f_TerrainEventHandler__m_process_2__pOO: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_onTerrainEvent_1__hO ; jsig II>I
+    call f_jm_onTerrainEvent_1__hO__xTerrainEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

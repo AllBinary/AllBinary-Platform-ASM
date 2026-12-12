@@ -492,7 +492,7 @@ f_PathFinder__m_searchTotalPath_3__pOOI: ; jsig IIII>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_search_2__hOO ; jsig III>I
+    call f_jm_search_2__hOO__xPathFindingNode_PathFindingNode ; jsig III>I
     add rsp, 24
     jmp .ret
     jmp .L0
@@ -640,7 +640,7 @@ f_PathFinder__m_searchTotalPathN_4__pOOIO: ; jsig IIIII>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_searchStart_3__hOOO ; jsig IIII>I
+    call f_jm_searchStart_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -678,7 +678,7 @@ f_PathFinder__m_searchTotalPathN_4__pOOIO: ; jsig IIIII>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_searchN_3__hOOO ; jsig IIII>I
+    call f_jm_searchN_3__hOOO__xPathFindingNode_PathFindingNode_MultipassState ; jsig IIII>I
     add rsp, 32
     jmp .ret
 .L5:
@@ -742,7 +742,7 @@ f_PathFinder__m_search_2__pOO: ; jsig III>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -867,7 +867,7 @@ f_PathFinder__m_searchN_3__pOOO: ; jsig IIII>I
 .L2:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1189,7 +1189,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-104]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1310,7 +1310,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-144]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1323,7 +1323,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
 .L27:
     push qword [rbp-144]
     push qword [rbp-136]
-    call f_jm_equals_1__hO ; jsig II>I
+    call f_jm_equals_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1333,7 +1333,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-144]
-    call f_jm_extractPath_2__hOO ; jsig III>I
+    call f_jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost ; jsig III>I
     add rsp, 24
     jmp .ret
 .L28:
@@ -1557,7 +1557,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-160]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1611,7 +1611,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-160]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1638,7 +1638,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-160]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1669,7 +1669,7 @@ f_PathFinder__m_findPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-160]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2034,7 +2034,7 @@ f_PathFinder__m_findPathStart_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-112]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2186,7 +2186,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2199,7 +2199,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
 .L8:
     push qword [rbp-64]
     push qword [rbp-56]
-    call f_jm_equals_1__hO ; jsig II>I
+    call f_jm_equals_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2209,7 +2209,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_extractPath_2__hOO ; jsig III>I
+    call f_jm_extractPath_2__hOO__xGeographicMapCellPosition_PathFindingNodeCost ; jsig III>I
     add rsp, 24
     jmp .ret
 .L9:
@@ -2433,7 +2433,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2487,7 +2487,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -2514,7 +2514,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -2545,7 +2545,7 @@ f_PathFinder__m_findPathEnd_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPathFindingNodeCost ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2713,7 +2713,7 @@ f_PathFinder__m_extractPath_2__pOO: ; jsig III>I
 .L4:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2730,7 +2730,7 @@ f_PathFinder__m_extractPath_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_reverse_1__hO ; jsig II>I
+    call f_jm_reverse_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

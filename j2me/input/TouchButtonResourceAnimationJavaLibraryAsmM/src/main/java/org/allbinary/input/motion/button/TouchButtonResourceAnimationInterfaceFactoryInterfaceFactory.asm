@@ -633,7 +633,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -674,7 +674,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -713,7 +713,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -754,7 +754,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -793,7 +793,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -855,7 +855,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -896,7 +896,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -935,7 +935,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -976,7 +976,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1015,7 +1015,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1056,7 +1056,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1095,7 +1095,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1136,7 +1136,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1175,7 +1175,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1216,7 +1216,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1255,7 +1255,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     call f_jgetf_RESOURCE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_waitForImage_2__hOS ; jsig III>I
+    call f_jm_waitForImage_2__hOS__xImage_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1296,7 +1296,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1370,7 +1370,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache
     add rsp, 8
     push rax
     push qword [rbp-200]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_NullAnimationFactory ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

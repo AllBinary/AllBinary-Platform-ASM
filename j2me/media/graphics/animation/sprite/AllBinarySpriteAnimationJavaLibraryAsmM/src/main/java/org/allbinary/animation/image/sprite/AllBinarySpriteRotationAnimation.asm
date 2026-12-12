@@ -267,7 +267,7 @@ f_AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getFrameAngle_1__hO ; jsig II>I
+    call f_jm_getFrameAngle_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -282,7 +282,7 @@ f_AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_adjustFrameToAngle_1__hO ; jsig II>I
+    call f_jm_adjustFrameToAngle_1__hO__xAngle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -309,7 +309,7 @@ f_AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_adjustFrameToAngle_1__hO ; jsig II>I
+    call f_jm_adjustFrameToAngle_1__hO__xAngle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -224,7 +224,7 @@ f_BasicTopViewGeographicMapCellTypeFactory__init_2: ; jsig III>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -786,7 +786,7 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isType_1__hO ; jsig II>I
+    call f_jm_isType_1__hO__xGeographicMapCellType ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

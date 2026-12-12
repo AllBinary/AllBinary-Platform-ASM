@@ -503,7 +503,7 @@ f_CaptionIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -564,7 +564,7 @@ f_CaptionIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -625,7 +625,7 @@ f_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_paintThreedXYZ_4__hOIII ; jsig IIIII>I
+    call f_jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -687,7 +687,7 @@ f_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_paintThreedXYZ_4__hOIII ; jsig IIIII>I
+    call f_jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

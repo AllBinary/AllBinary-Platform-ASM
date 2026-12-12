@@ -147,7 +147,7 @@ f_FixedPoint__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FixedPoint__m_toFixed_1__pD: ; jsig II>I
+f_FixedPoint__m_toFixed_1__pD__xdouble: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -170,7 +170,7 @@ f_FixedPoint__m_toFixed_1__pD: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FixedPoint__m_toFixed_1__pD: ; jsig II>I
+f_FixedPoint__m_toFixed_1__pD__xfloat: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

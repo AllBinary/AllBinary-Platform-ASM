@@ -301,7 +301,7 @@ f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

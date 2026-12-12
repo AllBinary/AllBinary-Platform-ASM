@@ -563,7 +563,7 @@ f_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfac
     jz .L8
     push qword [rbp-24]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -942,7 +942,7 @@ f_FeaturedAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfac
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xFeatureResourceAnimationInterfaceFactoryInterface ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I

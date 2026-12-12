@@ -417,7 +417,7 @@ f_VectorExplosionGenerator__m_getInstance_3__pAIO: ; jsig IIII>I
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI ; jsig III>I
+    call f_jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -535,7 +535,7 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: ; jsig IIIII>I
 .L7:
     push qword [rbp-40]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -768,7 +768,7 @@ f_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: ; jsig IIIII>I
 .L8:
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_RandomTranslation__s_getInstance_2__hOI ; jsig II>I
+    call f_RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -801,7 +801,7 @@ f_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: ; jsig IIIII>I
     push rax
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_jm_getInstanceList_2__hOI ; jsig III>I
+    call f_jm_getInstanceList_2__hOI__xBasicArrayList_int ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]

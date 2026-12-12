@@ -211,7 +211,7 @@ f_PositionWidget__m_paint_1__pO: ; jsig II>I
     call f_PositionWidget__uget_positionString ; jsig I>I
     add rsp, 8
     push rax
-    call f_BasicHud__m_paintString_2__hOS ; jsig III>I
+    call f_BasicHud__m_paintString_2__hOS__xGraphics_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

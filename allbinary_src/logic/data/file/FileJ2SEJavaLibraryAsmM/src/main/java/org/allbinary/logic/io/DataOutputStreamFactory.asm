@@ -149,7 +149,7 @@ f_DataOutputStreamFactory__m_getInstanceForAbFile_1__pO: ; jsig II>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_AbFileOutputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]

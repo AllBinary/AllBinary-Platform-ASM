@@ -214,7 +214,7 @@ f_GameNotificationEventHandler__m_removeAllListeners_0: ; jsig I>I
     jz .L3
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_addListenerInterface_1__hO ; jsig II>I
+    call f_jm_addListenerInterface_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -273,7 +273,7 @@ f_GameNotificationEventHandler__m_process_2__pOO: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_onGameNotificationEvent_1__hO ; jsig II>I
+    call f_jm_onGameNotificationEvent_1__hO__xGameNotificationEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

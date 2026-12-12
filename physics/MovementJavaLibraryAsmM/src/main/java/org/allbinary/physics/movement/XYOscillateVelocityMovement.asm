@@ -149,7 +149,7 @@ f_XYOscillateVelocityMovement__m_process_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicConstantVelocityMovement__m_process_1__hO ; jsig II>I
+    call f_BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

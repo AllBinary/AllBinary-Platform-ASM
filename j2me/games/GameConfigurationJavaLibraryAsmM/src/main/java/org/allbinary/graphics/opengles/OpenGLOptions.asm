@@ -172,7 +172,7 @@ f_OpenGLOptions__m_init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -238,7 +238,7 @@ f_OpenGLOptions__m_init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -304,7 +304,7 @@ f_OpenGLOptions__m_init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

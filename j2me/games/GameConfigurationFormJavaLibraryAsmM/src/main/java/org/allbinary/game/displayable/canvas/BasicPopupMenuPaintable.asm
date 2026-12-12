@@ -240,7 +240,7 @@ f_BasicPopupMenuPaintable__init_3: ; jsig IIII>I
 .L4:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -352,7 +352,7 @@ f_BasicPopupMenuPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     call f_BasicPopupMenuPaintable__uget_label ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_updateMeasurement_2__hOS ; jsig III>I
+    call f_jm_updateMeasurement_2__hOS__xGraphics_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -383,7 +383,7 @@ f_BasicPopupMenuPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     test rax, rax
     jz .L5
     push qword [rbp-16]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     push rax
     push 2
@@ -429,7 +429,7 @@ f_BasicPopupMenuPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     test rax, rax
     jz .L10
     push qword [rbp-16]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -445,7 +445,7 @@ f_BasicPopupMenuPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     jmp .L12
 .L10:
     push qword [rbp-16]
-    call f_MyFontProcessor__s_defaultCharWidth_1__hO ; jsig I>I
+    call f_MyFontProcessor__s_defaultCharWidth_1__hO__xFont ; jsig I>I
     add rsp, 8
     mov rcx, 2
     imul rax, rcx
@@ -787,7 +787,7 @@ f_BasicPopupMenuPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -885,7 +885,7 @@ f_BasicPopupMenuPaintable__m_paint_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -952,7 +952,7 @@ f_BasicPopupMenuPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_paintVerticle_5__hOSIII ; jsig IIIIII>I
+    call f_jm_paintVerticle_5__hOSIII__xGraphics_String_int_int_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0

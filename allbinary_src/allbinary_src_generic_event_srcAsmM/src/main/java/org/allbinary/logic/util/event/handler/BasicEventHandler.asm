@@ -287,7 +287,7 @@ f_BasicEventHandler__m_toString_0: ; jsig I>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -432,7 +432,7 @@ f_BasicEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -447,7 +447,7 @@ f_BasicEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -478,7 +478,7 @@ f_BasicEventHandler__m_addListenerInterface_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -493,7 +493,7 @@ f_BasicEventHandler__m_addListenerInterface_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -524,7 +524,7 @@ f_BasicEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -554,7 +554,7 @@ f_BasicEventHandler__m_removeListener_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -626,7 +626,7 @@ f_BasicEventHandler__m_fireEvent_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_process_2__hOO ; jsig III>I
+    call f_jm_process_2__hOO__xAllBinaryEventObject_EventListenerInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -739,7 +739,7 @@ f_BasicEventHandler__m_process_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_onEvent_1__hO ; jsig II>I
+    call f_jm_onEvent_1__hO__xAllBinaryEventObject ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

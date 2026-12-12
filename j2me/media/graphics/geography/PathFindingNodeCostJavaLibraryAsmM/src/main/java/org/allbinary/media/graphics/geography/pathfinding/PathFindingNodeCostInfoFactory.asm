@@ -146,7 +146,7 @@ f_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_getInstance_4__hOOLL ; jsig IIIII>I
+    call f_jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -180,7 +180,7 @@ f_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -358,7 +358,7 @@ f_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     push rax
     call f_jgetf_totalCostP ; jsig I>I

@@ -1063,7 +1063,7 @@ f_BasicTouchInputFactory__m_updateAllFromList_2__pOO: ; jsig III>I
 .L5:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xInputToGameKeyMapping ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

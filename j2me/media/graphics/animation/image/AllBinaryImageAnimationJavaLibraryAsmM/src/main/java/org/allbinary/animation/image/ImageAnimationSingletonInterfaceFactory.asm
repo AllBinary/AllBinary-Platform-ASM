@@ -64,7 +64,7 @@ f_ImageAnimationSingletonInterfaceFactory__init_3: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_getInstanceWH_3__hIIO ; jsig IIII>I
+    call f_jm_getInstanceWH_3__hIIO__xint_int_Animation ; jsig IIII>I
     add rsp, 32
     push rax
     call f_AnimationBehavior__s_getInstance_0 ; jsig >I

@@ -134,7 +134,7 @@ f_KeyValuePersistance__m_loadAll_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push 1
-    call f_jm_loadAllSize_2__hOI ; jsig III>I
+    call f_jm_loadAllSize_2__hOI__xAbeClientInformationInterface_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -166,7 +166,7 @@ f_KeyValuePersistance__m_loadAllSize_2__pOI: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -320,7 +320,7 @@ f_KeyValuePersistance__m_loadAllSize_2__pOI: ; jsig III>I
     push rax
     push qword [rbp-24]
     push qword [rbp-104]
-    call f_jm_getRecord_2__hOI ; jsig III>I
+    call f_jm_getRecord_2__hOI__xRecordStore_int ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -478,7 +478,7 @@ f_KeyValuePersistance__m_loadAllSize_2__pOI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -665,7 +665,7 @@ f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -695,7 +695,7 @@ f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
 .L2:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getRecordId_1__hO ; jsig II>I
+    call f_jm_getRecordId_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push 1
@@ -751,7 +751,7 @@ f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -806,7 +806,7 @@ f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_writeUTF_1__hO ; jsig II>I
+    call f_jm_writeUTF_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -849,7 +849,7 @@ f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
 .L14:
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
