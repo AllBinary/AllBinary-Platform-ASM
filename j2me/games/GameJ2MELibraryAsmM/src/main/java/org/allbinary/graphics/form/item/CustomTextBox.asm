@@ -595,7 +595,7 @@ f_CustomTextBox__m_keyReleasedByDevice_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBox__m_paint_1__pO: ; jsig II>I
+f_CustomTextBox__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -742,7 +742,7 @@ f_CustomTextBox__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBox__m_paintXY_3__pOII: ; jsig IIII>I
+f_CustomTextBox__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

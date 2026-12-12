@@ -160,7 +160,7 @@ f_NullCompleteMotionGestureReceiver__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO: ; jsig II>I
+f_NullCompleteMotionGestureReceiver__m_onMotionGestureCompleted_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

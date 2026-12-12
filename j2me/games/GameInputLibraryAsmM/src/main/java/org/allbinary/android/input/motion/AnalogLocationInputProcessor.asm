@@ -103,7 +103,7 @@ f_AnalogLocationInputProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogLocationInputProcessor__m_process_2__pOO: ; jsig III>I
+f_AnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

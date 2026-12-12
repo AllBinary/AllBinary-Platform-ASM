@@ -186,7 +186,7 @@ f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0: ; jsi
     mov rsp, rbp
     pop rbp
     ret
-f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO: ; jsig II>I
+f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -258,7 +258,7 @@ f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromColle
     mov rsp, rbp
     pop rbp
     ret
-f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO: ; jsig II>I
+f_ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO__xArtificialIntelligenceInterfaceFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

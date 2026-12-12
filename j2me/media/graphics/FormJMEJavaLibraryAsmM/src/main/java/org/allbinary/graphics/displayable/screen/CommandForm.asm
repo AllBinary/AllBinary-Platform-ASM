@@ -355,7 +355,7 @@ f_CommandForm__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandForm__m_initCommands_1__pO: ; jsig II>I
+f_CommandForm__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -487,7 +487,7 @@ f_CommandForm__m_getSourceId_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandForm__m_addCommand_1__pO: ; jsig II>I
+f_CommandForm__m_addCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

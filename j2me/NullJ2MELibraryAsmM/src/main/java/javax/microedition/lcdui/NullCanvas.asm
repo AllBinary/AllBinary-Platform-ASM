@@ -168,7 +168,7 @@ f_NullCanvas__m_getCommandStack_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCanvas__m_isCommand_1__pO: ; jsig II>I
+f_NullCanvas__m_isCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -195,7 +195,7 @@ f_NullCanvas__m_isCommand_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCanvas__m_addCommand_1__pO: ; jsig II>I
+f_NullCanvas__m_addCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -208,7 +208,7 @@ f_NullCanvas__m_addCommand_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCanvas__m_removeCommand_1__pO: ; jsig II>I
+f_NullCanvas__m_removeCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -231,7 +231,7 @@ f_NullCanvas__m_removeAllCommands_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCanvas__m_setCommandListener_1__pO: ; jsig II>I
+f_NullCanvas__m_setCommandListener_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -332,7 +332,7 @@ f_NullCanvas__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCanvas__m_paint_1__pO: ; jsig II>I
+f_NullCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

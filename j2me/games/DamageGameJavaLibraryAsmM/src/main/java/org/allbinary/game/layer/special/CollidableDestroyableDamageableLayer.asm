@@ -430,7 +430,7 @@ f_CollidableDestroyableDamageableLayer__m_initPositionXYZ_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_paint_1__pO: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -575,7 +575,7 @@ f_CollidableDestroyableDamageableLayer__m_getGroupInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA__xGroupA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -592,7 +592,7 @@ f_CollidableDestroyableDamageableLayer__m_setGroupInterface_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -783,7 +783,7 @@ f_CollidableDestroyableDamageableLayer__m_strafeRight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_fire_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableLayer__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -798,7 +798,7 @@ f_CollidableDestroyableDamageableLayer__m_fire_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_special1_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableLayer__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -813,7 +813,7 @@ f_CollidableDestroyableDamageableLayer__m_special1_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_special2_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableLayer__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -828,7 +828,7 @@ f_CollidableDestroyableDamageableLayer__m_special2_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_special3_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableLayer__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -843,7 +843,7 @@ f_CollidableDestroyableDamageableLayer__m_special3_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_special4_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableLayer__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -858,7 +858,7 @@ f_CollidableDestroyableDamageableLayer__m_special4_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_special5_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableLayer__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -925,7 +925,7 @@ f_CollidableDestroyableDamageableLayer__m_leftAnalog_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI: ; jsig IIII>I
+f_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -942,7 +942,7 @@ f_CollidableDestroyableDamageableLayer__m_rightTrigger_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI: ; jsig IIII>I
+f_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -959,7 +959,7 @@ f_CollidableDestroyableDamageableLayer__m_leftTrigger_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_onDestroyed_1__pO__xDestroyedEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -986,7 +986,7 @@ f_CollidableDestroyableDamageableLayer__m_getPickupBehavior_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO__xPickupBehavior: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1003,7 +1003,7 @@ f_CollidableDestroyableDamageableLayer__m_setPickupBehavior_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_addPart_1__pO: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_addPart_1__pO__xPickedUpLayerInterfaceFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1016,7 +1016,7 @@ f_CollidableDestroyableDamageableLayer__m_addPart_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_setPartInterfaceArray_1__pA__xPartInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1047,7 +1047,7 @@ f_CollidableDestroyableDamageableLayer__m_getPartInterfaceArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO: ; jsig II>I
+f_CollidableDestroyableDamageableLayer__m_toStringAppend_1__pO__xStringMaker: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

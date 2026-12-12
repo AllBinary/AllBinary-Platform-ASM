@@ -90,7 +90,7 @@ f_AllBinaryOrientationSensor__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryOrientationSensor__m_setListener_1__pO: ; jsig II>I
+f_AllBinaryOrientationSensor__m_setListener_1__pO__xCompleteMotionGestureInputEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

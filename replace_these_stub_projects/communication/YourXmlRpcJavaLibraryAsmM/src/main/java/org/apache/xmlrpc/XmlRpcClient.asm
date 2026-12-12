@@ -141,7 +141,7 @@ f_XmlRpcClient__m_setBasicAuthentication_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlRpcClient__m_execute_2__pSO: ; jsig III>I
+f_XmlRpcClient__m_execute_2__pSO__xString_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -161,7 +161,7 @@ f_XmlRpcClient__m_execute_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlRpcClient__m_executeWithCrypt_3__pSOO: ; jsig IIII>I
+f_XmlRpcClient__m_executeWithCrypt_3__pSOO__xString_BasicArrayList_CryptInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

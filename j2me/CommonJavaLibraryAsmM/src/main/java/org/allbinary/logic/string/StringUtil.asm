@@ -393,7 +393,7 @@ f_StringUtil__m_count_2__pSC: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_StringUtil__m_toString_1__pO: ; jsig II>I
+f_StringUtil__m_toString_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

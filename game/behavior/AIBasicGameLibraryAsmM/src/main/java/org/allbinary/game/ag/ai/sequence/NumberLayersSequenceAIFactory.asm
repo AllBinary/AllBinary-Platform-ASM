@@ -103,7 +103,7 @@ f_NumberLayersSequenceAIFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO: ; jsig IIIII>I
+f_NumberLayersSequenceAIFactory__m_getInstance_4__pIAOO__xint_ArtificialIntelligenceInterfaceA_AllBinaryLayer_GameInput: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

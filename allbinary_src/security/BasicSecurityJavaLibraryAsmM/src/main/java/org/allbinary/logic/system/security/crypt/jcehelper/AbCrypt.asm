@@ -251,7 +251,7 @@ f_AbCrypt__m_init_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_getInstance_2__hSA ; jsig III>I
+    call f_jm_getInstance_2__hSA__xString_byteA ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -389,7 +389,7 @@ f_AbCrypt__m_init_1__pS: ; jsig II>I
     ret
 ; jstr dd73901c2fa68014314d 14 69 110 99 114 121 112 116 32 70 97 105 108 101 100
 ; jstr a20a03fd57c26623d12d 7 101 110 99 114 121 112 116
-f_AbCrypt__m_encrypt_1__pA: ; jsig II>I
+f_AbCrypt__m_encrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -401,7 +401,7 @@ f_AbCrypt__m_encrypt_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_encrypt_1__hA ; jsig II>I
+    call f_jm_encrypt_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     jmp .ret
     jmp .L0
@@ -472,7 +472,7 @@ f_AbCrypt__m_encrypt_1__pA: ; jsig II>I
     ret
 ; jstr 22f660162dab4e66f256 14 100 101 99 114 121 112 116 32 70 97 105 108 101 100
 ; jstr e7f5efc7fcc17f951af8 7 100 101 99 114 121 112 116
-f_AbCrypt__m_decrypt_1__pA: ; jsig II>I
+f_AbCrypt__m_decrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -484,7 +484,7 @@ f_AbCrypt__m_decrypt_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_decrypt_1__hA ; jsig II>I
+    call f_jm_decrypt_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     jmp .ret
     jmp .L0

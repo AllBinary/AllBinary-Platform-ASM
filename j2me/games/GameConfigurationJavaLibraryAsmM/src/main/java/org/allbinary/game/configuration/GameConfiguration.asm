@@ -348,7 +348,7 @@ f_GameConfiguration__new_4: ; jsig IIII>I
     ret
 ; jstr c76950d2e53b26657737 14 32 118 97 108 117 101 58 32 102 114 111 109 58 32
 ; jstr f26fca850d38662b4c82 4 32 116 111 32
-f_GameConfiguration__m_setValue_1__pO: ; jsig II>I
+f_GameConfiguration__m_setValue_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -459,7 +459,7 @@ f_GameConfiguration__m_getValue_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfiguration__m_setMaxValue_1__pO: ; jsig II>I
+f_GameConfiguration__m_setMaxValue_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -490,7 +490,7 @@ f_GameConfiguration__m_getMaxValue_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfiguration__m_setMinValue_1__pO: ; jsig II>I
+f_GameConfiguration__m_setMinValue_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -552,7 +552,7 @@ f_GameConfiguration__m_getName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfiguration__m_setDefaultValue_1__pO: ; jsig II>I
+f_GameConfiguration__m_setDefaultValue_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -868,7 +868,7 @@ f_GameConfiguration__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfiguration__m_setModifiable_1__pO: ; jsig II>I
+f_GameConfiguration__m_setModifiable_1__pO__xBoolean: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

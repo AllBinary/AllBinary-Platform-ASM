@@ -103,7 +103,7 @@ f_ItemPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ItemPaintable__m_paint_4__pOIII: ; jsig IIIII>I
+f_ItemPaintable__m_paint_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

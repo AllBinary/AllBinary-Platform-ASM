@@ -117,7 +117,7 @@ f_FillAnimation__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_FillAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_FillAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -204,7 +204,7 @@ f_FillAnimation__m_setBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FillAnimation__m_changeBasicColor_1__pO: ; jsig II>I
+f_FillAnimation__m_changeBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -394,7 +394,7 @@ f_FillAnimation__m_updateModifiers_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FillAnimation__m_paint_1__pO: ; jsig II>I
+f_FillAnimation__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -421,7 +421,7 @@ f_FillAnimation__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push 1
-    call f_jm_drawRGB_8__hAIIIIIIZ ; jsig IIIIIIIII>I
+    call f_jm_drawRGB_8__hAIIIIIIZ__xintA_int_int_int_int_int_int_boolean ; jsig IIIIIIIII>I
     add rsp, 72
     mov rax, [g_jexc]
     mov rcx, 0

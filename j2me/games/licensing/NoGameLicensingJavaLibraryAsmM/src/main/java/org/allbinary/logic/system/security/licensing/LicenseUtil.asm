@@ -177,7 +177,7 @@ f_LicenseUtil__m_setRunning_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LicenseUtil__m_shouldWait_1__pO: ; jsig II>I
+f_LicenseUtil__m_shouldWait_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

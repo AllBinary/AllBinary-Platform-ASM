@@ -109,7 +109,7 @@ f_J2MEGameInputMapping__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEGameInputMapping__m_init_1__pO: ; jsig II>I
+f_J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -240,7 +240,7 @@ f_J2MEGameInputMapping__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEGameInputMapping__m_isDelete_1__pO: ; jsig II>I
+f_J2MEGameInputMapping__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -276,7 +276,7 @@ f_J2MEGameInputMapping__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEGameInputMapping__m_isSystemInput_1__pO: ; jsig II>I
+f_J2MEGameInputMapping__m_isSystemInput_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -266,7 +266,7 @@ f_StringMaker__m_appendchar_1__pC: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StringMaker__m_appendCharArray_3__pAII: ; jsig IIII>I
+f_StringMaker__m_appendCharArray_3__pAII__xcharA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

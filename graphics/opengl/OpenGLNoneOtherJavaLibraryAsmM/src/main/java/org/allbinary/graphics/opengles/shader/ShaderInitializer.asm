@@ -158,7 +158,7 @@ f_ShaderInitializer__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderInitializer__m_init_3__pOAA: ; jsig IIII>I
+f_ShaderInitializer__m_init_3__pOAA__xGL10_ShaderA_StringA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

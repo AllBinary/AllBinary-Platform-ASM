@@ -315,7 +315,7 @@ f_IndexedAnimation__m_isLastFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_IndexedAnimation__m_setSequence_1__pA: ; jsig II>I
+f_IndexedAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -340,7 +340,7 @@ f_IndexedAnimation__m_getSequence_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_IndexedAnimation__m_setState_1__pO: ; jsig II>I
+f_IndexedAnimation__m_setState_1__pO__xIndexedAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

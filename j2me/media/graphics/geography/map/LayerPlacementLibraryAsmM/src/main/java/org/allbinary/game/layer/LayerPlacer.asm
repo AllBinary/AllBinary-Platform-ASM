@@ -135,7 +135,7 @@ f_LayerPlacer__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerPlacer__m_processList_1__pO: ; jsig II>I
+f_LayerPlacer__m_processList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -237,7 +237,7 @@ f_LayerPlacer__m_processList_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerPlacer__m_process_1__pO: ; jsig II>I
+f_LayerPlacer__m_process_1__pO__xLayerPlacementInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -476,7 +476,7 @@ f_LayerPlacer__m_process_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 0026233f8411a259fd0b 28 80 108 97 99 101 109 101 110 116 84 121 112 101 32 78 111 116 32 82 101 99 111 103 110 105 122 101 100
-f_LayerPlacer__m_getPoint_1__pO: ; jsig II>I
+f_LayerPlacer__m_getPoint_1__pO__xLayerPlacementInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

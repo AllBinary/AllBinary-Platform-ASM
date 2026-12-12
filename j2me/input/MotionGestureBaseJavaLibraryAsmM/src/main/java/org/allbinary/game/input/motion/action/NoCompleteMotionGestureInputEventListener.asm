@@ -130,7 +130,7 @@ f_NoCompleteMotionGestureInputEventListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO: ; jsig II>I
+f_NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -161,7 +161,7 @@ f_NoCompleteMotionGestureInputEventListener__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO: ; jsig II>I
+f_NoCompleteMotionGestureInputEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

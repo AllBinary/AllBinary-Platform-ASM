@@ -357,7 +357,7 @@ f_ImageUtil__m_create_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage_3__pAIZ: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -515,7 +515,7 @@ f_ImageUtil__m_createBufferedImage_3__pAIZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage2_3__pADZ: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -689,7 +689,7 @@ f_ImageUtil__m_createBufferedImage2_3__pADZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage3_4__pAIIZ: ; jsig IIIII>I
+f_ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -796,7 +796,7 @@ f_ImageUtil__m_createBufferedImage3_4__pAIIZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage4_3__pOII: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -821,7 +821,7 @@ f_ImageUtil__m_createBufferedImage4_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage5_4__pOIIZ: ; jsig IIIII>I
+f_ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -851,7 +851,7 @@ f_ImageUtil__m_createBufferedImage5_4__pOIIZ: ; jsig IIIII>I
     ret
 ; jstr ad50731feee7a05df93a 14 84 114 97 110 115 108 97 116 101 32 100 120 58 32
 ; jstr 5aa435bbf6c903f63850 5 32 100 121 58 32
-f_ImageUtil__m_createBufferedImage6_5__pOIIZZ: ; jsig IIIIII>I
+f_ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 152
@@ -1348,7 +1348,7 @@ f_ImageUtil__m_createBufferedImage6_5__pOIIZZ: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_drawTransformedImage_6__pOOIIII: ; jsig IIIIIII>I
+f_ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1413,7 +1413,7 @@ f_ImageUtil__m_drawTransformedImage_6__pOOIIII: ; jsig IIIIIII>I
     ret
 ; jstr 0581cf893589bf073e0a 33 32 111 114 103 46 101 99 108 105 112 115 101 46 115 119 116 46 103 114 97 112 104 105 99 115 46 73 109 97 103 101 58 32
 ; jstr 0af29f8e15d2fad53033 7 32 84 121 112 101 58 32
-f_ImageUtil__m_toString_1__pO: ; jsig II>I
+f_ImageUtil__m_toString_1__pO__xSwtGraphicsImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1678,7 +1678,7 @@ f_ImageUtil_1__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil_1__m_paintControl_1__pO: ; jsig II>I
+f_ImageUtil_1__m_paintControl_1__pO__xPaintEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

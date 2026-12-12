@@ -185,7 +185,7 @@ f_HighScoresPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_HighScoresPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -244,7 +244,7 @@ f_HighScoresPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresPaintable__m_onEvent_1__pO: ; jsig II>I
+f_HighScoresPaintable__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -276,7 +276,7 @@ f_HighScoresPaintable__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresPaintable__m_paint_1__pO: ; jsig II>I
+f_HighScoresPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 120
@@ -847,7 +847,7 @@ f_HighScoresPaintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresPaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_HighScoresPaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -878,7 +878,7 @@ f_HighScoresPaintable__m_getBasicColorP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresPaintable__m_setHighScores_1__pO: ; jsig II>I
+f_HighScoresPaintable__m_setHighScores_1__pO__xHighScores: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -186,7 +186,10 @@ f_CollidableBaseBehavior__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -213,7 +216,7 @@ f_CollidableBaseBehavior__m_setCollidable_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_isCollidable_1__pO: ; jsig II>I
+f_CollidableBaseBehavior__m_isCollidable_1__pO__xCollidableCompositeLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -230,7 +233,7 @@ f_CollidableBaseBehavior__m_isCollidable_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_collide_2__pOO: ; jsig III>I
+f_CollidableBaseBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -259,7 +262,10 @@ f_CollidableBaseBehavior__m_collide_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp+32]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -290,7 +296,7 @@ f_CollidableBaseBehavior__m_collide_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_isCollision_2__pOO: ; jsig III>I
+f_CollidableBaseBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -314,7 +320,7 @@ f_CollidableBaseBehavior__m_isCollision_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
+f_CollidableBaseBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -338,7 +344,7 @@ f_CollidableBaseBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_collideInterface_2__pOO: ; jsig III>I
+f_CollidableBaseBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -375,7 +381,7 @@ f_CollidableBaseBehavior__m_collideInterface_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_paint_2__pOO: ; jsig III>I
+f_CollidableBaseBehavior__m_paint_2__pOO__xCollidableCompositeLayer_Graphics: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -390,7 +396,7 @@ f_CollidableBaseBehavior__m_paint_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableBaseBehavior__m_getCollisionTypeWith_1__pO: ; jsig II>I
+f_CollidableBaseBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

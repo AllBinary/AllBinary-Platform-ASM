@@ -393,7 +393,7 @@ f_CancelTouchButtonInputFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CancelTouchButtonInputFactory__m_getCancel_1__pO: ; jsig II>I
+f_CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

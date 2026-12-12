@@ -1453,7 +1453,7 @@ f_AllBinaryGameCanvas__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_updateMeasurement_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1801,7 +1801,7 @@ f_AllBinaryGameCanvas__m_setCurrentThread_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_onEvent_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1832,7 +1832,7 @@ f_AllBinaryGameCanvas__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1978,7 +1978,7 @@ f_AllBinaryGameCanvas__m_onDisplayChangeEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2064,7 +2064,7 @@ f_AllBinaryGameCanvas__m_updateMenuFromEvent_1__pO: ; jsig II>I
     call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toggle_2__hZU ; jsig III>I
+    call f_jm_toggle_2__hZU__xboolean_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2531,10 +2531,10 @@ f_AllBinaryGameCanvas__m_initMenu2_0: ; jsig I>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU ; jsig IIIIIIII>I
+    call f_CommandCurrentSelectionFormFactory__s_getInstance_8__hSAOOIZUU__xString_ABCustomItemA_Rectangle_FormType_int_boolean_BasicColor_BasicColor ; jsig IIIIIIII>I
     add rsp, 64
     push rax
-    call f_jm_setMenuForm_1__hU ; jsig II>I
+    call f_jm_setMenuForm_1__hU__xScrollSelectionForm ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2904,10 +2904,7 @@ f_AllBinaryGameCanvas__m_updateMenu2_0: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3043,7 +3040,7 @@ f_AllBinaryGameCanvas__m_pause_0: ; jsig I>I
     call f_jm_getImmutableInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toggle_2__hZU ; jsig III>I
+    call f_jm_toggle_2__hZU__xboolean_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3167,7 +3164,7 @@ f_AllBinaryGameCanvas__m_unPause_0: ; jsig I>I
     call f_jm_getImmutableInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toggle_2__hZU ; jsig III>I
+    call f_jm_toggle_2__hZU__xboolean_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3272,7 +3269,7 @@ f_AllBinaryGameCanvas__m_popupMenu2_0: ; jsig I>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3480,7 +3477,7 @@ f_AllBinaryGameCanvas__m_toggleMenu_0: ; jsig I>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3763,7 +3760,7 @@ f_AllBinaryGameCanvas__m_processorInit_0: ; jsig I>I
     push qword [rbp+16]
     call f_Processor__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setMainStateProcessor_1__hU ; jsig II>I
+    call f_jm_setMainStateProcessor_1__hU__xProcessor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3851,7 +3848,7 @@ f_AllBinaryGameCanvas__m_initSpecialPaint_0: ; jsig I>I
     ret
 ; jstr 662b20119190b29248bf 47 88 88 88 32 78 111 116 32 66 117 102 102 101 114 105 110 103 32 67 97 117 115 101 115 32 67 111 110 99 117 114 114 101 110 99 121 32 73 115 115 117 101 115 32 88 88 88
 ; jstr 8fa35d5afc55a84cf381 21 66 117 102 102 101 114 105 110 103 32 105 115 32 100 105 115 97 98 108 101 100
-f_AllBinaryGameCanvas__m_init_2__pOZ: ; jsig III>I
+f_AllBinaryGameCanvas__m_init_2__pOZ__xAllBinaryGameLayerManager_boolean: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -3967,7 +3964,7 @@ f_AllBinaryGameCanvas__m_init_2__pOZ: ; jsig III>I
     push qword [rbp+32]
     call f_Processor__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setGameInputProcessor_1__hU ; jsig II>I
+    call f_jm_setGameInputProcessor_1__hU__xProcessor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4087,7 +4084,7 @@ f_AllBinaryGameCanvas__m_init_2__pOZ: ; jsig III>I
     push qword [rbp+32]
     call f_Processor__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setEndGameProcessor_1__hU ; jsig II>I
+    call f_jm_setEndGameProcessor_1__hU__xProcessor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4151,7 +4148,7 @@ f_AllBinaryGameCanvas__m_init_2__pOZ: ; jsig III>I
     push qword [rbp+32]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setEndGamePaintable_1__hU ; jsig II>I
+    call f_jm_setEndGamePaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4166,7 +4163,7 @@ f_AllBinaryGameCanvas__m_init_2__pOZ: ; jsig III>I
     push qword [rbp+32]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setIntermissionPaintable_1__hU ; jsig II>I
+    call f_jm_setIntermissionPaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4267,7 +4264,7 @@ f_AllBinaryGameCanvas__m_notifyIntermission_1__pZ: ; jsig II>I
     push qword [rbp+24]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setIntermissionPaintable_1__hU ; jsig II>I
+    call f_jm_setIntermissionPaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4320,7 +4317,7 @@ f_AllBinaryGameCanvas__m_mediaInit_0: ; jsig I>I
 ; jstr a36f549388ab490d2ec6 21 83 101 116 116 105 110 103 32 67 111 110 102 105 103 117 114 97 98 108 101 115
 ; jstr 920c1dc16f662cf3bdb7 19 83 111 117 110 100 32 67 104 97 110 103 105 110 103 32 84 111 58 32
 ; jstr 4a582f902df49c8b1af6 16 105 110 105 116 67 111 110 102 105 103 117 114 97 98 108 101
-f_AllBinaryGameCanvas__m_initConfigurable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_initConfigurable_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -4646,7 +4643,7 @@ f_AllBinaryGameCanvas__m_initConfigurable_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_initApp_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4851,7 +4848,7 @@ f_AllBinaryGameCanvas__m_initTouch_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO__xBaseTouchInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4918,7 +4915,7 @@ f_AllBinaryGameCanvas__m_updateCurrentTouchInputFactory_1__pO: ; jsig II>I
     call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toggle_2__hZU ; jsig III>I
+    call f_jm_toggle_2__hZU__xboolean_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5027,7 +5024,7 @@ f_AllBinaryGameCanvas__m_updateTouch2_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setTouchPaintableP_1__hU ; jsig II>I
+    call f_jm_setTouchPaintableP_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5059,10 +5056,10 @@ f_AllBinaryGameCanvas__m_postInitTouch_0: ; jsig I>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_TouchButtonsPaintableFactory__s_getInstance_1__hU ; jsig I>I
+    call f_TouchButtonsPaintableFactory__s_getInstance_1__hU__xBasicColor ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setTouchButtonsPaintable_1__hU ; jsig II>I
+    call f_jm_setTouchButtonsPaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5094,7 +5091,7 @@ f_AllBinaryGameCanvas__m_postInitTouch_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_initCommands_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5383,7 +5380,7 @@ f_AllBinaryGameCanvas__m_addCommands_0: ; jsig I>I
     ret
 ; jstr 7d018ff03cd4a5d21bdf 16 105 116 101 109 83 116 97 116 101 67 104 97 110 103 101 100
 ; jstr 7d018ff03cd4a5d21bdf 16 105 116 101 109 83 116 97 116 101 67 104 97 110 103 101 100
-f_AllBinaryGameCanvas__m_itemStateChanged_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_itemStateChanged_1__pO__xLcduiItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -5786,7 +5783,7 @@ f_AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setTouchPaintableP_1__hU ; jsig II>I
+    call f_jm_setTouchPaintableP_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5803,7 +5800,7 @@ f_AllBinaryGameCanvas__m_updateScreenButtonPaintable2_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setTouchPaintableP_1__hU ; jsig II>I
+    call f_jm_setTouchPaintableP_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5839,7 +5836,7 @@ f_AllBinaryGameCanvas__m_getLayerManager_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setLayerManager_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6026,7 +6023,7 @@ f_AllBinaryGameCanvas__m_setHighScoreSubmitted_1__pZ: ; jsig II>I
     push rax
     call f_NullHighScoresSingletonFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedHighScores_1__hU ; jsig II>I
+    call f_jm_setSelectedHighScores_1__hU__xHighScores ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6099,7 +6096,7 @@ f_AllBinaryGameCanvas__m_getGameState_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setGameState_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setGameState_1__pO__xGameState: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6544,7 +6541,7 @@ f_AllBinaryGameCanvas__m_removeAllGameKeyInputListeners2_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_removeKeyInputListener_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_removeKeyInputListener_1__pO__xPlayerGameInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6670,7 +6667,7 @@ f_AllBinaryGameCanvas__m_updateEndGameProcessor2_0: ; jsig I>I
     push qword [rbp+16]
     call f_Processor__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setEndGameProcessor_1__hU ; jsig II>I
+    call f_jm_setEndGameProcessor_1__hU__xProcessor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6823,7 +6820,7 @@ f_AllBinaryGameCanvas__m_cleanupGame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_loadResourceLoadingLevel_1__pO__xResourceLoadingLevel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -7110,7 +7107,7 @@ f_AllBinaryGameCanvas__m_buildGame_1__pI: ; jsig II>I
     push qword [rbp+24]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setHighScoresPaintable_1__hU ; jsig II>I
+    call f_jm_setHighScoresPaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7472,7 +7469,7 @@ f_AllBinaryGameCanvas__m_buildGame_1__pI: ; jsig II>I
     call f_jm_getBackgroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7696,7 +7693,7 @@ f_AllBinaryGameCanvas__m_buildGame2_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_addKeyInputListener_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_addKeyInputListener_1__pO__xPlayerGameInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7728,7 +7725,7 @@ f_AllBinaryGameCanvas__m_addKeyInputListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setGameCanvasStartListener_1__pO__xDemoPaintableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7959,7 +7956,7 @@ f_AllBinaryGameCanvas__m_getLoadStateHashtable_0: ; jsig I>I
     pop rbp
     ret
 ; jstr e48f269ad7358895b10b 21 115 101 116 76 111 97 100 83 116 97 116 101 72 97 115 104 116 97 98 108 101
-f_AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setLoadStateHashtable_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8144,7 +8141,7 @@ f_AllBinaryGameCanvas__m_getCurrentStateHashtable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_paintGameOver_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_paintGameOver_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8177,7 +8174,7 @@ f_AllBinaryGameCanvas__m_paintGameOver_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_draw_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_draw_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8212,7 +8209,7 @@ f_AllBinaryGameCanvas__m_draw_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_2__hOU ; jsig III>I
+    call f_jm_setBasicColorP_2__hOU__xGraphics_BasicColor ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -8248,7 +8245,7 @@ f_AllBinaryGameCanvas__m_draw_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_clear_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_clear_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8278,7 +8275,7 @@ f_AllBinaryGameCanvas__m_clear_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_paint_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8372,7 +8369,7 @@ f_AllBinaryGameCanvas__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_paintThreed_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8395,7 +8392,7 @@ f_AllBinaryGameCanvas__m_processEndLevelIntermissionGameState_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_nonBotPaint_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_nonBotPaint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8473,7 +8470,7 @@ f_AllBinaryGameCanvas__m_nonBotPaint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_paintIntermission_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_paintIntermission_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -10425,7 +10422,7 @@ f_AllBinaryGameCanvas__m_createHighScore_1__pL: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ: ; jsig IIIIII>I
+f_AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -10468,7 +10465,7 @@ f_AllBinaryGameCanvas__m_setHighScore_5__pOSLZZ: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ: ; jsig IIIIII>I
+f_AllBinaryGameCanvas__m_setHighScore2_5__pOSLZZ__xAbeClientInformationInterface_String_long_boolean_boolean: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -10665,7 +10662,7 @@ f_AllBinaryGameCanvas__m_getSourceId_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setProgressPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setProgressPaintable_1__pO__xPaintableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -10710,7 +10707,7 @@ f_AllBinaryGameCanvas__m_getEndLevelIntermissionInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setTouchPaintableP_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setTouchPaintableP_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -10741,7 +10738,7 @@ f_AllBinaryGameCanvas__m_getTouchPaintableP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setEndGamePaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setEndGamePaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -10772,7 +10769,7 @@ f_AllBinaryGameCanvas__m_getEndGamePaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setIntermissionPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -10817,7 +10814,7 @@ f_AllBinaryGameCanvas__m_getEndGameInfoP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setHighScoresPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -10977,7 +10974,7 @@ f_AllBinaryGameCanvas__m_clearPlayerGameInputList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_addPlayerGameInput_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_addPlayerGameInput_1__pO__xPlayerGameInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11007,7 +11004,7 @@ f_AllBinaryGameCanvas__m_addPlayerGameInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11052,7 +11049,7 @@ f_AllBinaryGameCanvas__m_getMenuForm_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setMenuForm_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setMenuForm_1__pO__xScrollSelectionForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11100,7 +11097,7 @@ f_AllBinaryGameCanvas__m_setStartLevel_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setTouchButtonsPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11131,7 +11128,7 @@ f_AllBinaryGameCanvas__m_getTouchButtonsPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setGameInputProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setGameInputProcessor_1__pO__xProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11162,7 +11159,7 @@ f_AllBinaryGameCanvas__m_getGameInputProcessor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setEndGameProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setEndGameProcessor_1__pO__xProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11193,7 +11190,7 @@ f_AllBinaryGameCanvas__m_getEndGameProcessor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setEndGameStatePaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11224,7 +11221,7 @@ f_AllBinaryGameCanvas__m_getEndGameStatePaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setNonBotPaintableP_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11255,7 +11252,7 @@ f_AllBinaryGameCanvas__m_getNonBotPaintableP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setStartIntermissionPaintable_1__pO__xInitUpdatePaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11286,7 +11283,7 @@ f_AllBinaryGameCanvas__m_getStartIntermissionPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setMainStateProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setMainStateProcessor_1__pO__xProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11317,7 +11314,7 @@ f_AllBinaryGameCanvas__m_getMainStateProcessor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setProcessGameProcessor_1__pO__xProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11348,7 +11345,7 @@ f_AllBinaryGameCanvas__m_getProcessGameProcessor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setOpenMenuPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11379,7 +11376,7 @@ f_AllBinaryGameCanvas__m_getOpenMenuPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setPopupMenuInputProcessor_1__pO__xBasicMenuInputProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11452,7 +11449,7 @@ f_AllBinaryGameCanvas__m_getRawInputProcessor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setInputProcessor_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setInputProcessor_1__pO__xInputProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11483,7 +11480,7 @@ f_AllBinaryGameCanvas__m_getInputProcessor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setMenuPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setMenuPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11514,7 +11511,7 @@ f_AllBinaryGameCanvas__m_getMenuPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setFormPaintable_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setFormPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -11545,7 +11542,7 @@ f_AllBinaryGameCanvas__m_getFormPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO: ; jsig II>I
+f_AllBinaryGameCanvas__m_setGameSpecificPaintableP_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

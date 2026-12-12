@@ -109,7 +109,7 @@ f_MultitouchReleaseHelper__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultitouchReleaseHelper__m_release_2__pOI: ; jsig III>I
+f_MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

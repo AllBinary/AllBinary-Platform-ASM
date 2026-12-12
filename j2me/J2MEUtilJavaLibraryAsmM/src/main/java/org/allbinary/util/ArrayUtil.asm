@@ -144,7 +144,7 @@ f_ArrayUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOf_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOf_2__pAI__xAnyA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -156,7 +156,7 @@ f_ArrayUtil__m_copyOf_2__pAI: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_copyOfType_3__hAIU ; jsig IIII>I
@@ -169,7 +169,7 @@ f_ArrayUtil__m_copyOf_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfType_3__pAIO: ; jsig IIII>I
+f_ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -230,7 +230,7 @@ f_ArrayUtil__m_copyOfType_3__pAIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfbyte_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -289,7 +289,7 @@ f_ArrayUtil__m_copyOfbyte_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfshort_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOfshort_2__pAI__xshortA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -348,7 +348,7 @@ f_ArrayUtil__m_copyOfshort_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfint_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOfint_2__pAI__xintA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -407,7 +407,7 @@ f_ArrayUtil__m_copyOfint_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOflong_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOflong_2__pAI__xlongA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -466,7 +466,7 @@ f_ArrayUtil__m_copyOflong_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfchar_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOfchar_2__pAI__xcharA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -525,7 +525,7 @@ f_ArrayUtil__m_copyOfchar_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOffloat_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -584,7 +584,7 @@ f_ArrayUtil__m_copyOffloat_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfdouble_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -643,7 +643,7 @@ f_ArrayUtil__m_copyOfdouble_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_copyOfboolean_2__pAI: ; jsig III>I
+f_ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -702,7 +702,7 @@ f_ArrayUtil__m_copyOfboolean_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_reverse_1__pA: ; jsig II>I
+f_ArrayUtil__m_reverse_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -832,7 +832,7 @@ f_ArrayUtil__m_reverse_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_flip_3__pAII: ; jsig IIII>I
+f_ArrayUtil__m_flip_3__pAII__xintA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -1038,7 +1038,7 @@ f_ArrayUtil__m_flip_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA: ; jsig II>I
+f_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1274,7 +1274,7 @@ f_ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_toStringFromObjectArray_1__pA: ; jsig II>I
+f_ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1401,7 +1401,7 @@ f_ArrayUtil__m_toStringFromObjectArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArrayUtil__m_toStringFromByteArray_1__pA: ; jsig II>I
+f_ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

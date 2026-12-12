@@ -148,7 +148,7 @@ f_NoPlayerGameInput__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO: ; jsig II>I
+f_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -161,7 +161,7 @@ f_NoPlayerGameInput__m_onDownGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoPlayerGameInput__m_onUpGameKeyEvent_1__pO: ; jsig II>I
+f_NoPlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

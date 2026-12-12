@@ -309,7 +309,7 @@ f_HealthIncludingLifeBar__m_onHealthChange_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthIncludingLifeBar__m_paint_1__pO: ; jsig II>I
+f_HealthIncludingLifeBar__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -341,7 +341,7 @@ f_HealthIncludingLifeBar__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthIncludingLifeBar__m_paintThreed_1__pO: ; jsig II>I
+f_HealthIncludingLifeBar__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

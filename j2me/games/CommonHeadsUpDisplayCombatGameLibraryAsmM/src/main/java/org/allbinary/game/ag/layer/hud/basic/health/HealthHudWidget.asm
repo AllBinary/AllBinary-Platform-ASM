@@ -652,7 +652,7 @@ f_HealthHudWidget__m_onHealthChange_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthHudWidget__m_paint_1__pO: ; jsig II>I
+f_HealthHudWidget__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -777,7 +777,7 @@ f_HealthHudWidget__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthHudWidget__m_paintThreed_1__pO: ; jsig II>I
+f_HealthHudWidget__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

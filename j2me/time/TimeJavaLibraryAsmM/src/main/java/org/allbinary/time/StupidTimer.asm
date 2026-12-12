@@ -150,7 +150,7 @@ f_StupidTimer__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_StupidTimer__m_visitBool_1__pO: ; jsig II>I
+f_StupidTimer__m_visitBool_1__pO__xVisitor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -202,7 +202,7 @@ f_StupidTimer__m_visitBool_1__pO: ; jsig II>I
     ret
 ; jstr cef04c44009862f252ee 13 87 97 105 116 105 110 103 32 102 111 114 58 32
 ; jstr eb1b8ec1ca8f491a7613 15 84 111 111 107 32 84 111 111 32 76 111 110 103 58 32
-f_StupidTimer__m_visit_2__pOO: ; jsig III>I
+f_StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

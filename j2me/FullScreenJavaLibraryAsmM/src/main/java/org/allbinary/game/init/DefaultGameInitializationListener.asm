@@ -189,7 +189,7 @@ f_DefaultGameInitializationListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DefaultGameInitializationListener__m_onEvent_1__pO: ; jsig II>I
+f_DefaultGameInitializationListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -221,7 +221,7 @@ f_DefaultGameInitializationListener__m_onEvent_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr b86d241cc8034a80f287 17 111 110 71 97 109 101 73 110 105 116 105 97 108 105 122 101 100
-f_DefaultGameInitializationListener__m_onGameInitialized_1__pO: ; jsig II>I
+f_DefaultGameInitializationListener__m_onGameInitialized_1__pO__xGameInitializedEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

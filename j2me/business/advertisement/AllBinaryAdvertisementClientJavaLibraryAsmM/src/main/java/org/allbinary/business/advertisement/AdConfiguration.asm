@@ -177,7 +177,7 @@ f_AdConfiguration__m_getValidAdSpots_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdConfiguration__m_process_1__pO: ; jsig II>I
+f_AdConfiguration__m_process_1__pO__xGameState: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

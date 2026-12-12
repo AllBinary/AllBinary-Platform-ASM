@@ -188,7 +188,7 @@ f_MyFormUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFormUtil__m_updateMeasurement_1__pO: ; jsig II>I
+f_MyFormUtil__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

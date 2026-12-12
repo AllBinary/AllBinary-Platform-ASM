@@ -104,7 +104,7 @@ f_WeaponLayerCircularPool__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO: ; jsig IIIIIIIII>I
+f_WeaponLayerCircularPool__m_getInstanceWeaponLayer_8__pOIIIIIOO__xAllBinaryLayer_int_int_int_int_int_WeaponProperties_ScoreableInterface: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72

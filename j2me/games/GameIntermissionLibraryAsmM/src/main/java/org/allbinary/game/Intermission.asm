@@ -137,7 +137,7 @@ f_Intermission__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Intermission__m_setListener_1__pO: ; jsig II>I
+f_Intermission__m_setListener_1__pO__xIntermissionEnableListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

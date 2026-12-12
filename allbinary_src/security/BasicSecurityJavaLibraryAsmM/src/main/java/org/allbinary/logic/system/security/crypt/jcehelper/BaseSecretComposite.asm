@@ -129,7 +129,7 @@ f_BaseSecretComposite__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseSecretComposite__m_encrypt_1__pA: ; jsig II>I
+f_BaseSecretComposite__m_encrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -147,7 +147,7 @@ f_BaseSecretComposite__m_encrypt_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseSecretComposite__m_decrypt_1__pA: ; jsig II>I
+f_BaseSecretComposite__m_decrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

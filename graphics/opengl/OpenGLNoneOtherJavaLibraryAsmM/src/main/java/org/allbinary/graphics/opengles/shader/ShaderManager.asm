@@ -196,7 +196,7 @@ f_ShaderManager__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderManager__m_load_4__pOSAI: ; jsig IIIII>I
+f_ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -217,7 +217,7 @@ f_ShaderManager__m_load_4__pOSAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderManager__m_loadShader_4__pOSOI: ; jsig IIIII>I
+f_ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

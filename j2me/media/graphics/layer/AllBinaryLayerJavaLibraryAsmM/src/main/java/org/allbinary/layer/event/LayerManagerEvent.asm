@@ -146,7 +146,7 @@ f_LayerManagerEvent__m_getLayerInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEvent__m_setLayerInterface_1__pO: ; jsig II>I
+f_LayerManagerEvent__m_setLayerInterface_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

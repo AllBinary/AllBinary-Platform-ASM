@@ -163,7 +163,7 @@ f_Globals__new_0: ; jsig >I
 ; jstr 948eb83d55e491b13ed5 14 32 67 108 97 115 115 76 111 97 100 101 114 58 32
 ; jstr 968dbac7f82a0424ffdf 38 78 111 32 80 97 116 104 32 80 114 111 118 105 100 101 100 46 32 85 115 105 110 103 32 80 114 111 99 101 115 115 32 80 97 116 104 58 32
 ; jstr ec2f04282d9bb92193b1 20 87 101 98 97 112 112 32 80 97 116 104 32 83 101 116 32 84 111 58 32
-f_Globals__m_init_2__pOS: ; jsig III>I
+f_Globals__m_init_2__pOS__xClassLoader_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -299,7 +299,10 @@ f_Globals__m_init_2__pOS: ; jsig III>I
 .L8:
     push qword [rbp-40]
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

@@ -259,7 +259,7 @@ f_RawKeyEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RawKeyEventHandler__m_addListeners_1__pO: ; jsig II>I
+f_RawKeyEventHandler__m_addListeners_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -358,7 +358,7 @@ f_RawKeyEventHandler__m_addListeners_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
+f_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO__xRawKeyEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -404,7 +404,7 @@ f_RawKeyEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RawKeyEventHandler__m_addListener_1__pO: ; jsig II>I
+f_RawKeyEventHandler__m_addListener_1__pO__xRawKeyEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -450,7 +450,7 @@ f_RawKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
+f_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xRawKeyEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -480,7 +480,7 @@ f_RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RawKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_RawKeyEventHandler__m_removeListener_1__pO__xRawKeyEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -669,7 +669,7 @@ f_RawKeyEventHandler__m_fireEvent_3__pIIZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RawKeyEventHandler__m_process_4__pIIZO: ; jsig IIIII>I
+f_RawKeyEventHandler__m_process_4__pIIZO__xint_int_boolean_RawKeyEventListener: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

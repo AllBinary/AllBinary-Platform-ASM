@@ -391,7 +391,7 @@ f_PlayerGameNotificationHud__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameNotificationHud__m_updateMeasurement_1__pO: ; jsig II>I
+f_PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -628,7 +628,7 @@ f_PlayerGameNotificationHud__m_getPoint_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameNotificationHud__m_add_4__pSOOO: ; jsig IIIII>I
+f_PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1420,7 +1420,7 @@ f_PlayerGameNotificationHud__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameNotificationHud__m_paint_1__pO: ; jsig II>I
+f_PlayerGameNotificationHud__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

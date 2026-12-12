@@ -113,7 +113,7 @@ f_PaintableLayerComposite__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaintableLayerComposite__m_paint_1__pO: ; jsig II>I
+f_PaintableLayerComposite__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -187,7 +187,7 @@ f_PaintableLayerComposite__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaintableLayerComposite__m_paintThreed_1__pO: ; jsig II>I
+f_PaintableLayerComposite__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

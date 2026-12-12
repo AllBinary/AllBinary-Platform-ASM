@@ -174,7 +174,7 @@ f_VectorMirrorGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorMirrorGenerator__m_getInstance_2__pAI: ; jsig III>I
+f_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
@@ -333,7 +333,7 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI: ; jsig III>I
     call f_jm_createXY_2__hUU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -550,7 +550,7 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorMirrorGenerator__m_getInstance_2__pOI: ; jsig III>I
+f_VectorMirrorGenerator__m_getInstance_2__pOI__xBasicArrayList_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

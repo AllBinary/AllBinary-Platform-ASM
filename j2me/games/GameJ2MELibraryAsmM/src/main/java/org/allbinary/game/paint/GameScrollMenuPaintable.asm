@@ -179,7 +179,7 @@ f_GameScrollMenuPaintable__m_setState_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameScrollMenuPaintable__m_onEvent_1__pO: ; jsig II>I
+f_GameScrollMenuPaintable__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -192,7 +192,7 @@ f_GameScrollMenuPaintable__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameScrollMenuPaintable__m_setColor_1__pO: ; jsig II>I
+f_GameScrollMenuPaintable__m_setColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

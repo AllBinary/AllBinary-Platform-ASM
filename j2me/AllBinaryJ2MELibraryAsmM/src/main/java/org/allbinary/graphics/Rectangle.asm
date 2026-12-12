@@ -141,7 +141,7 @@ f_Rectangle__m_getPoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Rectangle__m_setPoint_1__pO: ; jsig II>I
+f_Rectangle__m_setPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

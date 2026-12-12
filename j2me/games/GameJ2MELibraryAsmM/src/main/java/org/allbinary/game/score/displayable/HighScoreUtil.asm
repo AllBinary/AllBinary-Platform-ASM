@@ -252,7 +252,7 @@ f_HighScoreUtil__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreUtil__m_setHighScoresArray_1__pA: ; jsig II>I
+f_HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -635,7 +635,7 @@ f_HighScoreUtil__m_saveHighScore_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreUtil__m_submit_1__pO: ; jsig II>I
+f_HighScoreUtil__m_submit_1__pO__xMyCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

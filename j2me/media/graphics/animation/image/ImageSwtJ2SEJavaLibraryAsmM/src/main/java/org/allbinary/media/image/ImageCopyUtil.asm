@@ -325,7 +325,7 @@ f_ImageCopyUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
+f_ImageCopyUtil__m_createImageForRotation_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -386,7 +386,7 @@ f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
+f_ImageCopyUtil__m_createImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -531,7 +531,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     call f_SwtDeviceComponent__s_createImage_1__hU ; jsig I>I
     add rsp, 8
     push rax
-    call f_SwtMutableImage__new_1 ; jsig I>I
+    call f_SwtMutableImage__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -558,7 +558,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     call f_SwtDeviceComponent__s_createImage_1__hU ; jsig I>I
     add rsp, 8
     push rax
-    call f_SwtMutableImage__new_1 ; jsig I>I
+    call f_SwtMutableImage__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -599,7 +599,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
+f_ImageCopyUtil__m_createImageWH_4__pOIIZ__xImage_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -820,7 +820,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
-    call f_SwtMutableImage__new_1 ; jsig I>I
+    call f_SwtMutableImage__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -938,7 +938,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
-    call f_SwtImmutableImage__new_2 ; jsig II>I
+    call f_SwtImmutableImage__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1055,7 +1055,7 @@ f_ImageCopyUtil__m_createImageWH_4__pOIIZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
+f_ImageCopyUtil__m_createImage2_4__pOIIZ__xImage_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
@@ -1427,7 +1427,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     call f_SwtOpenGLESImageBridge__s_addImage_2__hOO ; jsig II>I
     add rsp, 16
     push rax
-    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU ; jsig I>I
+    call f_SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hU__xImage ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1914,7 +1914,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
-    call f_SwtMutableImage__new_1 ; jsig I>I
+    call f_SwtMutableImage__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2008,7 +2008,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     call f_SwtDeviceComponent__s_createImage_1__hO__xImageData ; jsig I>I
     add rsp, 8
     push rax
-    call f_SwtImmutableImage__new_2 ; jsig II>I
+    call f_SwtImmutableImage__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2074,7 +2074,7 @@ f_ImageCopyUtil__m_createImage2_4__pOIIZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
+f_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 192
@@ -2453,7 +2453,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPixels_5__hIIIAI ; jsig IIIIII>I
+    call f_jm_getPixels_5__hIIIAI__xint_int_int_intA_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2632,7 +2632,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     push rax
     push qword [rbp-96]
     push 0
-    call f_jm_setPixels_5__hIIIAI ; jsig IIIIII>I
+    call f_jm_setPixels_5__hIIIAI__xint_int_int_intA_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2844,7 +2844,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPixels_5__hIIIAI ; jsig IIIIII>I
+    call f_jm_getPixels_5__hIIIAI__xint_int_int_intA_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3023,7 +3023,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     push rax
     push qword [rbp-96]
     push 0
-    call f_jm_setPixels_5__hIIIAI ; jsig IIIIII>I
+    call f_jm_setPixels_5__hIIIAI__xint_int_int_intA_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0

@@ -279,7 +279,7 @@ f_GameOptionsForm__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameOptionsForm__m_closeClientInformation_1__pO: ; jsig II>I
+f_GameOptionsForm__m_closeClientInformation_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -835,7 +835,7 @@ f_GameOptionsForm__m_addConfiguration_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameOptionsForm__m_initCommands_1__pO: ; jsig II>I
+f_GameOptionsForm__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -921,7 +921,7 @@ f_GameOptionsForm__m_initCommands_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameOptionsForm__m_save_1__pO: ; jsig II>I
+f_GameOptionsForm__m_save_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96

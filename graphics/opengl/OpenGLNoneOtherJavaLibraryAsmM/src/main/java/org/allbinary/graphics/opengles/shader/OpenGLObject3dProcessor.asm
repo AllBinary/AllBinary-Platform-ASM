@@ -105,7 +105,7 @@ f_OpenGLObject3dProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLObject3dProcessor__m_process_2__pOO: ; jsig III>I
+f_OpenGLObject3dProcessor__m_process_2__pOO__xGL10_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -120,7 +120,7 @@ f_OpenGLObject3dProcessor__m_process_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLObject3dProcessor__m_process_3__pOOI: ; jsig IIII>I
+f_OpenGLObject3dProcessor__m_process_3__pOOI__xGL10_Any_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -218,7 +218,7 @@ f_CompoundAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_createAnimation_1__hA ; jsig II>I
+    call f_jm_createAnimation_1__hA__xAnimationA ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -246,7 +246,7 @@ f_CompoundAnimationInterfaceFactory__m_createArray_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundAnimationInterfaceFactory__m_createAnimation_1__pA: ; jsig II>I
+f_CompoundAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -279,7 +279,7 @@ f_CompoundAnimationInterfaceFactory__m_getBasicAnimationInterfaceFactoryInterfac
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_CompoundAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

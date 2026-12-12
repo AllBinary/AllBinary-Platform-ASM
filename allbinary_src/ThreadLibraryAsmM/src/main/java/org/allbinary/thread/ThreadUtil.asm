@@ -177,7 +177,7 @@ f_ThreadUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadUtil__m_isRunning_1__pO: ; jsig II>I
+f_ThreadUtil__m_isRunning_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -220,7 +220,7 @@ f_ThreadUtil__m_isRunning_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 2c3e22031e8f6cc56ccf 30 87 97 105 116 105 110 103 32 102 111 114 32 84 104 114 101 97 100 32 84 111 32 74 111 105 110 47 69 110 100
-f_ThreadUtil__m_join_1__pO: ; jsig II>I
+f_ThreadUtil__m_join_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

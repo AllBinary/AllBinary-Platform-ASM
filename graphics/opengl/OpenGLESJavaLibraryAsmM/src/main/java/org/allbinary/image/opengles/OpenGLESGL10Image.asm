@@ -60,7 +60,7 @@ f_OpenGLESGL10Image__initFields: ; jsig I>I
     push rax
     call f_ByteOrder__s_nativeOrder_0 ; jsig >I
     push rax
-    call f_jm_order_1__hU ; jsig II>I
+    call f_jm_order_1__hU__xByteOrder ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_asFloatBuffer_0 ; jsig I>I
@@ -369,7 +369,7 @@ f_OpenGLESGL10Image__m_initVertices_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL10Image__m_set_1__pO: ; jsig II>I
+f_OpenGLESGL10Image__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -455,7 +455,7 @@ f_OpenGLESGL10Image__m_set_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
+f_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -509,7 +509,7 @@ f_OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL10Image__m_draw_4__pOIII: ; jsig IIIII>I
+f_OpenGLESGL10Image__m_draw_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -646,7 +646,7 @@ f_OpenGLESGL10Image_1__initFields: ; jsig I>I
     push rax
     call f_ByteOrder__s_nativeOrder_0 ; jsig >I
     push rax
-    call f_jm_order_1__hU ; jsig II>I
+    call f_jm_order_1__hU__xByteOrder ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_asFloatBuffer_0 ; jsig I>I
@@ -785,7 +785,7 @@ f_OpenGLESGL10Image_1__initFields: ; jsig I>I
     push rax
     call f_ByteOrder__s_nativeOrder_0 ; jsig >I
     push rax
-    call f_jm_order_1__hU ; jsig II>I
+    call f_jm_order_1__hU__xByteOrder ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_asFloatBuffer_0 ; jsig I>I
@@ -873,7 +873,7 @@ f_OpenGLESGL10Image_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
+f_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -1467,7 +1467,7 @@ f_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     call f_jgetf_scaleY ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_scale_3__hUDD ; jsig IIII>I
+    call f_jm_scale_3__hUDD__xGL10_float_float ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1509,7 +1509,7 @@ f_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     call f_jgetf_alphaf ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_colorMask_5__hUDDDD ; jsig IIIIII>I
+    call f_jm_colorMask_5__hUDDDD__xGL10_float_float_float_float ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1815,7 +1815,7 @@ f_OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL10Image_1__m_draw_4__pOIII: ; jsig IIIII>I
+f_OpenGLESGL10Image_1__m_draw_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -2246,7 +2246,7 @@ f_OpenGLESGL10Image_1__m_draw_4__pOIII: ; jsig IIIII>I
     call f_jgetf_scaleY ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_scale_3__hUDD ; jsig IIII>I
+    call f_jm_scale_3__hUDD__xGL10_float_float ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2288,7 +2288,7 @@ f_OpenGLESGL10Image_1__m_draw_4__pOIII: ; jsig IIIII>I
     call f_jgetf_alphaf ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_colorMask_5__hUDDDD ; jsig IIIIII>I
+    call f_jm_colorMask_5__hUDDDD__xGL10_float_float_float_float ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0

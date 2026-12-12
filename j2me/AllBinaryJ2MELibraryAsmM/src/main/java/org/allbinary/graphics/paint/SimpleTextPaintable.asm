@@ -212,7 +212,7 @@ f_SimpleTextPaintable__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleTextPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_SimpleTextPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -296,7 +296,7 @@ f_SimpleTextPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleTextPaintable__m_paint_1__pO: ; jsig II>I
+f_SimpleTextPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -413,7 +413,7 @@ f_SimpleTextPaintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleTextPaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_SimpleTextPaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

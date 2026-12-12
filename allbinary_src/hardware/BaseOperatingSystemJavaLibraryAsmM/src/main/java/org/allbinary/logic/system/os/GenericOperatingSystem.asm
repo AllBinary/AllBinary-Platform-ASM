@@ -178,7 +178,7 @@ f_GenericOperatingSystem__init_0: ; jsig I>I
     call f_jm_getArch_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hU ; jsig II>I
+    call f_jm_isEmpty_1__hU__xString ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -214,7 +214,7 @@ f_GenericOperatingSystem__init_0: ; jsig I>I
     call f_jm_getVersion_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hU ; jsig II>I
+    call f_jm_isEmpty_1__hU__xString ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -486,10 +486,7 @@ f_GenericOperatingSystem__m_toString_0: ; jsig I>I
     call f_jm_getArch_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -520,10 +517,7 @@ f_GenericOperatingSystem__m_toString_0: ; jsig I>I
     call f_jm_getVersion_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -99,7 +99,7 @@ f_BasicPaintablesCanvas__init_4: ; jsig IIIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_getInstance_2__hUZ ; jsig III>I
+    call f_jm_getInstance_2__hUZ__xBasicColor_boolean ; jsig III>I
     add rsp, 24
     push rax
     call f_BasicPaintablesCanvas__uset_colorFillPaintable ; jsig II>I
@@ -155,7 +155,7 @@ f_BasicPaintablesCanvas__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPaintablesCanvas__m_paint_1__pO: ; jsig II>I
+f_BasicPaintablesCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

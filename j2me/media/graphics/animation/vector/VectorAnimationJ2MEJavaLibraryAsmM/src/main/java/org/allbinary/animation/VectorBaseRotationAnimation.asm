@@ -113,7 +113,7 @@ f_VectorBaseRotationAnimation__init_4: ; jsig IIIII>I
     add rsp, 8
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_setPoints_1__hA ; jsig II>I
+    call f_jm_setPoints_1__hA__xintAAA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -310,7 +310,7 @@ f_VectorBaseRotationAnimation__m_getSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorBaseRotationAnimation__m_setSequence_1__pA: ; jsig II>I
+f_VectorBaseRotationAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -336,7 +336,7 @@ f_VectorBaseRotationAnimation__m_getSequence_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 1364e55f4f22e7a57ccd 12 112 97 105 110 116 86 101 99 116 111 114 115
-f_VectorBaseRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -653,7 +653,7 @@ f_VectorBaseRotationAnimation__m_getPoints_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorBaseRotationAnimation__m_setPoints_1__pA: ; jsig II>I
+f_VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -707,7 +707,7 @@ f_VectorBaseRotationAnimation__m_getBasicColorP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorBaseRotationAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -212,7 +212,7 @@ f_SmallBasicColorCacheFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SmallBasicColorCacheFactory__m_add_1__pO: ; jsig II>I
+f_SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

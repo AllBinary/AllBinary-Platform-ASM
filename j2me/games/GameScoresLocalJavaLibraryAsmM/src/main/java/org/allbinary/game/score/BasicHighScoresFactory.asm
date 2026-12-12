@@ -211,7 +211,7 @@ f_BasicHighScoresFactory__new_2: ; jsig II>I
     pop rbp
     ret
 ; jstr 0ecc72e6000a2d221ee7 24 71 101 116 116 105 110 103 32 76 111 99 97 108 32 72 105 103 104 83 99 111 114 101 115
-f_BasicHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
+f_BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -268,7 +268,7 @@ f_BasicHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ: ; jsig IIII>I
+f_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -220,7 +220,7 @@ f_LayerManager__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_contains_1__pO: ; jsig II>I
+f_LayerManager__m_contains_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -241,7 +241,7 @@ f_LayerManager__m_contains_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_update_1__pO: ; jsig II>I
+f_LayerManager__m_update_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -412,7 +412,7 @@ f_LayerManager__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_insert_1__pO: ; jsig II>I
+f_LayerManager__m_insert_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -552,7 +552,7 @@ f_LayerManager__m_insert_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_append_1__pO: ; jsig II>I
+f_LayerManager__m_append_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -599,7 +599,7 @@ f_LayerManager__m_append_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_appendAt_2__pOI: ; jsig III>I
+f_LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -650,7 +650,7 @@ f_LayerManager__m_appendAt_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_remove_1__pO: ; jsig II>I
+f_LayerManager__m_remove_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -832,7 +832,7 @@ f_LayerManager__m_cleanup_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManager__m_paint_3__pOII: ; jsig IIII>I
+f_LayerManager__m_paint_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

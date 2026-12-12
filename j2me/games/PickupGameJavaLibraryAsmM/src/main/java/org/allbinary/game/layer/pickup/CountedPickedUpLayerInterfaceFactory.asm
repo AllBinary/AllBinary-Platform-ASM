@@ -204,7 +204,7 @@ f_CountedPickedUpLayerInterfaceFactory__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII: ; jsig IIIII>I
+f_CountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

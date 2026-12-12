@@ -260,7 +260,7 @@ f_CountedLayerInterfaceFactoryPart__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO: ; jsig II>I
+f_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -345,7 +345,7 @@ f_CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayerInterfaceFactoryPart__m_init_2__pIO: ; jsig III>I
+f_CountedLayerInterfaceFactoryPart__m_init_2__pIO__xint_CountedPickedUpLayerInterfaceFactory: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -379,7 +379,7 @@ f_CountedLayerInterfaceFactoryPart__m_init_2__pIO: ; jsig III>I
     pop rbp
     ret
 ; jstr 041b17b5a75c10c9916b 58 78 111 32 109 111 114 101 32 108 101 102 116 46 32 67 111 117 108 100 32 117 115 101 32 97 32 108 105 115 116 101 110 101 114 32 116 111 32 97 117 116 111 109 97 116 105 99 97 108 108 121 32 114 101 109 111 118 101
-f_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII: ; jsig IIIII>I
+f_CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII__xABHashtable_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -525,7 +525,7 @@ f_CountedLayerInterfaceFactoryPart__m_setTotal_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayerInterfaceFactoryPart__m_paint_1__pO: ; jsig II>I
+f_CountedLayerInterfaceFactoryPart__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -555,7 +555,7 @@ f_CountedLayerInterfaceFactoryPart__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO: ; jsig II>I
+f_CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -582,7 +582,7 @@ f_CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO: ; jsig II>I
+f_CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -658,7 +658,7 @@ f_CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0:
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO: ; jsig II>I
+f_CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO__xCountedPickedUpLayerInterfaceFactory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

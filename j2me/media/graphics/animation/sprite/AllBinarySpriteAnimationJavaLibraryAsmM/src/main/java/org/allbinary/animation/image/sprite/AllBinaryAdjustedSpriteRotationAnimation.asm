@@ -132,7 +132,7 @@ f_AllBinaryAdjustedSpriteRotationAnimation__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_AllBinaryAdjustedSpriteRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

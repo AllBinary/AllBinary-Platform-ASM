@@ -120,7 +120,7 @@ f_OpenGLProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLProcessor__m_process_1__pO: ; jsig II>I
+f_OpenGLProcessor__m_process_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

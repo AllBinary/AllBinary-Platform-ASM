@@ -352,7 +352,7 @@ f_SimultaneousCompoundIndexedAnimation__m_previousFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA: ; jsig II>I
+f_SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -448,7 +448,7 @@ f_SimultaneousCompoundIndexedAnimation__m_nextFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -537,7 +537,7 @@ f_SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -643,7 +643,7 @@ f_SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA: ; jsig II>I
+f_SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

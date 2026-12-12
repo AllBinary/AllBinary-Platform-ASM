@@ -406,7 +406,7 @@ f_DiveAndDirectionalTrackingAI__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_DiveAndDirectionalTrackingAI__m_processAI_1__pO: ; jsig II>I
+f_DiveAndDirectionalTrackingAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -574,7 +574,7 @@ f_DiveAndDirectionalTrackingAI__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DiveAndDirectionalTrackingAI__m_target_1__pO: ; jsig II>I
+f_DiveAndDirectionalTrackingAI__m_target_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -2098,7 +2098,7 @@ f_DiveAndDirectionalTrackingAI__m_isBeyondTarget_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DiveAndDirectionalTrackingAI__m_onEvent_1__pO: ; jsig II>I
+f_DiveAndDirectionalTrackingAI__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2129,7 +2129,7 @@ f_DiveAndDirectionalTrackingAI__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DiveAndDirectionalTrackingAI__m_onMovement_1__pO: ; jsig II>I
+f_DiveAndDirectionalTrackingAI__m_onMovement_1__pO__xTrackingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2159,7 +2159,7 @@ f_DiveAndDirectionalTrackingAI__m_onMovement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO: ; jsig II>I
+f_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2220,7 +2220,7 @@ f_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO: ; jsig II>I
+f_DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

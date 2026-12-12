@@ -212,7 +212,7 @@ f_GameConfigurationSingleton__m_getOptionsBasicArrayList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfigurationSingleton__m_add_1__pO: ; jsig II>I
+f_GameConfigurationSingleton__m_add_1__pO__xGameConfiguration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

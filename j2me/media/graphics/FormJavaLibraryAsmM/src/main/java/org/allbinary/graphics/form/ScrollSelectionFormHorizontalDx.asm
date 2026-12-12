@@ -113,7 +113,7 @@ f_ScrollSelectionFormHorizontalDx__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII: ; jsig IIIII>I
+f_ScrollSelectionFormHorizontalDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

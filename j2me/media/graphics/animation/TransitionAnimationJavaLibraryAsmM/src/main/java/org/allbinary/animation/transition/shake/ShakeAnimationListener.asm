@@ -133,7 +133,7 @@ f_ShakeAnimationListener__m_onLargeShakeEvent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShakeAnimationListener__m_onShakeEvent_1__pO: ; jsig II>I
+f_ShakeAnimationListener__m_onShakeEvent_1__pO__xShakeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

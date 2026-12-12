@@ -350,7 +350,7 @@ f_LayerManagerLogging__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerLogging__m_append_1__pO: ; jsig II>I
+f_LayerManagerLogging__m_append_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -438,7 +438,7 @@ f_LayerManagerLogging__m_append_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerLogging__m_appendAt_2__pOI: ; jsig III>I
+f_LayerManagerLogging__m_appendAt_2__pOI__xAllBinaryLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -539,7 +539,7 @@ f_LayerManagerLogging__m_appendAt_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerLogging__m_remove_1__pO: ; jsig II>I
+f_LayerManagerLogging__m_remove_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -717,7 +717,7 @@ f_LayerManagerLogging__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerLogging__m_removeResult_3__pOOZ: ; jsig IIII>I
+f_LayerManagerLogging__m_removeResult_3__pOOZ__xLayerManager_AllBinaryLayer_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -993,7 +993,7 @@ f_LayerManagerLogging__m_removeResult_3__pOOZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerLogging__m_log_1__pO: ; jsig II>I
+f_LayerManagerLogging__m_log_1__pO__xLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

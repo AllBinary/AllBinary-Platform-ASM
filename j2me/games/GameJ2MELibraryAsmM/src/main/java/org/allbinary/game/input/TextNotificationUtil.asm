@@ -205,7 +205,7 @@ f_TextNotificationUtil__m_fireError_1__pS: ; jsig II>I
     push rax
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -248,7 +248,7 @@ f_TextNotificationUtil__m_fireNew_1__pS: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -291,7 +291,7 @@ f_TextNotificationUtil__m_fireSuccess_1__pS: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -158,7 +158,7 @@ f_CaptionAnimation__m_nextFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_CaptionAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -277,7 +277,7 @@ f_CaptionAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_CaptionAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

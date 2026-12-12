@@ -199,7 +199,7 @@ f_AnalogControllerHelper__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogControllerHelper__m_right_2__pOI: ; jsig III>I
+f_AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -261,7 +261,7 @@ f_AnalogControllerHelper__m_right_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogControllerHelper__m_left_2__pOI: ; jsig III>I
+f_AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -323,7 +323,7 @@ f_AnalogControllerHelper__m_left_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogControllerHelper__m_up_2__pOI: ; jsig III>I
+f_AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -385,7 +385,7 @@ f_AnalogControllerHelper__m_up_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogControllerHelper__m_down_2__pOI: ; jsig III>I
+f_AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

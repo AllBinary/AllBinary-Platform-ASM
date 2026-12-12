@@ -311,7 +311,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO: ; jsig III>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_appendTouchButtonInput_2__pSO__xString_TouchButtonInput: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -619,7 +619,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndNotFired_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -650,7 +650,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired_1__pO: ; jsig II>
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -681,7 +681,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFired2_1__pO: ; jsig II
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -712,7 +712,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_releaseAndFiredAssociated_1__pO: 
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -743,7 +743,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndFired_1__pO: ; jsig II>
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_pressedAndNotFired_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -856,7 +856,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_removeAt_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -938,7 +938,7 @@ f_CurrentlyPressedTouchButtonSingletonDebug__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO: ; jsig II>I
+f_CurrentlyPressedTouchButtonSingletonDebug__m_add_1__pO__xTouchButtonInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

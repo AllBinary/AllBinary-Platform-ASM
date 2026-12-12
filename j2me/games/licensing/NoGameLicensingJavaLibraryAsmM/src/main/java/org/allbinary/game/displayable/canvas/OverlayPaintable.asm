@@ -200,7 +200,7 @@ f_OverlayPaintable__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OverlayPaintable__m_paint_1__pO: ; jsig II>I
+f_OverlayPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

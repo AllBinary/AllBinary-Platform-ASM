@@ -142,7 +142,7 @@ f_ItemPaintableFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ItemPaintableFactory__m_getInstanceItemPaintable_1__pO: ; jsig II>I
+f_ItemPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

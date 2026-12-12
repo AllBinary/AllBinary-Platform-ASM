@@ -132,7 +132,7 @@ f_PickupLayer__init_7: ; jsig IIIIIIII>I
     call f_jm_createBehavior_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCollidableInferface_1__hU ; jsig II>I
+    call f_jm_setCollidableInferface_1__hU__xCollidableBaseBehavior ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -231,7 +231,7 @@ f_PickupLayer__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupLayer__m_init_2__pOO: ; jsig III>I
+f_PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -301,7 +301,7 @@ f_PickupLayer__m_initXYZ_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupLayer__m_paint_1__pO: ; jsig II>I
+f_PickupLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -375,7 +375,7 @@ f_PickupLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupLayer__m_paintThreed_1__pO: ; jsig II>I
+f_PickupLayer__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -573,7 +573,7 @@ f_PickupLayer__m_getDamage_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupLayer__m_set_1__pO: ; jsig II>I
+f_PickupLayer__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

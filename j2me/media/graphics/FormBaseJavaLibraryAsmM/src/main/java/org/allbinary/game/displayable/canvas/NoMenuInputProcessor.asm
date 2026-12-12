@@ -151,7 +151,7 @@ f_NoMenuInputProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
+f_NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -164,7 +164,7 @@ f_NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
+f_NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -177,7 +177,7 @@ f_NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoMenuInputProcessor__m_onMotionGestureEvent_1__pO: ; jsig II>I
+f_NoMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

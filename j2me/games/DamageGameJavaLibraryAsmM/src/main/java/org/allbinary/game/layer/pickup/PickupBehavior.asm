@@ -213,7 +213,7 @@ f_PickupBehavior__new_2: ; jsig II>I
     pop rbp
     ret
 ; jstr 4be1da87ef5671266fbb 8 100 111 80 105 99 107 117 112
-f_PickupBehavior__m_doPickup_1__pO: ; jsig II>I
+f_PickupBehavior__m_doPickup_1__pO__xPickupProcessorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -329,7 +329,7 @@ f_PickupBehavior__m_doPickup_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 4be1da87ef5671266fbb 8 100 111 80 105 99 107 117 112
-f_PickupBehavior__m_doPickupLayer_1__pO: ; jsig II>I
+f_PickupBehavior__m_doPickupLayer_1__pO__xPickedUpLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -615,7 +615,7 @@ f_PickupBehavior__m_doPickupLayer_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupBehavior__m_add_1__pO: ; jsig II>I
+f_PickupBehavior__m_add_1__pO__xCountedPickedUpLayerInterfaceFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -667,7 +667,7 @@ f_PickupBehavior__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupBehavior__m_addAt_2__pOI: ; jsig III>I
+f_PickupBehavior__m_addAt_2__pOI__xCountedPickedUpLayerInterfaceFactoryInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -731,7 +731,7 @@ f_PickupBehavior__m_addAt_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA: ; jsig II>I
+f_PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA__xPickedUpLayerTypeA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80

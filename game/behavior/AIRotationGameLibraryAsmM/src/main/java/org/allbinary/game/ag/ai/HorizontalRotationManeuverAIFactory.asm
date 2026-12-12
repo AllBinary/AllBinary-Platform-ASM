@@ -103,7 +103,7 @@ f_HorizontalRotationManeuverAIFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

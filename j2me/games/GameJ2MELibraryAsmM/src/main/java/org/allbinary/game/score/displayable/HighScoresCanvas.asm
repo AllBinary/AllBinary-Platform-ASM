@@ -303,7 +303,7 @@ f_HighScoresCanvas__init_6: ; jsig IIIIIII>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -323,7 +323,7 @@ f_HighScoresCanvas__init_6: ; jsig IIIIIII>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -343,7 +343,7 @@ f_HighScoresCanvas__init_6: ; jsig IIIIIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_getInstance_2__hUZ ; jsig III>I
+    call f_jm_getInstance_2__hUZ__xBasicColor_boolean ; jsig III>I
     add rsp, 24
     push rax
     call f_HighScoresCanvas__uset_colorFillPaintable ; jsig II>I
@@ -529,7 +529,7 @@ f_HighScoresCanvas__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvas__m_initCommands_1__pO: ; jsig II>I
+f_HighScoresCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -665,7 +665,7 @@ f_HighScoresCanvas__m_close_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvas__m_paint_1__pO: ; jsig II>I
+f_HighScoresCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -875,7 +875,7 @@ f_HighScoresCanvas__m_getHighScoresPaintable_0: ; jsig I>I
     ret
 ; jstr 5ad080838834e5db4fb0 18 115 101 116 72 105 103 104 83 99 111 114 101 115 65 114 114 97 121
 ; jstr 5ad080838834e5db4fb0 18 115 101 116 72 105 103 104 83 99 111 114 101 115 65 114 114 97 121
-f_HighScoresCanvas__m_setHighScoresArray_1__pA: ; jsig II>I
+f_HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -971,7 +971,7 @@ f_HighScoresCanvas__m_setHighScoresArray_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setHighScoresArray_1__hA ; jsig II>I
+    call f_jm_setHighScoresArray_1__hA__xHighScoresA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1083,7 +1083,7 @@ f_HighScoresCanvas__m_setHighScoresArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvas__m_updateCommand_1__pO: ; jsig II>I
+f_HighScoresCanvas__m_updateCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1263,7 +1263,7 @@ f_HighScoresCanvas__m_updateCommand_1__pO: ; jsig II>I
     push rax
     call f_NullHighScoresSingletonFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setHighScores_1__hU ; jsig II>I
+    call f_jm_setHighScores_1__hU__xHighScores ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1423,7 +1423,7 @@ f_HighScoresCanvas__m_getGameInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvas__m_setPaintable_1__pO: ; jsig II>I
+f_HighScoresCanvas__m_setPaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

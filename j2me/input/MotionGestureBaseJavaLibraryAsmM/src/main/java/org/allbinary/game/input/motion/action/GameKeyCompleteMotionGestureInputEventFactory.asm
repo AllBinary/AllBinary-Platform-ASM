@@ -173,7 +173,7 @@ f_GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO: ; jsig II>I
+f_GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO__xGameKeyCompleteMotionGestureInputEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

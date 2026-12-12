@@ -109,7 +109,7 @@ f_CollidableNeverCollideBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableNeverCollideBehavior__m_isCollision_2__pOO: ; jsig III>I
+f_CollidableNeverCollideBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -126,7 +126,7 @@ f_CollidableNeverCollideBehavior__m_isCollision_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableNeverCollideBehavior__m_collide_2__pOO: ; jsig III>I
+f_CollidableNeverCollideBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -141,7 +141,7 @@ f_CollidableNeverCollideBehavior__m_collide_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableNeverCollideBehavior__m_collideInterface_2__pOO: ; jsig III>I
+f_CollidableNeverCollideBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -156,7 +156,7 @@ f_CollidableNeverCollideBehavior__m_collideInterface_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
+f_CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

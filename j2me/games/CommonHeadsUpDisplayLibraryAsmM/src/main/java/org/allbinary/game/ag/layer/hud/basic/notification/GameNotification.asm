@@ -200,7 +200,7 @@ f_GameNotification__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GameNotification__m_add_3__pSOO: ; jsig IIII>I
+f_GameNotification__m_add_3__pSOO__xString_Integer_BasicColor: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

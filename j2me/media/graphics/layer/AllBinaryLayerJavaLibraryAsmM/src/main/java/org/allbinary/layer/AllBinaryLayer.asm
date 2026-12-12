@@ -545,7 +545,7 @@ f_AllBinaryLayer__m_isVisible_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryLayer__m_paint_1__pO: ; jsig II>I
+f_AllBinaryLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -572,7 +572,7 @@ f_AllBinaryLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryLayer__m_onChangeEvent_1__pO: ; jsig II>I
+f_AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -585,7 +585,7 @@ f_AllBinaryLayer__m_onChangeEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryLayer__m_paintThreed_1__pO: ; jsig II>I
+f_AllBinaryLayer__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -781,7 +781,7 @@ f_AllBinaryLayer__m_getViewPosition_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryLayer__m_setViewPosition_1__pO: ; jsig II>I
+f_AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -900,7 +900,7 @@ f_AllBinaryLayer__m_getMultiPlayerType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryLayer__m_toStringAppend_1__pO: ; jsig II>I
+f_AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -979,10 +979,7 @@ f_AllBinaryLayer__m_toStringAppend_1__pO: ; jsig II>I
     push qword [rbp-8]
     call f_AllBinaryLayer__sget_TYPE ; jsig >I
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

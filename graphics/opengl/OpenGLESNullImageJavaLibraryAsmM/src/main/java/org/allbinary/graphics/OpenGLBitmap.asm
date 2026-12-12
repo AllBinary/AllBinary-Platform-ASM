@@ -99,7 +99,7 @@ f_OpenGLBitmap__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLBitmap__m_getPixels_7__pAIIIIII: ; jsig IIIIIIII>I
+f_OpenGLBitmap__m_getPixels_7__pAIIIIII__xintA_int_int_int_int_int_int: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -124,7 +124,7 @@ f_OpenGLBitmap__m_getPixels_7__pAIIIIII: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLBitmap__m_setPixels_7__pAIIIIII: ; jsig IIIIIIII>I
+f_OpenGLBitmap__m_setPixels_7__pAIIIIII__xintA_int_int_int_int_int_int: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

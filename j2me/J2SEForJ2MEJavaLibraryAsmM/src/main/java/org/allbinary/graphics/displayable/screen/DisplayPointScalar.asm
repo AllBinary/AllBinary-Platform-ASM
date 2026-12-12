@@ -173,7 +173,7 @@ f_DisplayPointScalar__m_processY_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DisplayPointScalar__m_process_1__pO: ; jsig II>I
+f_DisplayPointScalar__m_process_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

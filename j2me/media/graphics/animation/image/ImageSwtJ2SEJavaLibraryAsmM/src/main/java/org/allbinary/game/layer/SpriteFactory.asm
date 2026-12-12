@@ -158,7 +158,7 @@ f_SpriteFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SpriteFactory__m_createSprite_3__pOII: ; jsig IIII>I
+f_SpriteFactory__m_createSprite_3__pOII__xImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

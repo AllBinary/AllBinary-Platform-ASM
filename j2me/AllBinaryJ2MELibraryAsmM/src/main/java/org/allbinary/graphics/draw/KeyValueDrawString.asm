@@ -155,7 +155,7 @@ f_KeyValueDrawString__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyValueDrawString__m_updateMeasurement_1__pO: ; jsig II>I
+f_KeyValueDrawString__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -232,7 +232,7 @@ f_KeyValueDrawString__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyValueDrawString__m_paint_2__pOI: ; jsig III>I
+f_KeyValueDrawString__m_paint_2__pOI__xGraphics_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

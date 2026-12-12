@@ -180,7 +180,7 @@ f_DownKeyEventHandlerBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_addListener_1__pO: ; jsig II>I
+f_DownKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -265,7 +265,7 @@ f_DownKeyEventHandlerBase__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
+f_DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -309,7 +309,7 @@ f_DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_removeListener_1__pO: ; jsig II>I
+f_DownKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -353,7 +353,7 @@ f_DownKeyEventHandlerBase__m_removeListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_fireEventI_1__pO: ; jsig II>I
+f_DownKeyEventHandlerBase__m_fireEventI_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -631,7 +631,7 @@ f_DownKeyEventHandlerBase__m_fireEventI_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: ; jsig II>I
+f_DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -921,7 +921,7 @@ f_DownKeyEventHandlerBase__m_fireEventForGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_processI_2__pOO: ; jsig III>I
+f_DownKeyEventHandlerBase__m_processI_2__pOO__xInteger_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -952,7 +952,7 @@ f_DownKeyEventHandlerBase__m_processI_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandlerBase__m_processEvent_2__pOO: ; jsig III>I
+f_DownKeyEventHandlerBase__m_processEvent_2__pOO__xGameKeyEvent_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

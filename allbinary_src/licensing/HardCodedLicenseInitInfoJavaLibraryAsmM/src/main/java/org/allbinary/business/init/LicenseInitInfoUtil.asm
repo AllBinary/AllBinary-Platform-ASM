@@ -233,7 +233,7 @@ f_LicenseInitInfoUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LicenseInitInfoUtil__m_write_1__pO: ; jsig II>I
+f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

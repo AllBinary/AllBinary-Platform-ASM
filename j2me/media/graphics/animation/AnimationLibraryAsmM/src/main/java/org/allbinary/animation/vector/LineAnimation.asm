@@ -449,7 +449,7 @@ f_LineAnimation__m_setPosition_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LineAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_LineAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -568,7 +568,7 @@ f_LineAnimation__m_getBasicColorP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LineAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_LineAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

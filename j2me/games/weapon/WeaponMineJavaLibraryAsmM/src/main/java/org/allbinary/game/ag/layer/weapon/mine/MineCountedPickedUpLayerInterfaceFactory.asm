@@ -273,7 +273,7 @@ f_MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII: ; jsig IIIII>I
+f_MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

@@ -2038,7 +2038,7 @@ f_OpenGLConfiguration__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLConfiguration__m_update_2__pOZ: ; jsig III>I
+f_OpenGLConfiguration__m_update_2__pOZ__xFeature_boolean: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2639,7 +2639,7 @@ f_OpenGLConfiguration__m_isOpenGL_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLConfiguration__m_setImageColor_1__pO: ; jsig II>I
+f_OpenGLConfiguration__m_setImageColor_1__pO__xOpenGLFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2670,7 +2670,7 @@ f_OpenGLConfiguration__m_getImageColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLConfiguration__m_setColor_1__pO: ; jsig II>I
+f_OpenGLConfiguration__m_setColor_1__pO__xOpenGLFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2701,7 +2701,7 @@ f_OpenGLConfiguration__m_getColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLConfiguration__m_setVersionSelector_1__pO: ; jsig II>I
+f_OpenGLConfiguration__m_setVersionSelector_1__pO__xOpenGLFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2732,7 +2732,7 @@ f_OpenGLConfiguration__m_getVersionSelector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLConfiguration__m_setType_1__pO: ; jsig II>I
+f_OpenGLConfiguration__m_setType_1__pO__xOpenGLFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

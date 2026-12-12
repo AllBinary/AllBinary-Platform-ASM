@@ -159,7 +159,7 @@ f_StreamUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_StreamUtil__m_get_3__pOOA: ; jsig IIII>I
+f_StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -182,7 +182,7 @@ f_StreamUtil__m_get_3__pOOA: ; jsig IIII>I
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_read_3__hAII ; jsig IIII>I
+    call f_jm_read_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -212,7 +212,7 @@ f_StreamUtil__m_get_3__pOOA: ; jsig IIII>I
     push qword [rbp-24]
     push 0
     push qword [rbp-32]
-    call f_jm_write_3__hAII ; jsig IIII>I
+    call f_jm_write_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -244,7 +244,7 @@ f_StreamUtil__m_get_3__pOOA: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_StreamUtil__m_getByteArray_3__pOOA: ; jsig IIII>I
+f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -261,7 +261,7 @@ f_StreamUtil__m_getByteArray_3__pOOA: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -353,7 +353,7 @@ f_StreamUtil__m_getByteArray_3__pOOA: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_StreamUtil__m_close_1__pO: ; jsig II>I
+f_StreamUtil__m_close_1__pO__xCloseable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

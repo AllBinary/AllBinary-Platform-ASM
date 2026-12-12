@@ -119,7 +119,7 @@ f_GLHolder__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GLHolder__m_runOnSurfaceCreated_1__pO: ; jsig II>I
+f_GLHolder__m_runOnSurfaceCreated_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -132,7 +132,7 @@ f_GLHolder__m_runOnSurfaceCreated_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GLHolder__m_runOnSurfaceChanged_3__pOII: ; jsig IIII>I
+f_GLHolder__m_runOnSurfaceChanged_3__pOII__xAny_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -149,7 +149,7 @@ f_GLHolder__m_runOnSurfaceChanged_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GLHolder__m_run_1__pO: ; jsig II>I
+f_GLHolder__m_run_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

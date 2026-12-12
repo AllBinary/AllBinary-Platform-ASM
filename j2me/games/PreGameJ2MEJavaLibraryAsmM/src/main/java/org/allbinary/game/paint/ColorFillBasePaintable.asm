@@ -141,7 +141,7 @@ f_ColorFillBasePaintable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorFillBasePaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_ColorFillBasePaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -223,7 +223,7 @@ f_ColorFillBasePaintable__m_setColor_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorFillBasePaintable__m_paint_1__pO: ; jsig II>I
+f_ColorFillBasePaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

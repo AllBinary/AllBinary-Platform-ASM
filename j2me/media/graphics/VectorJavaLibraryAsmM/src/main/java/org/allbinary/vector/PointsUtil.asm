@@ -142,7 +142,7 @@ f_PointsUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsUtil__m_adjustXY_3__pAII: ; jsig IIII>I
+f_PointsUtil__m_adjustXY_3__pAII__xintAAA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -447,7 +447,7 @@ f_PointsUtil__m_adjustXY_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsUtil__m_adjust_2__pAI: ; jsig III>I
+f_PointsUtil__m_adjust_2__pAI__xintAA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -459,7 +459,7 @@ f_PointsUtil__m_adjust_2__pAI: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-16]
-    call f_jm_adjust_3__hAII ; jsig IIII>I
+    call f_jm_adjust_3__hAII__xintAA_int_int ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0
@@ -469,7 +469,7 @@ f_PointsUtil__m_adjust_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsUtil__m_adjust_3__pAII: ; jsig IIII>I
+f_PointsUtil__m_adjust_3__pAII__xintAA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

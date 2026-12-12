@@ -222,7 +222,7 @@ f_DemoGameMidlet__m_createDemoGameCanvasRunnableInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DemoGameMidlet__m_createGameCanvasRunnable_1__pO: ; jsig II>I
+f_DemoGameMidlet__m_createGameCanvasRunnable_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

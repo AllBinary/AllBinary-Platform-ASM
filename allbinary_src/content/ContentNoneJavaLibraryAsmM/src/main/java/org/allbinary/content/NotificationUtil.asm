@@ -142,7 +142,7 @@ f_NotificationUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NotificationUtil__m_notify_3__pOSS: ; jsig IIII>I
+f_NotificationUtil__m_notify_3__pOSS__xCommand_String_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

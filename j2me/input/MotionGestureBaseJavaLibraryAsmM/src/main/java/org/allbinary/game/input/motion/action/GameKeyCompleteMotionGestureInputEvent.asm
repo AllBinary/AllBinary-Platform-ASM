@@ -248,7 +248,7 @@ f_GameKeyCompleteMotionGestureInputEvent__m_update_0: ; jsig I>I
     call f_jm_getInstance_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setGameKey_1__hU ; jsig II>I
+    call f_jm_setGameKey_1__hU__xGameKey ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -272,7 +272,7 @@ f_GameKeyCompleteMotionGestureInputEvent__m_update_0: ; jsig I>I
     call f_jm_getInstanceForInput_2__hOO ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setGameKeyEvent_1__hU ; jsig II>I
+    call f_jm_setGameKeyEvent_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -358,7 +358,7 @@ f_GameKeyCompleteMotionGestureInputEvent__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO: ; jsig II>I
+f_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -389,7 +389,7 @@ f_GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO: ; jsig II>I
+f_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -142,7 +142,7 @@ f_PostGameCommandFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PostGameCommandFactory__m_addCommands_1__pO: ; jsig II>I
+f_PostGameCommandFactory__m_addCommands_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

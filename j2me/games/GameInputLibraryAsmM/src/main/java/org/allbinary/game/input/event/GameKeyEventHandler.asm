@@ -276,7 +276,7 @@ f_GameKeyEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyEventHandler__m_addListenerForPlayer_2__pOI: ; jsig III>I
+f_GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -378,7 +378,7 @@ f_GameKeyEventHandler__m_addListenerForPlayer_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyEventHandler__m_addListener_1__pO: ; jsig II>I
+f_GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -470,7 +470,7 @@ f_GameKeyEventHandler__m_addListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

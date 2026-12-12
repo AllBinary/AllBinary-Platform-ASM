@@ -131,7 +131,7 @@ f_DelayedConstantVelocityMovement__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DelayedConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
+f_DelayedConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -148,7 +148,7 @@ f_DelayedConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_DelayedConstantVelocityMovement__m_process_1__pO: ; jsig II>I
+f_DelayedConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

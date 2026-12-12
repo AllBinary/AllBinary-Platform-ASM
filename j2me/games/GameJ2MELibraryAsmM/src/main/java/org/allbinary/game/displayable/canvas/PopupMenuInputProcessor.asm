@@ -174,7 +174,7 @@ f_PopupMenuInputProcessor__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PopupMenuInputProcessor__m_init_1__pO: ; jsig II>I
+f_PopupMenuInputProcessor__m_init_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -605,7 +605,7 @@ f_PopupMenuInputProcessor__m_processMotionInputs_0: ; jsig I>I
     pop rbp
     ret
 ; jstr a55b4b391ed5edecbd41 14 69 120 99 101 112 116 105 111 110 58 32 66 117 103
-f_PopupMenuInputProcessor__m_processMotionInput_1__pO: ; jsig II>I
+f_PopupMenuInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

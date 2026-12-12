@@ -121,7 +121,7 @@ f_HealLayer__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HealLayer__m_paint_1__pO: ; jsig II>I
+f_HealLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -136,7 +136,7 @@ f_HealLayer__m_paint_1__pO: ; jsig II>I
     ret
 ; jstr 3aadde9aa20f07e2a352 46 72 101 97 108 32 97 116 116 101 109 112 116 32 111 110 32 100 101 97 100 58 32 68 111 101 115 32 110 111 116 32 99 117 114 114 101 110 116 108 121 32 111 99 99 117 114
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_HealLayer__m_visit_1__pO: ; jsig II>I
+f_HealLayer__m_visit_1__pO__xHealthInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

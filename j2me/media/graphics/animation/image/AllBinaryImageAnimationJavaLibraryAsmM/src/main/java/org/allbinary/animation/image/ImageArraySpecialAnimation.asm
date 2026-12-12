@@ -388,7 +388,7 @@ f_ImageArraySpecialAnimation__m_isComplete_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArraySpecialAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_ImageArraySpecialAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -263,7 +263,7 @@ f_MineWeaponResources__init_0: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_BasicGameResources__m_init_2__hSA ; jsig III>I
+    call f_BasicGameResources__m_init_2__hSA__xString_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

@@ -245,7 +245,7 @@ f_TouchButtonFactory__m_defaultList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonFactory__m_toggle_2__pZO: ; jsig III>I
+f_TouchButtonFactory__m_toggle_2__pZO__xboolean_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -355,7 +355,7 @@ f_TouchButtonFactory__m_toggle_2__pZO: ; jsig III>I
     pop rbp
     ret
 ; jstr 122d466c6edd16de518e 9 78 117 108 108 32 76 105 115 116
-f_TouchButtonFactory__m_setList_1__pO: ; jsig II>I
+f_TouchButtonFactory__m_setList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

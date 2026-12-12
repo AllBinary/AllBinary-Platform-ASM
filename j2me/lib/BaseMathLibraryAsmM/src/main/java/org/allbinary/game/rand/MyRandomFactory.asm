@@ -307,7 +307,7 @@ f_MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyRandomFactory__m_shuffle_1__pA: ; jsig II>I
+f_MyRandomFactory__m_shuffle_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -324,7 +324,7 @@ f_MyRandomFactory__m_shuffle_1__pA: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_shuffleTotal_2__hAI ; jsig III>I
+    call f_jm_shuffleTotal_2__hAI__xintA_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -343,7 +343,7 @@ f_MyRandomFactory__m_shuffle_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyRandomFactory__m_shuffleTotal_2__pAI: ; jsig III>I
+f_MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -485,7 +485,7 @@ f_MyRandomFactory__m_shuffleTotal_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyRandomFactory__m_shuffle2_2__pAA: ; jsig III>I
+f_MyRandomFactory__m_shuffle2_2__pAA__xintA_intA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -505,7 +505,7 @@ f_MyRandomFactory__m_shuffle2_2__pAA: ; jsig III>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_shuffle2Total_3__hAAI ; jsig IIII>I
+    call f_jm_shuffle2Total_3__hAAI__xintA_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -524,7 +524,7 @@ f_MyRandomFactory__m_shuffle2_2__pAA: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyRandomFactory__m_shuffle2Total_3__pAAI: ; jsig IIII>I
+f_MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -968,7 +968,7 @@ f_MyRandomFactory__s_main_1__pA: ; jsig I>I
     push qword [rbp-16]
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_shuffle2_2__hAA ; jsig III>I
+    call f_jm_shuffle2_2__hAA__xintA_intA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

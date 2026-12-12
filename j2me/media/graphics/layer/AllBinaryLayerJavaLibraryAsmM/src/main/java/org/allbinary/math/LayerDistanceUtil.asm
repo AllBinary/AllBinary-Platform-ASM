@@ -158,7 +158,7 @@ f_LayerDistanceUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerDistanceUtil__m_getDistance_2__pOO: ; jsig III>I
+f_LayerDistanceUtil__m_getDistance_2__pOO__xAllBinaryLayer_AllBinaryLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -288,7 +288,7 @@ f_LayerDistanceUtil__m_getDistance_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerDistanceUtil__m_getDistance3D_2__pOO: ; jsig III>I
+f_LayerDistanceUtil__m_getDistance3D_2__pOO__xAllBinaryLayer_AllBinaryLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -475,7 +475,7 @@ f_LayerDistanceUtil__m_getDistance3D_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerDistanceUtil__m_getDistanceAt_2__pOO: ; jsig III>I
+f_LayerDistanceUtil__m_getDistanceAt_2__pOO__xAllBinaryLayer_GPoint: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

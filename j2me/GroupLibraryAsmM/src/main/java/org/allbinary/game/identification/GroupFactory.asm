@@ -297,7 +297,7 @@ f_GroupFactory__m_getNextGroupByName_1__pS: ; jsig II>I
     pop rbp
     ret
 ; jstr c421f4ced73caa42e48a 5 84 101 97 109 32
-f_GroupFactory__m_init_2__pIA: ; jsig III>I
+f_GroupFactory__m_init_2__pIA__xshort_StringA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

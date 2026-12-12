@@ -128,7 +128,7 @@ f_LayerProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
+f_LayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -167,7 +167,7 @@ f_LayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerProcessor__m_isProcessorLayer_1__pO: ; jsig II>I
+f_LayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -216,7 +216,7 @@ f_LayerProcessor__m_getLayerManager_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerProcessor__m_process_1__pO: ; jsig II>I
+f_LayerProcessor__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

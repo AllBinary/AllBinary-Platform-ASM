@@ -233,7 +233,7 @@ f_ResourceUtil__m_setLoadingPaths_2__pSS: ; jsig III>I
     ret
 ; jstr 02a9d31d4de8db9583d0 17 82 101 115 111 117 114 99 101 32 76 111 97 100 101 114 58 32
 ; jstr 205946cd36297f78f60d 14 115 101 116 67 108 97 115 115 76 111 97 100 101 114
-f_ResourceUtil__m_setClassLoader_1__pO: ; jsig II>I
+f_ResourceUtil__m_setClassLoader_1__pO__xClassLoader: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -254,7 +254,10 @@ f_ResourceUtil__m_setClassLoader_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -453,7 +456,7 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     jmp .ret
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -554,7 +557,7 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
+f_ResourceUtil__m_addResource_2__pSO__xString_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

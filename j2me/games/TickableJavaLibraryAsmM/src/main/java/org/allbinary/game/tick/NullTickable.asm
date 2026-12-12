@@ -162,7 +162,7 @@ f_NullTickable__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullTickable__m_processTick_1__pO: ; jsig II>I
+f_NullTickable__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

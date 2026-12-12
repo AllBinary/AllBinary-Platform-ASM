@@ -134,7 +134,7 @@ f_NumberTextFieldItemValidator__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberTextFieldItemValidator__m_isNumberValid_1__pO: ; jsig II>I
+f_NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -152,7 +152,7 @@ f_NumberTextFieldItemValidator__m_isNumberValid_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberTextFieldItemValidator__m_toNumberVector_1__pO: ; jsig II>I
+f_NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

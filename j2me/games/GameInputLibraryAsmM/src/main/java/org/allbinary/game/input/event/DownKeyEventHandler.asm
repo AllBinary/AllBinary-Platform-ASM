@@ -379,7 +379,7 @@ f_DownKeyEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
+f_DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -475,7 +475,7 @@ f_DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownKeyEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_DownKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

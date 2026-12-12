@@ -230,7 +230,7 @@ f_GameFeatureUtil__s_getInstance_0: ; jsig >I
 ; jstr e8de1e4b5b9fe6d32bd2 21 115 101 108 101 99 116 101 100 65 114 114 97 121 95 114 101 116 117 114 110 91
 ; jstr 00dd7e8cbb66dd9a380a 4 93 32 61 32
 ; jstr 114ee94849a7142135fd 24 77 117 108 116 105 112 108 101 32 84 111 116 97 108 32 67 104 111 105 99 101 115 58 32
-f_GameFeatureUtil__m_setDefault_1__pO: ; jsig II>I
+f_GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -282,7 +282,7 @@ f_GameFeatureUtil__m_setDefault_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_getSelectedFlags_1__hA ; jsig II>I
+    call f_jm_getSelectedFlags_1__hA__xbooleanA ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -617,7 +617,7 @@ f_GameFeatureUtil__m_setDefault_1__pO: ; jsig II>I
 ; jstr e8de1e4b5b9fe6d32bd2 21 115 101 108 101 99 116 101 100 65 114 114 97 121 95 114 101 116 117 114 110 91
 ; jstr 00dd7e8cbb66dd9a380a 4 93 32 61 32
 ; jstr 114ee94849a7142135fd 24 77 117 108 116 105 112 108 101 32 84 111 116 97 108 32 67 104 111 105 99 101 115 58 32
-f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
+f_GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -669,7 +669,7 @@ f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_getSelectedFlags_1__hA ; jsig II>I
+    call f_jm_getSelectedFlags_1__hA__xbooleanA ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1011,7 +1011,7 @@ f_GameFeatureUtil__m_updateMultiple_1__pO: ; jsig II>I
 ; jstr e8de1e4b5b9fe6d32bd2 21 115 101 108 101 99 116 101 100 65 114 114 97 121 95 114 101 116 117 114 110 91
 ; jstr 00dd7e8cbb66dd9a380a 4 93 32 61 32
 ; jstr 6ba580a83da235d3df07 28 69 120 99 108 117 115 105 118 101 32 84 111 116 97 108 32 67 104 111 105 99 101 115 58 32 49 61 61
-f_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO: ; jsig II>I
+f_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -1063,7 +1063,7 @@ f_GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_getSelectedFlags_1__hA ; jsig II>I
+    call f_jm_getSelectedFlags_1__hA__xbooleanA ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1611,7 +1611,7 @@ f_GameFeatureUtil__m_updateExclusive_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameFeatureUtil__m_updateExclusiveList_2__pOO: ; jsig III>I
+f_GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

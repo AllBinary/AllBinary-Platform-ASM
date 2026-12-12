@@ -97,7 +97,7 @@ f_BasicGameDemoPaintable__init_3: ; jsig IIII>I
     push qword [rbp+40]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setCurrentStatePaintable_1__hU ; jsig II>I
+    call f_jm_setCurrentStatePaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -247,7 +247,7 @@ f_BasicGameDemoPaintable__m_setState_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGameDemoPaintable__m_paint_1__pO: ; jsig II>I
+f_BasicGameDemoPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -291,7 +291,7 @@ f_BasicGameDemoPaintable__m_getHelpPaintableInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO: ; jsig II>I
+f_BasicGameDemoPaintable__m_setCurrentStatePaintable_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

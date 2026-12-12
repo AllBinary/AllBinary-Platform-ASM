@@ -424,7 +424,7 @@ f_Tokenizer__m_getInsideSep_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Tokenizer__m_getTokensFromString_2__pSO: ; jsig III>I
+f_Tokenizer__m_getTokensFromString_2__pSO__xString_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -568,7 +568,7 @@ f_Tokenizer__m_getTokensFromString_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_Tokenizer__m_getTokens_1__pO: ; jsig II>I
+f_Tokenizer__m_getTokens_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

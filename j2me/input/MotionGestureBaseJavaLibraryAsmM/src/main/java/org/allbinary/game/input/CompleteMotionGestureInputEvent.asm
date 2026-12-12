@@ -293,7 +293,7 @@ f_CompleteMotionGestureInputEvent__m_getName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO: ; jsig II>I
+f_CompleteMotionGestureInputEvent__m_setMotionGestureInput_1__pO__xMotionGestureInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

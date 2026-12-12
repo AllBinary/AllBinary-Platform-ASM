@@ -324,7 +324,7 @@ f_RotationAnimation__m_setFrame_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
+f_RotationAnimation__m_setFrameByDirection_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -369,7 +369,7 @@ f_RotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationAnimation__m_setFrameToAngle_1__pO: ; jsig II>I
+f_RotationAnimation__m_setFrameToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -396,7 +396,7 @@ f_RotationAnimation__m_setFrameToAngle_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationAnimation__m_adjustFrameToAngle_1__pO: ; jsig II>I
+f_RotationAnimation__m_adjustFrameToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

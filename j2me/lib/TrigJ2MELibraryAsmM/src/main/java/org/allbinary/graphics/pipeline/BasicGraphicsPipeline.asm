@@ -128,7 +128,7 @@ f_BasicGraphicsPipeline__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGraphicsPipeline__m_setInitMatrix_1__pO: ; jsig II>I
+f_BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -292,7 +292,7 @@ f_BasicGraphicsPipeline__m_translate_2__pII: ; jsig III>I
     call f_jm_createXY_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -342,7 +342,7 @@ f_BasicGraphicsPipeline__m_translate_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGraphicsPipeline__m_rotateToAngle_1__pO: ; jsig II>I
+f_BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

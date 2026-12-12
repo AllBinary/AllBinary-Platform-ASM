@@ -238,7 +238,7 @@ f_ImageSwtRotationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageSwtRotationUtil__m_getRotatedImage_2__pOI: ; jsig III>I
+f_ImageSwtRotationUtil__m_getRotatedImage_2__pOI__xSwtGraphicsImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -307,7 +307,7 @@ f_ImageSwtRotationUtil__m_getRotatedImage_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD: ; jsig IIIII>I
+f_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD__xSwtGraphicsImage_SwtGraphicsImage_GC_float: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -380,7 +380,7 @@ f_ImageSwtRotationUtil__m_getRotatedImage2_4__pOOOD: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageSwtRotationUtil__m_rotateImage_4__pOOOI: ; jsig IIIII>I
+f_ImageSwtRotationUtil__m_rotateImage_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -407,7 +407,7 @@ f_ImageSwtRotationUtil__m_rotateImage_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI: ; jsig IIIII>I
+f_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -434,7 +434,7 @@ f_ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageSwtRotationUtil__m_getRotatedImages_3__pOII: ; jsig IIII>I
+f_ImageSwtRotationUtil__m_getRotatedImages_3__pOII__xSwtGraphicsImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -545,7 +545,7 @@ f_ImageSwtRotationUtil__m_getRotatedImages_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageSwtRotationUtil__m_createSpriteImage_1__pA: ; jsig II>I
+f_ImageSwtRotationUtil__m_createSpriteImage_1__pA__xSwtGraphicsImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 104

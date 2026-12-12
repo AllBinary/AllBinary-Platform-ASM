@@ -104,7 +104,7 @@ f_AllBinaryLayerCircularPool__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI: ; jsig III>I
+f_AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__pOI__xAllBinaryLayerFactoryInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

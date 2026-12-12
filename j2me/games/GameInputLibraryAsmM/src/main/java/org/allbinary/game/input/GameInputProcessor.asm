@@ -143,7 +143,7 @@ f_GameInputProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputProcessor__m_processEvent_2__pOO: ; jsig III>I
+f_GameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -158,7 +158,7 @@ f_GameInputProcessor__m_processEvent_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputProcessor__m_processReleasedEvent_2__pOO: ; jsig III>I
+f_GameInputProcessor__m_processReleasedEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -173,7 +173,7 @@ f_GameInputProcessor__m_processReleasedEvent_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputProcessor__m_processAnalog_3__pOOI: ; jsig IIII>I
+f_GameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -190,7 +190,7 @@ f_GameInputProcessor__m_processAnalog_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputProcessor__m_process_2__pOO: ; jsig III>I
+f_GameInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -205,7 +205,7 @@ f_GameInputProcessor__m_process_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputProcessor__m_processReleased_2__pOO: ; jsig III>I
+f_GameInputProcessor__m_processReleased_2__pOO__xAllBinaryLayerManager_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

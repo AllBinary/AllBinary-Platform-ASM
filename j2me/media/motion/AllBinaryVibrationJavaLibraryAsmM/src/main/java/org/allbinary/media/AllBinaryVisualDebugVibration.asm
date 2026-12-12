@@ -188,7 +188,7 @@ f_AllBinaryVisualDebugVibration__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO: ; jsig II>I
+f_AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -275,7 +275,7 @@ f_AllBinaryVisualDebugVibration__m_vibrate_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryVisualDebugVibration__m_paint_1__pO: ; jsig II>I
+f_AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

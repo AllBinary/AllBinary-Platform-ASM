@@ -111,7 +111,7 @@ f_UniformTextureOpenGLProcessor__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UniformTextureOpenGLProcessor__m_process_3__pOOI: ; jsig IIII>I
+f_UniformTextureOpenGLProcessor__m_process_3__pOOI__xGL10_Any_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

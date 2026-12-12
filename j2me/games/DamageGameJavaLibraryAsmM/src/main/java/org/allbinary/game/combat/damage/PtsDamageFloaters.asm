@@ -507,7 +507,7 @@ f_PtsDamageFloaters__m_add_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PtsDamageFloaters__m_paint_1__pO: ; jsig II>I
+f_PtsDamageFloaters__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

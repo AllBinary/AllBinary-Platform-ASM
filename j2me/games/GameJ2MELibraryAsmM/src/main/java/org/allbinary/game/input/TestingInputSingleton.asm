@@ -215,7 +215,7 @@ f_TestingInputSingleton__m_initInputProcessors_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO: ; jsig II>I
+f_TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -388,7 +388,7 @@ f_TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton__m_processInputList_2__pOO: ; jsig III>I
+f_TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -516,7 +516,7 @@ f_TestingInputSingleton__m_processInputList_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton__m_processInput_1__pO: ; jsig II>I
+f_TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -563,7 +563,7 @@ f_TestingInputSingleton__m_processInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton__m_paint_1__pO: ; jsig II>I
+f_TestingInputSingleton__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -678,7 +678,7 @@ f_TestingInputSingleton_1__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton_1__m_processEvent_2__pOO: ; jsig III>I
+f_TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -782,7 +782,7 @@ f_TestingInputSingleton_2__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton_2__m_processEvent_2__pOO: ; jsig III>I
+f_TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -886,7 +886,7 @@ f_TestingInputSingleton_3__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton_3__m_processEvent_2__pOO: ; jsig III>I
+f_TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -990,7 +990,7 @@ f_TestingInputSingleton_4__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton_4__m_processEvent_2__pOO: ; jsig III>I
+f_TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1094,7 +1094,7 @@ f_TestingInputSingleton_5__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton_5__m_processEvent_2__pOO: ; jsig III>I
+f_TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1198,7 +1198,7 @@ f_TestingInputSingleton_6__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestingInputSingleton_6__m_processEvent_2__pOO: ; jsig III>I
+f_TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

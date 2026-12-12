@@ -145,7 +145,7 @@ f_BasicWeaponPartCircularPool__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPartCircularPool__m_init_1__pO: ; jsig II>I
+f_BasicWeaponPartCircularPool__m_init_1__pO__xBasicWeaponPartFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -175,7 +175,7 @@ f_BasicWeaponPartCircularPool__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO: ; jsig IIIII>I
+f_BasicWeaponPartCircularPool__m_getInstance_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

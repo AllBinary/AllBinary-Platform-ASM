@@ -204,7 +204,7 @@ f_VectorExplosionGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorExplosionGenerator__m_createList_3__pOIO: ; jsig IIII>I
+f_VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExplosionType: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -352,7 +352,7 @@ f_VectorExplosionGenerator__m_createList_3__pOIO: ; jsig IIII>I
     push qword [rbp-48]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_createListFromPoints_4__hOAIO ; jsig IIIII>I
+    call f_jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -362,7 +362,7 @@ f_VectorExplosionGenerator__m_createList_3__pOIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorExplosionGenerator__m_getInstance_3__pAIO: ; jsig IIII>I
+f_VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionType: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -377,7 +377,7 @@ f_VectorExplosionGenerator__m_getInstance_3__pAIO: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 1
-    call f_jm_getInstanceStartFrame_4__hAIOZ ; jsig IIIII>I
+    call f_jm_getInstanceStartFrame_4__hAIOZ__xintAA_int_VectorExplosionType_boolean ; jsig IIIII>I
     add rsp, 40
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -439,7 +439,7 @@ f_VectorExplosionGenerator__m_getInstance_3__pAIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: ; jsig IIIII>I
+f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -468,7 +468,7 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: ; jsig IIIII>I
     push qword [rbp-40]
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_jm_createPointsBasicArrayList_1__hA ; jsig II>I
+    call f_jm_createPointsBasicArrayList_1__hA__xintAA ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hO ; jsig II>I
@@ -521,7 +521,7 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_createListFromPoints_4__hOAIO ; jsig IIIII>I
+    call f_jm_createListFromPoints_4__hOAIO__xBasicArrayList_intAA_int_VectorExplosionType ; jsig IIIII>I
     add rsp, 40
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -638,7 +638,7 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: ; jsig IIIII>I
+f_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO__xBasicArrayList_intAA_int_VectorExplosionType: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -975,7 +975,7 @@ f_VectorExplosionGenerator__m_createListFromPoints_4__pOAIO: ; jsig IIIII>I
     pop rbp
     ret
 ; jstr 58a03327d6d5f1c87ce3 19 78 111 116 32 80 111 105 110 116 115 32 80 114 111 118 105 100 101 100
-f_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA: ; jsig II>I
+f_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA__xintAA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1102,7 +1102,7 @@ f_VectorExplosionGenerator__m_createPointsBasicArrayList_1__pA: ; jsig II>I
     call f_jm_createXY_2__hUU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -351,7 +351,7 @@ f_BasicHud_1__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_updateMeasurement_1__pO: ; jsig II>I
+f_BasicHud_1__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -920,7 +920,7 @@ f_BasicHud_1__m_getHudGraphicsPositionWH_4__pIIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_onEvent_1__pO: ; jsig II>I
+f_BasicHud_1__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -951,7 +951,7 @@ f_BasicHud_1__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_BasicHud_1__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1117,7 +1117,7 @@ f_BasicHud_1__m_setX_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_setBasicColorP_1__pO: ; jsig II>I
+f_BasicHud_1__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1179,7 +1179,7 @@ f_BasicHud_1__m_getY_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_paintSSO_4__pOSSI: ; jsig IIIII>I
+f_BasicHud_1__m_paintSSO_4__pOSSI__xGraphics_String_String_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1299,7 +1299,7 @@ f_BasicHud_1__m_paintSSO_4__pOSSI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_paintSSOO_5__pOSSII: ; jsig IIIIII>I
+f_BasicHud_1__m_paintSSOO_5__pOSSII__xGraphics_String_String_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1422,7 +1422,7 @@ f_BasicHud_1__m_paintSSOO_5__pOSSII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_paintDXY_9__pOAIIAIIII: ; jsig IIIIIIIIII>I
+f_BasicHud_1__m_paintDXY_9__pOAIIAIIII__xGraphics_charA_int_int_charA_int_int_int_int: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -1517,7 +1517,7 @@ f_BasicHud_1__m_paintDXY_9__pOAIIAIIII: ; jsig IIIIIIIIII>I
     call f_jm_getAnchor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1550,7 +1550,7 @@ f_BasicHud_1__m_paintDXY_9__pOAIIAIIII: ; jsig IIIIIIIIII>I
     call f_jm_getAnchor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1569,7 +1569,7 @@ f_BasicHud_1__m_paintDXY_9__pOAIIAIIII: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_paintDX_8__pOAIIAIII: ; jsig IIIIIIIII>I
+f_BasicHud_1__m_paintDX_8__pOAIIAIII__xGraphics_charA_int_int_charA_int_int_int: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1657,7 +1657,7 @@ f_BasicHud_1__m_paintDX_8__pOAIIAIII: ; jsig IIIIIIIII>I
     call f_jm_getAnchor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1690,7 +1690,7 @@ f_BasicHud_1__m_paintDX_8__pOAIIAIII: ; jsig IIIIIIIII>I
     call f_jm_getAnchor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1709,7 +1709,7 @@ f_BasicHud_1__m_paintDX_8__pOAIIAIII: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_paintOffsetAndLength_4__pOAII: ; jsig IIIII>I
+f_BasicHud_1__m_paintOffsetAndLength_4__pOAII__xGraphics_charA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1789,7 +1789,7 @@ f_BasicHud_1__m_paintOffsetAndLength_4__pOAII: ; jsig IIIII>I
     call f_jm_getAnchor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1808,7 +1808,7 @@ f_BasicHud_1__m_paintOffsetAndLength_4__pOAII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHud_1__m_paintString_2__pOS: ; jsig III>I
+f_BasicHud_1__m_paintString_2__pOS__xGraphics_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

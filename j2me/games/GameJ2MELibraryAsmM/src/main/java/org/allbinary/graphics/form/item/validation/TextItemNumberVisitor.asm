@@ -121,7 +121,7 @@ f_TextItemNumberVisitor__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr bb8bfbb4e84b5904fa78 12 78 117 109 98 101 114 115 32 79 110 108 121
-f_TextItemNumberVisitor__m_visit_1__pO: ; jsig II>I
+f_TextItemNumberVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

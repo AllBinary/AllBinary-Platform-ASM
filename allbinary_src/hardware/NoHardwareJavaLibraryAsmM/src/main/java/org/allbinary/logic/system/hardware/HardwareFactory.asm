@@ -159,7 +159,7 @@ f_HardwareFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HardwareFactory__m_getInstance_1__pO: ; jsig II>I
+f_HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

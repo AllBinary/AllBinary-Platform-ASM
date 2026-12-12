@@ -158,7 +158,7 @@ f_HashtableUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HashtableUtil__m_putAll_2__pOO: ; jsig III>I
+f_HashtableUtil__m_putAll_2__pOO__xABHashtable_ABHashtable: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -274,7 +274,7 @@ f_HashtableUtil__m_putAll_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_HashtableUtil__m_getKeysAsArray_1__pO: ; jsig II>I
+f_HashtableUtil__m_getKeysAsArray_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -373,7 +373,7 @@ f_HashtableUtil__m_getKeysAsArray_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HashtableUtil__m_getKeysAsList_1__pO: ; jsig II>I
+f_HashtableUtil__m_getKeysAsList_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -432,7 +432,7 @@ f_HashtableUtil__m_getKeysAsList_1__pO: ; jsig II>I
     call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

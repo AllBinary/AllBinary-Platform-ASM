@@ -138,7 +138,7 @@ f_HighScoresCanvasInputProcessor__m_close_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO: ; jsig II>I
+f_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -178,7 +178,7 @@ f_HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
+f_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
+f_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -258,7 +258,7 @@ f_HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvasInputProcessor__m_paint_1__pO: ; jsig II>I
+f_HighScoresCanvasInputProcessor__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

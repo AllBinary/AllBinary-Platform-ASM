@@ -103,7 +103,7 @@ f_LayerManagerEventListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventListener__m_onEvent_1__pO: ; jsig II>I
+f_LayerManagerEventListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -116,7 +116,7 @@ f_LayerManagerEventListener__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO: ; jsig II>I
+f_LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -129,7 +129,7 @@ f_LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO: ; jsig II>I
+f_LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

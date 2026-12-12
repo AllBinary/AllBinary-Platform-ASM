@@ -103,7 +103,7 @@ f_OpenGLESGL10ImageFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL10ImageFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_OpenGLESGL10ImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

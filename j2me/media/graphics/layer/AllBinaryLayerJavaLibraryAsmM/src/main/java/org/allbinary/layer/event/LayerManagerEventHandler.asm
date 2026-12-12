@@ -197,7 +197,7 @@ f_LayerManagerEventHandler__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventHandler__m_addListener_1__pO: ; jsig II>I
+f_LayerManagerEventHandler__m_addListener_1__pO__xLayerManagerEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -282,7 +282,7 @@ f_LayerManagerEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_LayerManagerEventHandler__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -326,7 +326,7 @@ f_LayerManagerEventHandler__m_removeListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventHandler__m_fireEvent_1__pO: ; jsig II>I
+f_LayerManagerEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -486,7 +486,7 @@ f_LayerManagerEventHandler__m_fireEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventHandler__m_fireDeleteEvent_1__pO: ; jsig II>I
+f_LayerManagerEventHandler__m_fireDeleteEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -768,7 +768,7 @@ f_LayerManagerEventHandler__m_fireDeleteEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerManagerEventHandler__m_process_2__pOO: ; jsig III>I
+f_LayerManagerEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

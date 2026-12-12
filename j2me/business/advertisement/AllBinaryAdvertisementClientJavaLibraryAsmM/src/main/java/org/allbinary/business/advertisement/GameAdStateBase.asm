@@ -128,7 +128,7 @@ f_GameAdStateBase__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdStateBase__m_initViewArray_1__pA: ; jsig II>I
+f_GameAdStateBase__m_initViewArray_1__pA__xAnyA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -141,7 +141,7 @@ f_GameAdStateBase__m_initViewArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdStateBase__m_onStart_1__pO: ; jsig II>I
+f_GameAdStateBase__m_onStart_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -224,7 +224,7 @@ f_GameAdStateBase__m_hide_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdStateBase__m_onEvent_1__pO: ; jsig II>I
+f_GameAdStateBase__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -255,7 +255,7 @@ f_GameAdStateBase__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdStateBase__m_processAdState_2__pOO: ; jsig III>I
+f_GameAdStateBase__m_processAdState_2__pOO__xGameState_GameType: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

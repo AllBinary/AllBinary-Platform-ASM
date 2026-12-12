@@ -447,7 +447,7 @@ f_Layer__m_isVisible_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Layer__m_paint_1__pO: ; jsig II>I
+f_Layer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -593,7 +593,7 @@ f_Layer__m_setLayerHeight_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Layer__m_toStringAppend_1__pO: ; jsig II>I
+f_Layer__m_toStringAppend_1__pO__xStringMaker: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

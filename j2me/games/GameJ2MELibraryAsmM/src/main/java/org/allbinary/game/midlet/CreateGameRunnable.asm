@@ -265,7 +265,7 @@ f_CreateGameRunnable__m_run_0: ; jsig I>I
     call f_jm_createGameCanvasRunnableInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGameCanvasRunnableInterface_1__hU ; jsig II>I
+    call f_jm_setGameCanvasRunnableInterface_1__hU__xGameCanvasRunnableInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

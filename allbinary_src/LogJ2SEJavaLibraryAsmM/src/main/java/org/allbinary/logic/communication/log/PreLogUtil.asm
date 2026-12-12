@@ -201,7 +201,10 @@ f_PreLogUtil__s_putOE_4__pSOSO: ; jsig IIII>I
     jmp .ret
 .L0:
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -213,7 +216,10 @@ f_PreLogUtil__s_putOE_4__pSOSO: ; jsig IIII>I
     test rax, rax
     jz .L1
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_newString1 ; jsig I>I

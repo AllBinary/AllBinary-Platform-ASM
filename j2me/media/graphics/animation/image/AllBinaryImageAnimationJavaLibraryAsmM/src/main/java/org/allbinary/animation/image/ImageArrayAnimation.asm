@@ -121,7 +121,7 @@ f_ImageArrayAnimation__init_2: ; jsig III>I
     add rsp, 8
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setImageArray_1__hA ; jsig II>I
+    call f_jm_setImageArray_1__hA__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -299,7 +299,7 @@ f_ImageArrayAnimation__m_getSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayAnimation__m_setSequence_1__pA: ; jsig II>I
+f_ImageArrayAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -359,7 +359,7 @@ f_ImageArrayAnimation__m_getImageArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayAnimation__m_setImageArray_1__pA: ; jsig II>I
+f_ImageArrayAnimation__m_setImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -403,7 +403,7 @@ f_ImageArrayAnimation__m_setImageArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

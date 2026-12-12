@@ -263,7 +263,7 @@ f_PaintableForm__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaintableForm__m_init_2__pOO: ; jsig III>I
+f_PaintableForm__m_init_2__pOO__xRectangle_FormType: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

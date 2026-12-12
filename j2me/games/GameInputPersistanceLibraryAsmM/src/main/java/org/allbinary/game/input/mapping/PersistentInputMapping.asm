@@ -341,7 +341,7 @@ f_PersistentInputMapping__m_getDefault_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PersistentInputMapping__m_setDefault_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_setDefault_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -404,7 +404,7 @@ f_PersistentInputMapping__m_setDefault_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PersistentInputMapping__m_update_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_update_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -448,7 +448,7 @@ f_PersistentInputMapping__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PersistentInputMapping__m_save_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_save_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -540,7 +540,7 @@ f_PersistentInputMapping__m_save_1__pO: ; jsig II>I
     ret
 ; jstr c0307beea0a432e0b747 32 69 110 100 32 45 32 84 111 116 97 108 32 76 111 97 100 101 100 32 75 101 121 115 32 77 97 112 112 101 100 58 32
 ; jstr 1103767f1c8dad6f34e3 5 32 116 111 58 32
-f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_init_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -1007,7 +1007,7 @@ f_PersistentInputMapping__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_setInputMappingEventListenerInterface_1__pO__xInputMappingEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1052,7 +1052,7 @@ f_PersistentInputMapping__m_getInputMapping_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PersistentInputMapping__m_isDelete_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1087,7 +1087,7 @@ f_PersistentInputMapping__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PersistentInputMapping__m_isSystemInput_1__pO: ; jsig II>I
+f_PersistentInputMapping__m_isSystemInput_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

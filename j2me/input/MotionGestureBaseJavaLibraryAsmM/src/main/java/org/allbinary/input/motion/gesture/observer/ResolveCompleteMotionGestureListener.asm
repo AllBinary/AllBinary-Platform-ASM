@@ -176,7 +176,7 @@ f_ResolveCompleteMotionGestureListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO: ; jsig II>I
+f_ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

@@ -174,7 +174,7 @@ f_PathUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PathUtil__m_getExtensionWithAbFilePath_1__pO: ; jsig II>I
+f_PathUtil__m_getExtensionWithAbFilePath_1__pO__xAbFilePath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -198,7 +198,7 @@ f_PathUtil__m_getExtensionWithAbFilePath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathUtil__m_getExtensionWithAbPath_1__pO: ; jsig II>I
+f_PathUtil__m_getExtensionWithAbPath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -222,7 +222,7 @@ f_PathUtil__m_getExtensionWithAbPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO: ; jsig II>I
+f_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO__xAbFilePath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -243,7 +243,7 @@ f_PathUtil__m_getWithoutExtensionWithAbFilePath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathUtil__m_getWithoutExtensionWithAbPath_1__pO: ; jsig II>I
+f_PathUtil__m_getWithoutExtensionWithAbPath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -239,7 +239,7 @@ f_BasicAI__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicAI__m_processAI_1__pO: ; jsig II>I
+f_BasicAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -303,7 +303,7 @@ f_BasicAI__m_processKeyAI_1__pI: ; jsig II>I
     call f_jm_getInstanceForKey_2__hOI ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -386,7 +386,10 @@ f_BasicAI__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

@@ -149,7 +149,7 @@ f_Advertisements__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisements__m_addPage_1__pO: ; jsig II>I
+f_Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -471,7 +471,7 @@ f_Advertisements__m_stopAllPage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisements__m_addBanner_1__pO: ; jsig II>I
+f_Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

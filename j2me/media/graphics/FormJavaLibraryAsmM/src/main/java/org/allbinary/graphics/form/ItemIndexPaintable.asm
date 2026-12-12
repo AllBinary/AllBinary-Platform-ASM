@@ -142,7 +142,7 @@ f_ItemIndexPaintable__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ItemIndexPaintable__m_paint_5__pOIOII: ; jsig IIIIII>I
+f_ItemIndexPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

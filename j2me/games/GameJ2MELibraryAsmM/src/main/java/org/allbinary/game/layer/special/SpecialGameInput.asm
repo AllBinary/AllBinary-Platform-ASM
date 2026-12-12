@@ -163,7 +163,7 @@ f_SpecialGameInput__m_strafeRight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_fire_2__pOO: ; jsig III>I
+f_SpecialGameInput__m_fire_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -178,7 +178,7 @@ f_SpecialGameInput__m_fire_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_special1_2__pOO: ; jsig III>I
+f_SpecialGameInput__m_special1_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -193,7 +193,7 @@ f_SpecialGameInput__m_special1_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_special2_2__pOO: ; jsig III>I
+f_SpecialGameInput__m_special2_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -208,7 +208,7 @@ f_SpecialGameInput__m_special2_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_special3_2__pOO: ; jsig III>I
+f_SpecialGameInput__m_special3_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -223,7 +223,7 @@ f_SpecialGameInput__m_special3_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_special4_2__pOO: ; jsig III>I
+f_SpecialGameInput__m_special4_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -238,7 +238,7 @@ f_SpecialGameInput__m_special4_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_special5_2__pOO: ; jsig III>I
+f_SpecialGameInput__m_special5_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -253,7 +253,7 @@ f_SpecialGameInput__m_special5_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_paint_1__pO: ; jsig II>I
+f_SpecialGameInput__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -266,7 +266,7 @@ f_SpecialGameInput__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialGameInput__m_paintThreed_1__pO: ; jsig II>I
+f_SpecialGameInput__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

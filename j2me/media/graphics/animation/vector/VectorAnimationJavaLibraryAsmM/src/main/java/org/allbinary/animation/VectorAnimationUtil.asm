@@ -143,7 +143,7 @@ f_VectorAnimationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI: ; jsig III>I
+f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__pOI__xBasicArrayList_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -375,7 +375,7 @@ f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointListWithPointsPerFrame_2
     mov rsp, rbp
     pop rbp
     ret
-f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO: ; jsig II>I
+f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -626,7 +626,7 @@ f_VectorAnimationUtil__m_toAnimationArrayFromListOfPointList_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO: ; jsig II>I
+f_VectorAnimationUtil__m_toFrameArrayFromPointBasicArrayList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

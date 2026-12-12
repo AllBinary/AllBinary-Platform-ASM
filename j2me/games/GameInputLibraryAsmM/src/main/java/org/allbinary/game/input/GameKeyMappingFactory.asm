@@ -641,7 +641,7 @@ f_GameKeyMappingFactory__m_getGameKey_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyMappingFactory__m_setGameKey_1__pO: ; jsig II>I
+f_GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

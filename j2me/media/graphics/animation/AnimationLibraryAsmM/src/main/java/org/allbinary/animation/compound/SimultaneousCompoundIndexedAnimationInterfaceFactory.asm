@@ -130,7 +130,7 @@ f_SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI: ; j
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA: ; jsig II>I
+f_SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

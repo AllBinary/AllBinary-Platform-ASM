@@ -124,7 +124,7 @@ f_GameAdState__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdState__m_onVirtualKeyboardEvent_1__pO: ; jsig II>I
+f_GameAdState__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -137,7 +137,7 @@ f_GameAdState__m_onVirtualKeyboardEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdState__m_onEvent_1__pO: ; jsig II>I
+f_GameAdState__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -244,7 +244,7 @@ f_TouchButtonRecognizer__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonRecognizer__m_processRelease_2__pOI: ; jsig III>I
+f_TouchButtonRecognizer__m_processRelease_2__pOI__xTouchButtonInput_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

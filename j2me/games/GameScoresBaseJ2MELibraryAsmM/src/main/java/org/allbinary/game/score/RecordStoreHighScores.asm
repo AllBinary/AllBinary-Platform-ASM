@@ -367,7 +367,7 @@ f_RecordStoreHighScores__s_getInstance_6__pOOSSSO: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RecordStoreHighScores__m_getRecordId_1__pO: ; jsig II>I
+f_RecordStoreHighScores__m_getRecordId_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -418,7 +418,7 @@ f_RecordStoreHighScores__m_getRecordId_1__pO: ; jsig II>I
 ; jstr ab272d6eaeddae8767f8 18 65 100 100 105 110 103 32 72 105 103 104 83 99 111 114 101 58 32
 ; jstr 55ea2184b8e82438670f 21 82 101 109 111 118 105 110 103 32 76 111 119 101 115 116 32 83 99 111 114 101
 ; jstr a32d9b266c7d34740a6b 19 67 108 111 115 105 110 103 32 82 101 99 111 114 100 83 116 111 114 101
-f_RecordStoreHighScores__m_addHighScore_1__pO: ; jsig II>I
+f_RecordStoreHighScores__m_addHighScore_1__pO__xHighScore: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -560,7 +560,7 @@ f_RecordStoreHighScores__m_addHighScore_1__pO: ; jsig II>I
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addRecord_3__hAII ; jsig IIII>I
+    call f_jm_addRecord_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1096,7 +1096,7 @@ f_RecordStoreHighScores__m_removeLowestHighScore_0: ; jsig I>I
     call f_jm_getAsBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_compare_2__hUU ; jsig III>I
+    call f_jm_compare_2__hUU__xbyteA_byteA ; jsig III>I
     add rsp, 24
     push rax
     call f_RecordComparator__sget_FOLLOWS ; jsig >I
@@ -1709,7 +1709,7 @@ f_RecordStoreHighScores__m_load_0: ; jsig I>I
     call f_jm_getAsBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_compare_2__hUU ; jsig III>I
+    call f_jm_compare_2__hUU__xbyteA_byteA ; jsig III>I
     add rsp, 24
     push rax
     call f_RecordComparator__sget_PRECEDES ; jsig >I
@@ -2280,7 +2280,7 @@ f_RecordStoreHighScores__m_isTooManyHighScores_0: ; jsig I>I
 ; jstr 6bee4b1a6cba0d782a37 11 105 115 66 101 115 116 83 99 111 114 101
 ; jstr 21f338c472127f3ae351 16 78 111 116 32 97 32 72 105 103 104 32 83 99 111 114 101
 ; jstr 6bee4b1a6cba0d782a37 11 105 115 66 101 115 116 83 99 111 114 101
-f_RecordStoreHighScores__m_isBestScore_1__pO: ; jsig II>I
+f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -2414,7 +2414,7 @@ f_RecordStoreHighScores__m_isBestScore_1__pO: ; jsig II>I
     call f_jm_getAsBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_compare_2__hUU ; jsig III>I
+    call f_jm_compare_2__hUU__xbyteA_byteA ; jsig III>I
     add rsp, 24
     push rax
     call f_RecordComparator__sget_FOLLOWS ; jsig >I

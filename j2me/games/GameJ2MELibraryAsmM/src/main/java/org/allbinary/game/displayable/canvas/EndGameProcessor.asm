@@ -299,7 +299,7 @@ f_EndGameProcessor__m_process_0: ; jsig I>I
     call f_jm_getRealHighScoresPaintable_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setHighScoresPaintable_1__hU ; jsig II>I
+    call f_jm_setHighScoresPaintable_1__hU__xHighScoresPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -366,7 +366,7 @@ f_EndGameProcessor__m_process_0: ; jsig I>I
     push rax
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setHighScoresPaintable_1__hU ; jsig II>I
+    call f_jm_setHighScoresPaintable_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

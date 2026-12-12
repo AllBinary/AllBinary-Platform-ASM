@@ -161,7 +161,7 @@ f_HighScores__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScores__m_setList_1__pO: ; jsig II>I
+f_HighScores__m_setList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -223,7 +223,7 @@ f_HighScores__m_getTotal_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScores__m_addHighScore_1__pO: ; jsig II>I
+f_HighScores__m_addHighScore_1__pO__xHighScore: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -295,7 +295,7 @@ f_HighScores__m_getColumnTwoHeading_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScores__m_isBestScore_1__pO: ; jsig II>I
+f_HighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

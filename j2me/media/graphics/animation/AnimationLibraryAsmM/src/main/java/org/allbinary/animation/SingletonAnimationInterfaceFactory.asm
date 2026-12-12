@@ -130,7 +130,7 @@ f_SingletonAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
+f_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -147,7 +147,7 @@ f_SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

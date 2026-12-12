@@ -197,7 +197,7 @@ f_LivesHudWidget__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LivesHudWidget__m_updateMeasurement_1__pO: ; jsig II>I
+f_LivesHudWidget__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -317,7 +317,7 @@ f_LivesHudWidget__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LivesHudWidget__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_LivesHudWidget__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -385,7 +385,7 @@ f_LivesHudWidget__m_setX_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LivesHudWidget__m_paint_1__pO: ; jsig II>I
+f_LivesHudWidget__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -484,7 +484,7 @@ f_LivesHudWidget__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LivesHudWidget__m_paintThreed_1__pO: ; jsig II>I
+f_LivesHudWidget__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

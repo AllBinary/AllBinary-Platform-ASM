@@ -566,7 +566,7 @@ f_WeakCrypt__m_encrypt_1__pS: ; jsig II>I
     call f_jm_getByteArray_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_encrypt_1__hU ; jsig II>I
+    call f_jm_encrypt_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -579,7 +579,7 @@ f_WeakCrypt__m_encrypt_1__pS: ; jsig II>I
     jmp .L0
 .L2:
     push qword [rbp-16]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     jmp .ret
     jmp .L0
@@ -665,7 +665,7 @@ f_WeakCrypt__m_decrypt_1__pS: ; jsig II>I
     call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_decrypt_1__hU ; jsig II>I
+    call f_jm_decrypt_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

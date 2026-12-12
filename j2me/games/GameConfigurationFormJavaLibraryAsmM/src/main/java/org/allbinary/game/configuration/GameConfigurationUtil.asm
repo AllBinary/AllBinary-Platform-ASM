@@ -244,7 +244,7 @@ f_GameConfigurationUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfigurationUtil__m_change_2__pOO: ; jsig III>I
+f_GameConfigurationUtil__m_change_2__pOO__xGameOptionsForm_GameConfigurationGauge: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -318,7 +318,7 @@ f_GameConfigurationUtil__m_change_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameConfigurationUtil__m_update_1__pO: ; jsig II>I
+f_GameConfigurationUtil__m_update_1__pO__xGameConfigurationGauge: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -565,7 +565,7 @@ f_GameConfigurationUtil__m_update_1__pO: ; jsig II>I
     ret
 ; jstr 2af267835d85548d1830 15 71 97 117 103 101 32 68 101 102 97 117 108 116 58 32
 ; jstr 26316a850ab6d1b9bb2e 10 115 101 116 68 101 102 97 117 108 116
-f_GameConfigurationUtil__m_setDefault_1__pO: ; jsig II>I
+f_GameConfigurationUtil__m_setDefault_1__pO__xGameConfigurationGauge: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -749,7 +749,7 @@ f_GameConfigurationUtil__m_setDefault_1__pO: ; jsig II>I
     call f_jm_getDefaultValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setValue_1__hU ; jsig II>I
+    call f_jm_setValue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -769,7 +769,7 @@ f_GameConfigurationUtil__m_setDefault_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr f7afe02c9cabdc9197f3 15 117 112 100 97 116 101 67 104 97 108 108 97 110 103 101
-f_GameConfigurationUtil__m_updateChallange_2__pOO: ; jsig III>I
+f_GameConfigurationUtil__m_updateChallange_2__pOO__xGameOptionsForm_GameConfiguration: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -853,7 +853,7 @@ f_GameConfigurationUtil__m_updateChallange_2__pOO: ; jsig III>I
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setValue_1__hU ; jsig II>I
+    call f_jm_setValue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -873,7 +873,7 @@ f_GameConfigurationUtil__m_updateChallange_2__pOO: ; jsig III>I
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setValue_1__hU ; jsig II>I
+    call f_jm_setValue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -893,7 +893,7 @@ f_GameConfigurationUtil__m_updateChallange_2__pOO: ; jsig III>I
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setValue_1__hU ; jsig II>I
+    call f_jm_setValue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -913,7 +913,7 @@ f_GameConfigurationUtil__m_updateChallange_2__pOO: ; jsig III>I
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setValue_1__hU ; jsig II>I
+    call f_jm_setValue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

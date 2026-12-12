@@ -250,7 +250,7 @@ f_MineLayer__m_initXYZ_3__pIII: ; jsig IIII>I
     push rax
     call f_DropWeaponSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

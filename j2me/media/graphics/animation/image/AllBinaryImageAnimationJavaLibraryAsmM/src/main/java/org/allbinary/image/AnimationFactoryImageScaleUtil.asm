@@ -158,7 +158,7 @@ f_AnimationFactoryImageScaleUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
+f_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII__xImage_int_int_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -393,7 +393,7 @@ f_AnimationFactoryImageScaleUtil__m_createImage_5__pOIIII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnimationFactoryImageScaleUtil__m_processAdjust_1__pO: ; jsig II>I
+f_AnimationFactoryImageScaleUtil__m_processAdjust_1__pO__xBaseImageAnimationFactory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

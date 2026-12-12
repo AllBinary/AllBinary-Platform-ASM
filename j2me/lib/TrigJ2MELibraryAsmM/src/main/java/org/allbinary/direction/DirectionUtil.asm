@@ -419,7 +419,7 @@ f_DirectionUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectionUtil__m_getAngle_1__pO: ; jsig II>I
+f_DirectionUtil__m_getAngle_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -443,7 +443,7 @@ f_DirectionUtil__m_getAngle_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectionUtil__m_getFrameAngle_1__pO: ; jsig II>I
+f_DirectionUtil__m_getFrameAngle_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

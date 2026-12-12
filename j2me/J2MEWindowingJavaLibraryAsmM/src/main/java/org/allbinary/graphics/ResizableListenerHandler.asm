@@ -142,7 +142,7 @@ f_ResizableListenerHandler__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizableListenerHandler__m_setListener_1__pO: ; jsig II>I
+f_ResizableListenerHandler__m_setListener_1__pO__xResizableListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

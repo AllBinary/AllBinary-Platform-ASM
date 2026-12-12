@@ -113,7 +113,7 @@ f_ScrollSelectionFormVerticalPaintable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII: ; jsig IIIIII>I
+f_ScrollSelectionFormVerticalPaintable__m_paint_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

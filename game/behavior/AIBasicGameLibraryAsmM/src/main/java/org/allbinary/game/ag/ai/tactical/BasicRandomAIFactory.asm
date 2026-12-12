@@ -104,7 +104,7 @@ f_BasicRandomAIFactory__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 08b14a310e209c9155b8 19 78 111 32 86 105 115 105 116 111 114 32 80 114 111 118 105 100 101 100
-f_BasicRandomAIFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_BasicRandomAIFactory__m_getInstance_3__pOOO__xABHashtable_AllBinaryLayer_GameInput: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

@@ -173,7 +173,7 @@ f_PlayerQueue__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerQueue__m_add_1__pO: ; jsig II>I
+f_PlayerQueue__m_add_1__pO__xSound: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

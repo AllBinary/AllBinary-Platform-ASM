@@ -235,7 +235,7 @@ f_DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__pOZ: ; jsig
     call f_jm_getDefaultPaintableInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setPaintableInterface_1__hU ; jsig II>I
+    call f_jm_setPaintableInterface_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -139,7 +139,7 @@ f_HighScoresHelperBase__new_0: ; jsig >I
     ret
 ; jstr 5ad080838834e5db4fb0 18 115 101 116 72 105 103 104 83 99 111 114 101 115 65 114 114 97 121
 ; jstr 5ad080838834e5db4fb0 18 115 101 116 72 105 103 104 83 99 111 114 101 115 65 114 114 97 121
-f_HighScoresHelperBase__m_setHighScoresArray_1__pA: ; jsig II>I
+f_HighScoresHelperBase__m_setHighScoresArray_1__pA__xHighScoresA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -296,7 +296,7 @@ f_HighScoresHelperBase__m_isAnyHighScores_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresHelperBase__m_setSelectedHighScores_1__pO: ; jsig II>I
+f_HighScoresHelperBase__m_setSelectedHighScores_1__pO__xHighScores: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

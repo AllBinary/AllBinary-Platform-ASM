@@ -129,7 +129,7 @@ f_DragVelocityBehavior__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DragVelocityBehavior__m_reduce_3__pOII: ; jsig IIII>I
+f_DragVelocityBehavior__m_reduce_3__pOII__xBasicVelocityProperties_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -262,7 +262,7 @@ f_DragVelocityBehavior__m_reduce_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_DragVelocityBehavior__m_reduceX_3__pOII: ; jsig IIII>I
+f_DragVelocityBehavior__m_reduceX_3__pOII__xBasicVelocityProperties_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -334,7 +334,7 @@ f_DragVelocityBehavior__m_reduceX_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_DragVelocityBehavior__m_reduceY_3__pOII: ; jsig IIII>I
+f_DragVelocityBehavior__m_reduceY_3__pOII__xBasicVelocityProperties_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -237,7 +237,7 @@ f_TextAnimation__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TextAnimation__m_updateMeasurement_1__pO: ; jsig II>I
+f_TextAnimation__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -388,7 +388,7 @@ f_TextAnimation__m_nextFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TextAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_TextAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -438,7 +438,7 @@ f_TextAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TextAnimation__m_paintXYNoUpdate_3__pOII: ; jsig IIII>I
+f_TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -585,7 +585,7 @@ f_TextAnimation__m_paintXYNoUpdate_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TextAnimation__m_setTextWithOnMeasure_2__pSO: ; jsig III>I
+f_TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -138,7 +138,7 @@ f_ThrustAIVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ThrustAIVisitor__m_visit_1__pO: ; jsig II>I
+f_ThrustAIVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

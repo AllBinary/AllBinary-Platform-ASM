@@ -216,7 +216,7 @@ f_PlayerGameInputGameLayer__m_initInputProcessors_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInputGameLayer__m_processInput_1__pO: ; jsig II>I
+f_PlayerGameInputGameLayer__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -229,7 +229,7 @@ f_PlayerGameInputGameLayer__m_processInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInputGameLayer__m_paint_1__pO: ; jsig II>I
+f_PlayerGameInputGameLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

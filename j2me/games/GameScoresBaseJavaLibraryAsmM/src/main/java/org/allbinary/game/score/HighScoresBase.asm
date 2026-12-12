@@ -120,7 +120,7 @@ f_HighScoresBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresBase__m_fetchHighScores_2__pOO: ; jsig III>I
+f_HighScoresBase__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -149,7 +149,7 @@ f_HighScoresBase__m_fetchHighScores_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresBase__m_fetchHighScoresPreload_3__pOOZ: ; jsig IIII>I
+f_HighScoresBase__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

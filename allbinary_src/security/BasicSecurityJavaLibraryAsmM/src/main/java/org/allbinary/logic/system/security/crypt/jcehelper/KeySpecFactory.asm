@@ -201,7 +201,7 @@ f_KeySpecFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_KeySpecFactory__m_getInstance_2__pSA: ; jsig III>I
+f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

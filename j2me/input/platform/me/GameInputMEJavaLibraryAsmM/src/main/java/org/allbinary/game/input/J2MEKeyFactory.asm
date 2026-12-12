@@ -539,7 +539,7 @@ f_J2MEKeyFactory__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isSubmission_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -575,7 +575,7 @@ f_J2MEKeyFactory__m_isSubmission_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isDelete_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -611,7 +611,7 @@ f_J2MEKeyFactory__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -626,7 +626,7 @@ f_J2MEKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isUp_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -662,7 +662,7 @@ f_J2MEKeyFactory__m_isUp_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isDown_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -698,7 +698,7 @@ f_J2MEKeyFactory__m_isDown_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isLeft_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -734,7 +734,7 @@ f_J2MEKeyFactory__m_isLeft_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isRight_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -770,7 +770,7 @@ f_J2MEKeyFactory__m_isRight_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2MEKeyFactory__m_isEnter_1__pO: ; jsig II>I
+f_J2MEKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

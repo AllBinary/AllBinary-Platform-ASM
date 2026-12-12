@@ -199,7 +199,7 @@ f_GameNotificationHud__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameNotificationHud__m_onEvent_1__pO: ; jsig II>I
+f_GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -230,7 +230,7 @@ f_GameNotificationHud__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameNotificationHud__m_onGameNotificationEvent_1__pO: ; jsig II>I
+f_GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -295,7 +295,7 @@ f_GameNotificationHud__m_onGameNotificationEvent_1__pO: ; jsig II>I
     call f_jm_getPermanent_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_4__hSUUU ; jsig IIIII>I
+    call f_jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -314,7 +314,7 @@ f_GameNotificationHud__m_onGameNotificationEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameNotificationHud__m_add_4__pSOOO: ; jsig IIIII>I
+f_GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -343,7 +343,7 @@ f_GameNotificationHud__m_processTick_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameNotificationHud__m_paint_1__pO: ; jsig II>I
+f_GameNotificationHud__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

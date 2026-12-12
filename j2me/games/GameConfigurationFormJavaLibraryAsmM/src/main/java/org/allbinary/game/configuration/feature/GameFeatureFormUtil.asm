@@ -175,7 +175,7 @@ f_GameFeatureFormUtil__s_getInstance_0: ; jsig >I
     ret
 ; jstr c2ddb02abbd8bd4477a7 17 58 32 65 100 100 105 110 103 32 67 104 111 105 99 101 58 32
 ; jstr 082eb3b1e4186e6b5491 14 103 101 116 67 104 111 105 99 101 71 114 111 117 112
-f_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: ; jsig IIII>I
+f_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -436,7 +436,7 @@ f_GameFeatureFormUtil__m_getChoiceGroup_3__pOSI: ; jsig IIII>I
     ret
 ; jstr 835e3f499f2092a31e03 21 65 100 100 105 110 103 32 67 104 111 105 99 101 32 71 114 111 117 112 58 32
 ; jstr 2d3cdf5f2c8f68000d4b 14 97 100 100 67 104 111 105 99 101 71 114 111 117 112
-f_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: ; jsig IIII>I
+f_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -633,7 +633,7 @@ f_GameFeatureFormUtil__m_addChoiceGroup_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameFeatureFormUtil__m_setDefault_1__pO: ; jsig II>I
+f_GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

@@ -222,7 +222,7 @@ f_BaseGameInitialization__m_initKey_1__pI: ; jsig II>I
     pop rbp
     ret
 ; jstr 61b68020870936663bad 9 71 97 109 101 32 75 101 121 115
-f_BaseGameInitialization__m_initKeyMapping_2__pOI: ; jsig III>I
+f_BaseGameInitialization__m_initKeyMapping_2__pOI__xAbeClientInformationInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -313,7 +313,7 @@ f_BaseGameInitialization__m_initKeyMapping_2__pOI: ; jsig III>I
 ; jstr d72bcb799d4419e4513a 11 84 111 117 99 104 32 73 110 112 117 116
 ; jstr 965498d76430d8556877 12 77 111 116 105 111 110 32 73 110 112 117 116
 ; jstr d411f05cc6f3b90b24cf 11 73 109 97 103 101 32 67 97 99 104 101
-f_BaseGameInitialization__m_init_3__pOOI: ; jsig IIII>I
+f_BaseGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

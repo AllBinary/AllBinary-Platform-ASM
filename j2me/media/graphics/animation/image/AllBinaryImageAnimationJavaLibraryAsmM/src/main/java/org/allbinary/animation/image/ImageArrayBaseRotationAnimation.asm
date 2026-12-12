@@ -146,10 +146,10 @@ f_ImageArrayBaseRotationAnimation__init_3: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getImageArray_1__hA ; jsig II>I
+    call f_jm_getImageArray_1__hA__xImageA ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setImageArray_1__hU ; jsig II>I
+    call f_jm_setImageArray_1__hU__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -652,7 +652,7 @@ f_ImageArrayBaseRotationAnimation__m_setFrame_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayBaseRotationAnimation__m_setSequence_1__pA: ; jsig II>I
+f_ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -677,7 +677,7 @@ f_ImageArrayBaseRotationAnimation__m_getSequence_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA: ; jsig II>I
+f_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -721,7 +721,7 @@ f_ImageArrayBaseRotationAnimation__m_setImageArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayBaseRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

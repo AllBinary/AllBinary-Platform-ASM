@@ -355,7 +355,7 @@ f_CommandFormInputProcessor__m_processInput_1__pI: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -405,7 +405,7 @@ f_CommandFormInputProcessor__m_processInput_1__pI: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -979,7 +979,7 @@ f_CommandFormInputProcessor__m_processMotionInputs_0: ; jsig I>I
     pop rbp
     ret
 ; jstr df8ab06db961d2aaced7 12 68 111 117 98 108 101 32 80 114 101 115 115
-f_CommandFormInputProcessor__m_processMotionInput_1__pO: ; jsig II>I
+f_CommandFormInputProcessor__m_processMotionInput_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1084,7 +1084,7 @@ f_CommandFormInputProcessor__m_processMotionInput_1__pO: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

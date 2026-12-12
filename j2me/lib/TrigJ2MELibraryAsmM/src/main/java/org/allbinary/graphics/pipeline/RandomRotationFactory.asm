@@ -173,7 +173,7 @@ f_RandomRotationFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RandomRotationFactory__m_getInstanceList_2__pOI: ; jsig III>I
+f_RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -221,7 +221,7 @@ f_RandomRotationFactory__m_getInstanceList_2__pOI: ; jsig III>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_rotateToAngle_1__hU ; jsig II>I
+    call f_jm_rotateToAngle_1__hU__xAngle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

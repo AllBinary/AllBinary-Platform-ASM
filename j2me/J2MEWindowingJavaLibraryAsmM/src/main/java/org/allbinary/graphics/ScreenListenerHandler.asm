@@ -158,7 +158,7 @@ f_ScreenListenerHandler__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ScreenListenerHandler__m_setListener_1__pO: ; jsig II>I
+f_ScreenListenerHandler__m_setListener_1__pO__xScreenListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

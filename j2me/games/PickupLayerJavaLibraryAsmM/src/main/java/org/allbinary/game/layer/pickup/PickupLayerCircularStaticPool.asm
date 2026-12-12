@@ -143,7 +143,7 @@ f_PickupLayerCircularStaticPool__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII: ; jsig IIIII>I
+f_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -191,7 +191,7 @@ f_PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII: ; jsig IIIII>I
     call f_jm_getAnimationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_2__hOU ; jsig III>I
+    call f_jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

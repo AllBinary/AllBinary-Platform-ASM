@@ -103,7 +103,7 @@ f_OpenGLVUtilBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLVUtilBase__m_glTexEnvix_4__pOIII: ; jsig IIIII>I
+f_OpenGLVUtilBase__m_glTexEnvix_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -122,7 +122,7 @@ f_OpenGLVUtilBase__m_glTexEnvix_4__pOIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLVUtilBase__m_glTexParameterix_4__pOIII: ; jsig IIIII>I
+f_OpenGLVUtilBase__m_glTexParameterix_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -141,7 +141,7 @@ f_OpenGLVUtilBase__m_glTexParameterix_4__pOIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ: ; jsig IIIII>I
+f_OpenGLVUtilBase__m_glGenerateMipmap_4__pOIIZ__xGL10_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

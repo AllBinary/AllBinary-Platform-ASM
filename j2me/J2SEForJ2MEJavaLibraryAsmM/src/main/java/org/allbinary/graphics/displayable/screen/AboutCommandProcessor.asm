@@ -142,7 +142,7 @@ f_AboutCommandProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AboutCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -439,7 +439,7 @@ f_CaptionIndexedAnimation__m_getSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionIndexedAnimation__m_setSequence_1__pA: ; jsig II>I
+f_CaptionIndexedAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -464,7 +464,7 @@ f_CaptionIndexedAnimation__m_getSequence_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_CaptionIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -583,7 +583,7 @@ f_CaptionIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -278,7 +278,7 @@ f_AboutPaintable__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AboutPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_AboutPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -540,7 +540,7 @@ f_AboutPaintable__m_getPaintableArrayInstance_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AboutPaintable__m_paint_1__pO: ; jsig II>I
+f_AboutPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

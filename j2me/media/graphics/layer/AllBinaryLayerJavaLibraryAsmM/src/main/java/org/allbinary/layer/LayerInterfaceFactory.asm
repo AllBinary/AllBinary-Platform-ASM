@@ -220,7 +220,7 @@ f_LayerInterfaceFactory__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerInterfaceFactory__m_getNexInstance_4__pOIII: ; jsig IIIII>I
+f_LayerInterfaceFactory__m_getNexInstance_4__pOIII__xABHashtable_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -346,7 +346,7 @@ f_LayerInterfaceFactory__m_getNexInstance_4__pOIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerInterfaceFactory__m_add_1__pO: ; jsig II>I
+f_LayerInterfaceFactory__m_add_1__pO__xLayerInterfaceFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

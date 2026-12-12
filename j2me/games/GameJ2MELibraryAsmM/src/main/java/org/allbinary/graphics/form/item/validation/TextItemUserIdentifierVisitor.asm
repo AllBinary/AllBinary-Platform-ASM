@@ -121,7 +121,7 @@ f_TextItemUserIdentifierVisitor__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 39892b388e8e3f6ad1dd 30 79 110 108 121 32 76 101 116 116 101 114 115 32 38 32 78 117 109 98 101 114 115 32 65 108 108 111 119 101 100
-f_TextItemUserIdentifierVisitor__m_visit_1__pO: ; jsig II>I
+f_TextItemUserIdentifierVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

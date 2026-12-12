@@ -142,7 +142,7 @@ f_PreResourceImageUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PreResourceImageUtil__m_encapsulate_1__pO: ; jsig II>I
+f_PreResourceImageUtil__m_encapsulate_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -157,7 +157,7 @@ f_PreResourceImageUtil__m_encapsulate_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreResourceImageUtil__m_updateGL_2__pOO: ; jsig III>I
+f_PreResourceImageUtil__m_updateGL_2__pOO__xGL_Image: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -172,7 +172,7 @@ f_PreResourceImageUtil__m_updateGL_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreResourceImageUtil__m_update_2__pOO: ; jsig III>I
+f_PreResourceImageUtil__m_update_2__pOO__xGraphics_Image: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

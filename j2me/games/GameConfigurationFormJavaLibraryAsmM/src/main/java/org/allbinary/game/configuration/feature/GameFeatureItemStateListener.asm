@@ -339,7 +339,7 @@ f_GameFeatureItemStateListener__s_add_1__pO: ; jsig I>I
     ret
 ; jstr 7d018ff03cd4a5d21bdf 16 105 116 101 109 83 116 97 116 101 67 104 97 110 103 101 100
 ; jstr 7d018ff03cd4a5d21bdf 16 105 116 101 109 83 116 97 116 101 67 104 97 110 103 101 100
-f_GameFeatureItemStateListener__m_itemStateChanged_1__pO: ; jsig II>I
+f_GameFeatureItemStateListener__m_itemStateChanged_1__pO__xLcduiItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

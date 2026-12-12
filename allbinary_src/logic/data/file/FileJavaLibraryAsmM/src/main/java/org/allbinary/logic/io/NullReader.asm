@@ -141,7 +141,7 @@ f_NullReader__m_read_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullReader__m_read_3__pAII: ; jsig IIII>I
+f_NullReader__m_read_3__pAII__xcharA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

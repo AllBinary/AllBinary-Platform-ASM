@@ -151,7 +151,7 @@ f_CaptionAnimationHelperBase__m_tick_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionAnimationHelperBase__m_update_2__pSO: ; jsig III>I
+f_CaptionAnimationHelperBase__m_update_2__pSO__xString_BasicColor: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -166,7 +166,7 @@ f_CaptionAnimationHelperBase__m_update_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CaptionAnimationHelperBase__m_paintXY_3__pOII: ; jsig IIII>I
+f_CaptionAnimationHelperBase__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

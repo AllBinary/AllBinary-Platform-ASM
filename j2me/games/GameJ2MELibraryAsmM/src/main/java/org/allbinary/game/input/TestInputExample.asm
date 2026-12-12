@@ -188,7 +188,7 @@ f_TestInputExample__m_strafeRight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestInputExample__m_paint_1__pO: ; jsig II>I
+f_TestInputExample__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -201,7 +201,7 @@ f_TestInputExample__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TestInputExample__m_paintThreed_1__pO: ; jsig II>I
+f_TestInputExample__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

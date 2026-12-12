@@ -280,7 +280,7 @@ f_ChoiceGroupImageUtil__m_init_0: ; jsig I>I
 .L10:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_init_1__hA ; jsig II>I
+    call f_jm_init_1__hA__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -437,7 +437,7 @@ f_ChoiceGroupImageUtil__m_update_1__pO__xGL: ; jsig II>I
 .L3:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_init_1__hA ; jsig II>I
+    call f_jm_init_1__hA__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -593,7 +593,7 @@ f_ChoiceGroupImageUtil__m_update_1__pO__xGraphics: ; jsig II>I
 .L3:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_init_1__hA ; jsig II>I
+    call f_jm_init_1__hA__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

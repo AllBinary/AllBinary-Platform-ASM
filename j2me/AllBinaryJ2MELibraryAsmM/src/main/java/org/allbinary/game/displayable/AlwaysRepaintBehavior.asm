@@ -162,7 +162,7 @@ f_AlwaysRepaintBehavior__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AlwaysRepaintBehavior__m_repaint_1__pO: ; jsig II>I
+f_AlwaysRepaintBehavior__m_repaint_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -262,7 +262,7 @@ f_AlwaysRepaintBehavior__m_repaint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AlwaysRepaintBehavior__m_onChangeRepaint_1__pO: ; jsig II>I
+f_AlwaysRepaintBehavior__m_onChangeRepaint_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

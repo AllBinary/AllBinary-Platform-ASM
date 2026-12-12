@@ -168,7 +168,7 @@ f_BasicInputMappingHelpPaintable__new_2: ; jsig II>I
     pop rbp
     ret
 ; jstr ad3c014ab73f323b8408 3 32 61 32
-f_BasicInputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
+f_BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -349,10 +349,7 @@ f_BasicInputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     call f_jm_get_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -383,7 +380,7 @@ f_BasicInputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
 .L12:
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_HelpPaintable__m_setInputInfoP_1__hA ; jsig II>I
+    call f_HelpPaintable__m_setInputInfoP_1__hA__xStringA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -403,7 +400,7 @@ f_BasicInputMappingHelpPaintable__m_update_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr 6fd9f0f3089457716b1d 4 97 110 100 32
-f_BasicInputMappingHelpPaintable__m_get_1__pO: ; jsig II>I
+f_BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

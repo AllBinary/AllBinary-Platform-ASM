@@ -193,7 +193,7 @@ f_CompositeShaderUpdater__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI: ; jsig IIII>I
+f_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI__xGL10_EGLConfig_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -210,7 +210,7 @@ f_CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO: ; jsig II>I
+f_CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

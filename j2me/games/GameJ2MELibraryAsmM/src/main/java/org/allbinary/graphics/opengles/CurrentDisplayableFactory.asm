@@ -479,7 +479,7 @@ f_CurrentDisplayableFactory__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 2e212364d0b7485db019 38 67 104 105 108 100 32 68 105 115 112 108 97 121 97 98 108 101 32 105 115 32 97 108 114 101 97 100 121 32 115 101 116 32 102 111 114 58 32
-f_CurrentDisplayableFactory__m_setMyCanvas_1__pO: ; jsig II>I
+f_CurrentDisplayableFactory__m_setMyCanvas_1__pO__xMyCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -578,7 +578,7 @@ f_CurrentDisplayableFactory__m_setMyCanvas_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentDisplayableFactory__m_setDisplayable_1__pO: ; jsig II>I
+f_CurrentDisplayableFactory__m_setDisplayable_1__pO__xDisplayable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -609,7 +609,7 @@ f_CurrentDisplayableFactory__m_setDisplayable_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO: ; jsig II>I
+f_CurrentDisplayableFactory__m_setOpenGlReadydisplayable_1__pO__xDisplayable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -653,7 +653,7 @@ f_CurrentDisplayableFactory__m_getOpenGlReadydisplayable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentDisplayableFactory__m_setRunnable_1__pO: ; jsig II>I
+f_CurrentDisplayableFactory__m_setRunnable_1__pO__xGameRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -801,7 +801,7 @@ f_CurrentDisplayableFactory__m_clearRunnable_0: ; jsig I>I
     push rax
     call f_NullRunnable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xNullRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -830,7 +830,7 @@ f_CurrentDisplayableFactory__m_clearRunnable_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullWaitGameRunnable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setUsedRunnable_1__hU ; jsig II>I
+    call f_jm_setUsedRunnable_1__hU__xGameRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -972,7 +972,7 @@ f_CurrentDisplayableFactory__m_update_0: ; jsig I>I
     push rax
     call f_NullRunnable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xNullRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1004,7 +1004,7 @@ f_CurrentDisplayableFactory__m_update_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullWaitGameRunnable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setUsedRunnable_1__hU ; jsig II>I
+    call f_jm_setUsedRunnable_1__hU__xGameRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1264,7 +1264,7 @@ f_CurrentDisplayableFactory__m_update_0: ; jsig I>I
     push rax
     call f_NullRunnable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xNullRunnable ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1296,7 +1296,7 @@ f_CurrentDisplayableFactory__m_update_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullWaitGameRunnable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setUsedRunnable_1__hU ; jsig II>I
+    call f_jm_setUsedRunnable_1__hU__xGameRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1346,7 +1346,7 @@ f_CurrentDisplayableFactory__m_getUsedRunnable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CurrentDisplayableFactory__m_setUsedRunnable_1__pO: ; jsig II>I
+f_CurrentDisplayableFactory__m_setUsedRunnable_1__pO__xGameRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

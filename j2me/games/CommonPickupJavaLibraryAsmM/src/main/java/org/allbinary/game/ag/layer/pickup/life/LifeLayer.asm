@@ -121,7 +121,7 @@ f_LifeLayer__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LifeLayer__m_paint_1__pO: ; jsig II>I
+f_LifeLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -134,7 +134,7 @@ f_LifeLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LifeLayer__m_visit_1__pO: ; jsig II>I
+f_LifeLayer__m_visit_1__pO__xLife: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

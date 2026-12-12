@@ -128,7 +128,7 @@ f_GameFeatureItemCommandListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameFeatureItemCommandListener__m_commandAction_2__pOO: ; jsig III>I
+f_GameFeatureItemCommandListener__m_commandAction_2__pOO__xCommand_LcduiItem: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

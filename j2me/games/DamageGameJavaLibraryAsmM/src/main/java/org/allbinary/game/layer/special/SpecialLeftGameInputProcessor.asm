@@ -109,7 +109,7 @@ f_SpecialLeftGameInputProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialLeftGameInputProcessor__m_processEvent_2__pOO: ; jsig III>I
+f_SpecialLeftGameInputProcessor__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

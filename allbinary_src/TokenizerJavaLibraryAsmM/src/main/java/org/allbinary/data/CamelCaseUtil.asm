@@ -158,7 +158,7 @@ f_CamelCaseUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CamelCaseUtil__m_getAsCamelCase_2__pSO: ; jsig III>I
+f_CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 72

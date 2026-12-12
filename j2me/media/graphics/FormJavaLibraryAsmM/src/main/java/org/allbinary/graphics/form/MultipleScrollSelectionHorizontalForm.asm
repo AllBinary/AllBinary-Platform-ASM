@@ -312,7 +312,7 @@ f_MultipleScrollSelectionHorizontalForm__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO: ; jsig II>I
+f_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -377,7 +377,7 @@ f_MultipleScrollSelectionHorizontalForm__m_fillRect_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipleScrollSelectionHorizontalForm__m_init_2__pOO: ; jsig III>I
+f_MultipleScrollSelectionHorizontalForm__m_init_2__pOO__xRectangle_FormType: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -526,7 +526,7 @@ f_MultipleScrollSelectionHorizontalForm__m_init_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO: ; jsig II>I
+f_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -585,7 +585,7 @@ f_MultipleScrollSelectionHorizontalForm__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII: ; jsig IIIIII>I
+f_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -659,7 +659,7 @@ f_MultipleScrollSelectionHorizontalForm__m_paintHorizontal_5__pOIOII: ; jsig III
     mov rsp, rbp
     pop rbp
     ret
-f_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII: ; jsig IIIIII>I
+f_MultipleScrollSelectionHorizontalForm__m_paintVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -735,7 +735,7 @@ f_MultipleScrollSelectionHorizontalForm__m_getStartIndex_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 8366f2ef960a29727902 22 112 97 105 110 116 105 110 103 32 98 101 121 111 110 100 32 109 97 120 120 58 32
-f_MultipleScrollSelectionHorizontalForm__m_paint_1__pO: ; jsig II>I
+f_MultipleScrollSelectionHorizontalForm__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72

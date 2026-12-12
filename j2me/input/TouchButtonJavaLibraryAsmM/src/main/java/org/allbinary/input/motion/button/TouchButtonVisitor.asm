@@ -103,7 +103,7 @@ f_TouchButtonVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonVisitor__m_process_2__pOS: ; jsig III>I
+f_TouchButtonVisitor__m_process_2__pOS__xTouchButtonInput_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

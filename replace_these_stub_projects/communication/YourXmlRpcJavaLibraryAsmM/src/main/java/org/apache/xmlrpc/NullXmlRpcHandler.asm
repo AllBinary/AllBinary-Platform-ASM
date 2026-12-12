@@ -129,7 +129,7 @@ f_NullXmlRpcHandler__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullXmlRpcHandler__m_execute_2__pSO: ; jsig III>I
+f_NullXmlRpcHandler__m_execute_2__pSO__xString_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

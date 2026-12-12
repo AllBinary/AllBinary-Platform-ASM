@@ -572,7 +572,7 @@ f_ClientInformation__m_toHashtable_0: ; jsig I>I
     call f_jm_getVersion_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -702,7 +702,7 @@ f_ClientInformation__m_isSameId_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ClientInformation__m_isLargerOrDifferentServerList_1__pO: ; jsig II>I
+f_ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -944,7 +944,7 @@ f_ClientInformation__m_isHardSale_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ClientInformation__m_setOperatingSystemInterface_1__pO: ; jsig II>I
+f_ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -978,7 +978,7 @@ f_ClientInformation__m_setLicenseId_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ClientInformation__m_setLicenseServers_1__pO: ; jsig II>I
+f_ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

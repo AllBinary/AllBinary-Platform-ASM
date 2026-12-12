@@ -190,7 +190,7 @@ f_BaseCircularPool__m_getNextInstance_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseCircularPool__m_init_1__pO: ; jsig II>I
+f_BaseCircularPool__m_init_1__pO__xAllBinaryObjectFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

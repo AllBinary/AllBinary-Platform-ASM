@@ -103,7 +103,7 @@ f_OpenGLESGL11VBOImageFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO__xImage_PlatformBitmapBaseFactory_PlatformTextureBaseFactory: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

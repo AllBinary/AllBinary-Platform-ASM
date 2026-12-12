@@ -400,7 +400,7 @@ f_GameKeyEventFactory__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyEventFactory__m_getInstanceForKey_2__pOI: ; jsig III>I
+f_GameKeyEventFactory__m_getInstanceForKey_2__pOI__xGameKeyEventSourceInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -442,7 +442,7 @@ f_GameKeyEventFactory__m_getInstanceForKey_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyEventFactory__m_getInstanceForInput_2__pOO: ; jsig III>I
+f_GameKeyEventFactory__m_getInstanceForInput_2__pOO__xGameKeyEventSourceInterface_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

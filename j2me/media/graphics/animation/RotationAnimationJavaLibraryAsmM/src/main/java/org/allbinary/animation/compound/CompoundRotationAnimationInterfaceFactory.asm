@@ -163,7 +163,7 @@ f_CompoundRotationAnimationInterfaceFactory__m_createArray_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA: ; jsig II>I
+f_CompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA__xAnimationA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

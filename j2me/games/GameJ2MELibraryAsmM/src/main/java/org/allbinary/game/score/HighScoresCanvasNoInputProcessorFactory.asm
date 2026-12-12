@@ -103,7 +103,7 @@ f_HighScoresCanvasNoInputProcessorFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO: ; jsig II>I
+f_HighScoresCanvasNoInputProcessorFactory__m_getInstance_1__pO__xHighScoresCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

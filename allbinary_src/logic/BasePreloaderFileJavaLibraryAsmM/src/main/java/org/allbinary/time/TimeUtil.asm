@@ -168,7 +168,7 @@ f_TimeUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeUtil__m_setCalendar_5__pOSSSS: ; jsig IIIIII>I
+f_TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -275,7 +275,7 @@ f_TimeUtil__m_setCalendar_5__pOSSSS: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeUtil__m_setCalendarWithTime_7__pOSSSSSS: ; jsig IIIIIIII>I
+f_TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -421,7 +421,7 @@ f_TimeUtil__m_setCalendarWithTime_7__pOSSSSSS: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeUtil__m_setExpirationCalendar_7__pOSSSSSS: ; jsig IIIIIIII>I
+f_TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104

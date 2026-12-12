@@ -142,7 +142,7 @@ f_OpenGLESImageProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageProcessor__m_translate_3__pODD: ; jsig IIII>I
+f_OpenGLESImageProcessor__m_translate_3__pODD__xGL10_float_float: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -159,7 +159,7 @@ f_OpenGLESImageProcessor__m_translate_3__pODD: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageProcessor__m_rotate_2__pOD: ; jsig III>I
+f_OpenGLESImageProcessor__m_rotate_2__pOD__xGL10_float: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -174,7 +174,7 @@ f_OpenGLESImageProcessor__m_rotate_2__pOD: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageProcessor__m_scale_3__pODD: ; jsig IIII>I
+f_OpenGLESImageProcessor__m_scale_3__pODD__xGL10_float_float: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -191,7 +191,7 @@ f_OpenGLESImageProcessor__m_scale_3__pODD: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageProcessor__m_colorMask_5__pODDDD: ; jsig IIIIII>I
+f_OpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

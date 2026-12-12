@@ -216,7 +216,7 @@ f_HealthBar__m_onHealthChange_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBar__m_paint_1__pO: ; jsig II>I
+f_HealthBar__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -248,7 +248,7 @@ f_HealthBar__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBar__m_paintThreed_1__pO: ; jsig II>I
+f_HealthBar__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -118,7 +118,7 @@ f_ABRunnable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ABRunnable__m_setThread_1__pO: ; jsig II>I
+f_ABRunnable__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

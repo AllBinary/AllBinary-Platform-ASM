@@ -299,7 +299,7 @@ f_GroupLayerManagerListener__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -335,7 +335,7 @@ f_GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_getGroupSize_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -367,7 +367,7 @@ f_GroupLayerManagerListener__m_getGroupSize_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_getList_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_getList_1__pO__xGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -487,7 +487,7 @@ f_GroupLayerManagerListener__m_getGroupSizeById_1__pI: ; jsig II>I
     ret
 ; jstr 0a5f6128c10755bc99fa 12 71 114 111 117 112 32 83 105 122 101 58 32
 ; jstr 58c0e970e3e8fb11c3ae 22 97 114 101 65 108 108 79 116 104 101 114 71 114 111 117 112 115 69 109 112 116 121
-f_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -657,7 +657,7 @@ f_GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_isIdInList_2__pIO: ; jsig III>I
+f_GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -845,7 +845,7 @@ f_GroupLayerManagerListener__m_isIdInList_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI: ; jsig III>I
+f_GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1034,7 +1034,7 @@ f_GroupLayerManagerListener__m_init_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_onEvent_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1067,7 +1067,7 @@ f_GroupLayerManagerListener__m_onEvent_1__pO: ; jsig II>I
     ret
 ; jstr a389d084bf2f13eaa097 4 105 100 58 32
 ; jstr 2ca10d0cf6c0ee0cdc88 25 111 110 67 114 101 97 116 101 76 97 121 101 114 77 97 110 97 103 101 114 69 118 101 110 116
-f_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -1273,7 +1273,7 @@ f_GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO: ; jsig II>I
+f_GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

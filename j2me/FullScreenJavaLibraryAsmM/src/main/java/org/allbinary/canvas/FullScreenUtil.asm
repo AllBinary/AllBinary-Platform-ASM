@@ -142,7 +142,7 @@ f_FullScreenUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FullScreenUtil__m_initOnRun_2__pOO: ; jsig III>I
+f_FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -196,7 +196,7 @@ f_FullScreenUtil__m_initOnRun_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FullScreenUtil__m_init_1__pO: ; jsig II>I
+f_FullScreenUtil__m_init_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -334,7 +334,7 @@ f_FullScreenUtil__m_isScreenChange_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FullScreenUtil__m_isScreenChangeCanvas_1__pO: ; jsig II>I
+f_FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -345,7 +345,7 @@ f_FullScreenUtil__m_isScreenChangeCanvas_1__pO: ; jsig II>I
     call f_jm_isFullScreenMode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isScreenChange_1__hZ ; jsig II>I
+    call f_jm_isScreenChange_1__hU ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

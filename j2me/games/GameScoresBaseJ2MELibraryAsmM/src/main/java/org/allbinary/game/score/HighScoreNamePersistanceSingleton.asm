@@ -283,7 +283,7 @@ f_HighScoreNamePersistanceSingleton__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO: ; jsig III>I
+f_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO__xAbeClientInformationInterface_GameInfo: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -409,7 +409,7 @@ f_HighScoreNamePersistanceSingleton__m_deleteAll_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO: ; jsig II>I
+f_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -436,7 +436,7 @@ f_HighScoreNamePersistanceSingleton__m_getRecordId_1__pO: ; jsig II>I
     ret
 ; jstr 6385df43bc4b0c738b4e 10 68 101 108 101 116 105 110 103 58 32
 ; jstr a32d9b266c7d34740a6b 19 67 108 111 115 105 110 103 32 82 101 99 111 114 100 83 116 111 114 101
-f_HighScoreNamePersistanceSingleton__m_delete_3__pOOI: ; jsig IIII>I
+f_HighScoreNamePersistanceSingleton__m_delete_3__pOOI__xAbeClientInformationInterface_GameInfo_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -648,7 +648,7 @@ f_HighScoreNamePersistanceSingleton__m_getIds_0: ; jsig I>I
     ret
 ; jstr 4d41178d8c7b5adc4373 12 76 111 97 100 105 110 103 32 105 100 58 32
 ; jstr a32d9b266c7d34740a6b 19 67 108 111 115 105 110 103 32 82 101 99 111 114 100 83 116 111 114 101
-f_HighScoreNamePersistanceSingleton__m_load_2__pOO: ; jsig III>I
+f_HighScoreNamePersistanceSingleton__m_load_2__pOO__xAbeClientInformationInterface_GameInfo: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -886,7 +886,7 @@ f_HighScoreNamePersistanceSingleton__m_load_2__pOO: ; jsig III>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1142,7 +1142,7 @@ f_HighScoreNamePersistanceSingleton__m_load_2__pOO: ; jsig III>I
     ret
 ; jstr efc14d861a9870f1f617 8 83 97 118 105 110 103 58 32
 ; jstr a32d9b266c7d34740a6b 19 67 108 111 115 105 110 103 32 82 101 99 111 114 100 83 116 111 114 101
-f_HighScoreNamePersistanceSingleton__m_save_3__pOOS: ; jsig IIII>I
+f_HighScoreNamePersistanceSingleton__m_save_3__pOOS__xAbeClientInformationInterface_GameInfo_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1270,7 +1270,7 @@ f_HighScoreNamePersistanceSingleton__m_save_3__pOOS: ; jsig IIII>I
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addRecord_3__hAII ; jsig IIII>I
+    call f_jm_addRecord_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

@@ -288,7 +288,7 @@ f_PressStartMenuPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PressStartMenuPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_PressStartMenuPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -397,7 +397,7 @@ f_PressStartMenuPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PressStartMenuPaintable__m_paint_1__pO: ; jsig II>I
+f_PressStartMenuPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -148,7 +148,7 @@ f_GameInitializationUtil__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr e9b241ff52511f4852e7 28 78 111 32 76 111 97 100 105 110 103 32 70 101 97 116 117 114 101 32 65 118 97 105 108 97 98 108 101
-f_GameInitializationUtil__m_initDemo_3__pOOO: ; jsig IIII>I
+f_GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -276,7 +276,7 @@ f_GameInitializationUtil__m_initDemo_3__pOOO: ; jsig IIII>I
     call f_jm_getLevel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_3__hOUI ; jsig IIII>I
+    call f_jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -358,7 +358,7 @@ f_GameInitializationUtil__m_initDemo_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInitializationUtil__m_initGame_3__pOOO: ; jsig IIII>I
+f_GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -421,7 +421,7 @@ f_GameInitializationUtil__m_initGame_3__pOOO: ; jsig IIII>I
     call f_jm_getLevel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_3__hOUI ; jsig IIII>I
+    call f_jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

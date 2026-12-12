@@ -132,7 +132,7 @@ f_CommonGameInitialization__new_2: ; jsig II>I
 ; jstr c4e30f2ecff2c9bbe196 8 73 110 116 101 103 101 114 115
 ; jstr 2cc359cb8de97cccf4ac 6 80 111 105 110 116 115
 ; jstr 95823572e0a6d668a360 6 65 110 103 108 101 115
-f_CommonGameInitialization__m_init_3__pOOI: ; jsig IIII>I
+f_CommonGameInitialization__m_init_3__pOOI__xAbeClientInformationInterface_CommandListener_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

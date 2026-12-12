@@ -272,7 +272,7 @@ f_SimpleFileUtil__s_nullReader_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleFileUtil__m_loadFileAsList_3__pOIA: ; jsig IIII>I
+f_SimpleFileUtil__m_loadFileAsList_3__pOIA__xInputStream_int_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -287,7 +287,7 @@ f_SimpleFileUtil__m_loadFileAsList_3__pOIA: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 0
-    call f_jm_loadFileAsListReturnLine_4__hOIAI ; jsig IIIII>I
+    call f_jm_loadFileAsListReturnLine_4__hOIAI__xInputStream_int_byteA_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -297,7 +297,7 @@ f_SimpleFileUtil__m_loadFileAsList_3__pOIA: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI: ; jsig IIIII>I
+f_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI__xInputStream_int_byteA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -362,7 +362,7 @@ f_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_jm_getByteArray_3__hOOA ; jsig IIII>I
+    call f_jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -690,7 +690,7 @@ f_SimpleFileUtil__m_loadFileAsListReturnLine_4__pOIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA: ; jsig II>I
+f_SimpleFileUtil__m_createStringFromArrayOfStrings_1__pA__xStringA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

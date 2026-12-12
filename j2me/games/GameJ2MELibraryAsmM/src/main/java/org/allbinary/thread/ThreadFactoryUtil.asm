@@ -158,7 +158,7 @@ f_ThreadFactoryUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO: ; jsig II>I
+f_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO__xGameCanvasRunnableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -180,7 +180,7 @@ f_ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO: ; jsig II>I
+f_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO__xABRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -204,7 +204,7 @@ f_ThreadFactoryUtil__m_getInstanceForRunnable_1__pO: ; jsig II>I
     ret
 ; jstr f3b8e0761c17e8511629 74 85 115 105 110 103 32 80 115 101 117 100 111 32 84 104 114 101 97 100 32 102 111 114 32 68 101 109 111 67 97 110 118 97 115 47 65 108 108 66 105 110 97 114 121 71 97 109 101 67 97 110 118 97 115 32 117 110 100 101 114 32 80 108 97 121 78 47 72 84 77 76 53 58 32
 ; jstr 5d7dbc3ff0239ef070d3 52 85 115 105 110 103 32 80 115 101 117 100 111 32 84 104 114 101 97 100 32 102 111 114 32 82 117 110 110 97 98 108 101 32 117 110 100 101 114 32 80 108 97 121 78 47 72 84 77 76 53 58 32
-f_ThreadFactoryUtil__m_getInstanceType_2__pOI: ; jsig III>I
+f_ThreadFactoryUtil__m_getInstanceType_2__pOI__xRunnable_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -460,7 +460,7 @@ f_ThreadFactoryUtil__m_getInstanceType_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadFactoryUtil__m_start_1__pO: ; jsig II>I
+f_ThreadFactoryUtil__m_start_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

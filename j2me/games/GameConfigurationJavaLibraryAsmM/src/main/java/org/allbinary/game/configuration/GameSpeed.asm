@@ -161,12 +161,9 @@ f_GameSpeed__m_getSpeed_0: ; jsig I>I
     push rax
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
-    mov rcx, rax
-    pop rax
-    sub rax, rcx
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    call f_jlsub ; jsig II>I
+    add rsp, 16
     mov rcx, 1
     add rax, rcx
     push rax
@@ -214,12 +211,9 @@ f_GameSpeed__m_getDelay_0: ; jsig I>I
     push rax
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
-    mov rcx, rax
-    pop rax
-    sub rax, rcx
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    call f_jlsub ; jsig II>I
+    add rsp, 16
     mov rcx, rax
     pop rax
     imul rax, rcx

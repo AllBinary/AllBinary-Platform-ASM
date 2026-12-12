@@ -128,7 +128,7 @@ f_OpenGLUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_addImage_1__pO: ; jsig II>I
+f_OpenGLUtil__m_addImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -153,7 +153,7 @@ f_OpenGLUtil__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_addRunnable_1__pO: ; jsig II>I
+f_OpenGLUtil__m_addRunnable_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

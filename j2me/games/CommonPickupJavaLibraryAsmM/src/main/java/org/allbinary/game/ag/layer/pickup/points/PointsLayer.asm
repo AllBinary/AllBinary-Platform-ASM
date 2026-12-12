@@ -130,7 +130,7 @@ f_PointsLayer__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsLayer__m_paint_1__pO: ; jsig II>I
+f_PointsLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -143,7 +143,7 @@ f_PointsLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsLayer__m_visit_1__pO: ; jsig II>I
+f_PointsLayer__m_visit_1__pO__xScoreableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

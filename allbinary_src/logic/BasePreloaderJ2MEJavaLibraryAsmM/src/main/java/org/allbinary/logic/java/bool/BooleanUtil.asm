@@ -373,7 +373,7 @@ f_BooleanUtil__m_isStringBoolean_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BooleanUtil__m_toStringFromBooleanArray_1__pA: ; jsig II>I
+f_BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

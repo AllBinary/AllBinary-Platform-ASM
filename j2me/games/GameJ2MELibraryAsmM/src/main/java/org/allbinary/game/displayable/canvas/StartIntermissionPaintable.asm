@@ -367,7 +367,7 @@ f_StartIntermissionPaintable__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartIntermissionPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -426,7 +426,7 @@ f_StartIntermissionPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartIntermissionPaintable__m_paint_1__pO: ; jsig II>I
+f_StartIntermissionPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -857,7 +857,7 @@ f_StartIntermissionPaintable__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartIntermissionPaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

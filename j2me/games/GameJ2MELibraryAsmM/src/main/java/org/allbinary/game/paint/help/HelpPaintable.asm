@@ -223,7 +223,7 @@ f_HelpPaintable__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_HelpPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_HelpPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -389,7 +389,7 @@ f_HelpPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HelpPaintable__m_setInputInfoP_1__pA: ; jsig II>I
+f_HelpPaintable__m_setInputInfoP_1__pA__xStringA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -436,7 +436,7 @@ f_HelpPaintable__m_setInputInfoP_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HelpPaintable__m_paint_1__pO: ; jsig II>I
+f_HelpPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

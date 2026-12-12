@@ -516,7 +516,7 @@ f_NullGameCanvas__m_unPause_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvas__m_initCommands_1__pO: ; jsig II>I
+f_NullGameCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -569,7 +569,7 @@ f_NullGameCanvas__m_buildGameInit_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvas__m_draw_1__pO: ; jsig II>I
+f_NullGameCanvas__m_draw_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

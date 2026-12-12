@@ -179,7 +179,7 @@ f_ImageRotationUtil__new_0: ; jsig >I
 ; jstr 6f8419cba30b520d3870 11 114 111 116 97 116 101 73 109 97 103 101
 ; jstr d7e2dea8601c1bb7e1e9 17 78 111 32 114 111 116 97 116 105 111 110 32 102 111 114 58 32
 ; jstr 6f8419cba30b520d3870 11 114 111 116 97 116 101 73 109 97 103 101
-f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
+f_ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -361,7 +361,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     push qword [rbp-64]
     push qword [rbp-56]
     push qword [rbp-24]
-    call f_jm_rotateImage_4__hOOOI__xImage_Image_GC_int ; jsig IIIII>I
+    call f_jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -413,7 +413,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
+f_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

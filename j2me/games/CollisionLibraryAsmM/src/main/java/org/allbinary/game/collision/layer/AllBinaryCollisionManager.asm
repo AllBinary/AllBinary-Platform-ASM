@@ -143,7 +143,7 @@ f_AllBinaryCollisionManager__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryCollisionManager__m_process_3__pOOI: ; jsig IIII>I
+f_AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -251,7 +251,7 @@ f_AllBinaryCollisionManager__m_process_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryCollisionManager__m_collide_3__pOOO: ; jsig IIII>I
+f_AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

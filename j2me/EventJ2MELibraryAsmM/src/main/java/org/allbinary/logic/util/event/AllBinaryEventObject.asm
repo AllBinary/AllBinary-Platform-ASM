@@ -159,7 +159,7 @@ f_AllBinaryEventObject__m_getSource_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryEventObject__m_setSource_1__pO: ; jsig II>I
+f_AllBinaryEventObject__m_setSource_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

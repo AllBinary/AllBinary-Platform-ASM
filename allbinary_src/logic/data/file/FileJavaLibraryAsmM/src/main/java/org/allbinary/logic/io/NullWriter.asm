@@ -142,7 +142,7 @@ f_NullWriter__m_write_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullWriter__m_write_3__pAII: ; jsig IIII>I
+f_NullWriter__m_write_3__pAII__xcharA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

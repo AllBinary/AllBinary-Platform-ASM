@@ -215,7 +215,7 @@ f_ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO: ; jsig III>I
+f_ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO__xString_RelativeRelationship: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -447,7 +447,7 @@ f_ThreadPool__m_runAPriorityTask_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadPool__m_runTaskWithPriority_1__pO: ; jsig II>I
+f_ThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -690,7 +690,7 @@ f_ThreadPool__m_runTaskWithPriority_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadPool__m_runTask_1__pO: ; jsig II>I
+f_ThreadPool__m_runTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1081,7 +1081,7 @@ f_ThreadPool__m_threadStopped_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadPool__m_startTask_1__pO: ; jsig II>I
+f_ThreadPool__m_startTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1094,7 +1094,7 @@ f_ThreadPool__m_startTask_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadPool__m_completedTask_1__pO: ; jsig II>I
+f_ThreadPool__m_completedTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

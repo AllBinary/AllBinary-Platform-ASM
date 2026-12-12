@@ -196,7 +196,7 @@ f_ExceptionUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ExceptionUtil__m_getStackTrace_1__pO: ; jsig II>I
+f_ExceptionUtil__m_getStackTrace_1__pO__xThrowable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

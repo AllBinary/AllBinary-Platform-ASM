@@ -125,7 +125,7 @@ f_KeyValuePersistance__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyValuePersistance__m_loadAll_1__pO: ; jsig II>I
+f_KeyValuePersistance__m_loadAll_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -153,7 +153,7 @@ f_KeyValuePersistance__m_loadAll_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyValuePersistance__m_loadAllSize_2__pOI: ; jsig III>I
+f_KeyValuePersistance__m_loadAllSize_2__pOI__xAbeClientInformationInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -498,7 +498,7 @@ f_KeyValuePersistance__m_loadAllSize_2__pOI: ; jsig III>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -635,7 +635,7 @@ f_KeyValuePersistance__m_loadAllSize_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
+f_KeyValuePersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
@@ -920,7 +920,7 @@ f_KeyValuePersistance__m_save_2__pOO: ; jsig III>I
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addRecord_3__hAII ; jsig IIII>I
+    call f_jm_addRecord_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

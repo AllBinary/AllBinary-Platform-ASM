@@ -2238,7 +2238,7 @@ f_PCKeyFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isSubmission_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2271,7 +2271,7 @@ f_PCKeyFactory__m_isSubmission_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isDelete_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2304,7 +2304,7 @@ f_PCKeyFactory__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2337,7 +2337,7 @@ f_PCKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isUp_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2389,7 +2389,7 @@ f_PCKeyFactory__m_isUp_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isDown_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2441,7 +2441,7 @@ f_PCKeyFactory__m_isDown_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isLeft_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2493,7 +2493,7 @@ f_PCKeyFactory__m_isLeft_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isRight_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2545,7 +2545,7 @@ f_PCKeyFactory__m_isRight_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCKeyFactory__m_isEnter_1__pO: ; jsig II>I
+f_PCKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

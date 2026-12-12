@@ -306,7 +306,7 @@ f_AbFileSystem__m_readAsString_1__pS: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_readAsString_2__hSA ; jsig III>I
+    call f_jm_readAsString_2__hSA__xString_byteA ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -317,7 +317,7 @@ f_AbFileSystem__m_readAsString_1__pS: ; jsig II>I
     pop rbp
     ret
 ; jstr 44caf6cd209b48f2beae 12 114 101 97 100 65 115 83 116 114 105 110 103
-f_AbFileSystem__m_readAsString_2__pSA: ; jsig III>I
+f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -358,7 +358,7 @@ f_AbFileSystem__m_readAsString_2__pSA: ; jsig III>I
     mov [rbp-24], rax
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_read_1__hA ; jsig II>I
+    call f_jm_read_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -486,7 +486,7 @@ f_AbFileSystem__m_readAsString_2__pSA: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFileSystem__m_close_1__pO: ; jsig II>I
+f_AbFileSystem__m_close_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

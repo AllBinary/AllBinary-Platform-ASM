@@ -119,7 +119,7 @@ f_SingleKeyPressGameKeyFromMotionGestureEventListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO: ; jsig II>I
+f_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -151,7 +151,7 @@ f_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO: ; jsig I
     pop rbp
     ret
 ; jstr 0dc656ae0e2d8f4cacb6 33 111 110 67 111 109 112 108 101 116 101 77 111 116 105 111 110 71 101 115 116 117 114 101 73 110 112 117 116 69 118 101 110 116
-f_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO: ; jsig II>I
+f_SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

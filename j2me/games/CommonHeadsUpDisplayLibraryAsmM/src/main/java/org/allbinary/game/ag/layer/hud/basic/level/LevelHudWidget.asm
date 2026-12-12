@@ -230,7 +230,7 @@ f_LevelHudWidget__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LevelHudWidget__m_updateMeasurement_1__pO: ; jsig II>I
+f_LevelHudWidget__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -537,7 +537,7 @@ f_LevelHudWidget__m_isComplete_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LevelHudWidget__m_paint_1__pO: ; jsig II>I
+f_LevelHudWidget__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -589,7 +589,7 @@ f_LevelHudWidget__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LevelHudWidget__m_paintThreed_1__pO: ; jsig II>I
+f_LevelHudWidget__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

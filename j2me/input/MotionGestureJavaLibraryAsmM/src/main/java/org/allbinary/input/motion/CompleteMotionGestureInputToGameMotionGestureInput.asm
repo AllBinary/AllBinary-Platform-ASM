@@ -250,7 +250,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -292,7 +292,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -334,7 +334,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -376,7 +376,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -418,7 +418,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_LeftTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -460,7 +460,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_RightTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -502,7 +502,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_DownTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -544,7 +544,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_UpTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -586,7 +586,7 @@ f_CompleteMotionGestureInputToGameMotionGestureInput__m_init_0: ; jsig I>I
     push qword [rbp-32]
     call f_ReleaseTouchInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addMotionGestureAction_2__hOU ; jsig III>I
+    call f_jm_addMotionGestureAction_2__hOU__xBasicArrayList_GameKeyCompleteMotionGestureInputEvent ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

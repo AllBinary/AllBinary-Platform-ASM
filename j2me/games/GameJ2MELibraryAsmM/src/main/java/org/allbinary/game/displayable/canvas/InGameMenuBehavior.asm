@@ -142,7 +142,7 @@ f_InGameMenuBehavior__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO: ; jsig III>I
+f_InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -171,7 +171,7 @@ f_InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameMenuBehavior__m_initSpecialPaint_1__pO: ; jsig II>I
+f_InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -201,7 +201,7 @@ f_InGameMenuBehavior__m_initSpecialPaint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameMenuBehavior__m_initMenu_1__pO: ; jsig II>I
+f_InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -227,7 +227,7 @@ f_InGameMenuBehavior__m_initMenu_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameMenuBehavior__m_updateMenu_1__pO: ; jsig II>I
+f_InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -253,7 +253,7 @@ f_InGameMenuBehavior__m_updateMenu_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameMenuBehavior__m_popupMenu_1__pO: ; jsig II>I
+f_InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -279,7 +279,7 @@ f_InGameMenuBehavior__m_popupMenu_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameMenuBehavior__m_closeMenu_1__pO: ; jsig II>I
+f_InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

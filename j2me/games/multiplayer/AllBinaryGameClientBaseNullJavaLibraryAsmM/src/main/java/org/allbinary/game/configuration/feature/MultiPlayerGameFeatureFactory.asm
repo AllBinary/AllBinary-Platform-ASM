@@ -129,7 +129,7 @@ f_MultiPlayerGameFeatureFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MultiPlayerGameFeatureFactory__m_addCommands_1__pO: ; jsig II>I
+f_MultiPlayerGameFeatureFactory__m_addCommands_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

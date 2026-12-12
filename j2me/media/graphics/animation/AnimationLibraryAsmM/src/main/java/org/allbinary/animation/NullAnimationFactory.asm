@@ -221,7 +221,7 @@ f_NullAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
+f_NullAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -238,7 +238,7 @@ f_NullAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullAnimationFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_NullAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -320,7 +320,7 @@ f_NullAnimationFactory_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullAnimationFactory_1__m_paintXY_3__pOII: ; jsig IIII>I
+f_NullAnimationFactory_1__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

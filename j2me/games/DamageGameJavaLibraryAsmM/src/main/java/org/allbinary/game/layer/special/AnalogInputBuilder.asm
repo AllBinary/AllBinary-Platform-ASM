@@ -142,7 +142,7 @@ f_AnalogInputBuilder__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogInputBuilder__m_disable_2__pAO: ; jsig III>I
+f_AnalogInputBuilder__m_disable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -271,7 +271,7 @@ f_AnalogInputBuilder__m_disable_2__pAO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnalogInputBuilder__m_enable_2__pAO: ; jsig III>I
+f_AnalogInputBuilder__m_enable_2__pAO__xGameInputProcessorA_CollidableDestroyableDamageableLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

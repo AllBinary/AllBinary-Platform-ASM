@@ -158,7 +158,7 @@ f_AdjustedRightToLeftImageAnimation__m_init_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

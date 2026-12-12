@@ -417,7 +417,7 @@ f_CompoundRotationAnimation__m_nextRotation_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_setSequence_1__pA: ; jsig II>I
+f_CompoundRotationAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -442,7 +442,7 @@ f_CompoundRotationAnimation__m_getSequence_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_CompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -488,7 +488,7 @@ f_CompoundRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_CompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -729,7 +729,7 @@ f_CompoundRotationAnimation__m_setAnimation_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
+f_CompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -769,7 +769,7 @@ f_CompoundRotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_setFrameToAngle_1__pO: ; jsig II>I
+f_CompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -809,7 +809,7 @@ f_CompoundRotationAnimation__m_setFrameToAngle_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_adjustFrameToAngle_1__pO: ; jsig II>I
+f_CompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -920,7 +920,7 @@ f_CompoundRotationAnimation__m_getAnimationInterfaceArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA: ; jsig II>I
+f_CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -937,7 +937,7 @@ f_CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompoundRotationAnimation__m_set_1__pO: ; jsig II>I
+f_CompoundRotationAnimation__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

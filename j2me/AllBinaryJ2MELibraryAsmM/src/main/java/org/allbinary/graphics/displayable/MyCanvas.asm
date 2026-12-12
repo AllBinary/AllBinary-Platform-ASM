@@ -430,7 +430,7 @@ f_MyCanvas__m_getCommandStack_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_isCommand_1__pO: ; jsig II>I
+f_MyCanvas__m_isCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -451,7 +451,7 @@ f_MyCanvas__m_isCommand_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_addCommand_1__pO: ; jsig II>I
+f_MyCanvas__m_addCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -511,7 +511,7 @@ f_MyCanvas__m_addCommand_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_removeCommand_1__pO: ; jsig II>I
+f_MyCanvas__m_removeCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -645,7 +645,7 @@ f_MyCanvas__m_removeAllCommands_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_setCommandListener_1__pO: ; jsig II>I
+f_MyCanvas__m_setCommandListener_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -935,7 +935,7 @@ f_MyCanvas__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_paint_1__pO: ; jsig II>I
+f_MyCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -948,7 +948,7 @@ f_MyCanvas__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_draw_1__pO: ; jsig II>I
+f_MyCanvas__m_draw_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -961,7 +961,7 @@ f_MyCanvas__m_draw_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_hasChild_1__pO: ; jsig II>I
+f_MyCanvas__m_hasChild_1__pO__xMyCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1185,7 +1185,7 @@ f_MyCanvas__m_pointerReleased_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyCanvas__m_nextSong_3__pOII: ; jsig IIII>I
+f_MyCanvas__m_nextSong_3__pOII__xSound_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

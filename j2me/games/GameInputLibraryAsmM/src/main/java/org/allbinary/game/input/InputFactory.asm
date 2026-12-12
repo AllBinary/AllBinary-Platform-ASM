@@ -379,7 +379,7 @@ f_InputFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InputFactory__m_add_2__pIO: ; jsig III>I
+f_InputFactory__m_add_2__pIO__xint_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

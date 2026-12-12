@@ -929,7 +929,7 @@ f_FeaturedResourceFactory__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FeaturedResourceFactory__m_add_1__pO: ; jsig II>I
+f_FeaturedResourceFactory__m_add_1__pO__xGameFeatureControlledInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

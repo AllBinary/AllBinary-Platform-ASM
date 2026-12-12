@@ -776,7 +776,7 @@ f_GameConfigurationCentral__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr d379385a34e0d34e5b15 29 78 111 32 71 97 109 101 32 67 111 110 102 105 103 117 114 97 116 105 111 110 32 84 111 32 76 111 97 100
-f_GameConfigurationCentral__m_load_1__pO: ; jsig II>I
+f_GameConfigurationCentral__m_load_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -926,7 +926,7 @@ f_GameConfigurationCentral__m_load_1__pO: ; jsig II>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setValue_1__hU ; jsig II>I
+    call f_jm_setValue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

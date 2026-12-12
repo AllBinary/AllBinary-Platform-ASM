@@ -455,7 +455,7 @@ f_GameGraphicsResourceUtil__m_getString_0: ; jsig I>I
     ret
 ; jstr 865f494b34f43a6ffa77 46 78 111 110 101 47 85 110 107 110 111 119 110 32 83 117 98 32 73 109 97 103 101 32 82 101 115 111 117 114 99 101 32 84 121 112 101 32 83 112 101 99 105 102 105 101 100
 ; jstr 086359b9411333b68a85 47 78 111 110 101 47 85 110 107 110 111 119 110 32 77 97 105 110 32 73 109 97 103 101 32 82 101 115 111 117 114 99 101 32 84 121 112 101 32 83 112 101 99 105 102 105 101 100
-f_GameGraphicsResourceUtil__m_getStringForFeature_1__pO: ; jsig II>I
+f_GameGraphicsResourceUtil__m_getStringForFeature_1__pO__xGraphicsFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

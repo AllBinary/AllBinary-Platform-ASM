@@ -103,7 +103,7 @@ f_TimedVectorAnimationFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TimedVectorAnimationFactory__m_getInstance_2__pAO: ; jsig III>I
+f_TimedVectorAnimationFactory__m_getInstance_2__pAO__xintAAA_BasicColor: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -143,7 +143,7 @@ f_DropLayerProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DropLayerProcessor__m_process_1__pO: ; jsig II>I
+f_DropLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -246,10 +246,7 @@ f_DropLayerProcessor__m_process_1__pO: ; jsig II>I
 .L7:
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

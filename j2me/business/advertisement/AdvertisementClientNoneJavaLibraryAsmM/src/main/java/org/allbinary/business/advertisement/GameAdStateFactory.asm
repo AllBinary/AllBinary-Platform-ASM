@@ -193,7 +193,7 @@ f_GameAdStateFactory__m_getCurrentInstance_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameAdStateFactory__m_getInstanceForApp_1__pO: ; jsig II>I
+f_GameAdStateFactory__m_getInstanceForApp_1__pO__xSoftwareInformation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

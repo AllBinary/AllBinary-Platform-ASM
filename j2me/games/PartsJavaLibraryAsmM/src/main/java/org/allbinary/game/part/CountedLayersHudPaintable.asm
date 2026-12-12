@@ -199,7 +199,7 @@ f_CountedLayersHudPaintable__new_5: ; jsig IIIII>I
     pop rbp
     ret
 ; jstr 42166a825ec843559709 2 88 88
-f_CountedLayersHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -316,7 +316,7 @@ f_CountedLayersHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayersHudPaintable__m_paint_1__pO: ; jsig II>I
+f_CountedLayersHudPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -589,7 +589,7 @@ f_CountedLayersHudPaintable__m_paint_1__pO: ; jsig II>I
     push rax
     push qword [rbp-48]
     push 0
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -718,7 +718,7 @@ f_CountedLayersHudPaintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CountedLayersHudPaintable__m_paintThreed_1__pO: ; jsig II>I
+f_CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -129,7 +129,7 @@ f_NullEmulatorView__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullEmulatorView__m_setMidlet_1__pO: ; jsig II>I
+f_NullEmulatorView__m_setMidlet_1__pO__xMIDlet: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -142,7 +142,7 @@ f_NullEmulatorView__m_setMidlet_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullEmulatorView__m_onEmulatorInitComplete_1__pO: ; jsig II>I
+f_NullEmulatorView__m_onEmulatorInitComplete_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -155,7 +155,7 @@ f_NullEmulatorView__m_onEmulatorInitComplete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullEmulatorView__m_onSetDisplayable_1__pO: ; jsig II>I
+f_NullEmulatorView__m_onSetDisplayable_1__pO__xDisplayable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

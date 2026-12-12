@@ -103,7 +103,7 @@ f_AllAnalogControllerVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllAnalogControllerVisitor__m_process_2__pOO: ; jsig III>I
+f_AllAnalogControllerVisitor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInputProcessor: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

@@ -189,7 +189,7 @@ f_VectorRotationGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorRotationGenerator__m_getInstance_1__pO: ; jsig II>I
+f_VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -212,7 +212,7 @@ f_VectorRotationGenerator__m_getInstance_1__pO: ; jsig II>I
     call f_jm_getTotalFrames_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceFrames_4__hIIUI ; jsig IIIII>I
+    call f_jm_getInstanceFrames_4__hIIUI__xint_int_intAA_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -222,7 +222,7 @@ f_VectorRotationGenerator__m_getInstance_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: ; jsig IIIII>I
+f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 120
@@ -349,7 +349,7 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: ; jsig IIIII>I
     call f_jm_createXY_2__hUU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -397,7 +397,7 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: ; jsig IIIII>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getListAtAngle_4__hIIOU ; jsig IIIII>I
+    call f_jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_add_1__hO ; jsig II>I
@@ -532,7 +532,7 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorRotationGenerator__m_getListAtAngle_4__pIIOO: ; jsig IIIII>I
+f_VectorRotationGenerator__m_getListAtAngle_4__pIIOO__xint_int_BasicArrayList_Angle: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

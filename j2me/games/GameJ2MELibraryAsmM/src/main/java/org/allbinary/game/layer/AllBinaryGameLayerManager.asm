@@ -346,7 +346,7 @@ f_AllBinaryGameLayerManager__m_getBackgroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO: ; jsig II>I
+f_AllBinaryGameLayerManager__m_setBackgroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -398,7 +398,7 @@ f_AllBinaryGameLayerManager__m_getForegroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO: ; jsig II>I
+f_AllBinaryGameLayerManager__m_setForegroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -450,7 +450,7 @@ f_AllBinaryGameLayerManager__m_getGameInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayerManager__m_setGameInfo_1__pO: ; jsig II>I
+f_AllBinaryGameLayerManager__m_setGameInfo_1__pO__xGameInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -467,7 +467,7 @@ f_AllBinaryGameLayerManager__m_setGameInfo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO: ; jsig II>I
+f_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -560,7 +560,7 @@ f_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_setLayerProcessorArray_1__hA ; jsig II>I
+    call f_jm_setLayerProcessorArray_1__hA__xLayerProcessorA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -579,7 +579,7 @@ f_AllBinaryGameLayerManager__m_setLayerProcessorList_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO: ; jsig II>I
+f_AllBinaryGameLayerManager__m_setPlayerGameInputCompositeInterface_1__pO__xPlayerGameInputCompositeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

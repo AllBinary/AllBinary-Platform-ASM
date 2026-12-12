@@ -540,7 +540,7 @@ f_GameMidlet__init_1: ; jsig II>I
     push rax
     call f_ChangedGameFeatureListener__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addListenerInterface_1__hU ; jsig II>I
+    call f_jm_addListenerInterface_1__hU__xChangedGameFeatureListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1757,7 +1757,7 @@ f_GameMidlet__m_startApp_0: ; jsig I>I
 ; jstr a7202fb5c88c07889b93 12 32 105 115 82 101 115 105 122 101 100 58 32
 ; jstr 9581069e571f2eb1464d 9 76 111 97 100 32 71 97 109 101
 ; jstr 23f29f49be069ae76d15 15 83 117 98 109 105 116 116 101 100 32 83 99 111 114 101
-f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
+f_GameMidlet__m_commandAction_2__pOO__xCommand_Displayable: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 224
@@ -4032,7 +4032,7 @@ f_GameMidlet__m_commandAction_2__pOO: ; jsig III>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setStartStateHashtable_1__hU ; jsig II>I
+    call f_jm_setStartStateHashtable_1__hU__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4898,7 +4898,7 @@ f_GameMidlet__m_updateFullScreen_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameMidlet__m_onEvent_1__pO: ; jsig II>I
+f_GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5517,7 +5517,7 @@ f_GameMidlet__m_getGameCanvasRunnableInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameMidlet__m_setGameCanvasRunnableInterface_1__pO: ; jsig II>I
+f_GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5877,7 +5877,7 @@ f_GameMidlet__m_getCurrentStateHashtable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameMidlet__m_setLoadGameForm_1__pO: ; jsig II>I
+f_GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

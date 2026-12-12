@@ -299,7 +299,7 @@ f_HighScoreTextBox__new_9: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreTextBox__m_initCommands_1__pO: ; jsig II>I
+f_HighScoreTextBox__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -631,7 +631,7 @@ f_HighScoreTextBox__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreTextBox__m_paint_1__pO: ; jsig II>I
+f_HighScoreTextBox__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

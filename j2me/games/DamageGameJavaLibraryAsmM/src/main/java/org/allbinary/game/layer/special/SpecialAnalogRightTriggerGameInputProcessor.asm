@@ -109,7 +109,7 @@ f_SpecialAnalogRightTriggerGameInputProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI: ; jsig IIII>I
+f_SpecialAnalogRightTriggerGameInputProcessor__m_processAnalog_3__pOOI__xAllBinaryLayerManager_GameKeyEvent_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

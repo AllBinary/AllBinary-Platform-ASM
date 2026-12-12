@@ -207,7 +207,7 @@ f_InGameOptionsFormFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameOptionsFormFactory__m_init_5__pOOSOO: ; jsig IIIIII>I
+f_InGameOptionsFormFactory__m_init_5__pOOSOO__xCommandListener_Init_String_BasicColor_BasicColor: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

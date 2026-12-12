@@ -190,7 +190,7 @@ f_SystemHardwareFactory__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr fb46311bf1eba9f7d966 14 70 111 117 110 100 32 72 97 114 100 119 97 114 101
-f_SystemHardwareFactory__m_getInstance_1__pO: ; jsig II>I
+f_SystemHardwareFactory__m_getInstance_1__pO__xGenericOperatingSystem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

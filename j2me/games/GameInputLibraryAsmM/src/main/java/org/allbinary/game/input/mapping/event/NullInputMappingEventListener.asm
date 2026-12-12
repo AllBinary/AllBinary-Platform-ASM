@@ -129,7 +129,7 @@ f_NullInputMappingEventListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputMappingEventListener__m_onInputMappingEvent_1__pO: ; jsig II>I
+f_NullInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -142,7 +142,7 @@ f_NullInputMappingEventListener__m_onInputMappingEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputMappingEventListener__m_onEvent_1__pO: ; jsig II>I
+f_NullInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

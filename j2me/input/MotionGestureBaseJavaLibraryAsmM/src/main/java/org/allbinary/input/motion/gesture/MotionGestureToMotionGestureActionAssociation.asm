@@ -134,7 +134,7 @@ f_MotionGestureToMotionGestureActionAssociation__m_getMotionGesture_0: ; jsig I>
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO: ; jsig II>I
+f_MotionGestureToMotionGestureActionAssociation__m_setMotionGestures_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -165,7 +165,7 @@ f_MotionGestureToMotionGestureActionAssociation__m_getCommandAction_0: ; jsig I>
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO: ; jsig II>I
+f_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO__xCompleteMotionGestureInputEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -182,7 +182,7 @@ f_MotionGestureToMotionGestureActionAssociation__m_setMotionGestureAction_1__pO:
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO: ; jsig II>I
+f_MotionGestureToMotionGestureActionAssociation__m_isMotionGestureArrayEquals_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

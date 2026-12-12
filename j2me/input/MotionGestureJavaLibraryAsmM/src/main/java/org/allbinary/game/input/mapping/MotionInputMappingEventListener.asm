@@ -103,7 +103,7 @@ f_MotionInputMappingEventListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionInputMappingEventListener__m_onEvent_1__pO: ; jsig II>I
+f_MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -134,7 +134,7 @@ f_MotionInputMappingEventListener__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionInputMappingEventListener__m_onInputMappingEvent_1__pO: ; jsig II>I
+f_MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -160,7 +160,7 @@ f_MotionInputMappingEventListener__m_onInputMappingEvent_1__pO: ; jsig II>I
     call f_jm_getInputToGameKeyMapping_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_updateAll_1__hU ; jsig II>I
+    call f_jm_updateAll_1__hU__xInputToGameKeyMapping ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

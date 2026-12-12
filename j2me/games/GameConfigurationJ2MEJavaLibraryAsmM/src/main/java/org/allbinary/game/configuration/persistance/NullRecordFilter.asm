@@ -129,7 +129,7 @@ f_NullRecordFilter__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRecordFilter__m_matches_1__pA: ; jsig II>I
+f_NullRecordFilter__m_matches_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

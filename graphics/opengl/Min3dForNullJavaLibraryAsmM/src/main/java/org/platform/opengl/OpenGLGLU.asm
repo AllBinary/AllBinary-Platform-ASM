@@ -128,7 +128,7 @@ f_OpenGLGLU__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD: ; jsig IIIIIIIIIII>I
+f_OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD__xGL10_float_float_float_float_float_float_float_float_float: ; jsig IIIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -173,7 +173,7 @@ f_OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD: ; jsig IIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI: ; jsig IIIIIIIIIIIII>I
+f_OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int: ; jsig IIIIIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -222,7 +222,7 @@ f_OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI: ; jsig IIIIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI: ; jsig IIIIIIIIIIIII>I
+f_OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI__xGL10_float_float_float_floatA_int_floatA_int_intA_int_floatA_int: ; jsig IIIIIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -271,7 +271,7 @@ f_OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI: ; jsig IIIIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLU__m_glFrustumf_7__pODDDDDD: ; jsig IIIIIIII>I
+f_OpenGLGLU__m_glFrustumf_7__pODDDDDD__xGL10_float_float_float_float_float_float: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

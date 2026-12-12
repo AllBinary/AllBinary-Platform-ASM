@@ -486,7 +486,7 @@ f_BufferedWriterUtil__m_overwrite_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BufferedWriterUtil__m_overwrite_2__pOS: ; jsig III>I
+f_BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -757,7 +757,7 @@ f_BufferedWriterUtil__m_overwrite_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BufferedWriterUtil__m_write_2__pOS: ; jsig III>I
+f_BufferedWriterUtil__m_write_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

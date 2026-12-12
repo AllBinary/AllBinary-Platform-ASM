@@ -153,7 +153,7 @@ f_CollidableDamageWeaponBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDamageWeaponBehavior__m_init_1__pO: ; jsig II>I
+f_CollidableDamageWeaponBehavior__m_init_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -197,7 +197,7 @@ f_CollidableDamageWeaponBehavior__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDamageWeaponBehavior__m_isCollision_2__pOO: ; jsig III>I
+f_CollidableDamageWeaponBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -259,7 +259,7 @@ f_CollidableDamageWeaponBehavior__m_isCollision_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDamageWeaponBehavior__m_collide_2__pOO: ; jsig III>I
+f_CollidableDamageWeaponBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -293,7 +293,7 @@ f_CollidableDamageWeaponBehavior__m_collide_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
+f_CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -367,7 +367,7 @@ f_CollidableDamageWeaponBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDamageWeaponBehavior__m_collideInterface_2__pOO: ; jsig III>I
+f_CollidableDamageWeaponBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -404,7 +404,7 @@ f_CollidableDamageWeaponBehavior__m_collideInterface_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO: ; jsig II>I
+f_CollidableDamageWeaponBehavior__m_getCollisionTypeWith_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

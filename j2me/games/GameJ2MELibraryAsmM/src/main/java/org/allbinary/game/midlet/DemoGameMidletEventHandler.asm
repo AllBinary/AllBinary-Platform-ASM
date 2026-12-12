@@ -143,7 +143,7 @@ f_DemoGameMidletEventHandler__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DemoGameMidletEventHandler__m_process_2__pOO: ; jsig III>I
+f_DemoGameMidletEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

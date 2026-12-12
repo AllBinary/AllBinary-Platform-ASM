@@ -129,7 +129,7 @@ f_NullRecordComparator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRecordComparator__m_compare_2__pAA: ; jsig III>I
+f_NullRecordComparator__m_compare_2__pAA__xbyteA_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

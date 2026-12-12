@@ -135,7 +135,7 @@ f_NullClip__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullClip__m_open_4__pOAII: ; jsig IIIII>I
+f_NullClip__m_open_4__pOAII__xAudioFormat_byteA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -154,7 +154,7 @@ f_NullClip__m_open_4__pOAII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullClip__m_open_1__pO: ; jsig II>I
+f_NullClip__m_open_1__pO__xAudioInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -397,7 +397,7 @@ f_NullClip__m_getLineInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_NullAudioFormat__sget_NULL_AUDIO_FORMAT ; jsig >I
@@ -458,7 +458,7 @@ f_NullClip__m_getControls_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullClip__m_isControlSupported_1__pO: ; jsig II>I
+f_NullClip__m_isControlSupported_1__pO__xType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -473,7 +473,7 @@ f_NullClip__m_isControlSupported_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullClip__m_getControl_1__pO: ; jsig II>I
+f_NullClip__m_getControl_1__pO__xType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -488,7 +488,7 @@ f_NullClip__m_getControl_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullClip__m_addLineListener_1__pO: ; jsig II>I
+f_NullClip__m_addLineListener_1__pO__xLineListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -501,7 +501,7 @@ f_NullClip__m_addLineListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullClip__m_removeLineListener_1__pO: ; jsig II>I
+f_NullClip__m_removeLineListener_1__pO__xLineListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

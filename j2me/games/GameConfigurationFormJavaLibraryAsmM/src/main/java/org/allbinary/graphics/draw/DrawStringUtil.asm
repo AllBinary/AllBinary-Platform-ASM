@@ -180,7 +180,7 @@ f_DrawStringUtil__s_getInstance_0: ; jsig >I
 ; jstr e3cfa42ac0496608b0f6 9 32 111 102 102 115 101 116 58 32
 ; jstr f7085a9b10151385817c 16 32 99 117 114 114 101 110 116 76 101 110 103 116 104 58 32
 ; jstr 73dbe26990b33831d74c 16 100 114 97 119 67 101 110 116 101 114 83 116 114 105 110 103
-f_DrawStringUtil__m_drawCenterString_6__pOSIIII: ; jsig IIIIIII>I
+f_DrawStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -347,7 +347,7 @@ f_DrawStringUtil__m_drawCenterString_6__pOSIIII: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_DrawStringUtil__m_drawCenterStrings_6__pOAIIII: ; jsig IIIIIII>I
+f_DrawStringUtil__m_drawCenterStrings_6__pOAIIII__xGraphics_StringA_int_int_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 128

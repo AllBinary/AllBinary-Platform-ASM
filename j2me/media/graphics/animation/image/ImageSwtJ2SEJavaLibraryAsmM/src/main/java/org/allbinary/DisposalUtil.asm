@@ -158,7 +158,7 @@ f_DisposalUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DisposalUtil__m_disposeImage_1__pO: ; jsig II>I
+f_DisposalUtil__m_disposeImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -214,7 +214,7 @@ f_DisposalUtil__m_disposeImage_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DisposalUtil__m_disposeResource_1__pO: ; jsig II>I
+f_DisposalUtil__m_disposeResource_1__pO__xResource: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

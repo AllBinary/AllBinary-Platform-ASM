@@ -137,7 +137,7 @@ f_HighScoresHelper2__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresHelper2__m_setSelectedHighScores_1__pO: ; jsig II>I
+f_HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -168,7 +168,7 @@ f_HighScoresHelper2__m_getSelectedHighScores_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresHelper2__m_setHighScoresArray_1__pA: ; jsig II>I
+f_HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -176,7 +176,7 @@ f_HighScoresHelper2__m_setHighScoresArray_1__pA: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HighScoresHelperBase__m_setHighScoresArray_1__hA ; jsig II>I
+    call f_HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -253,7 +253,7 @@ f_HighScoresHelper2__m_selectHighScores_0: ; jsig I>I
     push qword [rbp+16]
     call f_NullHighScoresSingletonFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedHighScores_1__hU ; jsig II>I
+    call f_jm_setSelectedHighScores_1__hU__xHighScores ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -109,7 +109,7 @@ f_CollidableCharacterNoDamageBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableCharacterNoDamageBehavior__m_collide_2__pOO: ; jsig III>I
+f_CollidableCharacterNoDamageBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -191,7 +191,7 @@ f_CollidableCharacterNoDamageBehavior__m_collide_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO: ; jsig III>I
+f_CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

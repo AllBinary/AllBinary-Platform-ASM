@@ -119,7 +119,7 @@ f_SensorGameUpdateProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SensorGameUpdateProcessor__m_setInputSensor_1__pO: ; jsig II>I
+f_SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -150,7 +150,7 @@ f_SensorGameUpdateProcessor__m_getInputSensor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SensorGameUpdateProcessor__m_process_1__pO: ; jsig II>I
+f_SensorGameUpdateProcessor__m_process_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -163,7 +163,7 @@ f_SensorGameUpdateProcessor__m_process_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SensorGameUpdateProcessor__m_sendNotifications_1__pO: ; jsig II>I
+f_SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -214,7 +214,7 @@ f_SensorGameUpdateProcessor__m_setNoSensors_0: ; jsig I>I
     push qword [rbp+16]
     call f_NoAllBinarySensor__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setInputSensor_1__hU ; jsig II>I
+    call f_jm_setInputSensor_1__hU__xNoAllBinarySensor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

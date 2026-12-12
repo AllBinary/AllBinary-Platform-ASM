@@ -106,7 +106,7 @@ f_ArtificialIntelligenceLayerProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
+f_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -142,7 +142,7 @@ f_ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO: ; jsig II>I
+f_ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -159,7 +159,7 @@ f_SWTProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTProcessor__m_process_1__pO: ; jsig II>I
+f_SWTProcessor__m_process_1__pO__xEclipseDisplay: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

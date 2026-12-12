@@ -158,7 +158,7 @@ f_BasicArrayList__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_addAt_2__pIO: ; jsig III>I
+f_BasicArrayList__m_addAt_2__pIO__xint_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -242,7 +242,7 @@ f_BasicArrayList__m_addAt_2__pIO: ; jsig III>I
     push qword [rbp-24]
     call f_BasicArrayList__sget_SIZE ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -387,7 +387,7 @@ f_BasicArrayList__m_addAt_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_add_1__pO: ; jsig II>I
+f_BasicArrayList__m_add_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -527,7 +527,7 @@ f_BasicArrayList__m_removeAt_1__pI: ; jsig II>I
     push qword [rbp-16]
     call f_BasicArrayList__sget_SIZE ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -687,7 +687,7 @@ f_BasicArrayList__m_removeAt_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_remove_1__pO: ; jsig II>I
+f_BasicArrayList__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1036,7 +1036,7 @@ f_BasicArrayList__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_removeAll2_1__pO: ; jsig II>I
+f_BasicArrayList__m_removeAll2_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1095,7 +1095,7 @@ f_BasicArrayList__m_removeAll2_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAny ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1127,7 +1127,7 @@ f_BasicArrayList__m_removeAll2_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_addAll2_1__pO: ; jsig II>I
+f_BasicArrayList__m_addAll2_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1257,7 +1257,7 @@ f_BasicArrayList__m_addAll2_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_addAllList_1__pO: ; jsig II>I
+f_BasicArrayList__m_addAllList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1279,7 +1279,7 @@ f_BasicArrayList__m_addAllList_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_addAll_1__hA ; jsig II>I
+    call f_jm_addAll_1__hA__xAnyA ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1289,7 +1289,7 @@ f_BasicArrayList__m_addAllList_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_addAll_1__pA: ; jsig II>I
+f_BasicArrayList__m_addAll_1__pA__xAnyA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1513,7 +1513,7 @@ f_BasicArrayList__m_trimToSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_indexOf_1__pO: ; jsig II>I
+f_BasicArrayList__m_indexOf_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1675,7 +1675,7 @@ f_BasicArrayList__m_indexOf_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_lastIndexOf_1__pO: ; jsig II>I
+f_BasicArrayList__m_lastIndexOf_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1909,7 +1909,7 @@ f_BasicArrayList__m_get_1__pI: ; jsig II>I
     push qword [rbp-16]
     call f_BasicArrayList__sget_SIZE ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1973,7 +1973,7 @@ f_BasicArrayList__m_get_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_set_2__pIO: ; jsig III>I
+f_BasicArrayList__m_set_2__pIO__xint_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2043,7 +2043,7 @@ f_BasicArrayList__m_set_2__pIO: ; jsig III>I
     push qword [rbp-24]
     call f_BasicArrayList__sget_SIZE ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2249,7 +2249,7 @@ f_BasicArrayList__m_isEmpty_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_contains_1__pO: ; jsig II>I
+f_BasicArrayList__m_contains_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2296,7 +2296,7 @@ f_BasicArrayList__m_toArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayList__m_toArrayType_1__pA: ; jsig II>I
+f_BasicArrayList__m_toArrayType_1__pA__xAnyA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2332,7 +2332,7 @@ f_BasicArrayList__m_toArrayType_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_copyOfType_3__hAIU ; jsig IIII>I

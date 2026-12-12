@@ -199,7 +199,7 @@ f_BasicArrayListUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListUtil__m_getRandom_1__pO: ; jsig II>I
+f_BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -235,7 +235,7 @@ f_BasicArrayListUtil__m_getRandom_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListUtil__m_getRandomIndex_1__pO: ; jsig II>I
+f_BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -259,7 +259,7 @@ f_BasicArrayListUtil__m_getRandomIndex_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListUtil__m_reverse_1__pO: ; jsig II>I
+f_BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -352,7 +352,7 @@ f_BasicArrayListUtil__m_reverse_1__pO: ; jsig II>I
     call f_jm_removeAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addAt_2__hIU ; jsig III>I
+    call f_jm_addAt_2__hIU__xint_Any ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -403,7 +403,7 @@ f_BasicArrayListUtil__m_reverse_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr fff68f98414677f17c1c 4 32 115 58 32
-f_BasicArrayListUtil__m_log_1__pO: ; jsig II>I
+f_BasicArrayListUtil__m_log_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

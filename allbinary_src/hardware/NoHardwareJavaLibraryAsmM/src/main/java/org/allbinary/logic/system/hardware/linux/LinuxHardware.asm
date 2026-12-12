@@ -443,7 +443,7 @@ f_LinuxHardware__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinuxHardware__m_compareTo_1__pO: ; jsig II>I
+f_LinuxHardware__m_compareTo_1__pO__xHardwareInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -458,7 +458,7 @@ f_LinuxHardware__m_compareTo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinuxHardware__m_difference_1__pO: ; jsig II>I
+f_LinuxHardware__m_difference_1__pO__xHardwareInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

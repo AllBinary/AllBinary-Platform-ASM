@@ -203,7 +203,7 @@ f_BasicPersitance__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPersitance__m_deleteRecoreStore_1__pO: ; jsig II>I
+f_BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -233,7 +233,7 @@ f_BasicPersitance__m_deleteRecoreStore_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPersitance__m_deleteAll_1__pO: ; jsig II>I
+f_BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -356,7 +356,7 @@ f_BasicPersitance__m_deleteAll_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPersitance__m_delete_2__pOI: ; jsig III>I
+f_BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -554,7 +554,7 @@ f_BasicPersitance__m_delete_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPersitance__m_getRecordId_1__pO: ; jsig II>I
+f_BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

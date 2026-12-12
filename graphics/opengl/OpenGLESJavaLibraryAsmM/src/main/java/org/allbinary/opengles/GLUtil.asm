@@ -215,7 +215,7 @@ f_GLUtil__m_makeFloatBuffer3_3__pDDD: ; jsig IIII>I
     push qword [rbp-32]
     call f_ByteOrder__s_nativeOrder_0 ; jsig >I
     push rax
-    call f_jm_order_1__hU ; jsig II>I
+    call f_jm_order_1__hU__xByteOrder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -347,7 +347,7 @@ f_GLUtil__m_makeFloatBuffer4_4__pDDDD: ; jsig IIIII>I
     push qword [rbp-40]
     call f_ByteOrder__s_nativeOrder_0 ; jsig >I
     push rax
-    call f_jm_order_1__hU ; jsig II>I
+    call f_jm_order_1__hU__xByteOrder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -453,7 +453,7 @@ f_GLUtil__m_makeFloatBuffer4_4__pDDDD: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GLUtil__m_makeFloatBuffer_1__pO: ; jsig II>I
+f_GLUtil__m_makeFloatBuffer_1__pO__xByteBuffer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -473,7 +473,7 @@ f_GLUtil__m_makeFloatBuffer_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_ByteBuffer__s_allocateDirect_1__hU ; jsig I>I
+    call f_ByteBuffer__s_allocateDirect_1__hI ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -489,7 +489,7 @@ f_GLUtil__m_makeFloatBuffer_1__pO: ; jsig II>I
     push qword [rbp-16]
     call f_ByteOrder__s_nativeOrder_0 ; jsig >I
     push rax
-    call f_jm_order_1__hU ; jsig II>I
+    call f_jm_order_1__hU__xByteOrder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -530,9 +530,6 @@ f_GLUtil__m_makeFloatBuffer_1__pO: ; jsig II>I
     jz .L3
     push qword [rbp-8]
     call f_jm_get_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_ji ; jsig I>I
     add rsp, 8
     mov rcx, 0xFF
     and rax, rcx
@@ -610,7 +607,7 @@ f_GLUtil__m_makeFloatBuffer_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GLUtil__m_position_2__pOI: ; jsig III>I
+f_GLUtil__m_position_2__pOI__xBuffer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -630,7 +627,7 @@ f_GLUtil__m_position_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GLUtil__m_rotateUVs_4__pADDD: ; jsig IIIII>I
+f_GLUtil__m_rotateUVs_4__pADDD__xfloatA_float_float_float: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 120

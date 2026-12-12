@@ -109,7 +109,7 @@ f_PCGameInputMapping__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PCGameInputMapping__m_init_1__pO: ; jsig II>I
+f_PCGameInputMapping__m_init_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -270,7 +270,7 @@ f_PCGameInputMapping__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCGameInputMapping__m_isDelete_1__pO: ; jsig II>I
+f_PCGameInputMapping__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -306,7 +306,7 @@ f_PCGameInputMapping__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCGameInputMapping__m_isSystemInput_1__pO: ; jsig II>I
+f_PCGameInputMapping__m_isSystemInput_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

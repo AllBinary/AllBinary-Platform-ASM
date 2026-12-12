@@ -221,7 +221,7 @@ f_ReleaseControlledMotionGestureListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -254,7 +254,7 @@ f_ReleaseControlledMotionGestureListener__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -281,7 +281,7 @@ f_ReleaseControlledMotionGestureListener__m_onUpMotionGestureEvent_1__pO: ; jsig
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -308,7 +308,7 @@ f_ReleaseControlledMotionGestureListener__m_onDownMotionGestureEvent_1__pO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -335,7 +335,7 @@ f_ReleaseControlledMotionGestureListener__m_onLeftMotionGestureEvent_1__pO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -362,7 +362,7 @@ f_ReleaseControlledMotionGestureListener__m_onRightMotionGestureEvent_1__pO: ; j
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -389,7 +389,7 @@ f_ReleaseControlledMotionGestureListener__m_onDiagonalDownRightMotionGestureEven
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -416,7 +416,7 @@ f_ReleaseControlledMotionGestureListener__m_onDiagonalDownLeftMotionGestureEvent
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -443,7 +443,7 @@ f_ReleaseControlledMotionGestureListener__m_onDiagonalUpRightMotionGestureEvent_
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -470,7 +470,7 @@ f_ReleaseControlledMotionGestureListener__m_onDiagonalUpLeftMotionGestureEvent_1
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -519,7 +519,7 @@ f_ReleaseControlledMotionGestureListener__m_onPressedMotionGestureEvent_1__pO: ;
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -533,7 +533,7 @@ f_ReleaseControlledMotionGestureListener__m_onScrolledMotionGestureEvent_1__pO: 
     pop rbp
     ret
 ; jstr 07f0f8afd997460f54c1 7 114 101 108 101 97 115 101
-f_ReleaseControlledMotionGestureListener__m_released_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_released_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -634,7 +634,7 @@ f_ReleaseControlledMotionGestureListener__m_released_1__pO: ; jsig II>I
     call f_jm_getMotionGesture_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xMotionGestureInput ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -680,7 +680,7 @@ f_ReleaseControlledMotionGestureListener__m_released_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO: ; jsig II>I
+f_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -803,7 +803,7 @@ f_ReleaseControlledMotionGestureListener__m_onMotionGestureEvent_1__pO: ; jsig I
     call f_jm_getMotionGesture_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

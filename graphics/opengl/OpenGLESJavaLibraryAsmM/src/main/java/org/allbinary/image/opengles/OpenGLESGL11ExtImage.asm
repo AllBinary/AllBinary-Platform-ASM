@@ -214,7 +214,7 @@ f_OpenGLESGL11ExtImage__new_3: ; jsig III>I
     ret
 ; jstr 6f0d074cc9ee7961c461 8 111 110 82 101 115 105 122 101
 ; jstr 6f0d074cc9ee7961c461 8 111 110 82 101 115 105 122 101
-f_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -343,7 +343,7 @@ f_OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL11ExtImage__m_set_1__pO: ; jsig II>I
+f_OpenGLESGL11ExtImage__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -462,7 +462,7 @@ f_OpenGLESGL11ExtImage__m_set_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGL11ExtImage__m_draw_4__pOIII: ; jsig IIIII>I
+f_OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

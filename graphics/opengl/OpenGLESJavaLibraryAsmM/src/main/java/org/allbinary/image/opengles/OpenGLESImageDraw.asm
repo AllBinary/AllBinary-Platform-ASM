@@ -142,7 +142,7 @@ f_OpenGLESImageDraw__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
+f_OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -171,7 +171,7 @@ f_OpenGLESImageDraw__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageDraw__m_draw_4__pOIII: ; jsig IIIII>I
+f_OpenGLESImageDraw__m_draw_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

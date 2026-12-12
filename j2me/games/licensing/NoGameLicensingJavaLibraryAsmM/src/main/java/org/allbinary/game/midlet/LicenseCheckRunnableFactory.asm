@@ -103,7 +103,7 @@ f_LicenseCheckRunnableFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LicenseCheckRunnableFactory__m_getInstance_1__pO: ; jsig II>I
+f_LicenseCheckRunnableFactory__m_getInstance_1__pO__xSpecialDemoGameMidlet: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

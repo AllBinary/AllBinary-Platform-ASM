@@ -226,7 +226,7 @@ f_MotionGestureConfiguration__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO: ; jsig III>I
+f_MotionGestureConfiguration__m_addMotionGestureAction_2__pOO__xBasicArrayList_CompleteMotionGestureInputEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -471,7 +471,7 @@ f_MotionGestureConfiguration__m_getColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureConfiguration__m_setColor_1__pO: ; jsig II>I
+f_MotionGestureConfiguration__m_setColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

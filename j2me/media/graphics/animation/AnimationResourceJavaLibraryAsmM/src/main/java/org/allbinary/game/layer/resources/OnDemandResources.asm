@@ -166,7 +166,7 @@ f_OnDemandResources__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OnDemandResources__m_initAt_5__pOOISI: ; jsig IIIIII>I
+f_OnDemandResources__m_initAt_5__pOOISI__xImageCache_BaseResourceAnimationInterfaceFactoryInterfaceFactory_int_String_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

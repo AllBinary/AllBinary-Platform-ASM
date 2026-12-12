@@ -79,12 +79,9 @@ f_GameConfigurationGauge__init_1: ; jsig II>I
     push rax
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
-    mov rcx, rax
-    pop rax
-    sub rax, rcx
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    call f_jlsub ; jsig II>I
+    add rsp, 16
     push rax
     push qword [rbp-8]
     call f_jm_getValue_0 ; jsig I>I
@@ -99,12 +96,9 @@ f_GameConfigurationGauge__init_1: ; jsig II>I
     push rax
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
-    mov rcx, rax
-    pop rax
-    sub rax, rcx
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    call f_jlsub ; jsig II>I
+    add rsp, 16
     push rax
     call f_Gauge__init_4 ; jsig IIIII>I
     add rsp, 40

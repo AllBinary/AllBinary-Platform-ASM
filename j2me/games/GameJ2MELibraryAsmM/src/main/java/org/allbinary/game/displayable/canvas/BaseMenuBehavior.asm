@@ -142,7 +142,7 @@ f_BaseMenuBehavior__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO: ; jsig III>I
+f_BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -157,7 +157,7 @@ f_BaseMenuBehavior__m_onDisplayChangeEvent_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMenuBehavior__m_initSpecialPaint_1__pO: ; jsig II>I
+f_BaseMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -166,7 +166,7 @@ f_BaseMenuBehavior__m_initSpecialPaint_1__pO: ; jsig II>I
     push qword [rbp-8]
     call f_NullPaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setNonBotPaintableP_1__hU ; jsig II>I
+    call f_jm_setNonBotPaintableP_1__hU__xPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -185,7 +185,7 @@ f_BaseMenuBehavior__m_initSpecialPaint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMenuBehavior__m_initMenu_1__pO: ; jsig II>I
+f_BaseMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -198,7 +198,7 @@ f_BaseMenuBehavior__m_initMenu_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMenuBehavior__m_updateMenu_1__pO: ; jsig II>I
+f_BaseMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -211,7 +211,7 @@ f_BaseMenuBehavior__m_updateMenu_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMenuBehavior__m_popupMenu_1__pO: ; jsig II>I
+f_BaseMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -224,7 +224,7 @@ f_BaseMenuBehavior__m_popupMenu_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMenuBehavior__m_closeMenu_1__pO: ; jsig II>I
+f_BaseMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

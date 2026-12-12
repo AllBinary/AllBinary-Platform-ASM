@@ -136,7 +136,7 @@ f_PlayerGameInput__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onPressGameKeyEvent_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onPressGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -177,7 +177,7 @@ f_PlayerGameInput__m_onPressGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onDownGameKeyEvent_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -204,7 +204,7 @@ f_PlayerGameInput__m_onDownGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onDownKeyEvent_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onDownKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -245,7 +245,7 @@ f_PlayerGameInput__m_onDownKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onDownKey_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onDownKey_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -298,7 +298,7 @@ f_PlayerGameInput__m_onDownKey_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onUpGameKeyEvent_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -325,7 +325,7 @@ f_PlayerGameInput__m_onUpGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onUpKeyEvent_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onUpKeyEvent_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -338,7 +338,7 @@ f_PlayerGameInput__m_onUpKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerGameInput__m_onEvent_1__pO: ; jsig II>I
+f_PlayerGameInput__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -113,7 +113,7 @@ f_LockableFormPaintableFactory__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO: ; jsig II>I
+f_LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO__xPaintableForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

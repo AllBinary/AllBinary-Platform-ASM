@@ -248,7 +248,7 @@ f_BasicPlayer__m_close_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPlayer__m_addPlayerListener_1__pO: ; jsig II>I
+f_BasicPlayer__m_addPlayerListener_1__pO__xPlayerListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -294,7 +294,7 @@ f_BasicPlayer__m_addPlayerListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPlayer__m_removePlayerListener_1__pO: ; jsig II>I
+f_BasicPlayer__m_removePlayerListener_1__pO__xPlayerListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

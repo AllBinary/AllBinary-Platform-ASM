@@ -210,7 +210,7 @@ f_VectorInfo__m_getPoints_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorInfo__m_setPoints_1__pA: ; jsig II>I
+f_VectorInfo__m_setPoints_1__pA__xintAA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

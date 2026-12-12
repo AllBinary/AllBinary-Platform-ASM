@@ -285,7 +285,7 @@ f_TouchButtonsPaintableComposite__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonsPaintableComposite__m_onEvent_1__pO: ; jsig II>I
+f_TouchButtonsPaintableComposite__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -319,7 +319,7 @@ f_TouchButtonsPaintableComposite__m_onEvent_1__pO: ; jsig II>I
 ; jstr 0dc656ae0e2d8f4cacb6 33 111 110 67 111 109 112 108 101 116 101 77 111 116 105 111 110 71 101 115 116 117 114 101 73 110 112 117 116 69 118 101 110 116
 ; jstr f0c9f17ade4d3e12e199 9 71 97 109 101 75 101 121 58 32
 ; jstr 3361ce864a5b616336fb 21 32 77 111 116 105 111 110 71 101 115 116 117 114 101 73 110 112 117 116 58 32
-f_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO: ; jsig II>I
+f_TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO__xCompleteMotionGestureInputEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

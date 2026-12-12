@@ -339,7 +339,7 @@ f_GamePerformanceInitUpdatePaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -437,7 +437,7 @@ f_GamePerformanceInitUpdatePaintable__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GamePerformanceInitUpdatePaintable__m_paint_1__pO: ; jsig II>I
+f_GamePerformanceInitUpdatePaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -590,7 +590,7 @@ f_GamePerformanceInitUpdatePaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -632,7 +632,7 @@ f_GamePerformanceInitUpdatePaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0

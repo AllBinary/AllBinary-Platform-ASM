@@ -277,7 +277,7 @@ f_MotionGestureEvent__m_getMotionGesture_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureEvent__m_setMotionGesture_1__pO: ; jsig II>I
+f_MotionGestureEvent__m_setMotionGesture_1__pO__xMotionGestureInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -308,7 +308,7 @@ f_MotionGestureEvent__m_getPreviousPoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureEvent__m_setPreviousPoint_1__pO: ; jsig II>I
+f_MotionGestureEvent__m_setPreviousPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -339,7 +339,7 @@ f_MotionGestureEvent__m_getCurrentPoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureEvent__m_setCurrentPoint_1__pO: ; jsig II>I
+f_MotionGestureEvent__m_setCurrentPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

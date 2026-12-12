@@ -171,7 +171,7 @@ f_GravityUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GravityUtil__m_process_2__pOI: ; jsig III>I
+f_GravityUtil__m_process_2__pOI__xBasicVelocityProperties_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

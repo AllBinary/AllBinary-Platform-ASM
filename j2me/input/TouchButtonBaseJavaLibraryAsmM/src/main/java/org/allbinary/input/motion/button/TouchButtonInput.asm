@@ -209,7 +209,7 @@ f_TouchButtonInput__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonInput__m_update_1__pO: ; jsig II>I
+f_TouchButtonInput__m_update_1__pO__xInputToGameKeyMapping: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

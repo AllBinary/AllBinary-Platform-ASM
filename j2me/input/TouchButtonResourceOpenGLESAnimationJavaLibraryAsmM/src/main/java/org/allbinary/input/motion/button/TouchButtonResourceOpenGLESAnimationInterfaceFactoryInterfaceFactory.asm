@@ -120,7 +120,7 @@ f_TouchButtonResourceOpenGLESAnimationInterfaceFactoryInterfaceFactory__m_init_1
     call f_OpenGLImageCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI ; jsig III>I
+    call f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__hUI__xImageCache_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

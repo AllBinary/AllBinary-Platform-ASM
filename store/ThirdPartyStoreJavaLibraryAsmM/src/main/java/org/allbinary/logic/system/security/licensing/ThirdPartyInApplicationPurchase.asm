@@ -103,7 +103,7 @@ f_ThirdPartyInApplicationPurchase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO: ; jsig II>I
+f_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -118,7 +118,7 @@ f_ThirdPartyInApplicationPurchase__m_isPurchased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThirdPartyInApplicationPurchase__m_onCreate_2__pOO: ; jsig III>I
+f_ThirdPartyInApplicationPurchase__m_onCreate_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -153,7 +153,7 @@ f_ThirdPartyInApplicationPurchase__m_onStart_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO: ; jsig IIII>I
+f_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO__xint_int_Any: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -170,7 +170,7 @@ f_ThirdPartyInApplicationPurchase__m_onActivityResult_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO: ; jsig II>I
+f_ThirdPartyInApplicationPurchase__m_onSaveInstanceState_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -193,7 +193,7 @@ f_ThirdPartyInApplicationPurchase__m_onStop_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO: ; jsig II>I
+f_ThirdPartyInApplicationPurchase__m_requestPurchase_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -216,7 +216,7 @@ f_ThirdPartyInApplicationPurchase__m_requestReceipts_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThirdPartyInApplicationPurchase__m_add_1__pO: ; jsig II>I
+f_ThirdPartyInApplicationPurchase__m_add_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -186,7 +186,7 @@ f_OpenGLLogUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLLogUtil__m_logError_1__pO: ; jsig II>I
+f_OpenGLLogUtil__m_logError_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -309,7 +309,7 @@ f_OpenGLLogUtil__m_logError_1__pO: ; jsig II>I
     push rax
     push qword [rbp-32]
     push 0
-    call f_jm_glGetIntegerv_3__hIAI ; jsig IIII>I
+    call f_jm_glGetIntegerv_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -400,7 +400,7 @@ f_OpenGLLogUtil__m_logError_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLLogUtil__m_logError_2__pOO: ; jsig III>I
+f_OpenGLLogUtil__m_logError_2__pOO__xGL10_Image: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -525,7 +525,7 @@ f_OpenGLLogUtil__m_logError_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-40]
     push 0
-    call f_jm_glGetIntegerv_3__hIAI ; jsig IIII>I
+    call f_jm_glGetIntegerv_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

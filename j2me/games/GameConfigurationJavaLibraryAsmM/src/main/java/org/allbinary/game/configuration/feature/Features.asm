@@ -251,7 +251,7 @@ f_Features__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Features__m_addDefault_1__pO: ; jsig II>I
+f_Features__m_addDefault_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -311,7 +311,7 @@ f_Features__m_addDefault_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Features__m_add_1__pO: ; jsig II>I
+f_Features__m_add_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -424,7 +424,7 @@ f_Features__m_add_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr de10b8502e63f822e03d 13 114 101 109 111 118 101 68 101 102 97 117 108 116
-f_Features__m_removeDefault_1__pO: ; jsig II>I
+f_Features__m_removeDefault_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -510,7 +510,7 @@ f_Features__m_removeDefault_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Features__m_remove_1__pO: ; jsig II>I
+f_Features__m_remove_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -987,7 +987,7 @@ f_Features__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Features__m_isDefault_1__pO: ; jsig II>I
+f_Features__m_isDefault_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1008,7 +1008,7 @@ f_Features__m_isDefault_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Features__m_isFeature_1__pO: ; jsig II>I
+f_Features__m_isFeature_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1029,7 +1029,7 @@ f_Features__m_isFeature_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Features__m_toggle_1__pO: ; jsig II>I
+f_Features__m_toggle_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

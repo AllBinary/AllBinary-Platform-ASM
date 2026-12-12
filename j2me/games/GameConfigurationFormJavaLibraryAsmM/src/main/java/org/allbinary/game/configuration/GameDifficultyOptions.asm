@@ -330,7 +330,7 @@ f_GameDifficultyOptions__m_save_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameDifficultyOptions__m_initCommands_1__pO: ; jsig II>I
+f_GameDifficultyOptions__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -460,7 +460,7 @@ f_GameDifficultyOptions__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameDifficultyOptions__m_add_3__pOSI: ; jsig IIII>I
+f_GameDifficultyOptions__m_add_3__pOSI__xBasicArrayList_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -542,7 +542,7 @@ f_GameDifficultyOptions__m_add_3__pOSI: ; jsig IIII>I
     ret
 ; jstr 2d3cdf5f2c8f68000d4b 14 97 100 100 67 104 111 105 99 101 71 114 111 117 112
 ; jstr e6285e891209f61d877c 15 65 100 100 105 110 103 32 67 104 111 105 99 101 58 32
-f_GameDifficultyOptions__m_getChoiceGroup_3__pOSI: ; jsig IIII>I
+f_GameDifficultyOptions__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80

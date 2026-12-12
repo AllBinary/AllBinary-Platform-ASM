@@ -161,7 +161,7 @@ f_AnimationDamageFloaters__init_4: ; jsig IIIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setFrame_1__hI ; jsig II>I
+    call f_jm_setFrame_1__hU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -327,7 +327,7 @@ f_AnimationDamageFloaters__m_add_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnimationDamageFloaters__m_paint_1__pO: ; jsig II>I
+f_AnimationDamageFloaters__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88

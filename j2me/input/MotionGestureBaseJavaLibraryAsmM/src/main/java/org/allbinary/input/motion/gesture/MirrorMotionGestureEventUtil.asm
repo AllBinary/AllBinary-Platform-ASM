@@ -149,7 +149,7 @@ f_MirrorMotionGestureEventUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI: ; jsig III>I
+f_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -165,7 +165,7 @@ f_MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI: ; jsig III>I
     call f_jm_getMotionGesture_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstance_1__hU ; jsig II>I
+    call f_jm_getInstance_1__hU__xMotionGestureInput ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

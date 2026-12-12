@@ -119,7 +119,7 @@ f_AllBinaryRendererBase3__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryRendererBase3__m_update_1__pO: ; jsig II>I
+f_AllBinaryRendererBase3__m_update_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -201,7 +201,7 @@ f_AllBinaryRendererBase3__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryRendererBase3__m_add_1__pO: ; jsig II>I
+f_AllBinaryRendererBase3__m_add_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

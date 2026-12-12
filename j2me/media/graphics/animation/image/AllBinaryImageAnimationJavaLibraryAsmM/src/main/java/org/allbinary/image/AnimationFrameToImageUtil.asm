@@ -142,7 +142,7 @@ f_AnimationFrameToImageUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: ; jsig IIII>I
+f_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO__xint_int_Animation: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -156,7 +156,10 @@ f_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: ; jsig IIII>I
     push rax
     call f_AnimationFrameToImageUtil__sget_instance ; jsig >I
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     mov rax, [rbp-8]
@@ -285,7 +288,7 @@ f_AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO: ; jsig IIII>I
+f_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO__xint_int_Animation: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -299,7 +302,10 @@ f_AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO: ; jsig IIII>I
     push rax
     call f_AnimationFrameToImageUtil__sget_instance ; jsig >I
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]

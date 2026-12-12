@@ -178,7 +178,7 @@ f_DamageUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DamageUtil__m_process_2__pOO: ; jsig III>I
+f_DamageUtil__m_process_2__pOO__xDamageableInterface_DamageableInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -215,7 +215,7 @@ f_DamageUtil__m_process_2__pOO: ; jsig III>I
 ; jstr 2fd21c0b9d0ae712b03b 10 67 111 108 108 105 115 105 111 110 32
 ; jstr 8d186d2c85914c1e0639 7 32 119 105 116 104 58 32
 ; jstr a9fb3675d82a72d5aa3a 9 32 100 97 109 97 103 101 58 32
-f_DamageUtil__m_debugDamage_2__pOO: ; jsig III>I
+f_DamageUtil__m_debugDamage_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

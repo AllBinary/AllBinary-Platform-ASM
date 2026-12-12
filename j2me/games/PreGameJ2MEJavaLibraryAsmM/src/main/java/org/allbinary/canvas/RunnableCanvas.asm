@@ -586,7 +586,7 @@ f_RunnableCanvas__new_3: ; jsig III>I
     pop rbp
     ret
 ; jstr 355158911b094b509243 12 105 110 105 116 67 111 109 109 97 110 100 115
-f_RunnableCanvas__m_initCommands_1__pO: ; jsig II>I
+f_RunnableCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -657,7 +657,7 @@ f_RunnableCanvas__m_isMainCanvas_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RunnableCanvas__m_setThread_1__pO: ; jsig II>I
+f_RunnableCanvas__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

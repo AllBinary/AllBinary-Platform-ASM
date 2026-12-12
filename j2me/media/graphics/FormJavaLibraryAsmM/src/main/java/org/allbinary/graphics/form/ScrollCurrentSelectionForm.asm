@@ -219,7 +219,7 @@ f_ScrollCurrentSelectionForm__new_8: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_init_2__pOO: ; jsig III>I
+f_ScrollCurrentSelectionForm__m_init_2__pOO__xRectangle_FormType: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -470,7 +470,7 @@ f_ScrollCurrentSelectionForm__m_init_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_updateMeasurement_1__pO: ; jsig II>I
+f_ScrollCurrentSelectionForm__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1052,7 +1052,7 @@ f_ScrollCurrentSelectionForm__m_processVerticalForm_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII: ; jsig IIIII>I
+f_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1076,7 +1076,7 @@ f_ScrollCurrentSelectionForm__m_getXTempHorizontalForm_4__pIOII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII: ; jsig IIIII>I
+f_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1097,7 +1097,7 @@ f_ScrollCurrentSelectionForm__m_getXHorizontalForm_4__pIOII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII: ; jsig IIIII>I
+f_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1131,7 +1131,7 @@ f_ScrollCurrentSelectionForm__m_getXVerticalForm_4__pIOII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_getDiffX_1__pO: ; jsig II>I
+f_ScrollCurrentSelectionForm__m_getDiffX_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1190,7 +1190,7 @@ f_ScrollCurrentSelectionForm__m_getDy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollCurrentSelectionForm__m_paint_1__pO: ; jsig II>I
+f_ScrollCurrentSelectionForm__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88

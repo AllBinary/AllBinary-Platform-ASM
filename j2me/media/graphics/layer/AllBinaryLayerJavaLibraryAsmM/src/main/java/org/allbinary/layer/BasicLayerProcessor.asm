@@ -161,7 +161,7 @@ f_BasicLayerProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicLayerProcessor__m_add_1__pO: ; jsig II>I
+f_BasicLayerProcessor__m_add_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -207,7 +207,7 @@ f_BasicLayerProcessor__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicLayerProcessor__m_process_1__pO: ; jsig II>I
+f_BasicLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

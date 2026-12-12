@@ -379,7 +379,7 @@ f_GameInputMappingCanvas__init_4: ; jsig IIIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_getInstance_2__hUZ ; jsig III>I
+    call f_jm_getInstance_2__hUZ__xBasicColor_boolean ; jsig III>I
     add rsp, 24
     push rax
     call f_GameInputMappingCanvas__uset_colorFillPaintable ; jsig II>I
@@ -501,7 +501,7 @@ f_GameInputMappingCanvas__m_close_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputMappingCanvas__m_initCommands_1__pO: ; jsig II>I
+f_GameInputMappingCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -890,7 +890,7 @@ f_GameInputMappingCanvas__m_addGameKey_2__pIZ: ; jsig III>I
     ret
 ; jstr 93415d61f66c806e2488 22 83 116 97 114 116 32 80 97 115 115 101 100 32 71 97 109 101 75 101 121 58 32
 ; jstr 585714383829d4eebf5c 8 32 73 110 112 117 116 58 32
-f_GameInputMappingCanvas__m_processInputMapping_2__pOO: ; jsig III>I
+f_GameInputMappingCanvas__m_processInputMapping_2__pOO__xGameKey_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1074,7 +1074,7 @@ f_GameInputMappingCanvas__m_processInputMapping_2__pOO: ; jsig III>I
     ret
 ; jstr a73ca26510fbf00dcf85 18 83 101 108 101 99 116 101 100 32 71 97 109 101 75 101 121 58 32
 ; jstr 6cdf79cbe24dc9a3ab62 17 115 101 116 83 101 108 101 99 116 101 100 65 99 116 105 111 110
-f_GameInputMappingCanvas__m_setSelectedAction_1__pO: ; jsig II>I
+f_GameInputMappingCanvas__m_setSelectedAction_1__pO__xGameKey: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1190,7 +1190,7 @@ f_GameInputMappingCanvas__m_setSelectedAction_1__pO: ; jsig II>I
 ; jstr 6eead135b90d8d3532d5 14 103 97 109 101 65 99 116 105 111 110 67 114 117 100
 ; jstr 7958fcb7433c9bd1f131 22 65 108 114 101 97 100 121 32 77 97 112 112 101 100 32 73 110 112 117 116 58 32
 ; jstr 6eead135b90d8d3532d5 14 103 97 109 101 65 99 116 105 111 110 67 114 117 100
-f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
+f_GameInputMappingCanvas__m_gameActionCrud_2__pOO__xGameKey_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1547,7 +1547,7 @@ f_GameInputMappingCanvas__m_gameActionCrud_2__pOO: ; jsig III>I
 ; jstr d448472311aee335d446 27 65 100 100 32 75 101 121 32 77 97 112 112 105 110 103 32 58 32 71 97 109 101 75 101 121 58 32
 ; jstr 585714383829d4eebf5c 8 32 73 110 112 117 116 58 32
 ; jstr 5b7b31883e6f189e9419 136 85 110 97 98 108 101 32 116 111 32 97 100 100 32 77 97 112 112 105 110 103 32 115 105 110 99 101 32 111 110 101 32 97 108 114 101 97 100 121 32 101 120 105 115 116 115 32 111 114 32 105 115 32 77 69 78 85 44 32 72 79 77 69 44 32 111 114 32 66 65 67 75 32 107 101 121 32 97 110 100 32 115 101 116 116 105 110 103 32 115 101 108 101 99 116 101 100 32 97 99 116 105 111 110 32 116 111 32 119 104 97 116 32 105 116 32 105 115 32 97 108 114 101 97 100 121 32 109 97 112 112 101 100 32 116 111
-f_GameInputMappingCanvas__m_addNewMapping_2__pOO: ; jsig III>I
+f_GameInputMappingCanvas__m_addNewMapping_2__pOO__xGameKey_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2247,7 +2247,7 @@ f_GameInputMappingCanvas__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputMappingCanvas__m_paint_1__pO: ; jsig II>I
+f_GameInputMappingCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

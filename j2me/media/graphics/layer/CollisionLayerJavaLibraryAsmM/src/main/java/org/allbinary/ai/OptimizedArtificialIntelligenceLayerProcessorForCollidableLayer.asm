@@ -106,7 +106,7 @@ f_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__new_0: ; jsig
     mov rsp, rbp
     pop rbp
     ret
-f_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI: ; jsig IIII>I
+f_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3__pOOI__xAllBinaryLayerManager_AllBinaryLayer_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -142,7 +142,7 @@ f_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_processAt_3
     mov rsp, rbp
     pop rbp
     ret
-f_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO: ; jsig II>I
+f_OptimizedArtificialIntelligenceLayerProcessorForCollidableLayer__m_isProcessorLayer_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

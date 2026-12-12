@@ -193,7 +193,7 @@ f_NullRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRotationAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
+f_NullRotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -210,7 +210,7 @@ f_NullRotationAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRotationAnimationFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_NullRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

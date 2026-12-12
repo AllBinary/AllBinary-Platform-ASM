@@ -158,7 +158,7 @@ f_GameLevelDisplayChangeEventListenersFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO: ; jsig II>I
+f_GameLevelDisplayChangeEventListenersFactory__m_add_1__pO__xDisplayChangeEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

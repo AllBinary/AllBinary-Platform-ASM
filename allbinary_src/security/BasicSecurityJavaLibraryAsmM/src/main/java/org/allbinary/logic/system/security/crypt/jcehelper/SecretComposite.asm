@@ -142,7 +142,7 @@ f_SecretComposite__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SecretComposite__m_encrypt_1__pA: ; jsig II>I
+f_SecretComposite__m_encrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -150,7 +150,7 @@ f_SecretComposite__m_encrypt_1__pA: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_mutilate_1__hA ; jsig II>I
+    call f_jm_mutilate_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -173,7 +173,7 @@ f_SecretComposite__m_encrypt_1__pA: ; jsig II>I
     call f_SecretComposite__uget_secretKey ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_2__hUO ; jsig III>I
+    call f_jm_init_2__hIO ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -190,7 +190,7 @@ f_SecretComposite__m_encrypt_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_doFinal_1__hA ; jsig II>I
+    call f_jm_doFinal_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -200,7 +200,7 @@ f_SecretComposite__m_encrypt_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SecretComposite__m_decrypt_1__pA: ; jsig II>I
+f_SecretComposite__m_decrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -216,7 +216,7 @@ f_SecretComposite__m_decrypt_1__pA: ; jsig II>I
     call f_SecretComposite__uget_secretKey ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_2__hUO ; jsig III>I
+    call f_jm_init_2__hIO ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -234,10 +234,10 @@ f_SecretComposite__m_decrypt_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_doFinal_1__hA ; jsig II>I
+    call f_jm_doFinal_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_mutilate_1__hU ; jsig II>I
+    call f_jm_mutilate_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -247,7 +247,7 @@ f_SecretComposite__m_decrypt_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SecretComposite__m_mutilate_1__pA: ; jsig II>I
+f_SecretComposite__m_mutilate_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -339,7 +339,7 @@ f_SecretComposite__m_mutilate_1__pA: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_xorByte_2__hAI ; jsig III>I
+    call f_jm_xorByte_2__hAI__xbyteA_int ; jsig III>I
     add rsp, 24
     mov [rbp-8], rax
     mov rax, [g_jexc]

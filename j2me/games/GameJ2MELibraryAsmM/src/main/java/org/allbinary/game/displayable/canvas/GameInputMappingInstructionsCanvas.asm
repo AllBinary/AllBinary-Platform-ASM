@@ -467,7 +467,7 @@ f_GameInputMappingInstructionsCanvas__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_getInstance_2__hUZ ; jsig III>I
+    call f_jm_getInstance_2__hUZ__xBasicColor_boolean ; jsig III>I
     add rsp, 24
     push rax
     call f_GameInputMappingInstructionsCanvas__uset_colorFillPaintable ; jsig II>I
@@ -521,7 +521,7 @@ f_GameInputMappingInstructionsCanvas__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputMappingInstructionsCanvas__m_initCommands_1__pO: ; jsig II>I
+f_GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -576,7 +576,7 @@ f_GameInputMappingInstructionsCanvas__m_initCommands_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInputMappingInstructionsCanvas__m_paint_1__pO: ; jsig II>I
+f_GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

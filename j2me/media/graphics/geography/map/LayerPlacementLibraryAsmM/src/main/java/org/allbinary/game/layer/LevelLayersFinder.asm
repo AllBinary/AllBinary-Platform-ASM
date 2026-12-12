@@ -158,7 +158,7 @@ f_LevelLayersFinder__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LevelLayersFinder__m_get_1__pO: ; jsig II>I
+f_LevelLayersFinder__m_get_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

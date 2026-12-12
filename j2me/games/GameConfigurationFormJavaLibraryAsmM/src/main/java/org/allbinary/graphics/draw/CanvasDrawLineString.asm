@@ -195,7 +195,7 @@ f_CanvasDrawLineString__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasDrawLineString__m_updateMeasurement_1__pO: ; jsig II>I
+f_CanvasDrawLineString__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -254,7 +254,7 @@ f_CanvasDrawLineString__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasDrawLineString__m_paint_3__pOSI: ; jsig IIII>I
+f_CanvasDrawLineString__m_paint_3__pOSI__xGraphics_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

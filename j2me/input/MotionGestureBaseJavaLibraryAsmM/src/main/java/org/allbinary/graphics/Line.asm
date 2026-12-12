@@ -333,7 +333,7 @@ f_Line__m_getP2_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Line__m_setP1_1__pO: ; jsig II>I
+f_Line__m_setP1_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -363,7 +363,7 @@ f_Line__m_setP1_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Line__m_setP2_1__pO: ; jsig II>I
+f_Line__m_setP2_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

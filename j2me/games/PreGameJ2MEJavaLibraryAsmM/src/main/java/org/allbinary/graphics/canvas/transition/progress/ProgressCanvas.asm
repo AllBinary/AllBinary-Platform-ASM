@@ -444,7 +444,7 @@ f_ProgressCanvas__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_updateMeasurement_1__pO: ; jsig II>I
+f_ProgressCanvas__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -511,7 +511,7 @@ f_ProgressCanvas__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_init_1__pO: ; jsig II>I
+f_ProgressCanvas__m_init_1__pO__xAllBinaryMidlet: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -528,7 +528,7 @@ f_ProgressCanvas__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_update_1__pO: ; jsig II>I
+f_ProgressCanvas__m_update_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -541,7 +541,7 @@ f_ProgressCanvas__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_initCommands_1__pO: ; jsig II>I
+f_ProgressCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1507,7 +1507,7 @@ f_ProgressCanvas__m_setValue_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_paint_1__pO: ; jsig II>I
+f_ProgressCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1537,7 +1537,7 @@ f_ProgressCanvas__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_paint2_1__pO: ; jsig II>I
+f_ProgressCanvas__m_paint2_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1639,7 +1639,7 @@ f_ProgressCanvas__m_paint2_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProgressCanvas__m_paintThreed_1__pO: ; jsig II>I
+f_ProgressCanvas__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

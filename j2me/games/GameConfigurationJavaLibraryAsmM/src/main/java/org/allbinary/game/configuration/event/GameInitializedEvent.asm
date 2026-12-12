@@ -177,7 +177,7 @@ f_GameInitializedEvent__m_getLevel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInitializedEvent__m_setResourceLoadingLevel_1__pO: ; jsig II>I
+f_GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

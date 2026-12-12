@@ -169,7 +169,7 @@ f_CompositeGroup__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeGroup__m_add_1__pO: ; jsig II>I
+f_CompositeGroup__m_add_1__pO__xGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -333,7 +333,7 @@ f_CompositeGroup__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeGroup__m_isInGroup_1__pO: ; jsig II>I
+f_CompositeGroup__m_isInGroup_1__pO__xGroup: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

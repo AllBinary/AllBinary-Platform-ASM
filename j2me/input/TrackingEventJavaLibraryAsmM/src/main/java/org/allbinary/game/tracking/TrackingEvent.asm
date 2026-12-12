@@ -153,7 +153,7 @@ f_TrackingEvent__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrackingEvent__m_init_1__pO: ; jsig II>I
+f_TrackingEvent__m_init_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -194,7 +194,7 @@ f_TrackingEvent__m_getLayerInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrackingEvent__m_setLayerInterface_1__pO: ; jsig II>I
+f_TrackingEvent__m_setLayerInterface_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -211,7 +211,7 @@ f_TrackingEvent__m_setLayerInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO: ; jsig II>I
+f_TrackingEvent__m_setLayerInterfaceForCircularStaticPool_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -290,7 +290,7 @@ f_BasicWeaponPart__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_init_4__pOOOO: ; jsig IIIII>I
+f_BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -345,7 +345,7 @@ f_BasicWeaponPart__m_init_4__pOOOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_process_3__pOII: ; jsig IIII>I
+f_BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -386,7 +386,7 @@ f_BasicWeaponPart__m_process_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_processScore_5__pOIIOO: ; jsig IIIIII>I
+f_BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -441,7 +441,7 @@ f_BasicWeaponPart__m_getOwnerLayerInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_setOwnerLayerInterface_1__pO: ; jsig II>I
+f_BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -472,7 +472,7 @@ f_BasicWeaponPart__m_getAnimationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_setAnimationInterface_1__pO: ; jsig II>I
+f_BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -489,7 +489,7 @@ f_BasicWeaponPart__m_setAnimationInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_paint_1__pO: ; jsig II>I
+f_BasicWeaponPart__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -566,7 +566,7 @@ f_BasicWeaponPart__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_paintThreed_1__pO: ; jsig II>I
+f_BasicWeaponPart__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -593,7 +593,7 @@ f_BasicWeaponPart__m_getWeaponProperties_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicWeaponPart__m_setWeaponProperties_1__pO: ; jsig II>I
+f_BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

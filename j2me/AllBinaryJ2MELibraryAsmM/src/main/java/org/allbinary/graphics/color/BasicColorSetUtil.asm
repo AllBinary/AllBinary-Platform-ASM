@@ -143,7 +143,7 @@ f_BasicColorSetUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicColorSetUtil__m_setBasicColorP_2__pOO: ; jsig III>I
+f_BasicColorSetUtil__m_setBasicColorP_2__pOO__xGraphics_BasicColor: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -175,7 +175,7 @@ f_BasicColorSetUtil__m_setBasicColorP_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicColorSetUtil__m_setBasicColorP3_3__pOOI: ; jsig IIII>I
+f_BasicColorSetUtil__m_setBasicColorP3_3__pOOI__xGraphics_BasicColor_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

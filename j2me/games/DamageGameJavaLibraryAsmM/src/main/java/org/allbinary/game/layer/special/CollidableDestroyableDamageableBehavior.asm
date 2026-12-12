@@ -125,7 +125,7 @@ f_CollidableDestroyableDamageableBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -174,7 +174,7 @@ f_CollidableDestroyableDamageableBehavior__m_isCollision_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableDestroyableDamageableBehavior__m_collide_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -213,7 +213,7 @@ f_CollidableDestroyableDamageableBehavior__m_collide_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr 156c905bd3ffc8ce802d 14 78 111 32 76 111 110 103 101 114 32 85 115 101 100
-f_CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -249,7 +249,7 @@ f_CollidableDestroyableDamageableBehavior__m_isCollisionInterface_2__pOO: ; jsig
     pop rbp
     ret
 ; jstr 156c905bd3ffc8ce802d 14 78 111 32 76 111 110 103 101 114 32 85 115 101 100
-f_CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO: ; jsig III>I
+f_CollidableDestroyableDamageableBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

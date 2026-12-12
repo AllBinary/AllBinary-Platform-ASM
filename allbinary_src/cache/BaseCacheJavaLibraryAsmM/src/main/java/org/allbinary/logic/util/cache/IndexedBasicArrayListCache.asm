@@ -336,7 +336,7 @@ f_IndexedBasicArrayListCache__m_addDefault_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_IndexedBasicArrayListCache__m_addObject_1__pO: ; jsig II>I
+f_IndexedBasicArrayListCache__m_addObject_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -366,7 +366,7 @@ f_IndexedBasicArrayListCache__m_addObject_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_IndexedBasicArrayListCache__m_add_1__pO: ; jsig II>I
+f_IndexedBasicArrayListCache__m_add_1__pO__xCacheableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -397,7 +397,7 @@ f_IndexedBasicArrayListCache__m_add_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 59649f3bb15f1af2fd1b 8 78 111 32 73 109 112 108 101
-f_IndexedBasicArrayListCache__m_addArray_1__pA: ; jsig II>I
+f_IndexedBasicArrayListCache__m_addArray_1__pA__xCacheableInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

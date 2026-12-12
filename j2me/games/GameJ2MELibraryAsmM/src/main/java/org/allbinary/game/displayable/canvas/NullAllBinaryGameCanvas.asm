@@ -153,7 +153,7 @@ f_NullAllBinaryGameCanvas__m_getLayerManager_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullAllBinaryGameCanvas__m_addCommand_1__pO: ; jsig II>I
+f_NullAllBinaryGameCanvas__m_addCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -228,7 +228,7 @@ f_NullAllBinaryGameCanvas__m_getWidth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullAllBinaryGameCanvas__m_removeCommand_1__pO: ; jsig II>I
+f_NullAllBinaryGameCanvas__m_removeCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -255,7 +255,7 @@ f_NullAllBinaryGameCanvas__m_removeCommand_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullAllBinaryGameCanvas__m_setCommandListener_1__pO: ; jsig II>I
+f_NullAllBinaryGameCanvas__m_setCommandListener_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

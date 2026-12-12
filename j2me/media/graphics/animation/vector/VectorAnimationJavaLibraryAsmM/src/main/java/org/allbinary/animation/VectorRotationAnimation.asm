@@ -155,7 +155,7 @@ f_VectorRotationAnimation__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorRotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
+f_VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -200,7 +200,7 @@ f_VectorRotationAnimation__m_setFrameByDirection_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorRotationAnimation__m_setFrameToAngle_1__pO: ; jsig II>I
+f_VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -318,7 +318,7 @@ f_VectorRotationAnimation__m_adjustFrame_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorRotationAnimation__m_adjustFrameToAngle_1__pO: ; jsig II>I
+f_VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

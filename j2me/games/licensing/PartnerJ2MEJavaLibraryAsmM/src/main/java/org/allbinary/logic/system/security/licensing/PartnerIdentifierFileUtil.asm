@@ -238,7 +238,7 @@ f_PartnerIdentifierFileUtil__m_get_0: ; jsig I>I
 .L5:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_read_1__hA ; jsig II>I
+    call f_jm_read_1__hA__xcharA ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

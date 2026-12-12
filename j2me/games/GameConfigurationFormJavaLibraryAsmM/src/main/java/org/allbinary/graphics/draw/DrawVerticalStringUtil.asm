@@ -194,7 +194,7 @@ f_DrawVerticalStringUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DrawVerticalStringUtil__m_updateMeasurement_2__pOS: ; jsig III>I
+f_DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -458,7 +458,7 @@ f_DrawVerticalStringUtil__m_updateMeasurement_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII: ; jsig IIIIII>I
+f_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -618,7 +618,7 @@ f_DrawVerticalStringUtil__m_paintVerticle_5__pOSIII: ; jsig IIIIII>I
 ; jstr e3cfa42ac0496608b0f6 9 32 111 102 102 115 101 116 58 32
 ; jstr f7085a9b10151385817c 16 32 99 117 114 114 101 110 116 76 101 110 103 116 104 58 32
 ; jstr 73dbe26990b33831d74c 16 100 114 97 119 67 101 110 116 101 114 83 116 114 105 110 103
-f_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII: ; jsig IIIIIII>I
+f_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -785,7 +785,7 @@ f_DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII: ; jsig IIIIII>I
+f_DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 120

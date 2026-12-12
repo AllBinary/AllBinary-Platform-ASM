@@ -103,7 +103,7 @@ f_Paintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Paintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_Paintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -116,7 +116,7 @@ f_Paintable__m_setBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Paintable__m_paint_1__pO: ; jsig II>I
+f_Paintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -129,7 +129,7 @@ f_Paintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Paintable__m_paintThreed_1__pO: ; jsig II>I
+f_Paintable__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

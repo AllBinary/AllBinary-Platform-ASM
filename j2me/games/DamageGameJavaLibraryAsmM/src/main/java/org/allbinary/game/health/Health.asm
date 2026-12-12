@@ -740,7 +740,7 @@ f_Health__m_getHealth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Health__m_addListener_1__pO: ; jsig II>I
+f_Health__m_addListener_1__pO__xHealthListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

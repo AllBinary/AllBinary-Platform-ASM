@@ -543,7 +543,7 @@ f_GameCommandCanvas__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCommandCanvas__m_updateMeasurement_1__pO: ; jsig II>I
+f_GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -788,7 +788,7 @@ f_GameCommandCanvas__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCommandCanvas__m_onEvent_1__pO: ; jsig II>I
+f_GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -819,7 +819,7 @@ f_GameCommandCanvas__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCommandCanvas__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -886,7 +886,7 @@ f_GameCommandCanvas__m_onDisplayChangeEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCommandCanvas__m_initCommands_1__pO: ; jsig II>I
+f_GameCommandCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2104,7 +2104,7 @@ f_GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCommandCanvas__m_paint_1__pO: ; jsig II>I
+f_GameCommandCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2168,7 +2168,7 @@ f_GameCommandCanvas__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCommandCanvas__m_setMenuInputProcessor_1__pO: ; jsig II>I
+f_GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

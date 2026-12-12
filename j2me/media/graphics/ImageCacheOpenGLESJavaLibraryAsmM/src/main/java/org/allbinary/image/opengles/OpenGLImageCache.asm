@@ -195,7 +195,7 @@ f_OpenGLImageCache__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageCache__m_addListener_1__pO: ; jsig II>I
+f_OpenGLImageCache__m_addListener_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -212,7 +212,7 @@ f_OpenGLImageCache__m_addListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageCache__m_update_1__pO: ; jsig II>I
+f_OpenGLImageCache__m_update_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -459,7 +459,7 @@ f_OpenGLImageCache__m_createImage_3__pSII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
+f_OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -557,7 +557,7 @@ f_OpenGLImageCache__m_getGlP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageCache__m_init_1__pO: ; jsig II>I
+f_OpenGLImageCache__m_init_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

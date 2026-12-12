@@ -304,7 +304,7 @@ f_BasicVelocityProperties__m_getVelocityZBasicDecimalP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -373,7 +373,7 @@ f_BasicVelocityProperties__m_setVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO__xlong_Direction_Direction: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -442,7 +442,7 @@ f_BasicVelocityProperties__m_setVelocityWithDirection_3__pLOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO__xBasicDecimal_Direction_Direction: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -511,7 +511,7 @@ f_BasicVelocityProperties__m_addVelocityWithBigDecimalAndDirection_3__pOOO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO__xlong_Direction_Direction: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -580,7 +580,7 @@ f_BasicVelocityProperties__m_addVelocityWithDirection_3__pLOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -627,7 +627,7 @@ f_BasicVelocityProperties__m_setVelocityWithBigDecimal_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO__xBasicDecimal_Angle_Angle: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -674,7 +674,7 @@ f_BasicVelocityProperties__m_addVelocityWithBigDecimal_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_setVelocity_3__pLOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_setVelocity_3__pLOO__xlong_Angle_Angle: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -713,7 +713,7 @@ f_BasicVelocityProperties__m_setVelocity_3__pLOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicVelocityProperties__m_addVelocity_3__pLOO: ; jsig IIII>I
+f_BasicVelocityProperties__m_addVelocity_3__pLOO__xlong_Angle_Angle: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

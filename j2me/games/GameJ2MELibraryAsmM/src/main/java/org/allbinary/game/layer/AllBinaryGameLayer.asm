@@ -218,7 +218,7 @@ f_AllBinaryGameLayer__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_set_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -277,7 +277,7 @@ f_AllBinaryGameLayer__m_getGameKeyEventList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_processInput_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -312,7 +312,7 @@ f_AllBinaryGameLayer__m_processInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_processTick_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -347,7 +347,7 @@ f_AllBinaryGameLayer__m_processTick_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_onEvent_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -405,7 +405,7 @@ f_AllBinaryGameLayer__m_onViewPositionChangeEvent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_onChangeEvent_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_onChangeEvent_1__pO__xViewPositionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -457,7 +457,7 @@ f_AllBinaryGameLayer__m_onChangeEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_paintFirst_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_paintFirst_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -487,7 +487,7 @@ f_AllBinaryGameLayer__m_paintFirst_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryGameLayer__m_paintDebug_1__pO: ; jsig II>I
+f_AllBinaryGameLayer__m_paintDebug_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -233,7 +233,7 @@ f_NumberStringHud__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberStringHud__m_updateMeasurement_1__pO: ; jsig II>I
+f_NumberStringHud__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -472,7 +472,7 @@ f_NumberStringHud__m_reduce_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberStringHud__m_paint_1__pO: ; jsig II>I
+f_NumberStringHud__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -524,7 +524,7 @@ f_NumberStringHud__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberStringHud__m_paintXY_3__pOII: ; jsig IIII>I
+f_NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -598,7 +598,7 @@ f_NumberStringHud__m_paintXY_3__pOII: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 0
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -628,7 +628,7 @@ f_NumberStringHud__m_paintXY_3__pOII: ; jsig IIII>I
     push rax
     push qword [rbp-24]
     push 0
-    call f_jm_drawChars_6__hAIIIII ; jsig IIIIIII>I
+    call f_jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -647,7 +647,7 @@ f_NumberStringHud__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_NumberStringHud__m_paintThreed_1__pO: ; jsig II>I
+f_NumberStringHud__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

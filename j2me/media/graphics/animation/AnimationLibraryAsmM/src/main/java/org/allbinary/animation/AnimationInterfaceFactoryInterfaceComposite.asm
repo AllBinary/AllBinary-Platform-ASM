@@ -146,7 +146,7 @@ f_AnimationInterfaceFactoryInterfaceComposite__m_getAnimationInterfaceFactoryInt
     mov rsp, rbp
     pop rbp
     ret
-f_AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO: ; jsig II>I
+f_AnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

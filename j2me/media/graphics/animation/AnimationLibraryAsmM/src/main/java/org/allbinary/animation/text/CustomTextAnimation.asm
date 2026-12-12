@@ -189,7 +189,7 @@ f_CustomTextAnimation__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -381,7 +381,7 @@ f_CustomTextAnimation__m_setScale_2__pDD: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextAnimation__m_setTextWithOnMeasure_2__pSO: ; jsig III>I
+f_CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

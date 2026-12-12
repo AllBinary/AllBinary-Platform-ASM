@@ -188,7 +188,7 @@ f_LockedFeatureNotificationUtil__m_fire_0: ; jsig I>I
     push rax
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -225,7 +225,7 @@ f_LockedFeatureNotificationUtil__m_fire_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LockedFeatureNotificationUtil__m_fireWithColor_1__pO: ; jsig II>I
+f_LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -235,7 +235,7 @@ f_LockedFeatureNotificationUtil__m_fireWithColor_1__pO: ; jsig II>I
     push rax
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

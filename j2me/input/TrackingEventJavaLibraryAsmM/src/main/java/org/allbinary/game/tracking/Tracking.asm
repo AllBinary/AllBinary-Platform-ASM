@@ -104,7 +104,7 @@ f_Tracking__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Tracking__m_paint_1__pO: ; jsig II>I
+f_Tracking__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

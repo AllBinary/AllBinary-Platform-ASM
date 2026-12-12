@@ -465,7 +465,7 @@ f_InputToGameKeyMapping__m_removeAll_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_addMapping_1__pO: ; jsig II>I
+f_InputToGameKeyMapping__m_addMapping_1__pO__xInputToGameKeyMapping: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -579,7 +579,7 @@ f_InputToGameKeyMapping__m_addMapping_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_addAll_2__pOO: ; jsig III>I
+f_InputToGameKeyMapping__m_addAll_2__pOO__xInput_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -675,7 +675,7 @@ f_InputToGameKeyMapping__m_addAll_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_add_2__pOO: ; jsig III>I
+f_InputToGameKeyMapping__m_add_2__pOO__xInput_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -722,7 +722,7 @@ f_InputToGameKeyMapping__m_add_2__pOO: ; jsig III>I
     ret
 ; jstr b94c0891000282f6307b 4 32 61 61 32
 ; jstr bd716ea559e27a2aadf7 29 73 110 112 117 116 84 111 71 97 109 101 75 101 121 77 97 112 112 105 110 103 58 58 114 101 109 111 118 101
-f_InputToGameKeyMapping__m_remove_2__pOO: ; jsig III>I
+f_InputToGameKeyMapping__m_remove_2__pOO__xInput_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -834,7 +834,7 @@ f_InputToGameKeyMapping__m_remove_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_set_2__pOO: ; jsig III>I
+f_InputToGameKeyMapping__m_set_2__pOO__xInput_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1079,7 +1079,7 @@ f_InputToGameKeyMapping__m_getReverseInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_initGameKey_2__pOO: ; jsig III>I
+f_InputToGameKeyMapping__m_initGameKey_2__pOO__xCanvas_GameKey: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1278,7 +1278,7 @@ f_InputToGameKeyMapping__m_initGameKey_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO: ; jsig II>I
+f_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1375,7 +1375,7 @@ f_InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_init_1__pO: ; jsig II>I
+f_InputToGameKeyMapping__m_init_1__pO__xCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1649,7 +1649,7 @@ f_InputToGameKeyMapping__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI: ; jsig III>I
+f_InputToGameKeyMapping__m_getInstanceForCanvas_2__pOI__xCanvas_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -153,7 +153,7 @@ f_BasicMenuInputProcessor__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO: ; jsig II>I
+f_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -183,7 +183,7 @@ f_BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO: ; jsig II>I
+f_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -196,7 +196,7 @@ f_BasicMenuInputProcessor__m_onScrolledMotionGestureEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicMenuInputProcessor__m_setCanvas_1__pO: ; jsig II>I
+f_BasicMenuInputProcessor__m_setCanvas_1__pO__xMyCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

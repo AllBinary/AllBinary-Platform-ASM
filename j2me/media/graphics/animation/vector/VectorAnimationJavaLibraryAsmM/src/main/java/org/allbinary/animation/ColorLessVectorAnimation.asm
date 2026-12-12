@@ -118,7 +118,7 @@ f_ColorLessVectorAnimation__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorLessVectorAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_ColorLessVectorAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

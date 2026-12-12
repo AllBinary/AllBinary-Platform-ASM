@@ -118,7 +118,7 @@ f_PreciseConstantVelocityMovement__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreciseConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
+f_PreciseConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -135,7 +135,7 @@ f_PreciseConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreciseConstantVelocityMovement__m_process_1__pO: ; jsig II>I
+f_PreciseConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

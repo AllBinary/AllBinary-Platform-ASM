@@ -143,7 +143,7 @@ f_ScrollMapEventHandler__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollMapEventHandler__m_process_2__pOO: ; jsig III>I
+f_ScrollMapEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -196,7 +196,7 @@ f_EndGameInfo__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_EndGameInfo__m_update_2__pOO: ; jsig III>I
+f_EndGameInfo__m_update_2__pOO__xGameInfo_MyCanvas: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

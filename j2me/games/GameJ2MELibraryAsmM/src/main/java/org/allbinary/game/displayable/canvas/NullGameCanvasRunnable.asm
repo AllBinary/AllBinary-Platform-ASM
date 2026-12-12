@@ -251,7 +251,7 @@ f_NullGameCanvasRunnable__m_isGameOver_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_initCommands_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -294,7 +294,7 @@ f_NullGameCanvasRunnable__m_getLoadStateHashtable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_setLoadStateHashtable_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -319,7 +319,7 @@ f_NullGameCanvasRunnable__m_getType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_setGameState_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_setGameState_1__pO__xGameState: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -349,7 +349,7 @@ f_NullGameCanvasRunnable__m_getGameState_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_itemStateChanged_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_itemStateChanged_1__pO__xLcduiItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -362,7 +362,7 @@ f_NullGameCanvasRunnable__m_itemStateChanged_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_paint_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -375,7 +375,7 @@ f_NullGameCanvasRunnable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_paintThreed_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -413,7 +413,7 @@ f_NullGameCanvasRunnable__m_setRunning_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullGameCanvasRunnable__m_setThread_1__pO: ; jsig II>I
+f_NullGameCanvasRunnable__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

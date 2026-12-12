@@ -179,7 +179,7 @@ f_GameMidletStateFactory__m_getCurrentGameState_0: ; jsig I>I
     ret
 ; jstr 66492a62e57b884a41d1 12 32 71 97 109 101 83 116 97 116 101 58 32
 ; jstr d8b0b105055045b7aac3 19 115 101 116 67 117 114 114 101 110 116 71 97 109 101 83 116 97 116 101
-f_GameMidletStateFactory__m_setCurrentGameState_1__pO: ; jsig II>I
+f_GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

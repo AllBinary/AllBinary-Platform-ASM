@@ -103,7 +103,7 @@ f_NoCrypt__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCrypt__m_encrypt_1__pA: ; jsig II>I
+f_NoCrypt__m_encrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -118,7 +118,7 @@ f_NoCrypt__m_encrypt_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCrypt__m_decrypt_1__pA: ; jsig II>I
+f_NoCrypt__m_decrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -88,7 +88,7 @@ f_NullUtil__initFields: ; jsig I>I
     call f_NullUtil__uget_NULL_OBJECT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_NullUtil__uset_NULL_CLASS ; jsig II>I

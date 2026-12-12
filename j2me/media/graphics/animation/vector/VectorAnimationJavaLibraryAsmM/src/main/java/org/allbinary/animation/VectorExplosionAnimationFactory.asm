@@ -163,7 +163,7 @@ f_VectorExplosionAnimationFactory__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
+f_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -248,7 +248,7 @@ f_VectorExplosionAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorExplosionAnimationFactory__m_setBasicColorP_1__pO: ; jsig II>I
+f_VectorExplosionAnimationFactory__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

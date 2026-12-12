@@ -186,7 +186,7 @@ f_VectorAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO: ; jsig II>I
+f_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -217,7 +217,7 @@ f_VectorAnimationInterfaceFactory__m_getBasicColorP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorAnimationInterfaceFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

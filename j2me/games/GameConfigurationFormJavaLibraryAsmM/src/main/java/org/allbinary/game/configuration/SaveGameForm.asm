@@ -310,7 +310,7 @@ f_SaveGameForm__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SaveGameForm__m_initCommands_1__pO: ; jsig II>I
+f_SaveGameForm__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -410,7 +410,7 @@ f_FormInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FormInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
+f_FormInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

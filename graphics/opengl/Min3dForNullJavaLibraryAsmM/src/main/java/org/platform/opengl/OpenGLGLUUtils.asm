@@ -128,7 +128,7 @@ f_OpenGLGLUUtils__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ: ; jsig III>I
+f_OpenGLGLUUtils__m_makeByteBuffer_2__pOZ__xOpenGLBitmap_boolean: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

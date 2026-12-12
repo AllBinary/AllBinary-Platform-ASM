@@ -121,7 +121,7 @@ f_OpenGLESGraphics__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGraphics__m_updateGL_1__pO: ; jsig II>I
+f_OpenGLESGraphics__m_updateGL_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -134,7 +134,7 @@ f_OpenGLESGraphics__m_updateGL_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGraphics__m_set_1__pO: ; jsig II>I
+f_OpenGLESGraphics__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -201,7 +201,7 @@ f_OpenGLESGraphics__m_getGl10_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGraphics__m_setFontDebug_2__pOO: ; jsig III>I
+f_OpenGLESGraphics__m_setFontDebug_2__pOO__xFont_FontDebugBase: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

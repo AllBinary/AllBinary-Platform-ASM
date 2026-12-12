@@ -166,7 +166,7 @@ f_MusicThreadPool__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicThreadPool__m_runTask_1__pO: ; jsig II>I
+f_MusicThreadPool__m_runTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -236,7 +236,7 @@ f_MusicThreadPool__m_runTask_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicThreadPool__m_startTask_1__pO: ; jsig II>I
+f_MusicThreadPool__m_startTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -302,7 +302,7 @@ f_MusicThreadPool__m_startTask_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicThreadPool__m_completedTask_1__pO: ; jsig II>I
+f_MusicThreadPool__m_completedTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

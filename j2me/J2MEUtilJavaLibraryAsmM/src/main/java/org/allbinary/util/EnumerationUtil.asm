@@ -142,7 +142,7 @@ f_EnumerationUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_EnumerationUtil__m_hasMoreElements_1__pO: ; jsig II>I
+f_EnumerationUtil__m_hasMoreElements_1__pO__xEnumeration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -159,7 +159,7 @@ f_EnumerationUtil__m_hasMoreElements_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_EnumerationUtil__m_nextElement_1__pO: ; jsig II>I
+f_EnumerationUtil__m_nextElement_1__pO__xEnumeration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -176,7 +176,7 @@ f_EnumerationUtil__m_nextElement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_EnumerationUtil__m_getAsArray_1__pO: ; jsig II>I
+f_EnumerationUtil__m_getAsArray_1__pO__xEnumeration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

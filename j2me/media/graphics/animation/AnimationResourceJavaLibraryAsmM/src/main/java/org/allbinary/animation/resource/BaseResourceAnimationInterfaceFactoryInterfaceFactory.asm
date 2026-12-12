@@ -262,7 +262,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: ; jsig II
     mov rsp, rbp
     pop rbp
     ret
-f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI: ; jsig III>I
+f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -278,7 +278,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI
     pop rbp
     ret
 ; jstr 6b489aa3cb1cbc569851 26 82 101 115 111 117 114 99 101 32 65 108 114 101 97 100 121 32 67 114 101 97 116 101 100 58 32
-f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO: ; jsig III>I
+f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO__xString_BasicAnimationInterfaceFactoryInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -448,7 +448,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS: ;
     mov rsp, rbp
     pop rbp
     ret
-f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO: ; jsig III>I
+f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO__xString_Rectangle: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -531,7 +531,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfAr
     mov rsp, rbp
     pop rbp
     ret
-f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA: ; jsig III>I
+f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA__xString_RectangleAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -545,7 +545,7 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfAr
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hSA ; jsig III>I
+    call f_jm_put_2__hSA__xString_RectangleAA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -632,7 +632,10 @@ f_BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0: ; jsig I>
     call f_StringMaker__new_0 ; jsig >I
     push rax
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

@@ -158,7 +158,7 @@ f_CommandUriAction__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandUriAction__m_add_2__pOS: ; jsig III>I
+f_CommandUriAction__m_add_2__pOS__xCommand_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -173,7 +173,7 @@ f_CommandUriAction__m_add_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandUriAction__m_process_1__pO: ; jsig II>I
+f_CommandUriAction__m_process_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

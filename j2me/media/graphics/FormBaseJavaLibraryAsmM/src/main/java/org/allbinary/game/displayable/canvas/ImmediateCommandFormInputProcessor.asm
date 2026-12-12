@@ -143,7 +143,7 @@ f_ImmediateCommandFormInputProcessor__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO: ; jsig II>I
+f_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -278,7 +278,7 @@ f_ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
+f_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -413,7 +413,7 @@ f_ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
+f_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -549,7 +549,7 @@ f_ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 954246a088ceb8b65b2e 20 111 110 77 111 116 105 111 110 71 101 115 116 117 114 101 69 118 101 110 116
-f_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO: ; jsig II>I
+f_ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

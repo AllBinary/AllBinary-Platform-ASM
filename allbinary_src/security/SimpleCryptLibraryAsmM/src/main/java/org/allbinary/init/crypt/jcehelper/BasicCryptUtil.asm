@@ -192,7 +192,7 @@ f_BasicCryptUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicCryptUtil__m_getDecryptedInputStream_2__pOO: ; jsig III>I
+f_BasicCryptUtil__m_getDecryptedInputStream_2__pOO__xInputStream_CryptInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -273,7 +273,7 @@ f_BasicCryptUtil__m_getDecryptedInputStream_2__pOO: ; jsig III>I
     call f_jm_toByteArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_decrypt_1__hU ; jsig II>I
+    call f_jm_decrypt_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

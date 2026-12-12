@@ -155,7 +155,7 @@ f_ScoreComparator__m_getBestScore_0: ; jsig I>I
 ; jstr 9d95c2d7b3a21700f334 7 99 111 109 112 97 114 101
 ; jstr 9d95c2d7b3a21700f334 7 99 111 109 112 97 114 101
 ; jstr 9d95c2d7b3a21700f334 7 99 111 109 112 97 114 101
-f_ScoreComparator__m_compare_2__pAA: ; jsig III>I
+f_ScoreComparator__m_compare_2__pAA__xbyteA_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80

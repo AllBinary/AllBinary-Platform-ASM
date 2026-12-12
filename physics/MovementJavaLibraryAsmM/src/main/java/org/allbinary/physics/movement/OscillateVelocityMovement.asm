@@ -141,7 +141,7 @@ f_OscillateVelocityMovement__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OscillateVelocityMovement__m_process_1__pO: ; jsig II>I
+f_OscillateVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

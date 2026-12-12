@@ -316,7 +316,7 @@ f_TouchButton__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButton__m_paintHint_1__pO: ; jsig II>I
+f_TouchButton__m_paintHint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -354,7 +354,7 @@ f_TouchButton__m_paintHint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButton__m_paint_1__pO: ; jsig II>I
+f_TouchButton__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -146,7 +146,7 @@ f_BaseAnimationInterfaceFactoryInterfaceComposite__m_getBasicAnimationInterfaceF
     mov rsp, rbp
     pop rbp
     ret
-f_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA: ; jsig II>I
+f_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceFactoryInterfaceArray_1__pA__xBasicAnimationInterfaceFactoryInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -163,7 +163,7 @@ f_BaseAnimationInterfaceFactoryInterfaceComposite__m_setBasicAnimationInterfaceF
     mov rsp, rbp
     pop rbp
     ret
-f_BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO: ; jsig II>I
+f_BaseAnimationInterfaceFactoryInterfaceComposite__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

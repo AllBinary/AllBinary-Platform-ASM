@@ -111,7 +111,7 @@ f_UniformLightPositionOpenGLProcessor__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UniformLightPositionOpenGLProcessor__m_process_2__pOO: ; jsig III>I
+f_UniformLightPositionOpenGLProcessor__m_process_2__pOO__xGL10_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

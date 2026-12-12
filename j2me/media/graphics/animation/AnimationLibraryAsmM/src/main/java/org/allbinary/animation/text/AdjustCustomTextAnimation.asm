@@ -194,7 +194,7 @@ f_AdjustCustomTextAnimation__m_setDy_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdjustCustomTextAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_AdjustCustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

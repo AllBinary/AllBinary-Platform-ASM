@@ -103,7 +103,7 @@ f_OpenGLESStrings__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_set_1__pO: ; jsig II>I
+f_OpenGLESStrings__m_set_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -130,7 +130,7 @@ f_OpenGLESStrings__m_set_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_initFont_3__pOII: ; jsig IIII>I
+f_OpenGLESStrings__m_initFont_3__pOII__xGL10_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -161,7 +161,7 @@ f_OpenGLESStrings__m_initFont_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_update_3__pOII: ; jsig IIII>I
+f_OpenGLESStrings__m_update_3__pOII__xGL10_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -192,7 +192,7 @@ f_OpenGLESStrings__m_update_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_drawChar_6__pOOCIII: ; jsig IIIIIII>I
+f_OpenGLESStrings__m_drawChar_6__pOOCIII__xGL10_Graphics_char_int_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -229,7 +229,7 @@ f_OpenGLESStrings__m_drawChar_6__pOOCIII: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_drawChars_8__pOOAIIIII: ; jsig IIIIIIIII>I
+f_OpenGLESStrings__m_drawChars_8__pOOAIIIII__xGL10_Graphics_charA_int_int_int_int_int: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -270,7 +270,7 @@ f_OpenGLESStrings__m_drawChars_8__pOOAIIIII: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_drawString_6__pOOSIII: ; jsig IIIIIII>I
+f_OpenGLESStrings__m_drawString_6__pOOSIII__xGL10_Graphics_String_int_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -307,7 +307,7 @@ f_OpenGLESStrings__m_drawString_6__pOOSIII: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_drawSubstring_8__pOOSIIIII: ; jsig IIIIIIIII>I
+f_OpenGLESStrings__m_drawSubstring_8__pOOSIIIII__xGL10_Graphics_String_int_int_int_int_int: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -375,7 +375,7 @@ f_OpenGLESStrings__m_charWidth_1__pC: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESStrings__m_charsWidth_3__pAII: ; jsig IIII>I
+f_OpenGLESStrings__m_charsWidth_3__pAII__xcharA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

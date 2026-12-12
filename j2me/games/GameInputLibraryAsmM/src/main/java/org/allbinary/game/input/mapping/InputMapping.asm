@@ -259,7 +259,7 @@ f_InputMapping__m_removeAll_0: ; jsig I>I
 ; jstr 0b86e18ba190b64d988a 13 78 111 116 32 68 101 108 101 116 101 100 58 32
 ; jstr b94c0891000282f6307b 4 32 61 61 32
 ; jstr c2b6d66bd90dd49547f4 20 73 110 112 117 116 77 97 112 112 105 110 103 58 58 114 101 109 111 118 101
-f_InputMapping__m_remove_2__pOO: ; jsig III>I
+f_InputMapping__m_remove_2__pOO__xInput_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -686,7 +686,7 @@ f_InputMapping__m_remove_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputMapping__m_addMapping_1__pO: ; jsig II>I
+f_InputMapping__m_addMapping_1__pO__xInputToGameKeyMapping: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -721,7 +721,7 @@ f_InputMapping__m_addMapping_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputMapping__m_add_2__pOO: ; jsig III>I
+f_InputMapping__m_add_2__pOO__xInput_Input: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -795,7 +795,7 @@ f_InputMapping__m_add_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputMapping__m_isMapped_1__pO: ; jsig II>I
+f_InputMapping__m_isMapped_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -816,7 +816,7 @@ f_InputMapping__m_isMapped_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputMapping__m_getMappedInput_1__pO: ; jsig II>I
+f_InputMapping__m_getMappedInput_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

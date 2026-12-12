@@ -267,7 +267,7 @@ f_GameNotificationEvent__m_setString_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameNotificationEvent__m_setBasicColorP_1__pO: ; jsig II>I
+f_GameNotificationEvent__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -181,7 +181,7 @@ f_BaseGameBehavior__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_pause_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_pause_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -249,7 +249,7 @@ f_BaseGameBehavior__m_pause_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_unPause_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_unPause_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -320,7 +320,7 @@ f_BaseGameBehavior__m_unPause_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_updateTouch_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_updateTouch_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -346,7 +346,7 @@ f_BaseGameBehavior__m_updateTouch_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -372,7 +372,7 @@ f_BaseGameBehavior__m_updateScreenButtonPaintable_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_setGameState_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_setGameState_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -398,7 +398,7 @@ f_BaseGameBehavior__m_setGameState_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -424,7 +424,7 @@ f_BaseGameBehavior__m_removeAllGameKeyInputListeners_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_updateEndGameProcessor_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_updateEndGameProcessor_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -450,7 +450,7 @@ f_BaseGameBehavior__m_updateEndGameProcessor_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_buildGame_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_buildGame_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -476,7 +476,7 @@ f_BaseGameBehavior__m_buildGame_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_run_1__pO: ; jsig II>I
+f_BaseGameBehavior__m_run_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -502,7 +502,7 @@ f_BaseGameBehavior__m_run_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseGameBehavior__m_setHighScore_6__pOOSLZZ: ; jsig IIIIIII>I
+f_BaseGameBehavior__m_setHighScore_6__pOOSLZZ__xAbeClientInformationInterface_AllBinaryGameCanvas_String_long_boolean_boolean: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

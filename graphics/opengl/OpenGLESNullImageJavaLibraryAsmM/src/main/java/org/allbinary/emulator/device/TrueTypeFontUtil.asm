@@ -214,7 +214,7 @@ f_TrueTypeFontUtil__m_getCellSize_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO: ; jsig IIIII>I
+f_TrueTypeFontUtil__m_getFontBitmap_4__pSIIO__xString_int_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -257,7 +257,7 @@ f_TrueTypeFontUtil__m_saveFontAtlasAsFile_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
+f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -136,7 +136,7 @@ f_HighScoresHelper__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoresHelper__m_setHighScoresArray_1__pA: ; jsig II>I
+f_HighScoresHelper__m_setHighScoresArray_1__pA__xHighScoresA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -144,7 +144,7 @@ f_HighScoresHelper__m_setHighScoresArray_1__pA: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HighScoresHelperBase__m_setHighScoresArray_1__hA ; jsig II>I
+    call f_HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

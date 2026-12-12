@@ -178,7 +178,7 @@ f_MakeCountedPartsSingletonArrayFactory__s_getInstance_0: ; jsig >I
     ret
 ; jstr 8e236bce36c08e21b7d1 13 84 111 116 97 108 32 80 97 114 116 115 58 32
 ; jstr 4a326371876c679c6873 10 32 67 111 117 110 116 101 100 58 32
-f_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA: ; jsig II>I
+f_MakeCountedPartsSingletonArrayFactory__m_getUpdated_1__pA__xPartInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96

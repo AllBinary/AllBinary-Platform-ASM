@@ -178,7 +178,7 @@ f_NoHighScoresFactory__new_0: ; jsig >I
     ret
 ; jstr 59273918628ccec70660 21 71 101 116 116 105 110 103 32 78 111 32 72 105 103 104 83 99 111 114 101 115
 ; jstr 62ed59126a3589932ac8 15 102 101 116 99 104 72 105 103 104 83 99 111 114 101 115
-f_NoHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
+f_NoHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

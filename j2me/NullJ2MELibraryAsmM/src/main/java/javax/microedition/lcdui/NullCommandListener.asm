@@ -115,7 +115,7 @@ f_NullCommandListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullCommandListener__m_commandAction_2__pOO: ; jsig III>I
+f_NullCommandListener__m_commandAction_2__pOO__xCommand_Displayable: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

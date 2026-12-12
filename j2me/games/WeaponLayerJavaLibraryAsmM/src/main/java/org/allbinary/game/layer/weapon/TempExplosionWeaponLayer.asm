@@ -168,7 +168,7 @@ f_TempExplosionWeaponLayer__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TempExplosionWeaponLayer__m_processTick_1__pO: ; jsig II>I
+f_TempExplosionWeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

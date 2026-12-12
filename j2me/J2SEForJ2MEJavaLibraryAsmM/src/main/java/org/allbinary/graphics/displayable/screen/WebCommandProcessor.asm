@@ -188,7 +188,7 @@ f_WebCommandProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

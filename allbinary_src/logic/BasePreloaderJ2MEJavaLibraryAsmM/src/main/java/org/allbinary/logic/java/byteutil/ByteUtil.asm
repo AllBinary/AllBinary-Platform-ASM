@@ -143,7 +143,7 @@ f_ByteUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ByteUtil__m_xor_2__pAI: ; jsig III>I
+f_ByteUtil__m_xor_2__pAI__xbyteA_byte: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -249,7 +249,7 @@ f_ByteUtil__m_xor_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ByteUtil__m_not_1__pA: ; jsig II>I
+f_ByteUtil__m_not_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -339,7 +339,7 @@ f_ByteUtil__m_not_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ByteUtil__m_xorByte_2__pAI: ; jsig III>I
+f_ByteUtil__m_xorByte_2__pAI__xbyteA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -451,7 +451,7 @@ f_ByteUtil__m_xorByte_2__pAI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_xor_2__hAI ; jsig III>I
+    call f_jm_xor_2__hAI__xbyteA_byte ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -461,7 +461,7 @@ f_ByteUtil__m_xorByte_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ByteUtil__m_compare_2__pAA: ; jsig III>I
+f_ByteUtil__m_compare_2__pAA__xbyteA_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -569,7 +569,7 @@ f_ByteUtil__m_compare_2__pAA: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ByteUtil__m_compareWithStats_4__pAIAA: ; jsig IIIII>I
+f_ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

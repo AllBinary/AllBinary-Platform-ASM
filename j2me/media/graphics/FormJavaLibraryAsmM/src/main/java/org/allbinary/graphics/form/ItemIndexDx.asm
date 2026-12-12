@@ -142,7 +142,7 @@ f_ItemIndexDx__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ItemIndexDx__m_getDx_4__pIOII: ; jsig IIIII>I
+f_ItemIndexDx__m_getDx_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

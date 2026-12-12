@@ -162,7 +162,7 @@ f_CustomTextBoxIndexedAnimation__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -195,7 +195,7 @@ f_CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO: ; jsig II>I
+f_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -228,7 +228,7 @@ f_CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO: ; jsig III>I
+f_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -261,7 +261,7 @@ f_CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO: ; jsig II>I
+f_CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -449,7 +449,7 @@ f_CustomTextBoxIndexedAnimation__m_getFontHeight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -485,7 +485,7 @@ f_CustomTextBoxIndexedAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

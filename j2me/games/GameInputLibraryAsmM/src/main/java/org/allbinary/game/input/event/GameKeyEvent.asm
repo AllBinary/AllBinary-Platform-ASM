@@ -239,7 +239,7 @@ f_GameKeyEvent__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyEvent__m_init_1__pO: ; jsig II>I
+f_GameKeyEvent__m_init_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

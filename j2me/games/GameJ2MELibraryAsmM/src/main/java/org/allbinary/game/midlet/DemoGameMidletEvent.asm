@@ -117,7 +117,7 @@ f_DemoGameMidletEvent__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DemoGameMidletEvent__m_init_1__pO: ; jsig II>I
+f_DemoGameMidletEvent__m_init_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -144,7 +144,7 @@ f_DemoGameMidletEvent__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DemoGameMidletEvent__m_setDemoGameMidletState_1__pO: ; jsig II>I
+f_DemoGameMidletEvent__m_setDemoGameMidletState_1__pO__xDemoGameMidletState: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

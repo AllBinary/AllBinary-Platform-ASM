@@ -164,7 +164,7 @@ f_OpenGLESDeviceImageTranslate__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESDeviceImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
+f_OpenGLESDeviceImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -256,7 +256,7 @@ f_OpenGLESDeviceImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESDeviceImageTranslate__m_translate2_2__pOO: ; jsig III>I
+f_OpenGLESDeviceImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

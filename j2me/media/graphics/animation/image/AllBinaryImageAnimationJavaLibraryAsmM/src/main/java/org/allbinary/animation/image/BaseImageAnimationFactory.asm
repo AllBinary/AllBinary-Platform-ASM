@@ -291,7 +291,7 @@ f_BaseImageAnimationFactory__m_getSequenceArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseImageAnimationFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_BaseImageAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

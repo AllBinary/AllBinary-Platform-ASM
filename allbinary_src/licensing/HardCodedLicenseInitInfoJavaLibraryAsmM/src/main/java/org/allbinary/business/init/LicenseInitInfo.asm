@@ -310,7 +310,7 @@ f_LicenseInitInfo__m_getServerList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LicenseInitInfo__m_setServerList_1__pO: ; jsig II>I
+f_LicenseInitInfo__m_setServerList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

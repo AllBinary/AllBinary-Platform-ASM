@@ -215,7 +215,7 @@ f_InGameFeatureChoiceGroups__m_get_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InGameFeatureChoiceGroups__m_add_2__pSO: ; jsig III>I
+f_InGameFeatureChoiceGroups__m_add_2__pSO__xString_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -827,7 +827,7 @@ f_StartCanvas__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_onEvent_1__pO: ; jsig II>I
+f_StartCanvas__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -858,7 +858,7 @@ f_StartCanvas__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_StartCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1394,7 +1394,7 @@ f_StartCanvas__m_getCustomCommands_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_initCommands_1__pO: ; jsig II>I
+f_StartCanvas__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1540,7 +1540,7 @@ f_StartCanvas__m_mediaInit_0: ; jsig I>I
     mov rbp, rsp
     call f_EarlySoundsFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_AllBinaryMediaManager__s_init_1__hU ; jsig I>I
+    call f_AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1559,7 +1559,7 @@ f_StartCanvas__m_mediaInit_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_itemStateChanged_1__pO: ; jsig II>I
+f_StartCanvas__m_itemStateChanged_1__pO__xLcduiItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2457,7 +2457,7 @@ f_StartCanvas__m_isGameOver_0: ; jsig I>I
     ret
 ; jstr df99f27a4cd8c76a4eaa 72 84 114 121 105 110 103 32 116 111 32 99 111 110 116 105 110 117 101 32 97 32 100 101 109 111 32 108 111 108 32 45 32 111 110 108 121 32 99 111 110 116 105 110 117 101 32 97 32 103 97 109 101 32 99 97 110 118 97 115 32 110 111 116 32 116 104 101 32 100 101 109 111
 ; jstr e48f269ad7358895b10b 21 115 101 116 76 111 97 100 83 116 97 116 101 72 97 115 104 116 97 98 108 101
-f_StartCanvas__m_setLoadStateHashtable_1__pO: ; jsig II>I
+f_StartCanvas__m_setLoadStateHashtable_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2602,7 +2602,7 @@ f_StartCanvas__m_setHighScoreSubmitted_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_paint_1__pO: ; jsig II>I
+f_StartCanvas__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2719,7 +2719,7 @@ f_StartCanvas__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_paintThreed_1__pO: ; jsig II>I
+f_StartCanvas__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4283,7 +4283,7 @@ f_StartCanvas__m_end_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setGameState_1__pO: ; jsig II>I
+f_StartCanvas__m_setGameState_1__pO__xGameState: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4399,7 +4399,7 @@ f_StartCanvas__m_getRealHighScoresPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setSpecialAnimationInterface_1__pO: ; jsig II>I
+f_StartCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4444,7 +4444,7 @@ f_StartCanvas__m_getSpecialAnimationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setPaintableInterface_1__pO: ; jsig II>I
+f_StartCanvas__m_setPaintableInterface_1__pO__xPaintableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4475,7 +4475,7 @@ f_StartCanvas__m_getPaintableInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setDefaultPaintableInterface_1__pO: ; jsig II>I
+f_StartCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4520,7 +4520,7 @@ f_StartCanvas__m_getHighScoresFactoryInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setMenuInputProcessor_1__pO: ; jsig II>I
+f_StartCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4565,7 +4565,7 @@ f_StartCanvas__m_getMenuForm_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setMenuForm_1__pO: ; jsig II>I
+f_StartCanvas__m_setMenuForm_1__pO__xScrollSelectionForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4610,7 +4610,7 @@ f_StartCanvas__m_getOverlayPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StartCanvas__m_setBasicGameDemoPaintable_1__pO: ; jsig II>I
+f_StartCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -89,7 +89,7 @@ f_CollisionProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CollisionProcessor__m_isCollision_2__pOO: ; jsig III>I
+f_CollisionProcessor__m_isCollision_2__pOO__xAllBinaryLayer_AllBinaryLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

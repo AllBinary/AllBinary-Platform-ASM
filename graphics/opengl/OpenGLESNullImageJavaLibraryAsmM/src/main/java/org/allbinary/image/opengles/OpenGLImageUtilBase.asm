@@ -103,7 +103,7 @@ f_OpenGLImageUtilBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageUtilBase__m_paint_3__pOOI: ; jsig IIII>I
+f_OpenGLImageUtilBase__m_paint_3__pOOI__xOpenGLBitmap_OpenGLBitmap_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -134,7 +134,7 @@ f_OpenGLImageUtilBase__m_paint_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageUtilBase__m_paint_4__pOOIO: ; jsig IIIII>I
+f_OpenGLImageUtilBase__m_paint_4__pOOIO__xOpenGLBitmap_OpenGLBitmap_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -194,7 +194,7 @@ f_OpenGLImageUtilBase__m_createImage_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLImageUtilBase__m_createImageFromInputStream_1__pO: ; jsig II>I
+f_OpenGLImageUtilBase__m_createImageFromInputStream_1__pO__xInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

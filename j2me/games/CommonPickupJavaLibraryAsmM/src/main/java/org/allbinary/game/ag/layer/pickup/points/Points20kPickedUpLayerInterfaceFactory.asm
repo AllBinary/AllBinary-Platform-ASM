@@ -249,7 +249,7 @@ f_Points20kPickedUpLayerInterfaceFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Points20kPickedUpLayerInterfaceFactory__m_process_1__pO: ; jsig II>I
+f_Points20kPickedUpLayerInterfaceFactory__m_process_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

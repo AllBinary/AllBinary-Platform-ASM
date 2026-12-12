@@ -162,7 +162,7 @@ f_FallingPickupLayer__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FallingPickupLayer__m_processTick_1__pO: ; jsig II>I
+f_FallingPickupLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -161,7 +161,7 @@ f_ArcedMultiBeamWeaponPart__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO: ; jsig IIIIII>I
+f_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -308,10 +308,7 @@ f_ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO: ; jsig IIIIII>I
 .L4:
     push qword [rbp-8]
     push qword [rbp-72]
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xWeaponLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

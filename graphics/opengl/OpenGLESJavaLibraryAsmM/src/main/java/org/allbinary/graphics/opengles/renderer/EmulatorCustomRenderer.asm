@@ -150,7 +150,7 @@ f_EmulatorCustomRenderer__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 278ed6056ee3897bad20 34 87 97 105 116 105 110 103 32 111 110 32 69 109 117 108 97 116 111 114 32 73 110 105 116 105 97 108 105 122 97 116 105 111 110
-f_EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO: ; jsig III>I
+f_EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

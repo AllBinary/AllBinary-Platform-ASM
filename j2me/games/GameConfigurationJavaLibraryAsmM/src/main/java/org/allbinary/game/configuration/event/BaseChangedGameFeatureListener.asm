@@ -163,7 +163,7 @@ f_BaseChangedGameFeatureListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseChangedGameFeatureListener__m_onEvent_1__pO: ; jsig II>I
+f_BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -194,7 +194,7 @@ f_BaseChangedGameFeatureListener__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO: ; jsig II>I
+f_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -254,7 +254,7 @@ f_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO: ; jsig II>I
     call f_jm_getGameOption_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -287,7 +287,7 @@ f_BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseChangedGameFeatureListener__m_add_1__pO: ; jsig II>I
+f_BaseChangedGameFeatureListener__m_add_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -317,7 +317,7 @@ f_BaseChangedGameFeatureListener__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseChangedGameFeatureListener__m_remove_1__pO: ; jsig II>I
+f_BaseChangedGameFeatureListener__m_remove_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -396,7 +396,7 @@ f_BaseChangedGameFeatureListener__m_setChanged_1__pZ: ; jsig II>I
 ; jstr 116893ea38a2b7feb4ff 12 32 105 115 70 101 97 116 117 114 101 58 32
 ; jstr 02729755adc079249529 12 32 105 115 67 104 97 110 103 101 100 58 32
 ; jstr 948c9060298c74232176 9 105 115 67 104 97 110 103 101 100
-f_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO: ; jsig II>I
+f_BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

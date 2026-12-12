@@ -150,7 +150,7 @@ f_AbeClientInformation__m_init_0: ; jsig I>I
     call f_jm_getOperatingSystemInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setOperatingSystemInterface_1__hU ; jsig II>I
+    call f_jm_setOperatingSystemInterface_1__hU__xGenericOperatingSystem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -196,7 +196,7 @@ f_AbeClientInformation__m_init_0: ; jsig I>I
     call f_jm_getServerList_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setLicenseServers_1__hU ; jsig II>I
+    call f_jm_setLicenseServers_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

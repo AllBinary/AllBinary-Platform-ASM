@@ -127,7 +127,7 @@ f_OnDemandLoader__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OnDemandLoader__m_init_3__pOIS: ; jsig IIII>I
+f_OnDemandLoader__m_init_3__pOIS__xImageCache_int_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -256,7 +256,7 @@ f_OnDemandLoader__m_init_3__pOIS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OnDemandLoader__m_initAll_2__pOS: ; jsig III>I
+f_OnDemandLoader__m_initAll_2__pOS__xImageCache_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -304,7 +304,7 @@ f_OnDemandLoader__m_initAll_2__pOS: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -371,7 +371,7 @@ f_OnDemandLoader__m_initAll_2__pOS: ; jsig III>I
     pop rbp
     ret
 ; jstr 1116e61cc3e23b36216c 9 105 110 105 116 76 101 118 101 108
-f_OnDemandLoader__m_initLevel_4__pOOIS: ; jsig IIIII>I
+f_OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -487,7 +487,7 @@ f_OnDemandLoader__m_initLevel_4__pOOIS: ; jsig IIIII>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]

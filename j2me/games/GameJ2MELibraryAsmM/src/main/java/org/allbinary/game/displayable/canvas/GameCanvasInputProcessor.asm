@@ -530,7 +530,7 @@ f_GameCanvasInputProcessor__m_keyPressedByDevice_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
+f_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII__xCanvas_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -565,7 +565,7 @@ f_GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII: ; jsig IIII>I
     pop rbp
     ret
 ; jstr 4b5a67fa7649aa9267a3 15 75 101 121 32 69 118 101 110 116 32 69 114 114 111 114
-f_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ: ; jsig IIIII>I
+f_GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ__xCanvas_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

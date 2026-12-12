@@ -156,7 +156,7 @@ f_BouncyCastleProvider__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BouncyCastleProvider__m_setParameter_2__pSO: ; jsig III>I
+f_BouncyCastleProvider__m_setParameter_2__pSO__xString_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

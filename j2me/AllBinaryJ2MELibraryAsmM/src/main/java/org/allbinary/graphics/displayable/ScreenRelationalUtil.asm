@@ -128,7 +128,7 @@ f_ScreenRelationalUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ScreenRelationalUtil__m_getScaleImage_1__pO: ; jsig II>I
+f_ScreenRelationalUtil__m_getScaleImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

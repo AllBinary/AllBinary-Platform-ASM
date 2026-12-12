@@ -144,7 +144,7 @@ f_ThreadObjectUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadObjectUtil__m_notifyObject_1__pO: ; jsig II>I
+f_ThreadObjectUtil__m_notifyObject_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -170,7 +170,7 @@ f_ThreadObjectUtil__m_notifyObject_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadObjectUtil__m_waitObject_1__pO: ; jsig II>I
+f_ThreadObjectUtil__m_waitObject_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -196,7 +196,7 @@ f_ThreadObjectUtil__m_waitObject_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadObjectUtil__m_waitObjectFor_2__pOL: ; jsig III>I
+f_ThreadObjectUtil__m_waitObjectFor_2__pOL__xAny_long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -227,7 +227,7 @@ f_ThreadObjectUtil__m_waitObjectFor_2__pOL: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThreadObjectUtil__m_processThread_1__pO: ; jsig II>I
+f_ThreadObjectUtil__m_processThread_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

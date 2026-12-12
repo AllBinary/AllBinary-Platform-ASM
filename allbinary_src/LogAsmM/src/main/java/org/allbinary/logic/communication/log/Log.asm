@@ -228,7 +228,7 @@ f_Log__m_toString_0: ; jsig I>I
     call f_Log__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]

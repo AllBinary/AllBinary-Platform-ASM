@@ -2410,7 +2410,7 @@ f_DisplayInfoSingleton__m_processForced_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DisplayInfoSingleton__m_update_2__pOS: ; jsig III>I
+f_DisplayInfoSingleton__m_update_2__pOS__xDisplayable_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -3619,7 +3619,7 @@ f_DisplayInfoSingleton__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DisplayInfoSingleton__m_toStringAppend_1__pO: ; jsig II>I
+f_DisplayInfoSingleton__m_toStringAppend_1__pO__xStringMaker: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4147,10 +4147,7 @@ f_DisplayInfoSingleton__m_toStringAppend_1__pO: ; jsig II>I
     add rsp, 8
 .L26:
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4496,7 +4493,7 @@ f_DisplayInfoSingleton__m_setCustom_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_DisplayInfoSingleton__m_setScalableListener_1__pO: ; jsig II>I
+f_DisplayInfoSingleton__m_setScalableListener_1__pO__xBaseScalable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

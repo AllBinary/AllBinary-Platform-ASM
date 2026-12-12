@@ -262,7 +262,7 @@ f_WeaponLayer__new_8: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_setCollidableInferface_1__pO: ; jsig II>I
+f_WeaponLayer__m_setCollidableInferface_1__pO__xCollidableBaseBehavior: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -335,7 +335,7 @@ f_WeaponLayer__m_initXYZ_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_init_5__pOIIOO: ; jsig IIIIII>I
+f_WeaponLayer__m_init_5__pOIIOO__xAllBinaryLayer_int_int_WeaponProperties_ScoreableInterface: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -498,7 +498,7 @@ f_WeaponLayer__m_init_5__pOIIOO: ; jsig IIIIII>I
     push rax
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_init_3__hUII ; jsig IIII>I
+    call f_jm_init_3__hUII__xBasicDecimal_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -584,7 +584,7 @@ f_WeaponLayer__m_setGroupInterfaces_0: ; jsig I>I
     call f_jm_getGroupInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGroupInterface_1__hU ; jsig II>I
+    call f_jm_setGroupInterface_1__hU__xGroupA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -604,7 +604,7 @@ f_WeaponLayer__m_setGroupInterfaces_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_processTick_1__pO: ; jsig II>I
+f_WeaponLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1138,7 +1138,7 @@ f_WeaponLayer__m_getInitDamage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_setAnimationInterface_1__pO: ; jsig II>I
+f_WeaponLayer__m_setAnimationInterface_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1183,7 +1183,7 @@ f_WeaponLayer__m_getInitAnimationInterfaceP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_setInitAnimationInterfaceP_1__pO: ; jsig II>I
+f_WeaponLayer__m_setInitAnimationInterfaceP_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1228,7 +1228,7 @@ f_WeaponLayer__m_getOwnerLayerInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_setOwnerLayerInterface_1__pO: ; jsig II>I
+f_WeaponLayer__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1245,7 +1245,7 @@ f_WeaponLayer__m_setOwnerLayerInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_paint_1__pO: ; jsig II>I
+f_WeaponLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1317,7 +1317,7 @@ f_WeaponLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_paintThreed_1__pO: ; jsig II>I
+f_WeaponLayer__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1417,7 +1417,7 @@ f_WeaponLayer__m_getMovement_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_setMovement_1__pO: ; jsig II>I
+f_WeaponLayer__m_setMovement_1__pO__xMovement: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1473,7 +1473,7 @@ f_WeaponLayer__m_getMultiPlayerType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_setWeaponPropertiesP_1__pO: ; jsig II>I
+f_WeaponLayer__m_setWeaponPropertiesP_1__pO__xWeaponProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1516,7 +1516,7 @@ f_WeaponLayer__m_implmentsTickableInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WeaponLayer__m_set_1__pO: ; jsig II>I
+f_WeaponLayer__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

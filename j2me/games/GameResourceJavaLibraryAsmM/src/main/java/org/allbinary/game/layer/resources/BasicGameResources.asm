@@ -183,7 +183,7 @@ f_BasicGameResources__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr afd80bda4eb3d2add9c1 15 73 110 118 97 108 105 100 32 86 97 108 117 101 58 32
-f_BasicGameResources__m_init_2__pSA: ; jsig III>I
+f_BasicGameResources__m_init_2__pSA__xString_StringA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

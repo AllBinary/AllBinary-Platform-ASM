@@ -144,7 +144,10 @@ f_PaintableToImageUtil__s_getImage_3__pOII: ; jsig III>I
     push rax
     call f_PaintableToImageUtil__sget_instance ; jsig >I
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]

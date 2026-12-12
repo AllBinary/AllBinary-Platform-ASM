@@ -362,7 +362,7 @@ f_MotionGestureRecognizer__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: ; jsig IIII>I
+f_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII__xGPoint_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -465,7 +465,7 @@ f_MotionGestureRecognizer__m_processPressedMotionEvent_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: ; jsig IIII>I
+f_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII__xGPoint_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -554,7 +554,7 @@ f_MotionGestureRecognizer__m_processReleasedMotionEvent_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
+f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII__xGPoint_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -681,9 +681,19 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     push rax
     call f_jm_abs_1__hD ; jsig II>I
     add rsp, 16
-    mov rcx, [rbp-32]
-    cmp rax, rcx
-    setl al
+    push rax
+    push qword [rbp-32]
+    call f_jl2d ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jd2f ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    movq xmm0, rax
+    movq xmm1, rcx
+    ucomisd xmm1, xmm0
+    seta al
     movzx eax, al
     test rax, rax
     setne al
@@ -706,9 +716,19 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     push rax
     call f_jm_abs_1__hD ; jsig II>I
     add rsp, 16
-    mov rcx, [rbp-32]
-    cmp rax, rcx
-    setl al
+    push rax
+    push qword [rbp-32]
+    call f_jl2d ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jd2f ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    movq xmm0, rax
+    movq xmm1, rcx
+    ucomisd xmm1, xmm0
+    seta al
     movzx eax, al
     test rax, rax
     setne al
@@ -753,9 +773,6 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     push rax
     call f_jm_abs_1__hD ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jl2d ; jsig I>I
-    add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1106,7 +1123,7 @@ f_MotionGestureRecognizer__m_processDraggedMotionEvent_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: ; jsig IIII>I
+f_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII__xGPoint_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1195,7 +1212,7 @@ f_MotionGestureRecognizer__m_processMovedMotionEvent_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII: ; jsig IIII>I
+f_MotionGestureRecognizer__m_processScrolledMotionEvent_3__pOII__xGPoint_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

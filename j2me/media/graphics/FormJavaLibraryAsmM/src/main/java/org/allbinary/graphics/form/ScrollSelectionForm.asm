@@ -686,7 +686,7 @@ f_ScrollSelectionForm__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_init_2__pOO: ; jsig III>I
+f_ScrollSelectionForm__m_init_2__pOO__xRectangle_FormType: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -921,7 +921,7 @@ f_ScrollSelectionForm__m_init_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII: ; jsig IIIIII>I
+f_ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -973,7 +973,7 @@ f_ScrollSelectionForm__m_paintItemHorizontal_5__pOIOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_paintItemVertical_5__pOIOII: ; jsig IIIIII>I
+f_ScrollSelectionForm__m_paintItemVertical_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1025,7 +1025,7 @@ f_ScrollSelectionForm__m_paintItemVertical_5__pOIOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII: ; jsig IIIIII>I
+f_ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1048,7 +1048,7 @@ f_ScrollSelectionForm__m_paintItemTempHorizontal_5__pOIOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII: ; jsig IIIII>I
+f_ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1079,7 +1079,7 @@ f_ScrollSelectionForm__m_getSelectedIndexForPointHorizontalDx_4__pIOII: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII: ; jsig IIIII>I
+f_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1111,7 +1111,7 @@ f_ScrollSelectionForm__m_getSelectedIndexForPointVerticalDx_4__pIOII: ; jsig III
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII: ; jsig IIIII>I
+f_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII__xint_ABCustomItem_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1143,7 +1143,7 @@ f_ScrollSelectionForm__m_getSelectedIndexForPointTempHorizontalDx_4__pIOII: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_append_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_append_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1161,7 +1161,7 @@ f_ScrollSelectionForm__m_append_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getSelectedItem_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_getSelectedItem_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1209,7 +1209,7 @@ f_ScrollSelectionForm__m_getSelectedItem_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getItemIndex_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_getItemIndex_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1322,7 +1322,7 @@ f_ScrollSelectionForm__m_getStartIndex_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_getSelectedIndexForPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -2317,7 +2317,7 @@ f_ScrollSelectionForm__m_processInputKey_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_isInForm_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_isInForm_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2444,7 +2444,7 @@ f_ScrollSelectionForm__m_isInForm_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_paintItem_5__pOIOII: ; jsig IIIIII>I
+f_ScrollSelectionForm__m_paintItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -2634,7 +2634,7 @@ f_ScrollSelectionForm__m_paintItem_5__pOIOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII: ; jsig IIIIII>I
+f_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII__xGraphics_int_ABCustomItem_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2703,7 +2703,7 @@ f_ScrollSelectionForm__m_paintUnselectedItem_5__pOIOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_getDiffX_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_getDiffX_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2746,7 +2746,7 @@ f_ScrollSelectionForm__m_getDy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollSelectionForm__m_setButtonBasicColor_1__pO: ; jsig II>I
+f_ScrollSelectionForm__m_setButtonBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

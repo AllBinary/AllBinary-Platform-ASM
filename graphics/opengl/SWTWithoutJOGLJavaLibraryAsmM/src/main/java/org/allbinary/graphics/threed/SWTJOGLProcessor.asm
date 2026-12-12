@@ -160,7 +160,7 @@ f_SWTJOGLProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_init_2__pOO: ; jsig III>I
+f_SWTJOGLProcessor__m_init_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -192,7 +192,7 @@ f_SWTJOGLProcessor__m_isHolderCreated_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_setRenderer_1__pO: ; jsig II>I
+f_SWTJOGLProcessor__m_setRenderer_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -237,7 +237,7 @@ f_SWTJOGLProcessor__m_onSurfaceCreated_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO: ; jsig II>I
+f_SWTJOGLProcessor__m_onSurfaceChangedForEvent_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -285,7 +285,7 @@ f_SWTJOGLProcessor__m_addListener_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_addListeners_1__pO: ; jsig II>I
+f_SWTJOGLProcessor__m_addListeners_1__pO__xMIDlet: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -335,7 +335,7 @@ f_SWTJOGLProcessor__m_setCustom_3__pIID: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_setRatioProcessor_1__pO: ; jsig II>I
+f_SWTJOGLProcessor__m_setRatioProcessor_1__pO__xRatioProcessor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -348,7 +348,7 @@ f_SWTJOGLProcessor__m_setRatioProcessor_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_charWidth_2__pOC: ; jsig III>I
+f_SWTJOGLProcessor__m_charWidth_2__pOC__xFont_char: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -377,7 +377,7 @@ f_SWTJOGLProcessor__m_charWidth_2__pOC: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_charsWidth_4__pOAII: ; jsig IIIII>I
+f_SWTJOGLProcessor__m_charsWidth_4__pOAII__xFont_charA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -410,7 +410,7 @@ f_SWTJOGLProcessor__m_charsWidth_4__pOAII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_stringWidth_2__pOS: ; jsig III>I
+f_SWTJOGLProcessor__m_stringWidth_2__pOS__xFont_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -439,7 +439,7 @@ f_SWTJOGLProcessor__m_stringWidth_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor__m_substringWidth_4__pOSII: ; jsig IIIII>I
+f_SWTJOGLProcessor__m_substringWidth_4__pOSII__xFont_String_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -541,7 +541,7 @@ f_SWTJOGLProcessor_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTJOGLProcessor_1__m_run_1__pO: ; jsig II>I
+f_SWTJOGLProcessor_1__m_run_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

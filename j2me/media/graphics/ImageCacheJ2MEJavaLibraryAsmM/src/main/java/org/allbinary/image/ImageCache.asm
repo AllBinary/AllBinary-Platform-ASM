@@ -161,7 +161,7 @@ f_ImageCache__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_addListener_1__pO: ; jsig II>I
+f_ImageCache__m_addListener_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -175,7 +175,7 @@ f_ImageCache__m_addListener_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 1d069fa4ad1336941d4f 20 117 110 97 98 108 101 32 116 111 32 102 105 110 100 32 107 101 121 58 32
-f_ImageCache__m_getIndex_1__pO: ; jsig II>I
+f_ImageCache__m_getIndex_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -577,7 +577,7 @@ f_ImageCache__m_get_3__pSII: ; jsig IIII>I
 ; jstr 04e16b5a80285ce10154 41 73 109 97 103 101 32 114 101 115 111 117 114 99 101 32 105 115 32 110 111 116 32 97 118 97 105 108 97 98 108 101 32 102 111 114 32 107 101 121 58 32
 ; jstr 76750ffbe532dd4685d0 32 69 120 99 101 112 116 105 111 110 58 32 84 114 121 105 110 103 32 65 103 97 105 110 32 65 102 116 101 114 32 71 67
 ; jstr 4ee0cde53ce6d175344e 13 73 110 112 117 116 83 116 114 101 97 109 58 32
-f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
+f_ImageCache__m_getWithKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

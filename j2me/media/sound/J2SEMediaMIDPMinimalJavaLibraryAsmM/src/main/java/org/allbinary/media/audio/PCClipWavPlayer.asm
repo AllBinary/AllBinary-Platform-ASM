@@ -518,7 +518,7 @@ f_PCClipWavPlayer__m_start2_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCClipWavPlayer__m_create_1__pO: ; jsig II>I
+f_PCClipWavPlayer__m_create_1__pO__xAudioInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -752,9 +752,6 @@ f_PCClipWavPlayer__m_getVolume_0: ; jsig I>I
     call f_jd2f ; jsig I>I
     add rsp, 8
     push rax
-    call f_jl2d ; jsig I>I
-    add rsp, 8
-    push rax
     call f_Math__s_pow_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -912,7 +909,7 @@ f_PCClipWavPlayer__m_getDuration_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PCClipWavPlayer__m_update_1__pO: ; jsig II>I
+f_PCClipWavPlayer__m_update_1__pO__xLineEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

@@ -128,7 +128,7 @@ f_OpenGLThreadUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLThreadUtil__m_set_1__pO: ; jsig II>I
+f_OpenGLThreadUtil__m_set_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

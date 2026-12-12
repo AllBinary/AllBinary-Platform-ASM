@@ -182,7 +182,7 @@ f_RotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     push rax
     call f_AnimationBehavior__s_getInstance_0 ; jsig >I
     push rax
-    call f_NullRotationAnimation__s_createTotalAngle_3__hUIU ; jsig III>I
+    call f_NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -192,7 +192,7 @@ f_RotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
+f_RotationAnimationFactory__m_getInstanceAnimation_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -211,7 +211,7 @@ f_RotationAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     push rax
     call f_AnimationBehavior__s_getInstance_0 ; jsig >I
     push rax
-    call f_NullRotationAnimation__s_createTotalAngle_3__hUIU ; jsig III>I
+    call f_NullRotationAnimation__s_createTotalAngle_3__hUIU__xAngleInfo_short_AnimationBehavior ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -221,7 +221,7 @@ f_RotationAnimationFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationAnimationFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_RotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

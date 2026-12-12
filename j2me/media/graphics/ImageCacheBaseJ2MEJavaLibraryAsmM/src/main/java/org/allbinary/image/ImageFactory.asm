@@ -183,7 +183,7 @@ f_ImageFactory__m_createImage_3__pSII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageFactory__m_createImageFromInputStream_2__pOO: ; jsig III>I
+f_ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -216,7 +216,7 @@ f_ImageFactory__m_createImageFromInputStream_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageFactory__m_createImageFromInputStream_1__pO: ; jsig II>I
+f_ImageFactory__m_createImageFromInputStream_1__pO__xInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

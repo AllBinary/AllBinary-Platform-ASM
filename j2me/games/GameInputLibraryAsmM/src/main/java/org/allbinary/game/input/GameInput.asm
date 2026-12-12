@@ -174,7 +174,7 @@ f_GameInput__new_2: ; jsig II>I
     pop rbp
     ret
 ; jstr ee8277e1d312862ffdab 31 68 97 110 103 101 114 32 80 97 115 115 101 100 32 78 117 108 108 32 71 97 109 101 75 101 121 69 118 101 110 116
-f_GameInput__m_add_1__pO: ; jsig II>I
+f_GameInput__m_add_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -273,7 +273,7 @@ f_GameInput__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInput__m_addForRemoval_1__pO: ; jsig II>I
+f_GameInput__m_addForRemoval_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -303,7 +303,7 @@ f_GameInput__m_addForRemoval_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameInput__m_isForRemoval_1__pO: ; jsig II>I
+f_GameInput__m_isForRemoval_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

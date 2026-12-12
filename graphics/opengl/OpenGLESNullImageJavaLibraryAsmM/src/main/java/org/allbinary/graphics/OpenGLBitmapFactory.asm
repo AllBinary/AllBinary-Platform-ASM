@@ -150,7 +150,7 @@ f_OpenGLBitmapFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLBitmapFactory__m_createBitmap_3__pIIO: ; jsig IIII>I
+f_OpenGLBitmapFactory__m_createBitmap_3__pIIO__xint_int_OpenGLBitmapConfig: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -175,7 +175,7 @@ f_OpenGLBitmapFactory__m_createBitmap_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLBitmapFactory__m_decodeStream_1__pO: ; jsig II>I
+f_OpenGLBitmapFactory__m_decodeStream_1__pO__xInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -196,7 +196,7 @@ f_OpenGLBitmapFactory__m_decodeStream_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLBitmapFactory__m_createBitmap_1__pO: ; jsig II>I
+f_OpenGLBitmapFactory__m_createBitmap_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

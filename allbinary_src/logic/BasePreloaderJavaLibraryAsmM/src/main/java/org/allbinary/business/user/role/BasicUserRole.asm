@@ -276,7 +276,7 @@ f_BasicUserRole__m_getSessionInactivityTimeout_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicUserRole__m_equals_1__pO: ; jsig II>I
+f_BasicUserRole__m_equals_1__pO__xBasicUserRole: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

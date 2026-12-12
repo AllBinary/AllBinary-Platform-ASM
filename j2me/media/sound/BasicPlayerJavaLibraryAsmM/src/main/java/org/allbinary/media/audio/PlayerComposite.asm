@@ -185,7 +185,7 @@ f_PlayerComposite__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerComposite__m_addPlayerListener_1__pO: ; jsig II>I
+f_PlayerComposite__m_addPlayerListener_1__pO__xPlayerListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -215,7 +215,7 @@ f_PlayerComposite__m_addPlayerListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerComposite__m_removePlayerListener_1__pO: ; jsig II>I
+f_PlayerComposite__m_removePlayerListener_1__pO__xPlayerListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

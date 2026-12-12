@@ -128,7 +128,7 @@ f_CommandTextItemArrayFactory__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandTextItemArrayFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_CommandTextItemArrayFactory__m_getInstance_3__pOOO__xAny_BasicColor_BasicColor: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 128

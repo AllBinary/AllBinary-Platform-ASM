@@ -128,7 +128,7 @@ f_HighScoreCommandsBaseFactory__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO: ; jsig II>I
+f_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -219,7 +219,7 @@ f_HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 1b097334114c46bfe218 15 78 111 32 83 117 99 104 32 67 111 109 109 97 110 100
-f_HighScoreCommandsBaseFactory__m_getIndex_1__pO: ; jsig II>I
+f_HighScoreCommandsBaseFactory__m_getIndex_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

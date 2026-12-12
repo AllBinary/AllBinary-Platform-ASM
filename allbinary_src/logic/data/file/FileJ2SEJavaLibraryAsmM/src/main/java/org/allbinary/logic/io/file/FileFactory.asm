@@ -159,7 +159,7 @@ f_FileFactory__m_getInstance_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileFactory__m_getInstance_2__pOS: ; jsig III>I
+f_FileFactory__m_getInstance_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

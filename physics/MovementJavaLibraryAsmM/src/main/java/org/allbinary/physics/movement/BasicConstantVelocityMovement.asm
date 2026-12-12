@@ -160,7 +160,7 @@ f_BasicConstantVelocityMovement__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
+f_BasicConstantVelocityMovement__m_init_3__pOII__xBasicDecimal_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -201,7 +201,7 @@ f_BasicConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setVelocityWithBigDecimal_3__hOUU ; jsig IIII>I
+    call f_jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -220,7 +220,7 @@ f_BasicConstantVelocityMovement__m_init_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII: ; jsig IIIII>I
+f_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -350,7 +350,7 @@ f_BasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicConstantVelocityMovement__m_process_1__pO: ; jsig II>I
+f_BasicConstantVelocityMovement__m_process_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -463,7 +463,7 @@ f_BasicConstantVelocityMovement__m_getVelocityProperties_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO: ; jsig II>I
+f_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO__xBasicVelocityProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -480,7 +480,7 @@ f_BasicConstantVelocityMovement__m_setVelocityProperties_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO: ; jsig II>I
+f_BasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO__xBasicDecimal: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

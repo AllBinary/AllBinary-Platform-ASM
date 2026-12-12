@@ -117,7 +117,7 @@ f_ImmutableBasicArrayList__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImmutableBasicArrayList__m_add_1__pO: ; jsig II>I
+f_ImmutableBasicArrayList__m_add_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -149,7 +149,7 @@ f_ImmutableBasicArrayList__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImmutableBasicArrayList__m_addAt_2__pIO: ; jsig III>I
+f_ImmutableBasicArrayList__m_addAt_2__pIO__xint_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
