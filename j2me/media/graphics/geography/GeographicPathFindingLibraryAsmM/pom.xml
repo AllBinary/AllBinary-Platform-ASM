@@ -518,6 +518,15 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- ASM Tier 2 filterfix 12-17 (Lobster pom precedent: every geography / map selection / RTS module has it): the J2SE AbPathData of LogJ2SEJavaLibraryAsm (getExtension, getExtensionIndex, getNameFromPath) is used by a dependency (optional there, so not transitive); the LogJ2ME AbPathData lacks them, unresolved without it since the 12-17 unresolved filter fix -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2SEJavaLibraryAsm</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
