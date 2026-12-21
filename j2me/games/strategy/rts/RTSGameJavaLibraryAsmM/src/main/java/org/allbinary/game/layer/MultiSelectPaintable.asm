@@ -196,7 +196,7 @@ f_MultiSelectPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MultiSelectPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_MultiSelectPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -285,7 +285,7 @@ f_MultiSelectPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultiSelectPaintable__m_update_1__pO: ; jsig II>I
+f_MultiSelectPaintable__m_update_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -625,7 +625,7 @@ f_MultiSelectPaintable__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultiSelectPaintable__m_paint_1__pO: ; jsig II>I
+f_MultiSelectPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

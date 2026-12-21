@@ -165,7 +165,7 @@ f_FileLockUtil__new_0: ; jsig >I
 ; jstr 340440ad8a9d47a0bd3a 6 103 101 116 65 108 108
 ; jstr e053e7d2a0c93c0a215c 22 84 111 116 97 108 32 76 111 99 107 115 32 79 98 116 97 105 110 101 100 58 32
 ; jstr 340440ad8a9d47a0bd3a 6 103 101 116 65 108 108
-f_FileLockUtil__m_getAll_2__pOZ: ; jsig III>I
+f_FileLockUtil__m_getAll_2__pOZ__xBasicArrayList_boolean: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -246,7 +246,7 @@ f_FileLockUtil__m_getAll_2__pOZ: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_jm_getLock_1__hO ; jsig II>I
+    call f_jm_getLock_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -303,7 +303,7 @@ f_FileLockUtil__m_getAll_2__pOZ: ; jsig III>I
 .L9:
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xFileLock ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -420,7 +420,7 @@ f_FileLockUtil__m_getAll_2__pOZ: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileLockUtil__m_getAllPossible_1__pO: ; jsig II>I
+f_FileLockUtil__m_getAllPossible_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -429,7 +429,7 @@ f_FileLockUtil__m_getAllPossible_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push 0
-    call f_jm_getAll_2__hOZ ; jsig III>I
+    call f_jm_getAll_2__hOZ__xBasicArrayList_boolean ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -439,7 +439,7 @@ f_FileLockUtil__m_getAllPossible_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileLockUtil__m_getAllOrNone_1__pO: ; jsig II>I
+f_FileLockUtil__m_getAllOrNone_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -448,7 +448,7 @@ f_FileLockUtil__m_getAllOrNone_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push 1
-    call f_jm_getAll_2__hOZ ; jsig III>I
+    call f_jm_getAll_2__hOZ__xBasicArrayList_boolean ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -494,107 +494,7 @@ f_FileLockUtil__m_getAllOrNone_1__pO: ; jsig II>I
     ret
 ; jstr 0093cc5a04a5236f5211 22 69 120 99 101 112 116 105 111 110 32 114 101 116 117 114 110 115 32 110 117 108 108
 ; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
-f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
-    push rbp
-    mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-.L1:
-    push qword [rbp+24]
-    push qword [rbp-8]
-    push 1
-    call f_AbFileOutputStream__s_createFromAbFileAppend_2__hOZ ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jm_getLock_1__hU ; jsig II>I
-    add rsp, 16
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L2:
-    test rax, rax
-    jz .L3
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    push qword [rbp+24]
-    call f_FileLockUtil__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_0093cc5a04a5236f5211 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    call f_jlit_e2ca4c063116f3095298 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-    mov rax, 0
-    jmp .ret
-.L3:
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, [rbp-24]
-    mov [g_jexc], rax
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    mov rax, 0
-    jmp .ret
-    xor eax, eax
-.ret:
-    mov rsp, rbp
-    pop rbp
-    ret
-; jstr 0093cc5a04a5236f5211 22 69 120 99 101 112 116 105 111 110 32 114 101 116 117 114 110 115 32 110 117 108 108
-; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
-; jstr 5bd0ea358282ad6fe17b 34 70 105 110 97 108 108 121 32 45 32 67 108 111 115 105 110 103 32 70 105 108 101 79 117 116 112 117 116 83 116 114 101 97 109
-; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
-f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
+f_FileLockUtil__m_getLock_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -603,10 +503,11 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getChannel_0 ; jsig I>I
-    add rsp, 8
+    push 1
+    call f_AbFileOutputStream__s_createFromAbFileAppend_2__hOZ__xAbFile_boolean ; jsig II>I
+    add rsp, 16
     push rax
-    call f_jm_getLock_1__hU ; jsig II>I
+    call f_jm_getLock_1__hU__xAbFileOutputStream ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -672,6 +573,127 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
 .L4:
     mov rax, [g_jexc]
     mov [rbp-32], rax
+    mov qword [g_jexc], 0
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, [rbp-32]
+    mov [g_jexc], rax
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 0093cc5a04a5236f5211 22 69 120 99 101 112 116 105 111 110 32 114 101 116 117 114 110 115 32 110 117 108 108
+; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
+; jstr 5bd0ea358282ad6fe17b 34 70 105 110 97 108 108 121 32 45 32 67 108 111 115 105 110 103 32 70 105 108 101 79 117 116 112 117 116 83 116 114 101 97 109
+; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
+f_FileLockUtil__m_getLock_1__pO__xAbFileOutputStream: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 40
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+.L1:
+    push qword [rbp+24]
+    push qword [rbp-8]
+    call f_jm_getChannel_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getLock_1__hU__xFileChannel ; jsig II>I
+    add rsp, 16
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-24]
+    jmp .ret
+    jmp .L0
+    jmp .L1
+.L0:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L4:
+    test rax, rax
+    jz .L5
+    mov rax, [g_jexc]
+    mov [rbp-32], rax
+    mov qword [g_jexc], 0
+    push qword [rbp+24]
+    call f_FileLockUtil__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_0093cc5a04a5236f5211 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_jlit_e2ca4c063116f3095298 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_FileLockUtil__uget_logUtil ; jsig I>I
@@ -696,14 +718,14 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbFileOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -711,30 +733,30 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     sete al
     movzx eax, al
     test rax, rax
-    jz .L8
-    mov rax, [rbp-32]
+    jz .L9
+    mov rax, [rbp-40]
     mov [g_jexc], rax
-.L8:
+.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -746,10 +768,10 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
 ; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
 ; jstr 04986511bcaf0a485d95 29 70 105 110 97 108 108 121 32 45 32 67 108 111 115 105 110 103 32 70 105 108 101 67 104 97 110 110 101 108
 ; jstr e2ca4c063116f3095298 7 103 101 116 76 111 99 107
-f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
+f_FileLockUtil__m_getLock_1__pO__xFileChannel: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -767,6 +789,17 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     jmp .L0
 .L2:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -777,15 +810,15 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_FileLockUtil__uget_logUtil ; jsig I>I
@@ -802,7 +835,7 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -811,15 +844,15 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
     mov rax, 0
     jmp .ret
 .L5:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_FileLockUtil__uget_logUtil ; jsig I>I
@@ -844,10 +877,10 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     push qword [rbp-8]
     call f_jm_close_0 ; jsig I>I
     add rsp, 8
@@ -857,30 +890,30 @@ f_FileLockUtil__m_getLock_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     sete al
     movzx eax, al
     test rax, rax
-    jz .L8
-    mov rax, [rbp-32]
+    jz .L9
+    mov rax, [rbp-40]
     mov [g_jexc], rax
-.L8:
+.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

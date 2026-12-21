@@ -2212,6 +2212,22 @@ f_DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO__xDestroyedEvent: ; jsig II>
     mov rax, 0
     jmp .ret
 .L2:
+    push qword [rbp+24]
+    call f_DiveAndDirectionalTrackingAI__uget_list ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_clear_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
 .L0:
     mov rax, 0
     jmp .ret

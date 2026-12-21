@@ -91,7 +91,7 @@ f_InitDbCrypted__init_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbDatabaseManagement__init_1 ; jsig II>I
+    call f_AbDatabaseManagement__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -147,7 +147,7 @@ f_InitDbCrypted__new_1: ; jsig I>I
 f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
+    sub rsp, 176
 .L1:
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
@@ -340,14 +340,6 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     jmp .L0
 .L12:
     mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_inventoryDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getName_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -358,11 +350,14 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     jz .L13
     jmp .L0
 .L13:
+    mov rax, [rbp-32]
+    jmp .ret
+.L11:
     push qword [rbp+16]
     call f_InitDbCrypted__uget_inventoryDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getUserName_0 ; jsig I>I
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -378,7 +373,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     call f_InitDbCrypted__uget_inventoryDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPassword_0 ; jsig I>I
+    call f_jm_getUserName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -391,9 +386,25 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     jmp .L0
 .L15:
     push qword [rbp+16]
-    push qword [rbp-32]
+    call f_InitDbCrypted__uget_inventoryDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPassword_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    push qword [rbp+16]
     push qword [rbp-40]
     push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_addDbUser_3__hSSS ; jsig IIII>I
     add rsp, 32
     push rax
@@ -403,7 +414,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -415,7 +426,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -432,34 +443,10 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
-    mov rax, 0
-    jmp .ret
-.L16:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getName_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L18
     jmp .L0
 .L18:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getUserName_0 ; jsig I>I
-    add rsp, 8
+    mov rax, 0
     mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -470,11 +457,14 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     jz .L19
     jmp .L0
 .L19:
+    mov rax, [rbp-64]
+    jmp .ret
+.L17:
     push qword [rbp+16]
     call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPassword_0 ; jsig I>I
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -487,9 +477,41 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     jmp .L0
 .L20:
     push qword [rbp+16]
-    push qword [rbp-56]
-    push qword [rbp-64]
+    call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getUserName_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPassword_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    jmp .L0
+.L22:
+    push qword [rbp+16]
     push qword [rbp-72]
+    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_addDbUser_3__hSSS ; jsig IIII>I
     add rsp, 32
     push rax
@@ -499,7 +521,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L23
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -511,7 +533,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -528,50 +550,10 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
-    jmp .L0
-.L22:
-    mov rax, 0
-    jmp .ret
-.L21:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getName_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    jmp .L0
-.L23:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getUserName_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L24
     jmp .L0
 .L24:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getPassword_0 ; jsig I>I
-    add rsp, 8
+    mov rax, 0
     mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -582,56 +564,11 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     jz .L25
     jmp .L0
 .L25:
-    push qword [rbp+16]
-    push qword [rbp-80]
-    push qword [rbp-88]
-    push qword [rbp-96]
-    call f_jm_addDbUser_3__hSSS ; jsig IIII>I
-    add rsp, 32
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_UNABLE_TO_CREATE_USER ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-88]
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_METHOD_ADD_USERS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_putF_3__hSOU ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    jmp .L0
-.L27:
-    mov rax, 0
+    mov rax, [rbp-96]
     jmp .ret
-.L26:
+.L23:
     push qword [rbp+16]
-    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -643,11 +580,11 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L26
     jmp .L0
-.L28:
+.L26:
     push qword [rbp+16]
-    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getUserName_0 ; jsig I>I
@@ -659,11 +596,11 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L27
     jmp .L0
-.L29:
+.L27:
     push qword [rbp+16]
-    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getPassword_0 ; jsig I>I
@@ -675,9 +612,9 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L28
     jmp .L0
-.L30:
+.L28:
     push qword [rbp+16]
     push qword [rbp-104]
     push qword [rbp-112]
@@ -691,7 +628,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L29
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -720,12 +657,130 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
+    jz .L30
+    jmp .L0
+.L30:
+    mov rax, 0
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L31
+    jmp .L0
+.L31:
+    mov rax, [rbp-128]
+    jmp .ret
+.L29:
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-136], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
     jz .L32
     jmp .L0
 .L32:
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getUserName_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L33
+    jmp .L0
+.L33:
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPassword_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-152], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L34
+    jmp .L0
+.L34:
+    push qword [rbp+16]
+    push qword [rbp-136]
+    push qword [rbp-144]
+    push qword [rbp-152]
+    call f_jm_addDbUser_3__hSSS ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jnot ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_UNABLE_TO_CREATE_USER ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_strOf ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-144]
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_METHOD_ADD_USERS ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOU ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L36
+    jmp .L0
+.L36:
     mov rax, 0
+    mov [rbp-160], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L37
+    jmp .L0
+.L37:
+    mov rax, [rbp-160]
     jmp .ret
-.L31:
+.L35:
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -750,10 +805,21 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L38
     jmp .L0
-.L33:
+.L38:
     mov rax, 1
+    mov [rbp-168], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L39
+    jmp .L0
+.L39:
+    mov rax, [rbp-168]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -764,15 +830,15 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L40
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L34:
+.L40:
     test rax, rax
-    jz .L35
+    jz .L41
     mov rax, [g_jexc]
-    mov [rbp-128], rax
+    mov [rbp-176], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
@@ -790,7 +856,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     call f_InitDbCrypted__uget_METHOD_ADD_USERS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-128]
+    push qword [rbp-176]
     call f_jm_put_4__hSOUU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -799,23 +865,23 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L42
     mov rax, 0
     jmp .ret
-.L36:
+.L42:
     mov rax, 1
     jmp .ret
-.L35:
+.L41:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L43
     mov rax, 0
     jmp .ret
-.L37:
+.L43:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -826,7 +892,7 @@ f_InitDbCrypted__m_addUsers_0: ; jsig I>I
 f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 112
 .L1:
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
@@ -985,14 +1051,6 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     jmp .L0
 .L10:
     mov rax, 0
-    jmp .ret
-.L9:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_inventoryDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getName_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1003,54 +1061,11 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     jz .L11
     jmp .L0
 .L11:
-    push qword [rbp+16]
-    push qword [rbp-16]
-    call f_jm_addDb_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_METHOD_ADD_DATABASES ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_putF_3__hSOU ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    jmp .L0
-.L13:
-    mov rax, 0
+    mov rax, [rbp-16]
     jmp .ret
-.L12:
+.L9:
     push qword [rbp+16]
-    call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
+    call f_InitDbCrypted__uget_inventoryDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -1062,9 +1077,9 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L12
     jmp .L0
-.L14:
+.L12:
     push qword [rbp+16]
     push qword [rbp-24]
     call f_jm_addDb_1__hS ; jsig II>I
@@ -1076,7 +1091,7 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L13
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1105,18 +1120,10 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L14
     jmp .L0
-.L16:
+.L14:
     mov rax, 0
-    jmp .ret
-.L15:
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getName_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1124,57 +1131,14 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L15
     jmp .L0
-.L17:
-    push qword [rbp+16]
-    push qword [rbp-32]
-    call f_jm_addDb_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_METHOD_ADD_DATABASES ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_putF_3__hSOU ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    jmp .L0
-.L19:
-    mov rax, 0
+.L15:
+    mov rax, [rbp-32]
     jmp .ret
-.L18:
+.L13:
     push qword [rbp+16]
-    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
+    call f_InitDbCrypted__uget_historyDbInitInfo ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -1186,11 +1150,84 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    push qword [rbp+16]
+    push qword [rbp-40]
+    call f_jm_addDb_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jnot ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_strOf ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_METHOD_ADD_DATABASES ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOU ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    jmp .L0
+.L18:
+    mov rax, 0
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-48]
+    jmp .ret
+.L17:
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_staticpagesDbInitInfo ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
     jz .L20
     jmp .L0
 .L20:
     push qword [rbp+16]
-    push qword [rbp-40]
+    push qword [rbp-56]
     call f_jm_addDb_1__hS ; jsig II>I
     add rsp, 16
     push rax
@@ -1212,7 +1249,7 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-56]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -1233,17 +1270,7 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     jmp .L0
 .L22:
     mov rax, 0
-    jmp .ret
-.L21:
-    call f_FileFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp+16]
-    call f_InitDbCrypted__uget_SQL_FILE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getInstance_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-48], rax
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1253,9 +1280,16 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     jz .L23
     jmp .L0
 .L23:
-    push qword [rbp-48]
-    call f_jm_createNewFile_0 ; jsig I>I
+    mov rax, [rbp-64]
+    jmp .ret
+.L21:
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logDbInitInfo ; jsig I>I
     add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1265,22 +1299,109 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     jz .L24
     jmp .L0
 .L24:
-    call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-48]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    push qword [rbp+16]
+    push qword [rbp-72]
+    call f_jm_addDb_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-56], rax
+    push rax
+    call f_jnot ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L25
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_UNABLE_TO_CREATE_DATABASE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_strOf ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_METHOD_ADD_DATABASES ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOU ; jsig IIII>I
+    add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     jmp .L0
+.L26:
+    mov rax, 0
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    mov rax, [rbp-80]
+    jmp .ret
 .L25:
-    push qword [rbp-56]
+    call f_FileFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp+16]
+    call f_InitDbCrypted__uget_SQL_FILE ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getInstance_1__hS ; jsig II>I
+    add rsp, 16
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L28
+    jmp .L0
+.L28:
+    push qword [rbp-88]
+    call f_jm_createNewFile_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L29
+    jmp .L0
+.L29:
+    call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-88]
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
+    add rsp, 16
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L30
+    jmp .L0
+.L30:
+    push qword [rbp-96]
     push qword [rbp+16]
     call f_InitDbCrypted__uget_sqlCommandLog ; jsig I>I
     add rsp, 8
@@ -1296,10 +1417,21 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L31
     jmp .L0
-.L26:
+.L31:
     mov rax, 1
+    mov [rbp-104], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    jmp .L0
+.L32:
+    mov rax, [rbp-104]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1310,15 +1442,15 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L33
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L27:
+.L33:
     test rax, rax
-    jz .L28
+    jz .L34
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-112], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
@@ -1336,7 +1468,7 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     call f_InitDbCrypted__uget_METHOD_ADD_DATABASES ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-112]
     call f_jm_put_4__hSOUU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1345,23 +1477,23 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L35
     mov rax, 0
     jmp .ret
-.L29:
+.L35:
     mov rax, 1
     jmp .ret
-.L28:
+.L34:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L36
     mov rax, 0
     jmp .ret
-.L30:
+.L36:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1372,7 +1504,7 @@ f_InitDbCrypted__m_addDatabases_0: ; jsig I>I
 f_InitDbCrypted__m_addTables_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-8], rax
@@ -1763,6 +1895,17 @@ f_InitDbCrypted__m_addTables_0: ; jsig I>I
     jmp .L0
 .L20:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1773,15 +1916,15 @@ f_InitDbCrypted__m_addTables_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L21:
+.L22:
     test rax, rax
-    jz .L22
+    jz .L23
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_InitDbCrypted__uget_logUtil ; jsig I>I
@@ -1799,22 +1942,9 @@ f_InitDbCrypted__m_addTables_0: ; jsig I>I
     call f_InitDbCrypted__uget_METHOD_ADD_TABLES ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOUU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    mov rax, 0
-    jmp .ret
-.L23:
-    mov rax, 0
-    jmp .ret
-.L22:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1825,6 +1955,19 @@ f_InitDbCrypted__m_addTables_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L24:
+    mov rax, 0
+    jmp .ret
+.L23:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L25
+    mov rax, 0
+    jmp .ret
+.L25:
     mov rax, 0
     jmp .ret
     xor eax, eax

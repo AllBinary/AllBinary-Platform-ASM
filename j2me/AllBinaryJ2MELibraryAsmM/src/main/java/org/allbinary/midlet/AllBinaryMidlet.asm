@@ -332,7 +332,7 @@ f_AllBinaryMidlet__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryMidlet__m_setDisplay_1__pO: ; jsig II>I
+f_AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -731,7 +731,7 @@ f_AllBinaryMidlet__m_destroyApp_1__pZ: ; jsig II>I
     pop rbp
     ret
 ; jstr f66077772872247b5780 22 115 101 116 83 116 97 114 116 83 116 97 116 101 72 97 115 104 116 97 98 108 101
-f_AllBinaryMidlet__m_setStartStateHashtable_1__pO: ; jsig II>I
+f_AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -899,7 +899,7 @@ f_AllBinaryMidlet__m_getCurrentStateHashtable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryMidlet__m_commandAction_2__pOO: ; jsig III>I
+f_AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

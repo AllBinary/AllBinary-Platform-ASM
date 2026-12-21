@@ -109,7 +109,7 @@ f_GeographicMapTopViewLayerBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII: ; jsig IIIIIII>I
+f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMapLocation_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -134,7 +134,7 @@ f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlo
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO: ; jsig IIIIII>I
+f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -157,7 +157,7 @@ f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionIfNotSolidBlo
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO: ; jsig IIIIII>I
+f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNotSolidBlockOrOffMap_5__pAAOOO__xBasicGeographicMapA_GeographicMapCellTypeA_BasicArrayList_VelocityProperties_AllBinaryLayer: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -180,7 +180,7 @@ f_GeographicMapTopViewLayerBehavior__m_getGeographicMapCellPositionFromListIfNot
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO: ; jsig IIIII>I
+f_GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO__xVelocityProperties_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -199,7 +199,7 @@ f_GeographicMapTopViewLayerBehavior__m_gravity_4__pOAAO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_left_4__pAAOO: ; jsig IIIII>I
+f_GeographicMapTopViewLayerBehavior__m_left_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -218,7 +218,7 @@ f_GeographicMapTopViewLayerBehavior__m_left_4__pAAOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII: ; jsig IIIIIII>I
+f_GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -243,7 +243,7 @@ f_GeographicMapTopViewLayerBehavior__m_move_6__pAAOOII: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII: ; jsig IIIIIIII>I
+f_GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition_VelocityProperties_AllBinaryLayer_int_int: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -268,7 +268,7 @@ f_GeographicMapTopViewLayerBehavior__m_moveAndLand_7__pAAOOOII: ; jsig IIIIIIII>
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_right_4__pAAOO: ; jsig IIIII>I
+f_GeographicMapTopViewLayerBehavior__m_right_4__pAAOO__xBasicGeographicMapA_GeographicMapCellTypeA_VelocityProperties_AllBinaryLayer: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -287,7 +287,7 @@ f_GeographicMapTopViewLayerBehavior__m_right_4__pAAOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA: ; jsig III>I
+f_GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -389,7 +389,7 @@ f_GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA: ; jsig III>I
+f_GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

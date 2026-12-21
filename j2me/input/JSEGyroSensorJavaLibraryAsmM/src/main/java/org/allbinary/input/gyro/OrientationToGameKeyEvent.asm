@@ -172,7 +172,7 @@ f_OrientationToGameKeyEvent__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO: ; jsig II>I
+f_OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO__xAllBinaryOrientationSensor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -213,7 +213,7 @@ f_OrientationToGameKeyEvent__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII: ; jsig IIIII>I
+f_OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII__xOrientation_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

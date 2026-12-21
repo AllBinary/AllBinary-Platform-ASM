@@ -187,7 +187,7 @@ f_OverrideObjectConfigRootContextView__new_1: ; jsig I>I
 f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 88
 .L1:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -460,7 +460,7 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -572,7 +572,7 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_setObjectConfigInterface_1__hO ; jsig II>I
+    call f_jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfigInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -640,6 +640,17 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     push qword [rbp-64]
     call f_jm_view_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    jmp .L0
+.L26:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -650,15 +661,15 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L26:
+.L27:
     test rax, rax
-    jz .L27
+    jz .L28
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -673,7 +684,7 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L29
     push qword [rbp+16]
     call f_OverrideObjectConfigRootContextView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -691,23 +702,9 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    mov rax, 0
-    jmp .ret
-.L29:
-.L28:
-    push qword [rbp-80]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -718,7 +715,10 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L30:
-.L27:
+.L29:
+    push qword [rbp-88]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -729,6 +729,17 @@ f_OverrideObjectConfigRootContextView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L31:
+.L28:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    mov rax, 0
+    jmp .ret
+.L32:
     mov rax, 0
     jmp .ret
     xor eax, eax

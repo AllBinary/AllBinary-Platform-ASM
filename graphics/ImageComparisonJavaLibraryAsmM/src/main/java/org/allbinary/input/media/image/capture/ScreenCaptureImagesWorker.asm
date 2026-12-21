@@ -219,7 +219,7 @@ f_ScreenCaptureImagesWorker__m_setRunning_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScreenCaptureImagesWorker__m_setThread_1__pO: ; jsig II>I
+f_ScreenCaptureImagesWorker__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -365,7 +365,7 @@ f_ScreenCaptureImagesWorker__m_run_0: ; jsig I>I
     call f_BufferedImageFrameCacheable__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBufferedImageFrameCacheable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -393,7 +393,7 @@ f_ScreenCaptureImagesWorker__m_run_0: ; jsig I>I
 .L11:
     push qword [rbp+16]
     push qword [rbp-32]
-    call f_ScreenCaptureImagesWorker__u_fireEvent_1__hO ; jsig II>I
+    call f_ScreenCaptureImagesWorker__u_fireEvent_1__hO__xCapturedImageWorkerResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

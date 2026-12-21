@@ -147,7 +147,7 @@ f_ModDomHelper__s_createTextNode_3__pOSS: ; jsig III>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -181,7 +181,7 @@ f_ModDomHelper__s_createValueNode_2__pOS: ; jsig II>I
     call f_DomData__sget_VALUE ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -204,7 +204,7 @@ f_ModDomHelper__s_createNameNode_2__pOS: ; jsig II>I
     call f_DomData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -233,7 +233,7 @@ f_ModDomHelper__s_createIndexNode_2__pOI: ; jsig II>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -274,10 +274,10 @@ f_ModDomHelper__s_createNameValueNodes_4__pOSSS: ; jsig IIII>I
     push qword [rbp-40]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameNode_2__hOS ; jsig II>I
+    call f_ModDomHelper__s_createNameNode_2__hOS__xDocument_String ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -292,10 +292,10 @@ f_ModDomHelper__s_createNameValueNodes_4__pOSSS: ; jsig IIII>I
     push qword [rbp-40]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_ModDomHelper__s_createValueNode_2__hOS ; jsig II>I
+    call f_ModDomHelper__s_createValueNode_2__hOS__xDocument_String ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -331,7 +331,7 @@ f_ModDomHelper__s_createNameValueNodes_3__pOSS: ; jsig III>I
     push qword [rbp-16]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_4__hOSSS ; jsig IIII>I
+    call f_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -369,7 +369,7 @@ f_ModDomHelper__s_createNameValueIndexNodes_4__pOSIS: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -385,10 +385,10 @@ f_ModDomHelper__s_createNameValueIndexNodes_4__pOSIS: ; jsig IIII>I
     push qword [rbp-40]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_ModDomHelper__s_createIndexNode_2__hOI ; jsig II>I
+    call f_ModDomHelper__s_createIndexNode_2__hOI__xDocument_int ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -438,7 +438,7 @@ f_ModDomHelper__s_createNameValueNodes_3__pOSO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOOO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOOO__xDocument_Node_HashMap ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -553,7 +553,7 @@ f_ModDomHelper__s_createNameValueNodes_3__pOOO: ; jsig III>I
     mov [rbp-88], rax
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -583,10 +583,10 @@ f_ModDomHelper__s_createNameValueNodes_3__pOOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-88]
     push qword [rbp-104]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -613,7 +613,7 @@ f_ModDomHelper__s_createNameValueNodes_3__pOOO: ; jsig III>I
     jz .L12
     push qword [rbp-32]
     push qword [rbp-96]
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -629,10 +629,10 @@ f_ModDomHelper__s_createNameValueNodes_3__pOOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-88]
     push qword [rbp-104]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -661,10 +661,10 @@ f_ModDomHelper__s_createNameValueNodes_3__pOOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-88]
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -688,7 +688,7 @@ f_ModDomHelper__s_createNameValueNodes_3__pOOO: ; jsig III>I
     call f_jgetf_NEW_LINE ; jsig I>I
     add rsp, 8
     push rax
-    call f_ClassUtil__s_viewAll_2__hOS ; jsig II>I
+    call f_ClassUtil__s_viewAll_2__hOS__xAny_String ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_concat ; jsig II>I
@@ -823,7 +823,7 @@ f_ModDomHelper__s_createNameValueNodes_4__pOSSO: ; jsig IIII>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -839,10 +839,10 @@ f_ModDomHelper__s_createNameValueNodes_4__pOSSO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-80]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -965,7 +965,7 @@ f_ModDomHelper__s_createNameValueIndexNodes_4__pOSSO: ; jsig IIII>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -982,10 +982,10 @@ f_ModDomHelper__s_createNameValueIndexNodes_4__pOSSO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-64]
     push qword [rbp-80]
-    call f_ModDomHelper__s_createNameValueIndexNodes_4__hOSIS ; jsig IIII>I
+    call f_ModDomHelper__s_createNameValueIndexNodes_4__hOSIS__xDocument_String_int_String ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1046,7 +1046,7 @@ f_ModDomHelper__s_createNodeWithValueNodes_3__pOSO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOOO ; jsig III>I
+    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOOO__xDocument_Node_HashMap ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -1172,7 +1172,7 @@ f_ModDomHelper__s_createNodeWithValueNodes_3__pOOO: ; jsig III>I
 .L8:
     push qword [rbp-32]
     push qword [rbp-88]
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1188,10 +1188,10 @@ f_ModDomHelper__s_createNodeWithValueNodes_3__pOOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-80]
     push qword [rbp-96]
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

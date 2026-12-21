@@ -159,7 +159,7 @@ f_StaticPathGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_StaticPathGenerator__m_init_2__pOI: ; jsig III>I
+f_StaticPathGenerator__m_init_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -174,7 +174,7 @@ f_StaticPathGenerator__m_init_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO: ; jsig III>I
+f_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO__xBasicGeographicMapCellPositionFactory_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -280,7 +280,7 @@ f_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapC
 .L7:
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -313,10 +313,10 @@ f_StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapC
     pop rbp
     ret
 ; jstr 20bbba9ebbfe9fd521c0 22 85 115 105 110 103 32 67 97 99 104 101 100 32 80 97 116 104 40 115 41 58 32
-f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
+f_StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 136
+    sub rsp, 144
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -367,7 +367,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
 .L4:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_getOrCreate_1__hO ; jsig II>I
+    call f_jm_getOrCreate_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -462,7 +462,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getOrCreate_1__hU ; jsig II>I
+    call f_jm_getOrCreate_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -527,7 +527,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO ; jsig III>I
+    call f_jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO__xBasicGeographicMapCellPositionFactory_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -541,7 +541,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
 .L17:
     push qword [rbp-64]
     push qword [rbp-112]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -566,7 +566,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-48]
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_add_2__hOO ; jsig III>I
+    call f_jm_add_2__hOO__xInteger_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -583,7 +583,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_remove_1__hU ; jsig II>I
+    call f_jm_remove_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -612,7 +612,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-64]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -638,6 +638,17 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     jmp .L1
 .L22:
     mov rax, [rbp-64]
+    mov [rbp-136], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
+    jmp .L1
+.L23:
+    mov rax, [rbp-136]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -648,15 +659,15 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L24
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L23:
+.L24:
     test rax, rax
-    jz .L24
+    jz .L25
     mov rax, [g_jexc]
-    mov [rbp-136], rax
+    mov [rbp-144], rax
     mov qword [g_jexc], 0
     push qword [rbp+48]
     call f_StaticPathGenerator__uget_logUtil ; jsig I>I
@@ -671,22 +682,9 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     call f_jgetf_GET_INSTANCE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-144]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    mov rax, 0
-    jmp .ret
-.L25:
-    call f_BasicArrayListD__new_0 ; jsig >I
-    jmp .ret
-.L24:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -697,6 +695,19 @@ f_StaticPathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L26:
+    call f_BasicArrayListD__new_0 ; jsig >I
+    jmp .ret
+.L25:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    mov rax, 0
+    jmp .ret
+.L27:
     mov rax, 0
     jmp .ret
     xor eax, eax

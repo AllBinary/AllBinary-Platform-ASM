@@ -178,7 +178,7 @@ f_LogUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putL_1__pO: ; jsig II>I
+f_LogUtil__m_putL_1__pO__xLog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -245,7 +245,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    call f_jm_put_4__hSOSO__xString_Any_String_Any ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -264,7 +264,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
+f_LogUtil__m_putF_3__pSOS__xString_Any_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -275,7 +275,7 @@ f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
     mov rax, [rbp+16]
     mov [rbp-24], rax
     push qword [rbp-16]
-    call f_PreLogUtil__s_getClassName_1__hO ; jsig I>I
+    call f_PreLogUtil__s_getClassName_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -422,7 +422,7 @@ f_LogUtil__m_putFS_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
+f_LogUtil__m_put_4__pSOSO__xString_Any_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -435,7 +435,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     mov rax, [rbp+16]
     mov [rbp-32], rax
     push qword [rbp-16]
-    call f_PreLogUtil__s_getClassName_1__hO ; jsig I>I
+    call f_PreLogUtil__s_getClassName_1__hO__xAny ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -482,7 +482,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_get_4__hSSSO ; jsig IIIII>I
+    call f_jm_get_4__hSSSO__xString_String_String_Any ; jsig IIIII>I
     add rsp, 40
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -516,7 +516,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_error_2__hSO ; jsig III>I
+    call f_jm_error_2__hSO__xString_Throwable ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

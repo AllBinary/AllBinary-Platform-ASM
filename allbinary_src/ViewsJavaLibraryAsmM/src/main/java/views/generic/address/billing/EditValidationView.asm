@@ -186,7 +186,7 @@ f_EditValidationView__m_isValid_0: ; jsig I>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInteger ; jsig II>I
     add rsp, 16
     push rax
     call f_EditValidationView__uset_streetAddress ; jsig II>I
@@ -259,7 +259,7 @@ f_EditValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_EditValidationView__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_EditValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

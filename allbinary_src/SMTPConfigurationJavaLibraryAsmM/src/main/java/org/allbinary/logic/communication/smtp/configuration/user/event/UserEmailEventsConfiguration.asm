@@ -310,7 +310,7 @@ f_UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0: ; jsig I>I
     ret
 ; jstr 4532221ac64acce745a5 8 65 100 100 105 110 103 58 32
 ; jstr bd9a012a335c99b0a31c 30 97 100 100 85 115 101 114 69 109 97 105 108 69 118 101 110 116 67 111 110 102 105 103 117 114 97 116 105 111 110
-f_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO: ; jsig II>I
+f_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO__xUserEmailEventConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -374,7 +374,7 @@ f_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO: ; jsig I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_UserEmailEventConfigurationInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -393,7 +393,7 @@ f_UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEmailEventsConfiguration__m_getEventListener_3__pOOO: ; jsig IIII>I
+f_UserEmailEventsConfiguration__m_getEventListener_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -427,7 +427,7 @@ f_UserEmailEventsConfiguration__m_getEventListener_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_UserEmailEventListenerFactory__s_getInstance_3__hOOO ; jsig III>I
+    call f_UserEmailEventListenerFactory__s_getInstance_3__hOOO__xAbeClientInformationInterface_UserEmailEventConfigurationInterface_UserInterface ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

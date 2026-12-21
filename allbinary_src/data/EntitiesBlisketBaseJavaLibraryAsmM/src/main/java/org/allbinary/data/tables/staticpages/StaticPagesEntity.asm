@@ -173,7 +173,7 @@ f_StaticPagesEntity__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_StaticPagesEntity__m_insert_1__pO: ; jsig II>I
+f_StaticPagesEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -182,7 +182,7 @@ f_StaticPagesEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -383,7 +383,7 @@ f_StaticPagesEntity__m_getFile_2__pSS: ; jsig III>I
     push qword [rbp-24]
     call f_SearchData__sget_PAGE ; jsig >I
     push rax
-    call f_AbSqlBean__m_getField_2__hOS ; jsig III>I
+    call f_AbSqlBean__m_getField_2__hOS__xHashMap_String ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -466,7 +466,7 @@ f_StaticPagesEntity__m_dropTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StaticPagesEntity__m_update_1__pO: ; jsig II>I
+f_StaticPagesEntity__m_update_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -492,7 +492,7 @@ f_StaticPagesEntity__m_update_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_AbSqlBean__m_updateWhere_3__hSOO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

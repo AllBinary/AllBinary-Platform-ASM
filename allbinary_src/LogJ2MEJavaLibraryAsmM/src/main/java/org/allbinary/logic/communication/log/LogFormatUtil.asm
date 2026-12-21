@@ -371,7 +371,7 @@ f_LogFormatUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogFormatUtil__m_get_4__pSSSO: ; jsig IIIII>I
+f_LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -405,10 +405,7 @@ f_LogFormatUtil__m_get_4__pSSSO: ; jsig IIIII>I
     call f_jm_getO_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -698,7 +695,7 @@ f_LogFormatUtil__m_getF_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogFormatUtil__m_getO_1__pO: ; jsig II>I
+f_LogFormatUtil__m_getO_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -129,7 +129,7 @@ f_AddTaxValidationView__new_1: ; jsig I>I
 f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 112
 .L1:
     push qword [rbp+16]
     push qword [rbp+16]
@@ -199,6 +199,17 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L5
     mov rax, 0
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-24]
     jmp .ret
 .L5:
     push qword [rbp-16]
@@ -217,32 +228,8 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp+16]
-    call f_jm_getWeblisketSession_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getUserName_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_ShippingAddressesEntity__new_1 ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L7
-    jmp .L0
-.L7:
-    push qword [rbp-24]
-    call f_jm_get_0 ; jsig I>I
-    add rsp, 8
+    mov rax, 0
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -254,22 +241,31 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     jmp .L0
 .L8:
     mov rax, [rbp-32]
+    jmp .ret
+.L7:
+    push qword [rbp+16]
+    call f_jm_getWeblisketSession_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getUserName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_ShippingAddressesEntity__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
     setne al
     movzx eax, al
     test rax, rax
     jz .L9
-    mov rax, 0
-    jmp .ret
+    jmp .L0
 .L9:
-    push qword [rbp-32]
-    call f_jm_size_0 ; jsig I>I
+    push qword [rbp-40]
+    call f_jm_get_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -279,26 +275,63 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     jz .L10
     jmp .L0
 .L10:
+    mov rax, [rbp-48]
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
     mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
     mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
 .L12:
     mov rax, [rbp-56]
-    xor eax, 1
+    jmp .ret
+.L11:
+    push qword [rbp-48]
+    call f_jm_size_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
     test rax, rax
     jz .L13
-    mov rax, [rbp-48]
+    jmp .L0
+.L13:
+    mov rax, 0
+    mov [rbp-72], rax
+    mov rax, 1
+    mov [rbp-80], rax
+.L15:
+    mov rax, [rbp-80]
+    xor eax, 1
+    test rax, rax
+    jz .L16
+    mov rax, [rbp-72]
     mov rcx, 1
     add rax, rcx
     push rax
     call f_ji ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-.L13:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
+    mov [rbp-72], rax
+.L16:
+    mov qword [rbp-80], 0
+    mov rax, [rbp-72]
+    mov rcx, [rbp-64]
     cmp rax, rcx
     setl al
     movzx eax, al
@@ -307,24 +340,24 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     movzx eax, al
     xor eax, 1
     test rax, rax
-    jz .L14
-    jmp .L11
-.L14:
-    push qword [rbp-32]
+    jz .L17
+    jmp .L14
+.L17:
     push qword [rbp-48]
+    push qword [rbp-72]
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
-    mov [rbp-64], rax
+    mov [rbp-88], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
-    jmp .L11
-.L15:
-    push qword [rbp-64]
+    jz .L18
+    jmp .L14
+.L18:
+    push qword [rbp-88]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -340,22 +373,44 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L19
     mov rax, 0
-    jmp .ret
-.L16:
-    jmp .L12
-.L11:
+    mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L20
+    jmp .L14
+.L20:
+    mov rax, [rbp-96]
+    jmp .ret
+.L19:
+    jmp .L15
+.L14:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
     jmp .L0
-.L17:
+.L21:
     mov rax, 1
+    mov [rbp-104], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    jmp .L0
+.L22:
+    mov rax, [rbp-104]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -366,15 +421,15 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L23
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L18:
+.L23:
     test rax, rax
-    jz .L19
+    jz .L24
     mov rax, [g_jexc]
-    mov [rbp-72], rax
+    mov [rbp-112], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -389,7 +444,7 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L25
     push qword [rbp+16]
     call f_AddTaxValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -407,7 +462,7 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     call f_jgetf_IS_VALID ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
+    push qword [rbp-112]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -416,24 +471,24 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L26
     mov rax, 0
     jmp .ret
-.L21:
-.L20:
+.L26:
+.L25:
     mov rax, 0
     jmp .ret
-.L19:
+.L24:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L27
     mov rax, 0
     jmp .ret
-.L22:
+.L27:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -450,7 +505,7 @@ f_AddTaxValidationView__m_isValid_0: ; jsig I>I
 f_AddTaxValidationView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 88
 .L1:
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-8], rax
@@ -705,6 +760,17 @@ f_AddTaxValidationView__m_validationInfo_0: ; jsig I>I
     push qword [rbp-8]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -715,15 +781,15 @@ f_AddTaxValidationView__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L21:
+.L22:
     test rax, rax
-    jz .L22
+    jz .L23
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -738,7 +804,7 @@ f_AddTaxValidationView__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L24
     push qword [rbp+16]
     call f_AddTaxValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -754,26 +820,9 @@ f_AddTaxValidationView__m_validationInfo_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    mov rax, 0
-    jmp .ret
-.L24:
-.L23:
-    call f_jlit_064a0017dee3c9f1b2de ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L22:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -784,6 +833,23 @@ f_AddTaxValidationView__m_validationInfo_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L25:
+.L24:
+    call f_jlit_064a0017dee3c9f1b2de ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L23:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    mov rax, 0
+    jmp .ret
+.L26:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -803,7 +869,7 @@ f_AddTaxValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AddTaxValidationView__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_AddTaxValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

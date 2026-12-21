@@ -593,7 +593,7 @@ f_InitInfoEntity__new_0: ; jsig >I
 f_InitInfoEntity__m_get_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 40
 .L1:
     call f_StdUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -631,7 +631,7 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
 .L3:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_InitInfoEntity__u_getRow_1__hO ; jsig II>I
+    call f_InitInfoEntity__u_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -656,7 +656,7 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     call f_InitInfo__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -668,6 +668,229 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     jmp .L0
 .L6:
     mov rax, 1
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-24]
+    jmp .ret
+    jmp .L8
+.L5:
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_PRELOADER ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_NOT_IN_DB ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_NAME ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_METHOD_GET ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_PreLogUtil__s_put_3__hSSS ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+.L9:
+    mov rax, 0
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-32]
+    jmp .ret
+.L8:
+    jmp .L0
+    jmp .L1
+.L0:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L12:
+    test rax, rax
+    jz .L13
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
+    mov qword [g_jexc], 0
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_PRELOADERERROR ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_NAME ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_METHOD_GET ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
+    add rsp, 32
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
+.L14:
+    mov rax, 0
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_InitInfoEntity__m_is_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 40
+.L1:
+    call f_StdUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_createHashMap_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    push qword [rbp-8]
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_NOTHING ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_InitInfoEntity__uget_NOTHING ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_put_2__hSS ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    push qword [rbp+16]
+    push qword [rbp-8]
+    call f_InitInfoEntity__u_getRow_1__hO__xHashMap ; jsig II>I
+    add rsp, 16
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-16]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    mov rax, 1
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L7
 .L5:
@@ -694,7 +917,7 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_InitInfoEntity__uget_METHOD_GET ; jsig I>I
+    call f_InitInfoEntity__uget_METHOD_IS ; jsig I>I
     add rsp, 8
     push rax
     call f_PreLogUtil__s_put_3__hSSS ; jsig III>I
@@ -710,6 +933,17 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
 .L9:
 .L8:
     mov rax, 0
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-32]
     jmp .ret
 .L7:
     jmp .L0
@@ -721,15 +955,15 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -744,7 +978,7 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_InitInfoEntity__uget_commonStrings ; jsig I>I
     add rsp, 8
@@ -757,26 +991,12 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_InitInfoEntity__uget_METHOD_GET ; jsig I>I
+    call f_InitInfoEntity__uget_METHOD_IS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, 0
-    jmp .ret
-.L11:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -787,196 +1007,20 @@ f_InitInfoEntity__m_get_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
-    mov rax, 0
-    jmp .ret
-    xor eax, eax
-.ret:
-    mov rsp, rbp
-    pop rbp
-    ret
-f_InitInfoEntity__m_is_0: ; jsig I>I
-    push rbp
-    mov rbp, rsp
-    sub rsp, 24
-.L1:
-    call f_StdUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jm_createHashMap_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-8]
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_NOTHING ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_NOTHING ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_put_2__hSS ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp+16]
-    push qword [rbp-8]
-    call f_InitInfoEntity__u_getRow_1__hO ; jsig II>I
-    add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 1
-    jmp .ret
-    jmp .L6
-.L5:
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_PRELOADER ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_NOT_IN_DB ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_NAME ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_METHOD_IS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_PreLogUtil__s_put_3__hSSS ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L9:
-    test rax, rax
-    jz .L10
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_PRELOADERERROR ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_NAME ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_InitInfoEntity__uget_METHOD_IS ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
+.L13:
     mov rax, 0
     jmp .ret
 .L12:
-.L11:
-    mov rax, 0
-    jmp .ret
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     mov rax, 0
     jmp .ret
-.L13:
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1001,7 +1045,7 @@ f_InitInfoEntity__m_update_0: ; jsig I>I
     call f_jm_toHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_InitInfoEntity__u_updateWhere_3__hSSU ; jsig IIII>I
+    call f_InitInfoEntity__u_updateWhere_3__hSSU__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1105,7 +1149,7 @@ f_InitInfoEntity__m_add_0: ; jsig I>I
 .L6:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_InitInfoEntity__u_insert_1__hO ; jsig II>I
+    call f_InitInfoEntity__u_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

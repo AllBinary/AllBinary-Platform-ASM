@@ -137,7 +137,7 @@ f_ContextConfigurationDomDocumentMapping__m_toXmlDoc_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -152,7 +152,7 @@ f_ContextConfigurationDomDocumentMapping__m_toXmlDoc_0: ; jsig I>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

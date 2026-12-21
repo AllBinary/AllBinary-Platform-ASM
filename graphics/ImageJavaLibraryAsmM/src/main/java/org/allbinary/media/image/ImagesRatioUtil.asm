@@ -174,7 +174,7 @@ f_ImagesRatioUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImagesRatioUtil__m_isEqual_2__pAI: ; jsig III>I
+f_ImagesRatioUtil__m_isEqual_2__pAI__xBufferedImageA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -337,7 +337,7 @@ f_ImagesRatioUtil__m_isEqual_2__pAI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImagesRatioUtil__m_getAverage_2__pAI: ; jsig III>I
+f_ImagesRatioUtil__m_getAverage_2__pAI__xBufferedImageA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -481,10 +481,11 @@ f_ImagesRatioUtil__m_getAverage_2__pAI: ; jsig III>I
 ; jstr 7f421387a24aab4b159b 5 102 117 100 103 101
 ; jstr 01a1171ed9d8c1500db8 29 68 114 97 119 32 115 111 109 101 32 114 111 119 115 32 116 111 32 102 105 108 108 32 105 110 32 103 97 112
 ; jstr 7f421387a24aab4b159b 5 102 117 100 103 101
-f_ImagesRatioUtil__m_fudge_2__pOD: ; jsig III>I
+f_ImagesRatioUtil__m_fudge_2__pOD__xBufferedImage_double: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
+    mov qword [rbp-32], 0
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -520,6 +521,15 @@ f_ImagesRatioUtil__m_fudge_2__pOD: ; jsig III>I
     jmp .ret
 .L0:
     call f_Point__new_0 ; jsig >I
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-32]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1227,10 +1237,15 @@ f_ImagesRatioUtil__m_fudge_2__pOD: ; jsig III>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-32]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret
-f_ImagesRatioUtil__m_fudge_3__pAID: ; jsig IIII>I
+f_ImagesRatioUtil__m_fudge_3__pAID__xBufferedImageA_int_double: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

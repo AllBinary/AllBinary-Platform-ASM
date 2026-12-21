@@ -346,7 +346,7 @@ f_UniqueIdGenerator__m_setFile_2__pSS: ; jsig III>I
 f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 72
     mov rax, 0
     mov [rbp-8], rax
     mov rax, 0
@@ -465,6 +465,17 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     push qword [rbp-40]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -475,15 +486,15 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -498,36 +509,9 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp+16]
-    call f_UniqueIdGenerator__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_jlit_ea16df8e8d94d0166aba ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -538,21 +522,23 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L13:
-.L11:
-    call f_jlit_af57223e36cdc7bfce5b ; jsig >I
+    push qword [rbp+16]
+    call f_UniqueIdGenerator__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_jlit_ea16df8e8d94d0166aba ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L10:
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
-    call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
-    add rsp, 16
+    push qword [rbp-56]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -563,10 +549,20 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L12:
+    call f_jlit_af57223e36cdc7bfce5b ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L11:
+    mov rax, [g_jexc]
+    mov [rbp-72], rax
+    mov qword [g_jexc], 0
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    push qword [rbp-8]
+    call f_jm_close_1__hO__xAbDataInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -578,26 +574,41 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, [rbp-64]
-    mov [g_jexc], rax
-.L16:
+    call f_StreamUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L16
     mov rax, 0
     jmp .ret
+.L16:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, [rbp-72]
+    mov [g_jexc], rax
 .L17:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    mov rax, 0
+    jmp .ret
+.L18:
     mov rax, 0
     jmp .ret
     xor eax, eax

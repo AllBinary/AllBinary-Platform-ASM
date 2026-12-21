@@ -113,7 +113,7 @@ f_TransformInfoEntityBuilder__s_getInstance_0: ; jsig >I
     push rax
     call f_TransformInfoHttpStoreFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_TransformInfoEntityFactory__s_getInstance_3__hUUU ; jsig III>I
+    call f_TransformInfoEntityFactory__s_getInstance_3__hUUU__xTransformInfoObjectConfigGeneratorFactory_TransformInfoObjectConfigAndManipulatorFactory_TransformInfoHttpStoreFactory ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

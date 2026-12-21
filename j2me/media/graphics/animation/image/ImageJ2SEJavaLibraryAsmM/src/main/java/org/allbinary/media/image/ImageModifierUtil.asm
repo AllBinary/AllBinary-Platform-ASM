@@ -175,7 +175,7 @@ f_ImageModifierUtil__s_getInstanceOrCreate_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_setBasicColorP_1__pO: ; jsig II>I
+f_ImageModifierUtil__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -188,7 +188,7 @@ f_ImageModifierUtil__m_setBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
+f_ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 160
@@ -205,7 +205,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getBufferedImage_1__hO ; jsig II>I
+    call f_jm_getBufferedImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -366,7 +366,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
 .L12:
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_jm_getAlpha_1__hO ; jsig II>I
+    call f_jm_getAlpha_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -380,7 +380,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
 .L13:
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_jm_getRed_1__hO ; jsig II>I
+    call f_jm_getRed_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -394,7 +394,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
 .L14:
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_jm_getGreen_1__hO ; jsig II>I
+    call f_jm_getGreen_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -408,7 +408,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
 .L15:
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_jm_getBlue_1__hO ; jsig II>I
+    call f_jm_getBlue_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-128], rax
     mov rax, [g_jexc]
@@ -526,7 +526,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
+f_ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 168
@@ -543,7 +543,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getBufferedImage_1__hO ; jsig II>I
+    call f_jm_getBufferedImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -748,7 +748,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
 .L12:
     push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_getAlpha_1__hO ; jsig II>I
+    call f_jm_getAlpha_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -762,7 +762,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
 .L13:
     push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_getRed_1__hO ; jsig II>I
+    call f_jm_getRed_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -776,7 +776,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
 .L14:
     push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_getGreen_1__hO ; jsig II>I
+    call f_jm_getGreen_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-128], rax
     mov rax, [g_jexc]
@@ -790,7 +790,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
 .L15:
     push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_getBlue_1__hO ; jsig II>I
+    call f_jm_getBlue_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-136], rax
     mov rax, [g_jexc]
@@ -908,7 +908,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_setAlpha_4__pOOII: ; jsig IIIII>I
+f_ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -929,7 +929,7 @@ f_ImageModifierUtil__m_setAlpha_4__pOOII: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_getBufferedImage_1__hO ; jsig II>I
+    call f_jm_getBufferedImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1142,10 +1142,10 @@ f_ImageModifierUtil__m_setAlpha_4__pOOII: ; jsig IIIII>I
     pop rbp
     ret
 ; jstr 69ec0a32d9bc44124d8d 13 103 101 116 73 109 97 103 101 65 114 114 97 121
-f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
+f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -1247,7 +1247,7 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     push 0
     call f_Anchor__sget_TOP_LEFT ; jsig >I
     push rax
-    call f_jm_drawImage_4__hOIII ; jsig IIIII>I
+    call f_jm_drawImage_4__hOIII__xImage_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1284,6 +1284,17 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     jmp .L0
 .L11:
     mov rax, [rbp-16]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1294,41 +1305,18 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L12:
-    test rax, rax
-    jz .L13
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L13:
     test rax, rax
     jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-    push qword [rbp-72]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    call f_jlit_69ec0a32d9bc44124d8d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
-    add rsp, 32
+    mov rax, [g_jexc]
+    mov [rbp-72], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1339,9 +1327,19 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L15:
-    mov rax, [rbp-8]
-    jmp .ret
-.L13:
+    push qword [rbp-80]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_jlit_69ec0a32d9bc44124d8d ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1352,6 +1350,19 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L16:
+    mov rax, [rbp-8]
+    jmp .ret
+.L14:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1359,7 +1370,7 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_handleImage_3__pAIO: ; jsig IIII>I
+f_ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

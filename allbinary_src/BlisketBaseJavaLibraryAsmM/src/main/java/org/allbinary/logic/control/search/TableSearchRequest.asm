@@ -158,7 +158,7 @@ f_TableSearchRequest__m_setKeywords_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TableSearchRequest__m_setParams_1__pO: ; jsig II>I
+f_TableSearchRequest__m_setParams_1__pO__xSearchParams: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -322,7 +322,7 @@ f_TableSearchRequest__m_getContentType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TableSearchRequest__m_getFileBaseNameNode_1__pO: ; jsig II>I
+f_TableSearchRequest__m_getFileBaseNameNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

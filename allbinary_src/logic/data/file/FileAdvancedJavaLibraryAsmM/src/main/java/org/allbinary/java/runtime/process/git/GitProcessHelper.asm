@@ -525,15 +525,15 @@ f_GitProcessHelper__m_trackedFiles_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GitProcessHelper__m_isTracked_1__pO: ; jsig II>I
+f_GitProcessHelper__m_isTracked_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
     push qword [rbp-8]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -642,6 +642,17 @@ f_GitProcessHelper__m_isTracked_1__pO: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -652,29 +663,29 @@ f_GitProcessHelper__m_isTracked_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
-.L8:
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

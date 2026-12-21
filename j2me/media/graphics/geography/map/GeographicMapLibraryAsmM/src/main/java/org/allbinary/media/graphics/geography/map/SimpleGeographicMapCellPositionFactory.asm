@@ -136,7 +136,7 @@ f_SimpleGeographicMapCellPositionFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII: ; jsig IIIIIIII>I
+f_SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

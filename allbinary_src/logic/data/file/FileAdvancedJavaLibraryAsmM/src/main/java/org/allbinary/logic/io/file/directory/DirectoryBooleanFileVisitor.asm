@@ -104,7 +104,7 @@ f_DirectoryBooleanFileVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_DirectoryBooleanFileVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -112,7 +112,7 @@ f_DirectoryBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -122,7 +122,7 @@ f_DirectoryBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_DirectoryBooleanFileVisitor__m_visit_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

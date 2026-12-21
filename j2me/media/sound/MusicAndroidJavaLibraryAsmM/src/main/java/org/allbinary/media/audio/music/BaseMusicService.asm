@@ -230,7 +230,7 @@ f_BaseMusicService__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMusicService__m_onBind_1__pO: ; jsig II>I
+f_BaseMusicService__m_onBind_1__pO__xIntent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -733,7 +733,7 @@ f_BaseMusicService__m_start_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMusicService__m_onStart_2__pOI: ; jsig III>I
+f_BaseMusicService__m_onStart_2__pOI__xIntent_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -743,7 +743,7 @@ f_BaseMusicService__m_onStart_2__pOI: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_onStartCommandIntent_1__hO ; jsig II>I
+    call f_jm_onStartCommandIntent_1__hO__xIntent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -793,7 +793,7 @@ f_BaseMusicService__m_onStart_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMusicService__m_onStartCommand_3__pOII: ; jsig IIII>I
+f_BaseMusicService__m_onStartCommand_3__pOII__xIntent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -805,7 +805,7 @@ f_BaseMusicService__m_onStartCommand_3__pOII: ; jsig IIII>I
     mov [rbp-24], rax
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_onStartCommandIntent_1__hO ; jsig II>I
+    call f_jm_onStartCommandIntent_1__hO__xIntent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -827,7 +827,7 @@ f_BaseMusicService__m_onStartCommand_3__pOII: ; jsig IIII>I
     pop rbp
     ret
 ; jstr 6504f3eec3cf6481b802 30 83 116 97 114 116 101 100 32 115 101 114 118 105 99 101 32 119 105 116 104 111 117 116 32 105 110 116 101 110 116
-f_BaseMusicService__m_onStartCommandIntent_1__pO: ; jsig II>I
+f_BaseMusicService__m_onStartCommandIntent_1__pO__xIntent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1241,7 +1241,7 @@ f_BaseMusicService__m_onStartCommandIntent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass MusicRunnable extends Service
+; jclass MusicRunnable extends ARunnable
 ; jfield MusicRunnable baseMusicService player intent
 ; jouter MusicRunnable BaseMusicService
 f_MusicRunnable__clinit: ; jsig >I
@@ -1258,7 +1258,7 @@ f_MusicRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_MusicRunnable__sinit], 1
-    call f_Service__clinit ; jsig >I
+    call f_ARunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1276,7 +1276,7 @@ f_MusicRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMusicService__init_3: ; jsig IIII>I
+f_MusicRunnable__init_3: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1287,7 +1287,7 @@ f_BaseMusicService__init_3: ; jsig IIII>I
     mov rax, [rbp+16]
     mov [rbp-24], rax
     push qword [rbp+40]
-    call f_Service__init_0 ; jsig I>I
+    call f_ARunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1300,19 +1300,19 @@ f_BaseMusicService__init_3: ; jsig IIII>I
     jmp .ret
 .L0:
     push qword [rbp+40]
-    call f_BaseMusicService__initFields ; jsig I>I
+    call f_MusicRunnable__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_BaseMusicService__uset_baseMusicService ; jsig II>I
+    call f_MusicRunnable__uset_baseMusicService ; jsig II>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_BaseMusicService__uset_player ; jsig II>I
+    call f_MusicRunnable__uset_player ; jsig II>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_BaseMusicService__uset_intent ; jsig II>I
+    call f_MusicRunnable__uset_intent ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1321,13 +1321,13 @@ f_BaseMusicService__init_3: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMusicService__new_3: ; jsig III>I
+f_MusicRunnable__new_3: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_BaseMusicService__clinit ; jsig >I
-    push jcid_BaseMusicService
-    push jsize_BaseMusicService
+    call f_MusicRunnable__clinit ; jsig >I
+    push jcid_MusicRunnable
+    push jsize_MusicRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
@@ -1335,7 +1335,7 @@ f_BaseMusicService__new_3: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
-    call f_BaseMusicService__init_3 ; jsig IIII>I
+    call f_MusicRunnable__init_3 ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1354,7 +1354,7 @@ f_BaseMusicService__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseMusicService__m_run_0: ; jsig I>I
+f_MusicRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1397,7 +1397,7 @@ f_BaseMusicService__m_run_0: ; jsig I>I
 .L4:
 .L6:
     push qword [rbp+16]
-    call f_BaseMusicService__uget_player ; jsig I>I
+    call f_MusicRunnable__uget_player ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_isPlaying_0 ; jsig I>I
@@ -1409,7 +1409,7 @@ f_BaseMusicService__m_run_0: ; jsig I>I
     jz .L5
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_BaseMusicService__uget_baseMusicService ; jsig I>I
+    call f_MusicRunnable__uget_baseMusicService ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_WAITING_FOR_MUSIC_TO_END ; jsig I>I
@@ -1455,11 +1455,11 @@ f_BaseMusicService__m_run_0: ; jsig I>I
     jmp .L3
 .L9:
     push qword [rbp+16]
-    call f_BaseMusicService__uget_baseMusicService ; jsig I>I
+    call f_MusicRunnable__uget_baseMusicService ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_BaseMusicService__uget_intent ; jsig I>I
+    call f_MusicRunnable__uget_intent ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_onStartCommandIntent_1__hO ; jsig II>I

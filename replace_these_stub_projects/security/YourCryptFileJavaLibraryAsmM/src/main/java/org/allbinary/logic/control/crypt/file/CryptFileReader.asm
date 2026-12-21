@@ -97,7 +97,7 @@ f_CryptFileReader__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CryptFileReader__m_get_1__pO: ; jsig II>I
+f_CryptFileReader__m_get_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -112,7 +112,7 @@ f_CryptFileReader__m_get_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CryptFileReader__m_getInputStream_1__pO: ; jsig II>I
+f_CryptFileReader__m_getInputStream_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -73,7 +73,7 @@ f_PaymentGateway__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -123,7 +123,7 @@ f_PaymentGateway__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
+f_PaymentGateway__m_getFormData_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -206,7 +206,7 @@ f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_PaymentGateway__uset_enable ; jsig II>I
@@ -232,7 +232,7 @@ f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_PaymentGateway__uset_paymentMethod ; jsig II>I
@@ -258,7 +258,7 @@ f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_PaymentGateway__uset_mode ; jsig II>I
@@ -284,7 +284,7 @@ f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_PaymentGateway__uset_testProtocol ; jsig II>I
@@ -310,7 +310,7 @@ f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_PaymentGateway__uset_testServer ; jsig II>I
@@ -336,7 +336,7 @@ f_PaymentGateway__m_getFormData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_PaymentGateway__uset_testPort ; jsig II>I
@@ -2792,7 +2792,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2818,7 +2818,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3088,7 +3088,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3114,7 +3114,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3140,7 +3140,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3166,7 +3166,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3192,7 +3192,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3218,7 +3218,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3244,7 +3244,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3270,7 +3270,7 @@ f_PaymentGateway__m_toHashMap_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3801,7 +3801,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3822,7 +3822,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4037,7 +4037,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4058,7 +4058,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4079,7 +4079,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4100,7 +4100,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4121,7 +4121,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4142,7 +4142,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4163,7 +4163,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4184,7 +4184,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4205,7 +4205,7 @@ f_PaymentGateway__m_toVector_1__pZ: ; jsig II>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

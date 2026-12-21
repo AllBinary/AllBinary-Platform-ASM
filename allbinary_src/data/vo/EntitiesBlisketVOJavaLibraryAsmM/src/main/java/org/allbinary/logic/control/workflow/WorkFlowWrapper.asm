@@ -163,13 +163,13 @@ f_WorkFlowWrapper__m_getWorkFlowObject_0: ; jsig I>I
 f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_WorkFlowWrapper__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -219,6 +219,17 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -229,21 +240,21 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_e9ed866bf811803cea09 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -257,7 +268,7 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_WorkFlowWrapper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -275,7 +286,7 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -284,12 +295,12 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
 .L8:
-.L7:
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
@@ -301,21 +312,21 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
-.L6:
+.L10:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, 0
     jmp .ret
-.L10:
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -329,13 +340,13 @@ f_WorkFlowWrapper__m_getName_0: ; jsig I>I
 f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_WorkFlowWrapper__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -385,6 +396,17 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -395,21 +417,21 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_e9ed866bf811803cea09 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -423,7 +445,7 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_WorkFlowWrapper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -441,7 +463,7 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -450,12 +472,12 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
 .L8:
-.L7:
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
@@ -467,21 +489,21 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
-.L6:
+.L10:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, 0
     jmp .ret
-.L10:
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -493,13 +515,13 @@ f_WorkFlowWrapper__m_getStoreName_0: ; jsig I>I
 f_WorkFlowWrapper__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_WorkFlowWrapper__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -551,6 +573,17 @@ f_WorkFlowWrapper__m_process_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -561,21 +594,21 @@ f_WorkFlowWrapper__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_e9ed866bf811803cea09 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -589,7 +622,7 @@ f_WorkFlowWrapper__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_WorkFlowWrapper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -609,7 +642,7 @@ f_WorkFlowWrapper__m_process_0: ; jsig I>I
     call f_jgetf_PROCESS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -618,12 +651,12 @@ f_WorkFlowWrapper__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
 .L8:
-.L7:
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
@@ -635,21 +668,21 @@ f_WorkFlowWrapper__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
-.L6:
+.L10:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, 0
     jmp .ret
-.L10:
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax

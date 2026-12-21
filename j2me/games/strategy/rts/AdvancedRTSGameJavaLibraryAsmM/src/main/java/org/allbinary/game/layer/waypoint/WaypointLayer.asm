@@ -215,7 +215,7 @@ f_WaypointLayer__new_10: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLayer__m_construct_1__pO: ; jsig II>I
+f_WaypointLayer__m_construct_1__pO__xRTSPlayerLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -246,7 +246,7 @@ f_WaypointLayer__m_construct_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLayer__m_paint_1__pO: ; jsig II>I
+f_WaypointLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -283,7 +283,7 @@ f_WaypointLayer__m_paint_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 7aa250d1cde0b946518f 11 112 114 111 99 101 115 115 84 105 99 107
-f_WaypointLayer__m_processTick_1__pO: ; jsig II>I
+f_WaypointLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

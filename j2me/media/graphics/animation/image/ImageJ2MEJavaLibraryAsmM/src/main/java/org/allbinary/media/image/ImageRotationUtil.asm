@@ -159,7 +159,7 @@ f_ImageRotationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
+f_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

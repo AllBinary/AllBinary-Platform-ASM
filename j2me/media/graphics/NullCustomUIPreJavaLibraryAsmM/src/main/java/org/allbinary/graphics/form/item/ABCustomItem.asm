@@ -189,7 +189,7 @@ f_ABCustomItem__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomItem__m_setOwner_1__pO: ; jsig II>I
+f_ABCustomItem__m_setOwner_1__pO__xScreen: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -202,7 +202,7 @@ f_ABCustomItem__m_setOwner_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomItem__m_paintXY_3__pOII: ; jsig IIII>I
+f_ABCustomItem__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -219,7 +219,7 @@ f_ABCustomItem__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomItem__m_paintUnselected_3__pOII: ; jsig IIII>I
+f_ABCustomItem__m_paintUnselected_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -350,7 +350,7 @@ f_ABCustomItem__m_getMinimumHeight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomItem__m_preMeasurement_1__pO: ; jsig II>I
+f_ABCustomItem__m_preMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

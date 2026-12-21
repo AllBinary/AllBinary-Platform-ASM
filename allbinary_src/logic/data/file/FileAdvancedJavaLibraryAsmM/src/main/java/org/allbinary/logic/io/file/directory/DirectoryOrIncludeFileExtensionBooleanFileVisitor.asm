@@ -182,7 +182,7 @@ f_DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -236,7 +236,7 @@ f_DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     jz .L2
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO ; jsig II>I
+    call f_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     jmp .ret
     jmp .L3

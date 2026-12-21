@@ -147,7 +147,7 @@ f_UserEmailConfiguration__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_UserEmailEventsConfiguration__new_0 ; jsig >I
     push rax
-    call f_jm_setUserEmailEventsConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -269,7 +269,7 @@ f_UserEmailConfiguration__init_1: ; jsig II>I
     call f_UserEmailEventsConfiguration__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setUserEmailEventsConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setUserEmailEventsConfigurationInterface_1__hO__xUserEmailEventsConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -333,7 +333,7 @@ f_UserEmailConfiguration__m_getUserEmailEventsConfigurationInterface_0: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO: ; jsig II>I
+f_UserEmailConfiguration__m_setUserEmailEventsConfigurationInterface_1__pO__xUserEmailEventsConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

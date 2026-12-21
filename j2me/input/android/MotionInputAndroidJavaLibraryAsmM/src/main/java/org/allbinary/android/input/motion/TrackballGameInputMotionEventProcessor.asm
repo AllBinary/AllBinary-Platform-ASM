@@ -189,7 +189,7 @@ f_TrackballGameInputMotionEventProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TrackballGameInputMotionEventProcessor__m_process_1__pO: ; jsig II>I
+f_TrackballGameInputMotionEventProcessor__m_process_1__pO__xMotionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -240,7 +240,7 @@ f_TrackballGameInputMotionEventProcessor__m_process_1__pO: ; jsig II>I
     push rax
     call f_LeftTrackballInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_onCompleteMotionGestureInputEvent_1__hU ; jsig II>I
+    call f_jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -271,7 +271,7 @@ f_TrackballGameInputMotionEventProcessor__m_process_1__pO: ; jsig II>I
     push rax
     call f_RightTrackballInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_onCompleteMotionGestureInputEvent_1__hU ; jsig II>I
+    call f_jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -302,7 +302,7 @@ f_TrackballGameInputMotionEventProcessor__m_process_1__pO: ; jsig II>I
     push rax
     call f_UpTrackballInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_onCompleteMotionGestureInputEvent_1__hU ; jsig II>I
+    call f_jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -333,7 +333,7 @@ f_TrackballGameInputMotionEventProcessor__m_process_1__pO: ; jsig II>I
     push rax
     call f_DownTrackballInputToGameKeyEventAction__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_onCompleteMotionGestureInputEvent_1__hU ; jsig II>I
+    call f_jm_onCompleteMotionGestureInputEvent_1__hU__xGameKeyCompleteMotionGestureInputEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

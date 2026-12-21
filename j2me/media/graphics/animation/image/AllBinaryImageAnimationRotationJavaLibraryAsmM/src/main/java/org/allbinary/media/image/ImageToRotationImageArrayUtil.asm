@@ -143,7 +143,7 @@ f_ImageToRotationImageArrayUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToRotationImageArrayUtil__m_generate_3__pOII: ; jsig IIII>I
+f_ImageToRotationImageArrayUtil__m_generate_3__pOII__xImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

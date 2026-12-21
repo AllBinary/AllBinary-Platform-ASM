@@ -142,7 +142,7 @@ f_LayerBounds__m_getRectangleP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerBounds__m_visit_1__pO: ; jsig II>I
+f_LayerBounds__m_visit_1__pO__xBoundsVisitorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -155,7 +155,7 @@ f_LayerBounds__m_visit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerBounds__m_onEvent_1__pO: ; jsig II>I
+f_LayerBounds__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -186,7 +186,7 @@ f_LayerBounds__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerBounds__m_onBoundsChangeEvent_1__pO: ; jsig II>I
+f_LayerBounds__m_onBoundsChangeEvent_1__pO__xBoundsChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -88,7 +88,7 @@ f_EmailServerConfigurationView__init_1: ; jsig II>I
     call f_EmailServerConfigurationData__sget_SERVER ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -104,7 +104,7 @@ f_EmailServerConfigurationView__init_1: ; jsig II>I
     call f_EmailServerConfigurationData__sget_ACCOUNT ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -120,7 +120,7 @@ f_EmailServerConfigurationView__init_1: ; jsig II>I
     call f_EmailServerConfigurationData__sget_PASSWORD ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -268,7 +268,7 @@ f_EmailServerConfigurationView__m_getEmailConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_EmailServerConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+f_EmailServerConfigurationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -309,7 +309,7 @@ f_EmailServerConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     call f_EmailServerConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]

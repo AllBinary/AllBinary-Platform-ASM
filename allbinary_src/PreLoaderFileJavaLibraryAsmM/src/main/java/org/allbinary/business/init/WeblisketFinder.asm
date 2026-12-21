@@ -225,7 +225,7 @@ f_WeblisketFinder__new_0: ; jsig >I
 f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -267,8 +267,19 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     call f_AbFile__s_createAbFile_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_search_2__hSU ; jsig III>I
+    call f_jm_search_2__hSU__xString_AbFile ; jsig III>I
     add rsp, 24
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -279,15 +290,15 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_WeblisketFinder__uget_logUtil ; jsig I>I
@@ -306,7 +317,7 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -315,10 +326,10 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, 0
     jmp .ret
-.L5:
+.L6:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -332,7 +343,7 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push qword [rbp+24]
     call f_WeblisketFinder__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -350,23 +361,9 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -377,6 +374,20 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -385,10 +396,10 @@ f_WeblisketFinder__m_findAll_1__pS: ; jsig II>I
     pop rbp
     ret
 ; jstr c25fae0b0514e5d5bf06 19 103 101 116 73 110 115 116 97 108 108 97 116 105 111 110 80 97 116 104
-f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
+f_WeblisketFinder__m_getInstallationPath_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 48
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -433,6 +444,17 @@ f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
     test rax, rax
     jz .L4
     mov rax, 0
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
 .L4:
     push qword [rbp-16]
@@ -440,6 +462,17 @@ f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
     push qword [rbp-24]
     call f_jm_substring_2__hII ; jsig III>I
     add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -450,15 +483,15 @@ f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L7:
     test rax, rax
-    jz .L6
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -473,7 +506,7 @@ f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L9
     push qword [rbp+24]
     call f_WeblisketFinder__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -491,7 +524,7 @@ f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -500,24 +533,24 @@ f_WeblisketFinder__m_getInstallationPath_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
+.L9:
     mov rax, 0
     jmp .ret
 .L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L11
     mov rax, 0
     jmp .ret
-.L9:
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax

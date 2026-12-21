@@ -200,7 +200,7 @@ f_ActivityFractureUtilAPI5__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtilAPI5__m_process_1__pO: ; jsig II>I
+f_ActivityFractureUtilAPI5__m_process_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -233,7 +233,7 @@ f_ActivityFractureUtilAPI5__m_process_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_isTouch_1__hO ; jsig II>I
+    call f_jm_isTouch_1__hO__xActivity ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setTouch_1__hZ ; jsig II>I
@@ -251,7 +251,7 @@ f_ActivityFractureUtilAPI5__m_process_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_isMultiTouch_1__hO ; jsig II>I
+    call f_jm_isMultiTouch_1__hO__xActivity ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setMultiTouch_1__hZ ; jsig II>I
@@ -269,7 +269,7 @@ f_ActivityFractureUtilAPI5__m_process_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_isMultiTouchDistinct_1__hO ; jsig II>I
+    call f_jm_isMultiTouchDistinct_1__hO__xActivity ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setMultiTouchDistinct_1__hZ ; jsig II>I
@@ -286,7 +286,7 @@ f_ActivityFractureUtilAPI5__m_process_1__pO: ; jsig II>I
 .L4:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xActivity ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -338,7 +338,7 @@ f_ActivityFractureUtilAPI5__m_process_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtilAPI5__m_isTouch_1__pO: ; jsig II>I
+f_ActivityFractureUtilAPI5__m_isTouch_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -350,7 +350,7 @@ f_ActivityFractureUtilAPI5__m_isTouch_1__pO: ; jsig II>I
     call f_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isFeature_2__hOS ; jsig III>I
+    call f_jm_isFeature_2__hOS__xActivity_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -360,7 +360,7 @@ f_ActivityFractureUtilAPI5__m_isTouch_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtilAPI5__m_isMultiTouch_1__pO: ; jsig II>I
+f_ActivityFractureUtilAPI5__m_isMultiTouch_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -372,7 +372,7 @@ f_ActivityFractureUtilAPI5__m_isMultiTouch_1__pO: ; jsig II>I
     call f_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isFeature_2__hOS ; jsig III>I
+    call f_jm_isFeature_2__hOS__xActivity_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -382,7 +382,7 @@ f_ActivityFractureUtilAPI5__m_isMultiTouch_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO: ; jsig II>I
+f_ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -394,7 +394,7 @@ f_ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO: ; jsig II>I
     call f_ActivityFractureUtilAPI5__uget_FEATURE_TOUCHSCREEN_MULTITOUCH_DISTINCT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isFeature_2__hOS ; jsig III>I
+    call f_jm_isFeature_2__hOS__xActivity_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -404,7 +404,7 @@ f_ActivityFractureUtilAPI5__m_isMultiTouchDistinct_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtilAPI5__m_isFeature_2__pOS: ; jsig III>I
+f_ActivityFractureUtilAPI5__m_isFeature_2__pOS__xActivity_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

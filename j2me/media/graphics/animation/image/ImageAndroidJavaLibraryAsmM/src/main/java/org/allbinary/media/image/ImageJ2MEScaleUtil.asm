@@ -143,7 +143,7 @@ f_ImageJ2MEScaleUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
+f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -253,7 +253,7 @@ f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createImage2_7__hUODDDDZ ; jsig IIIIIIII>I
+    call f_jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean ; jsig IIIIIIII>I
     add rsp, 64
     push rax
     call f_jr_aset ; jsig III>I
@@ -288,7 +288,7 @@ f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
+f_ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -338,7 +338,7 @@ f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createImage2_7__hUODDDDZ ; jsig IIIIIIII>I
+    call f_jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean ; jsig IIIIIIII>I
     add rsp, 64
     jmp .ret
     mov rax, 0

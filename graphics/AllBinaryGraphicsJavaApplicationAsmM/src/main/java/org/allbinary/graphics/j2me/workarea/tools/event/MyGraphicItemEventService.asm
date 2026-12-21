@@ -290,11 +290,11 @@ f_MyGraphicItemEventService__s_addListener_1__pO: ; jsig I>I
     call f_MyGraphicItemEventService__sget_listenerList ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_2__hOO ; jsig III>I
+    call f_jm_add_2__hOO__xClass_EventListener ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -323,11 +323,11 @@ f_MyGraphicItemEventService__s_removeListener_1__pO: ; jsig I>I
     call f_MyGraphicItemEventService__sget_listenerList ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_2__hOO ; jsig III>I
+    call f_jm_remove_2__hOO__xClass_EventListener ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -422,7 +422,7 @@ f_MyGraphicItemEventService__s_fire_1__pO: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -463,7 +463,7 @@ f_MyGraphicItemEventService__s_fire_1__pO: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_highlight_1__hO ; jsig II>I
+    call f_jm_highlight_1__hO__xMyGraphicItemEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -505,7 +505,7 @@ f_MyGraphicItemEventService__s_fire_1__pO: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_deselect_1__hO ; jsig II>I
+    call f_jm_deselect_1__hO__xMyGraphicItemEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -547,7 +547,7 @@ f_MyGraphicItemEventService__s_fire_1__pO: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_delete_1__hO ; jsig II>I
+    call f_jm_delete_1__hO__xMyGraphicItemEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -589,7 +589,7 @@ f_MyGraphicItemEventService__s_fire_1__pO: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_duplicate_1__hO ; jsig II>I
+    call f_jm_duplicate_1__hO__xMyGraphicItemEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -631,7 +631,7 @@ f_MyGraphicItemEventService__s_fire_1__pO: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_rotate_1__hO ; jsig II>I
+    call f_jm_rotate_1__hO__xMyGraphicItemEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

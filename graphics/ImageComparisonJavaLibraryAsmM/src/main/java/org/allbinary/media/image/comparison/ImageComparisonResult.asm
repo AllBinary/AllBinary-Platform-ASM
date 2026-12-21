@@ -458,7 +458,7 @@ f_ImageComparisonResult__init_6: ; jsig IIIIIII>I
     push rax
     push qword [rbp-72]
     push qword [rbp-16]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBufferedImage ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_concat ; jsig II>I
@@ -495,7 +495,7 @@ f_ImageComparisonResult__init_6: ; jsig IIIIIII>I
     push rax
     push qword [rbp-72]
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBufferedImage ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_concat ; jsig II>I
@@ -646,7 +646,7 @@ f_ImageComparisonResult__m_getMatchingPercent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparisonResult__m_add_1__pO: ; jsig II>I
+f_ImageComparisonResult__m_add_1__pO__xPixelDelta: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -657,7 +657,7 @@ f_ImageComparisonResult__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPixelDelta ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

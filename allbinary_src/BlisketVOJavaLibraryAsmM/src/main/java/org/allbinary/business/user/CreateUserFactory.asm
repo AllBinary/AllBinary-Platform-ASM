@@ -174,7 +174,7 @@ f_CreateUserFactory__s_getInstance_1__pO: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     jmp .ret
     jmp .L4

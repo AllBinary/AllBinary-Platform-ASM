@@ -144,7 +144,7 @@ f_ToastUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ToastUtil__m_makeToast_4__pOOSI: ; jsig IIIII>I
+f_ToastUtil__m_makeToast_4__pOOSI__xView_Context_String_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -163,7 +163,7 @@ f_ToastUtil__m_makeToast_4__pOOSI: ; jsig IIIII>I
     call f_MakeToast__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_post_1__hO ; jsig II>I
+    call f_jm_post_1__hO__xMakeToast ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -217,7 +217,7 @@ f_MakeToast__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ToastUtil__init_3: ; jsig IIII>I
+f_MakeToast__init_3: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -241,19 +241,19 @@ f_ToastUtil__init_3: ; jsig IIII>I
     jmp .ret
 .L0:
     push qword [rbp+40]
-    call f_ToastUtil__initFields ; jsig I>I
+    call f_MakeToast__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_ToastUtil__uset_context ; jsig II>I
+    call f_MakeToast__uset_context ; jsig II>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_ToastUtil__uset_string ; jsig II>I
+    call f_MakeToast__uset_string ; jsig II>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_ToastUtil__uset_time ; jsig II>I
+    call f_MakeToast__uset_time ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -262,13 +262,13 @@ f_ToastUtil__init_3: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ToastUtil__new_3: ; jsig III>I
+f_MakeToast__new_3: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_ToastUtil__clinit ; jsig >I
-    push jcid_ToastUtil
-    push jsize_ToastUtil
+    call f_MakeToast__clinit ; jsig >I
+    push jcid_MakeToast
+    push jsize_MakeToast
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
@@ -276,7 +276,7 @@ f_ToastUtil__new_3: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
-    call f_ToastUtil__init_3 ; jsig IIII>I
+    call f_MakeToast__init_3 ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -295,7 +295,7 @@ f_ToastUtil__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ToastUtil__m_run_0: ; jsig I>I
+f_MakeToast__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -313,15 +313,15 @@ f_ToastUtil__m_run_0: ; jsig I>I
 .L0:
 .L2:
     push qword [rbp+16]
-    call f_ToastUtil__uget_context ; jsig I>I
+    call f_MakeToast__uget_context ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_ToastUtil__uget_string ; jsig I>I
+    call f_MakeToast__uget_string ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_ToastUtil__uget_time ; jsig I>I
+    call f_MakeToast__uget_time ; jsig I>I
     add rsp, 8
     push rax
     call f_Toast__s_makeText_3__hOSI ; jsig III>I

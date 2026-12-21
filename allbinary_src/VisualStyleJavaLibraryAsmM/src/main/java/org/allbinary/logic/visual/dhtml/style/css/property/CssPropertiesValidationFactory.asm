@@ -104,7 +104,7 @@ f_CssPropertiesValidationFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CssPropertiesValidationFactory__s_getInstance_1__pO: ; jsig I>I
+f_CssPropertiesValidationFactory__s_getInstance_1__pO__xNodeList: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -194,7 +194,7 @@ f_CssPropertiesValidationFactory__s_getInstance_1__pO: ; jsig I>I
     test rax, rax
     jz .L6
     push qword [rbp-40]
-    call f_CssPropertyValidationFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CssPropertyValidationFactory__s_getInstance_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -208,7 +208,7 @@ f_CssPropertiesValidationFactory__s_getInstance_1__pO: ; jsig I>I
 .L7:
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xValidationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -241,7 +241,7 @@ f_CssPropertiesValidationFactory__s_getInstance_1__pO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CssPropertiesValidationFactory__s_getInstance_1__pO: ; jsig I>I
+f_CssPropertiesValidationFactory__s_getInstance_1__pO__xHashMap: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

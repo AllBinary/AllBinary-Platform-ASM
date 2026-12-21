@@ -251,7 +251,7 @@ f_MouseInputAutomationProcessor__s_process_1__pO: ; jsig I>I
     call f_jm_getPoint_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mouseMove_1__hU ; jsig II>I
+    call f_jm_mouseMove_1__hU__xPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

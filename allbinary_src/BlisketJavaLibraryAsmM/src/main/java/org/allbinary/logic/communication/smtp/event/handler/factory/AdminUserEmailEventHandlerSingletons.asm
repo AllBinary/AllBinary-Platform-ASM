@@ -240,7 +240,7 @@ f_AdminUserEmailEventHandlerSingletons__new_0: ; jsig >I
     ret
 ; jstr 2c03f6839445555b4ed1 40 67 114 101 97 116 105 110 103 32 78 101 119 32 78 97 109 101 100 32 85 115 101 114 69 109 97 105 108 69 118 101 110 116 72 97 110 100 108 101 114
 ; jstr fa89a453aade56d1a7e9 40 82 101 116 117 114 110 105 110 103 32 101 120 105 115 116 105 110 103 32 85 115 101 114 69 109 97 105 108 69 118 101 110 116 72 97 110 100 108 101 114
-f_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO: ; jsig III>I
+f_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO__xAbeClientInformationInterface_UserEmailEventNameData: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -299,7 +299,7 @@ f_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xUserEmailEventNameData ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -386,7 +386,7 @@ f_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_getEventHandler_3__hOOO ; jsig IIII>I
+    call f_jm_getEventHandler_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList ; jsig IIII>I
     add rsp, 32
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -405,7 +405,7 @@ f_AdminUserEmailEventHandlerSingletons__m_getInstance_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xUserEmailEventNameData_UserEmailEventHandler ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

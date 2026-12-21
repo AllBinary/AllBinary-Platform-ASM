@@ -131,7 +131,7 @@ f_ContextConfiguration__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_EmailServerConfiguration__new_0 ; jsig >I
     push rax
-    call f_jm_setEmailServerConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -237,7 +237,7 @@ f_ContextConfiguration__init_1: ; jsig II>I
     call f_EmailServerConfiguration__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setEmailServerConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -301,7 +301,7 @@ f_ContextConfiguration__m_getEmailServerConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO: ; jsig II>I
+f_ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

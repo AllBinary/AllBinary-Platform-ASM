@@ -73,7 +73,7 @@ f_MotionRectangle__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setRectangle_1__hO ; jsig II>I
+    call f_jm_setRectangle_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -88,7 +88,7 @@ f_MotionRectangle__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_setPixelDeltaVector_1__hO ; jsig II>I
+    call f_jm_setPixelDeltaVector_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -152,7 +152,7 @@ f_MotionRectangle__m_getRectangle_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangle__m_setRectangle_1__pO: ; jsig II>I
+f_MotionRectangle__m_setRectangle_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -183,7 +183,7 @@ f_MotionRectangle__m_getPixelDeltaVector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangle__m_setPixelDeltaVector_1__pO: ; jsig II>I
+f_MotionRectangle__m_setPixelDeltaVector_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -232,7 +232,7 @@ f_MotionRectangle__m_clone_0: ; jsig I>I
     call f_jm_clone_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setPixelDeltaVector_1__hO ; jsig II>I
+    call f_jm_setPixelDeltaVector_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

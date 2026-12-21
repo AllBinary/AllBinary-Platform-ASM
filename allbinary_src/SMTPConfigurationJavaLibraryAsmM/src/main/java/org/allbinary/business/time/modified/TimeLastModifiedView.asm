@@ -73,7 +73,7 @@ f_TimeLastModifiedView__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setTimeLastModified_1__hO ; jsig II>I
+    call f_jm_setTimeLastModified_1__hO__xTimeLastModified ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -147,13 +147,13 @@ f_TimeLastModifiedView__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_TimeLastModified__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setTimeLastModified_1__hO ; jsig II>I
+    call f_jm_setTimeLastModified_1__hO__xTimeLastModified ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -203,7 +203,7 @@ f_TimeLastModifiedView__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeLastModifiedView__m_toXmlNode_1__pO: ; jsig II>I
+f_TimeLastModifiedView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -222,7 +222,7 @@ f_TimeLastModifiedView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -246,7 +246,7 @@ f_TimeLastModifiedView__m_getTimeLastModified_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeLastModifiedView__m_setTimeLastModified_1__pO: ; jsig II>I
+f_TimeLastModifiedView__m_setTimeLastModified_1__pO__xTimeLastModified: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

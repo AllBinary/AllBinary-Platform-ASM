@@ -349,7 +349,7 @@ f_PaymentType__m_toVector_0: ; jsig I>I
     call f_jm_toVector_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addAllList_1__hU ; jsig II>I
+    call f_jm_addAllList_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -378,7 +378,10 @@ f_PaymentType__m_toVector_0: ; jsig I>I
     call f_PaymentType__uget_paymentTransactionInterfaceFactoryInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hS ; jsig II>I
@@ -411,7 +414,10 @@ f_PaymentType__m_toVector_0: ; jsig I>I
     call f_PaymentType__uget_paymentProcessorInterfaceFactoryInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hS ; jsig II>I
@@ -463,7 +469,7 @@ f_PaymentType__m_toHashMap_0: ; jsig I>I
     call f_jm_toHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putAll_1__hU ; jsig II>I
+    call f_jm_putAll_1__hU__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -497,7 +503,10 @@ f_PaymentType__m_toHashMap_0: ; jsig I>I
     call f_PaymentType__uget_paymentTransactionInterfaceFactoryInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I
@@ -535,7 +544,10 @@ f_PaymentType__m_toHashMap_0: ; jsig I>I
     call f_PaymentType__uget_paymentProcessorInterfaceFactoryInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I

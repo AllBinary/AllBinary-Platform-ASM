@@ -164,7 +164,7 @@ f_CustomLoaderHelperFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomLoaderHelperFactory__m_getInstance_2__pOO: ; jsig III>I
+f_CustomLoaderHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -195,7 +195,7 @@ f_CustomLoaderHelperFactory__m_getInstance_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_HelperFactory__s_getInstance_5__hOSSOO ; jsig IIIII>I
+    call f_HelperFactory__s_getInstance_5__hOSSOO__xAbeClientInformationInterface_String_String_HashMap_PageContext ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -205,7 +205,7 @@ f_CustomLoaderHelperFactory__m_getInstance_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomLoaderHelperFactory__m_getInstance_1__pO: ; jsig II>I
+f_CustomLoaderHelperFactory__m_getInstance_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_CustomLoaderHelperFactory__m_getInstance_1__pO: ; jsig II>I
     push rax
     call f_CustomLoaderHelperFactory__sget_CLASSNAME ; jsig >I
     push rax
-    call f_HelperFactory__s_getInstance_3__hOSS ; jsig III>I
+    call f_HelperFactory__s_getInstance_3__hOSS__xAbeClientInformationInterface_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

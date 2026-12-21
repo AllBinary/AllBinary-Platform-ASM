@@ -163,7 +163,7 @@ f_AuthenticationHelperUtil__s_getInstance_0: ; jsig >I
 ; jstr 5070f452bda2eb3cd472 14 105 115 65 117 116 104 111 114 105 122 101 100 40 41
 ; jstr 4fdccc68a35a32d5746d 16 78 111 116 32 65 117 116 104 111 114 105 122 101 100 58 32
 ; jstr 5070f452bda2eb3cd472 14 105 115 65 117 116 104 111 114 105 122 101 100 40 41
-f_AuthenticationHelperUtil__m_isAuthorized_2__pOS: ; jsig III>I
+f_AuthenticationHelperUtil__m_isAuthorized_2__pOS__xAuthenticationHelper_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -320,7 +320,7 @@ f_AuthenticationHelperUtil__m_isAuthorized_2__pOS: ; jsig III>I
 .L7:
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xBasicUserRole ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

@@ -314,7 +314,7 @@ f_GraphicsPipeline__m_rotateTheta_1__pD: ; jsig II>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

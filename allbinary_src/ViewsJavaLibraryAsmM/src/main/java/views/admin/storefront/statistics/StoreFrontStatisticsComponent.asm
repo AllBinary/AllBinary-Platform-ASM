@@ -183,7 +183,7 @@ f_StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0: ; jsig I>I
     call f_StoreFrontStatisticsComponent__uget_domNodeInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addDomNodeInterface_1__hO ; jsig II>I
+    call f_jm_addDomNodeInterface_1__hO__xDomNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -206,7 +206,7 @@ f_StoreFrontStatisticsComponent__m_addDomNodeInterfaces_0: ; jsig I>I
 f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_addDomNodeInterfaces_0 ; jsig I>I
@@ -223,6 +223,17 @@ f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     push qword [rbp+16]
     call f_HttpStoreComponentView__m_view_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -233,15 +244,15 @@ f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -256,7 +267,7 @@ f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_StoreFrontStatisticsComponent__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -274,23 +285,9 @@ f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-8]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -301,7 +298,10 @@ f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
-.L4:
+.L6:
+    push qword [rbp-16]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -312,6 +312,17 @@ f_StoreFrontStatisticsComponent__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

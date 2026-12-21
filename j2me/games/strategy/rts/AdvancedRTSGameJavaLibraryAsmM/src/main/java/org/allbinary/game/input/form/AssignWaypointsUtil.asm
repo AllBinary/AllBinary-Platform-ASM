@@ -177,7 +177,7 @@ f_AssignWaypointsUtil__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr 88086a3f729e44aa4a85 3 115 101 116
-f_AssignWaypointsUtil__m_set_2__pOO: ; jsig III>I
+f_AssignWaypointsUtil__m_set_2__pOO__xUnitLayer_AdvancedRTSGameLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80

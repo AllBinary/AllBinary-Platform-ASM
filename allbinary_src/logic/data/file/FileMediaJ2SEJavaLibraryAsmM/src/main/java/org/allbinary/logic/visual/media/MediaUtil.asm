@@ -159,7 +159,7 @@ f_MediaUtil__new_0: ; jsig >I
 ; jstr ed23e91dc22156ce5045 14 10 70 105 108 101 32 76 101 110 103 116 104 58 32
 ; jstr 2f44ca0ae1ca9a884598 18 10 78 101 119 32 70 105 108 101 32 76 101 110 103 116 104 58 32
 ; jstr 279110aa7d2b9ecaf94f 15 115 97 118 101 73 109 97 103 101 70 105 108 101 40 41
-f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
+f_MediaUtil__m_saveImageFile_6__pOSSOII__xAbFile_String_String_MediaData_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -222,7 +222,7 @@ f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
 .L2:
 .L1:
     push qword [rbp-8]
-    call f_ImageIOUtil__s_read_1__hO ; jsig I>I
+    call f_ImageIOUtil__s_read_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -282,7 +282,7 @@ f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
     jz .L6
     push qword [rbp+64]
     push qword [rbp-56]
-    call f_jm_getImageBufferPropertyHashMap_1__hO ; jsig II>I
+    call f_jm_getImageBufferPropertyHashMap_1__hO__xBufferedImage ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -377,7 +377,7 @@ f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
     push qword [rbp-56]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_createBufferedImageForSave_3__hOII ; jsig IIII>I
+    call f_jm_createBufferedImageForSave_3__hOII__xBufferedImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -396,7 +396,7 @@ f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_ImageIOUtil__s_write_3__hOSO ; jsig III>I
+    call f_ImageIOUtil__s_write_3__hOSO__xRenderedImage_String_AbFile ; jsig III>I
     add rsp, 24
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -711,7 +711,7 @@ f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendlong_1__hI ; jsig II>I
+    call f_jm_appendlong_1__hL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -746,7 +746,7 @@ f_MediaUtil__m_saveImageFile_6__pOSSOII: ; jsig IIIIIII>I
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendlong_1__hI ; jsig II>I
+    call f_jm_appendlong_1__hL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

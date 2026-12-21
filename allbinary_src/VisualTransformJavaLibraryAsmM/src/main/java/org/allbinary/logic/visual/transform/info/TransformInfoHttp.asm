@@ -161,7 +161,7 @@ f_TransformInfoHttp__init_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_override_1__hO ; jsig II>I
+    call f_jm_override_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -316,7 +316,7 @@ f_TransformInfoHttp__init_b_3: ; jsig IIII>I
     call f_jm_toHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_set_1__hU ; jsig II>I
+    call f_jm_set_1__hU__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -330,7 +330,7 @@ f_TransformInfoHttp__init_b_3: ; jsig IIII>I
 .L4:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_override_1__hO ; jsig II>I
+    call f_jm_override_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -479,7 +479,7 @@ f_TransformInfoHttp__init_c_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -626,7 +626,7 @@ f_TransformInfoHttp__init_2: ; jsig III>I
 .L2:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -764,7 +764,7 @@ f_TransformInfoHttp__new_1: ; jsig I>I
 ; jstr 5bf511272ab0f252dae6 20 80 114 111 112 101 114 116 105 101 115 32 72 97 115 104 77 97 112 58 32
 ; jstr dd973e016f0a80674e1f 5 115 101 116 40 41
 ; jstr dd973e016f0a80674e1f 5 115 101 116 40 41
-f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
+f_TransformInfoHttp__m_set_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -840,7 +840,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setName_1__hO ; jsig II>I
+    call f_jm_setName_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -862,7 +862,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setStoreName_1__hO ; jsig II>I
+    call f_jm_setStoreName_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -883,7 +883,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setObjectFile_1__hO ; jsig II>I
+    call f_jm_setObjectFile_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -904,7 +904,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setObject_1__hO ; jsig II>I
+    call f_jm_setObject_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1004,7 +1004,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_isEmpty_1__hO ; jsig II>I
+    call f_jm_isEmpty_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1023,7 +1023,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setObjectConfigFile_1__hO ; jsig II>I
+    call f_jm_setObjectConfigFile_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1045,7 +1045,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setTemplateFile_1__hO ; jsig II>I
+    call f_jm_setTemplateFile_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1066,7 +1066,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setTemplate_1__hO ; jsig II>I
+    call f_jm_setTemplate_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1087,7 +1087,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setDataFile_1__hO ; jsig II>I
+    call f_jm_setDataFile_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1108,7 +1108,7 @@ f_TransformInfoHttp__m_set_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setData_1__hO ; jsig II>I
+    call f_jm_setData_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

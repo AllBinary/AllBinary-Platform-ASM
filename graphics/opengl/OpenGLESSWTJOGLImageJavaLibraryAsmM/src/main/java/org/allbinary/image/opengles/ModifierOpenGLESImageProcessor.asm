@@ -142,7 +142,7 @@ f_ModifierOpenGLESImageProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD: ; jsig IIIIII>I
+f_ModifierOpenGLESImageProcessor__m_colorMask_5__pODDDD__xGL10_float_float_float_float: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

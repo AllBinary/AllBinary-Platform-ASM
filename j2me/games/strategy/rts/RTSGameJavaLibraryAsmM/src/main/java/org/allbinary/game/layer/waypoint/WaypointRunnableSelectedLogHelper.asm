@@ -173,7 +173,7 @@ f_WaypointRunnableSelectedLogHelper__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointRunnableSelectedLogHelper__m_start_1__pO: ; jsig II>I
+f_WaypointRunnableSelectedLogHelper__m_start_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -232,7 +232,7 @@ f_WaypointRunnableSelectedLogHelper__m_start_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointRunnableSelectedLogHelper__m_end_1__pO: ; jsig II>I
+f_WaypointRunnableSelectedLogHelper__m_end_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

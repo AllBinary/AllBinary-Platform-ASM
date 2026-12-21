@@ -93,7 +93,7 @@ f_InputAutomationModuleConfigurations__init_2: ; jsig III>I
     push qword [rbp+32]
     call f_HashMap__new_0 ; jsig >I
     push rax
-    call f_jm_setHashMap_1__hO ; jsig II>I
+    call f_jm_setHashMap_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -135,7 +135,7 @@ f_InputAutomationModuleConfigurations__init_2: ; jsig III>I
 .L3:
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_read_1__hA ; jsig II>I
+    call f_jm_read_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -259,7 +259,7 @@ f_InputAutomationModuleConfigurations__init_2: ; jsig III>I
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -339,7 +339,7 @@ f_InputAutomationModuleConfigurations__init_2: ; jsig III>I
     call f_InputAutomationModuleConfiguration__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInputAutomationModuleConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -431,7 +431,7 @@ f_InputAutomationModuleConfigurations__init_b_2: ; jsig III>I
     push qword [rbp+32]
     call f_HashMap__new_0 ; jsig >I
     push rax
-    call f_jm_setHashMap_1__hO ; jsig II>I
+    call f_jm_setHashMap_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -472,7 +472,7 @@ f_InputAutomationModuleConfigurations__init_b_2: ; jsig III>I
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -552,7 +552,7 @@ f_InputAutomationModuleConfigurations__init_b_2: ; jsig III>I
     call f_InputAutomationModuleConfiguration__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInputAutomationModuleConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -639,7 +639,7 @@ f_InputAutomationModuleConfigurations__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_HashMap__new_0 ; jsig >I
     push rax
-    call f_jm_setHashMap_1__hO ; jsig II>I
+    call f_jm_setHashMap_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -714,7 +714,7 @@ f_InputAutomationModuleConfigurations__init_1: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInputAutomationModuleConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -797,7 +797,7 @@ f_InputAutomationModuleConfigurations__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_HashMap__new_0 ; jsig >I
     push rax
-    call f_jm_setHashMap_1__hO ; jsig II>I
+    call f_jm_setHashMap_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -846,7 +846,7 @@ f_InputAutomationModuleConfigurations__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleConfigurations__m_add_1__pO: ; jsig II>I
+f_InputAutomationModuleConfigurations__m_add_1__pO__xInputAutomationModuleConfiguration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -861,7 +861,7 @@ f_InputAutomationModuleConfigurations__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_InputAutomationModuleConfiguration ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -880,7 +880,7 @@ f_InputAutomationModuleConfigurations__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleConfigurations__m_remove_1__pO: ; jsig II>I
+f_InputAutomationModuleConfigurations__m_remove_1__pO__xInputAutomationModuleConfiguration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -927,7 +927,7 @@ f_InputAutomationModuleConfigurations__m_getHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleConfigurations__m_setHashMap_1__pO: ; jsig II>I
+f_InputAutomationModuleConfigurations__m_setHashMap_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

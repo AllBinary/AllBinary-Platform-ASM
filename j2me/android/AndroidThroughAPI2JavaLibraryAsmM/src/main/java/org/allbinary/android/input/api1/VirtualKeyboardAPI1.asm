@@ -158,7 +158,7 @@ f_VirtualKeyboardAPI1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO: ; jsig II>I
+f_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -166,7 +166,7 @@ f_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO ; jsig II>I
+    call f_VirtualKeyboard__m_onVirtualKeyboardEvent_1__hO__xVirtualKeyboardEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -185,7 +185,7 @@ f_VirtualKeyboardAPI1__m_onVirtualKeyboardEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VirtualKeyboardAPI1__m_onEvent_1__pO: ; jsig II>I
+f_VirtualKeyboardAPI1__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -193,7 +193,7 @@ f_VirtualKeyboardAPI1__m_onEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_VirtualKeyboard__m_onEvent_1__hO ; jsig II>I
+    call f_VirtualKeyboard__m_onEvent_1__hO__xAllBinaryEventObject ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -262,7 +262,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push qword [rbp+16]
     call f_WindowConstants__sget_DISPOSE_ON_CLOSE ; jsig >I
     push rax
-    call f_RotateJDialog__u_setDefaultCloseOperation_1__hU ; jsig II>I
+    call f_RotateJDialog__u_setDefaultCloseOperation_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -387,7 +387,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_RotateJDialog_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -421,7 +421,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -440,7 +440,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -457,7 +457,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_RotateJDialog__uget_jButton1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push 62
@@ -488,14 +488,14 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotateJDialog__uget_jButton1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -532,7 +532,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -551,7 +551,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -567,21 +567,21 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotateJDialog__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotateJDialog__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -601,7 +601,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -618,7 +618,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push 31
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -635,7 +635,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push 31
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUIU ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_int ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -662,7 +662,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUUI ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJPanel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -684,7 +684,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -713,14 +713,14 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_RotateJDialog__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -753,14 +753,14 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_RotateJDialog__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -787,7 +787,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
@@ -829,7 +829,7 @@ f_RotateJDialog__m_initComponents_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 5756fbc3285c114cdeac 23 106 66 117 116 116 111 110 49 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_RotateJDialog__m_jButton1ActionPerformed_1__pO: ; jsig II>I
+f_RotateJDialog__m_jButton1ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -854,7 +854,7 @@ f_RotateJDialog__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hUU ; jsig III>I
+    call f_jm_put_2__hUU__xInteger_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -883,7 +883,7 @@ f_RotateJDialog__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hUU ; jsig III>I
+    call f_jm_put_2__hUU__xInteger_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1012,7 +1012,7 @@ f_RotateJDialog__s_main_1__pA: ; jsig I>I
     call f_RotateJDialog_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_EventQueue__s_invokeLater_1__hO ; jsig I>I
+    call f_EventQueue__s_invokeLater_1__hO__xARunnable ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1100,7 +1100,7 @@ f_RotateJDialog_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotateJDialog_1__m_actionPerformed_1__pO: ; jsig II>I
+f_RotateJDialog_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1108,7 +1108,7 @@ f_RotateJDialog_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RotateJDialog_1__u_jButton1ActionPerformed_1__hU ; jsig II>I
+    call f_RotateJDialog_1__u_jButton1ActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1221,7 +1221,7 @@ f_RotateJDialog_2__m_run_0: ; jsig I>I
     call f_RotateJDialog_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addWindowListener_1__hO ; jsig II>I
+    call f_jm_addWindowListener_1__hO__xWindowAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1323,7 +1323,7 @@ f_RotateJDialog_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotateJDialog_3__m_windowClosing_1__pO: ; jsig II>I
+f_RotateJDialog_3__m_windowClosing_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

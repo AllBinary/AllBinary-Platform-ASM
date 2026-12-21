@@ -170,7 +170,7 @@ f_RemoveActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push qword [rbp+16]
     call f_GridLayout__new_0 ; jsig >I
     push rax
-    call f_RemoveActionScriptItemJPanel__u_setLayout_1__hO ; jsig II>I
+    call f_RemoveActionScriptItemJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -211,7 +211,7 @@ f_RemoveActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     call f_RemoveActionScriptItemJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -249,7 +249,7 @@ f_RemoveActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     ret
 ; jstr 0d55421521acc18bd3cf 29 71 101 110 101 114 105 99 80 114 111 102 105 108 101 65 99 116 105 111 110 32 119 97 115 32 110 117 108 108
 ; jstr 592386a8cd757bd91aaf 28 114 101 109 111 118 101 74 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO: ; jsig II>I
+f_RemoveActionScriptItemJPanel__m_removeJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -424,7 +424,7 @@ f_RemoveActionScriptItemJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -432,7 +432,7 @@ f_RemoveActionScriptItemJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU ; jsig II>I
+    call f_RemoveActionScriptItemJPanel_1__u_removeJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

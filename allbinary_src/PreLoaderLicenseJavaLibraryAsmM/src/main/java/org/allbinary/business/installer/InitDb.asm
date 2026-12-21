@@ -279,7 +279,7 @@ f_InitDb__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitDb__m_setHelper_1__pO: ; jsig II>I
+f_InitDb__m_setHelper_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -313,13 +313,13 @@ f_InitDb__m_getHelper_0: ; jsig I>I
 f_InitDb__m_getHostName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_InitDb__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -368,6 +368,17 @@ f_InitDb__m_getHostName_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -378,29 +389,29 @@ f_InitDb__m_getHostName_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -411,13 +422,13 @@ f_InitDb__m_getHostName_0: ; jsig I>I
 f_InitDb__m_addUsers_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_InitDb__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -468,6 +479,17 @@ f_InitDb__m_addUsers_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -478,29 +500,29 @@ f_InitDb__m_addUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -511,13 +533,13 @@ f_InitDb__m_addUsers_0: ; jsig I>I
 f_InitDb__m_addDatabases_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_InitDb__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -568,6 +590,17 @@ f_InitDb__m_addDatabases_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -578,29 +611,29 @@ f_InitDb__m_addDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -611,13 +644,13 @@ f_InitDb__m_addDatabases_0: ; jsig I>I
 f_InitDb__m_addTables_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_InitDb__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -668,6 +701,17 @@ f_InitDb__m_addTables_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -678,29 +722,29 @@ f_InitDb__m_addTables_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -711,13 +755,13 @@ f_InitDb__m_addTables_0: ; jsig I>I
 f_InitDb__m_useTemporaryMainPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_InitDb__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -768,6 +812,17 @@ f_InitDb__m_useTemporaryMainPath_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -778,29 +833,29 @@ f_InitDb__m_useTemporaryMainPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -811,13 +866,13 @@ f_InitDb__m_useTemporaryMainPath_0: ; jsig I>I
 f_InitDb__m_useNormalMainPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_InitDb__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -868,6 +923,17 @@ f_InitDb__m_useNormalMainPath_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -878,29 +944,29 @@ f_InitDb__m_useNormalMainPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax

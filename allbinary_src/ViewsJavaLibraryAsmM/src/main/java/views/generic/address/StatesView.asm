@@ -137,10 +137,10 @@ f_StatesView__new_0: ; jsig >I
     ret
 ; jstr bf296107bbb32ab0b081 10 115 116 97 116 101 115 46 116 120 116
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
+f_StatesView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -226,10 +226,10 @@ f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
     call f_StreetAddressData__sget_STATE ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,6 +252,17 @@ f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L0
 .L9:
     mov rax, [rbp-16]
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -262,15 +273,15 @@ f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -285,7 +296,7 @@ f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+24]
     call f_StatesView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -303,23 +314,9 @@ f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, 0
-    jmp .ret
-.L11:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -330,6 +327,20 @@ f_StatesView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, 0
+    jmp .ret
+.L12:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

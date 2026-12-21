@@ -104,7 +104,7 @@ f_ThemeComparator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ThemeComparator__m_compare_2__pOO: ; jsig III>I
+f_ThemeComparator__m_compare_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

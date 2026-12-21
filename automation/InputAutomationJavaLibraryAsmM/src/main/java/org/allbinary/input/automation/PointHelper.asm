@@ -141,14 +141,8 @@ f_PointHelper__s_getCenterPoint_1__pO: ; jsig I>I
     call f_jm_getX_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jl2d ; jsig I>I
-    add rsp, 8
-    push rax
     push qword [rbp-8]
     call f_jm_getWidth_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jl2d ; jsig I>I
     add rsp, 8
     push rax
     call f_PointHelper__sget_two ; jsig >I
@@ -179,14 +173,8 @@ f_PointHelper__s_getCenterPoint_1__pO: ; jsig I>I
     call f_jm_getY_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jl2d ; jsig I>I
-    add rsp, 8
-    push rax
     push qword [rbp-8]
     call f_jm_getHeight_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jl2d ; jsig I>I
     add rsp, 8
     push rax
     call f_PointHelper__sget_two ; jsig >I

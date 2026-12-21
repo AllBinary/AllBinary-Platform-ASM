@@ -137,7 +137,7 @@ f_ServiceReferenceMap__m_isEmpty_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ServiceReferenceMap__m_containsKey_1__pO: ; jsig II>I
+f_ServiceReferenceMap__m_containsKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -152,7 +152,7 @@ f_ServiceReferenceMap__m_containsKey_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ServiceReferenceMap__m_containsValue_1__pO: ; jsig II>I
+f_ServiceReferenceMap__m_containsValue_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -167,7 +167,7 @@ f_ServiceReferenceMap__m_containsValue_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ServiceReferenceMap__m_get_1__pO: ; jsig II>I
+f_ServiceReferenceMap__m_get_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -178,7 +178,7 @@ f_ServiceReferenceMap__m_get_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getProperty_1__hO ; jsig II>I
+    call f_jm_getProperty_1__hO__xString ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -188,7 +188,7 @@ f_ServiceReferenceMap__m_get_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ServiceReferenceMap__m_put_2__pOO: ; jsig III>I
+f_ServiceReferenceMap__m_put_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -205,7 +205,7 @@ f_ServiceReferenceMap__m_put_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ServiceReferenceMap__m_remove_1__pO: ; jsig II>I
+f_ServiceReferenceMap__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -220,7 +220,7 @@ f_ServiceReferenceMap__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ServiceReferenceMap__m_putAll_1__pO: ; jsig II>I
+f_ServiceReferenceMap__m_putAll_1__pO__xMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

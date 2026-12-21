@@ -575,7 +575,7 @@ f_AffiliateSalesEntity__m_createTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AffiliateSalesEntity__m_update_1__pO: ; jsig II>I
+f_AffiliateSalesEntity__m_update_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -597,7 +597,7 @@ f_AffiliateSalesEntity__m_update_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_AbSqlBean__m_updateWhere_3__hSOO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -630,7 +630,7 @@ f_AffiliateSalesEntity__m_dropTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AffiliateSalesEntity__m_insert_1__pO: ; jsig II>I
+f_AffiliateSalesEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -638,7 +638,7 @@ f_AffiliateSalesEntity__m_insert_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

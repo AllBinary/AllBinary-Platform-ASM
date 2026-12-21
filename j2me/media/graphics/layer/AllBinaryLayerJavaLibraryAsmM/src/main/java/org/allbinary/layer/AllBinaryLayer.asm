@@ -598,6 +598,16 @@ f_AllBinaryLayer__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
+f_AllBinaryLayer__m_release_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
 f_AllBinaryLayer__m_getX2_0: ; jsig I>I
     push rbp
     mov rbp, rsp

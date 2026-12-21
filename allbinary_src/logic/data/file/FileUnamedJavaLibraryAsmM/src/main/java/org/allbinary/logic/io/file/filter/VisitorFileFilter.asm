@@ -113,14 +113,14 @@ f_VisitorFileFilter__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisitorFileFilter__m_accept_1__pO: ; jsig II>I
+f_VisitorFileFilter__m_accept_1__pO__xFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_FileWrapperUtil__s_wrapFile_1__hO ; jsig I>I
+    call f_FileWrapperUtil__s_wrapFile_1__hO__xFile ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -138,7 +138,7 @@ f_VisitorFileFilter__m_accept_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_booleanValue_0 ; jsig I>I
@@ -175,7 +175,7 @@ f_VisitorFileFilter__m_accept_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisitorFileFilter__m_accept_1__pO: ; jsig II>I
+f_VisitorFileFilter__m_accept_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -186,7 +186,7 @@ f_VisitorFileFilter__m_accept_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_booleanValue_0 ; jsig I>I

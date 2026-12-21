@@ -183,7 +183,7 @@ f_LapWidget__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LapWidget__m_update_1__pO: ; jsig II>I
+f_LapWidget__m_update_1__pO__xLapInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -311,7 +311,7 @@ f_LapWidget__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LapWidget__m_paint_1__pO: ; jsig II>I
+f_LapWidget__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

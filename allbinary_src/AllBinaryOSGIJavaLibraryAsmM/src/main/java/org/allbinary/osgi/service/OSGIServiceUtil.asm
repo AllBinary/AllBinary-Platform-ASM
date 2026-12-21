@@ -162,7 +162,7 @@ f_OSGIServiceUtil__new_0: ; jsig >I
 ; jstr 17db914505f70d5ebaa5 20 83 101 114 118 105 99 101 32 82 101 102 101 114 101 110 99 101 115 58 32
 ; jstr dc06652e49c3b5afdb03 23 103 101 116 83 101 114 118 105 99 101 115 79 98 106 101 99 116 86 101 99 116 111 114
 ; jstr 61cd190dd7a9d502da58 24 78 111 32 83 101 114 118 105 99 101 32 70 111 114 32 82 101 102 101 114 101 110 99 101
-f_OSGIServiceUtil__m_getServicesObjectVector_2__pOA: ; jsig III>I
+f_OSGIServiceUtil__m_getServicesObjectVector_2__pOA__xBundleContext_ServiceReferenceA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -287,7 +287,7 @@ f_OSGIServiceUtil__m_getServicesObjectVector_2__pOA: ; jsig III>I
     jz .L8
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_getService_1__hO ; jsig II>I
+    call f_jm_getService_1__hO__xServiceReference ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -331,7 +331,7 @@ f_OSGIServiceUtil__m_getServicesObjectVector_2__pOA: ; jsig III>I
 .L10:
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xOSGIServiceInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -113,7 +113,7 @@ f_Monitor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Monitor__m_compareTo_1__pO: ; jsig II>I
+f_Monitor__m_compareTo_1__pO__xHardwareComponentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

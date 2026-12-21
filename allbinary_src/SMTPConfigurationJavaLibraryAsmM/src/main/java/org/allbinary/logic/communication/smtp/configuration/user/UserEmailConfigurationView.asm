@@ -179,7 +179,7 @@ f_UserEmailConfigurationView__init_1: ; jsig II>I
     call f_UserEmailEventsConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNodeNoThrow_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -214,7 +214,7 @@ f_UserEmailConfigurationView__init_1: ; jsig II>I
     call f_jm_getUserEmailEventsConfigurationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setUserEmailEventsConfigurationInterface_1__hU ; jsig II>I
+    call f_jm_setUserEmailEventsConfigurationInterface_1__hU__xUserEmailEventsConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -342,7 +342,7 @@ f_UserEmailConfigurationView__m_getEmailConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEmailConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+f_UserEmailConfigurationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -383,7 +383,7 @@ f_UserEmailConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     call f_UserEmailConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -425,7 +425,7 @@ f_UserEmailConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .ret
 .L4:
     push qword [rbp-48]
-    call f_UserEmailEventsConfigurationView__new_1 ; jsig I>I
+    call f_UserEmailEventsConfigurationView__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -441,10 +441,10 @@ f_UserEmailConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-32]
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

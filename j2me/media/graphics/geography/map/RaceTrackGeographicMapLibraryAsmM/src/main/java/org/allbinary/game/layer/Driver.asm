@@ -259,7 +259,7 @@ f_Driver__m_getTurnSpeed_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Driver__m_setTurnSpeed_1__pO: ; jsig II>I
+f_Driver__m_setTurnSpeed_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -290,7 +290,7 @@ f_Driver__m_getTrackPathSelectionSkill_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Driver__m_setTrackPathSelectionSkill_1__pO: ; jsig II>I
+f_Driver__m_setTrackPathSelectionSkill_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -321,7 +321,7 @@ f_Driver__m_getAggression_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Driver__m_setAggression_1__pO: ; jsig II>I
+f_Driver__m_setAggression_1__pO__xAggression: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

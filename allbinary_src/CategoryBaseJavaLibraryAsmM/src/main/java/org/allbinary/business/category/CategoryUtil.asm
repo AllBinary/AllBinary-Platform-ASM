@@ -231,7 +231,7 @@ f_CategoryUtil__s_getNameFromNode_1__pO: ; jsig I>I
     test rax, rax
     jz .L5
     push qword [rbp-32]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     jmp .ret
 .L5:

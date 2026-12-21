@@ -103,7 +103,7 @@ f_StoreFrontInventoryStatistics__init_1: ; jsig II>I
 .L2:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_getItems_1__hO ; jsig II>I
+    call f_jm_getItems_1__hO__xStoreFrontInterface ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -179,7 +179,7 @@ f_StoreFrontInventoryStatistics__init_1: ; jsig II>I
     call f_jm_getNumber_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOf_1__hU__xString ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I

@@ -1143,7 +1143,7 @@ f_CanvasDom__init_1: ; jsig II>I
     call f_GraphicItemFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-216]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     push rax
     call f_CanvasDom__uset_graphicItemHashMap ; jsig II>I
@@ -1431,7 +1431,7 @@ f_CanvasDom__m_setWorkArea_2__pII: ; jsig III>I
     call f_IntegerDimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setDimension_1__hO ; jsig II>I
+    call f_jm_setDimension_1__hO__xIntegerDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1488,7 +1488,7 @@ f_CanvasDom__m_setGrid_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasDom__m_getPointNode_2__pOS: ; jsig III>I
+f_CanvasDom__m_getPointNode_2__pOS__xGPoint_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -1564,7 +1564,7 @@ f_CanvasDom__m_getPointNode_2__pOS: ; jsig III>I
 .L3:
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1617,7 +1617,7 @@ f_CanvasDom__m_getPointNode_2__pOS: ; jsig III>I
 .L6:
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1631,7 +1631,7 @@ f_CanvasDom__m_getPointNode_2__pOS: ; jsig III>I
 .L7:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1645,7 +1645,7 @@ f_CanvasDom__m_getPointNode_2__pOS: ; jsig III>I
 .L8:
     push qword [rbp-32]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1744,7 +1744,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L3:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1780,7 +1780,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
     call f_CanvasDom__uget_SIZE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPointNode_2__hUS ; jsig III>I
+    call f_jm_getPointNode_2__hUS__xGPoint_String ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -1840,7 +1840,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L7:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1897,7 +1897,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L10:
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1956,7 +1956,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L13:
     push qword [rbp-80]
     push qword [rbp-88]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1970,7 +1970,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L14:
     push qword [rbp-64]
     push qword [rbp-80]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2029,7 +2029,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L17:
     push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2043,7 +2043,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L18:
     push qword [rbp-64]
     push qword [rbp-96]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2110,7 +2110,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
     call f_jgetf_WIDTH ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createElement_1__hS ; jsig II>I
+    call f_jm_createElement_1__hU ; jsig II>I
     add rsp, 16
     mov [rbp-128], rax
     mov rax, [g_jexc]
@@ -2146,7 +2146,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L24:
     push qword [rbp-128]
     push qword [rbp-136]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2160,7 +2160,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L25:
     push qword [rbp-112]
     push qword [rbp-128]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2180,7 +2180,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
     call f_jgetf_HEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createElement_1__hS ; jsig II>I
+    call f_jm_createElement_1__hU ; jsig II>I
     add rsp, 16
     mov [rbp-144], rax
     mov rax, [g_jexc]
@@ -2216,7 +2216,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L28:
     push qword [rbp-144]
     push qword [rbp-152]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2230,7 +2230,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L29:
     push qword [rbp-112]
     push qword [rbp-144]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2244,7 +2244,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L30:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2258,7 +2258,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L31:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2272,7 +2272,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L32:
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2286,7 +2286,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L33:
     push qword [rbp-16]
     push qword [rbp-64]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2300,7 +2300,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L34:
     push qword [rbp-16]
     push qword [rbp-112]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2435,7 +2435,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
     call f_jm_toDom_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2462,7 +2462,7 @@ f_CanvasDom__m_toDom_0: ; jsig I>I
 .L46:
     push qword [rbp-16]
     push qword [rbp-160]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2497,7 +2497,7 @@ f_CanvasDom__m_getDimension_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasDom__m_setDimension_1__pO: ; jsig II>I
+f_CanvasDom__m_setDimension_1__pO__xIntegerDimension: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

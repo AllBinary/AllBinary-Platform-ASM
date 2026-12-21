@@ -371,7 +371,7 @@ f_CompoundContextTransformInfoObjectConfig__m_get_0: ; jsig I>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

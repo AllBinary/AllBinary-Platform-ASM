@@ -102,7 +102,7 @@ f_MultipartRequestParams__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_processMultipartRequest_1__hO ; jsig II>I
+    call f_jm_processMultipartRequest_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -179,7 +179,7 @@ f_MultipartRequestParams__init_b_1: ; jsig II>I
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_processMultipartRequest_1__hO ; jsig II>I
+    call f_jm_processMultipartRequest_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -251,7 +251,7 @@ f_MultipartRequestParams__m_setSpecial_0: ; jsig I>I
 ; jstr 20f8f4fb70115af7a1ea 25 112 114 111 99 101 115 115 77 117 108 116 105 112 97 114 116 82 101 113 117 101 115 116 40 41
 ; jstr 2d9492ed9136b77cc37b 16 83 104 111 117 108 100 32 78 111 116 32 79 99 99 117 114
 ; jstr 20f8f4fb70115af7a1ea 25 112 114 111 99 101 115 115 77 117 108 116 105 112 97 114 116 82 101 113 117 101 115 116 40 41
-f_MultipartRequestParams__m_processMultipartRequest_1__pO: ; jsig II>I
+f_MultipartRequestParams__m_processMultipartRequest_1__pO__xHttpServletRequest: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -275,7 +275,7 @@ f_MultipartRequestParams__m_processMultipartRequest_1__pO: ; jsig II>I
     call f_AbFileUploadFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getFileItemStreamList_1__hO ; jsig II>I
+    call f_jm_getFileItemStreamList_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -546,7 +546,7 @@ f_MultipartRequestParams__m_processMultipartRequest_1__pO: ; jsig II>I
 .L21:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_setMap_1__hO ; jsig II>I
+    call f_jm_setMap_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

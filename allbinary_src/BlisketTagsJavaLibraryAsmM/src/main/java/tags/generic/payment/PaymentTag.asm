@@ -111,7 +111,7 @@ f_PaymentTag__new_0: ; jsig >I
 f_PaymentTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 32
 .L1:
     push qword [rbp+16]
     call f_jlit_6981957c777918bbb6b2 ; jsig >I
@@ -269,8 +269,19 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_PaymentTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-8]
     jmp .ret
-    jmp .L12
+    jmp .L13
 .L11:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -288,13 +299,24 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+16]
     call f_PaymentTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    jmp .L0
+.L15:
+    mov rax, [rbp-16]
     jmp .ret
-    jmp .L14
-.L13:
+    jmp .L16
+.L14:
     call f_jlit_2a429857243b2311aced ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -321,16 +343,27 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     jmp .L0
-.L15:
-.L14:
-.L12:
+.L17:
+.L16:
+.L13:
 .L10:
 .L8:
     push qword [rbp+16]
     call f_StoreValidationTransformTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    jmp .L0
+.L18:
+    mov rax, [rbp-24]
     jmp .ret
 .L4:
     call f_jlit_f4a326b5ac1faccd1827 ; jsig >I
@@ -349,9 +382,9 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L19
     jmp .L0
-.L16:
+.L19:
     jmp .L0
     jmp .L1
 .L0:
@@ -361,21 +394,21 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L20
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L20:
     test rax, rax
-    jz .L18
+    jz .L21
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_PaymentTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -384,37 +417,37 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L22
     mov rax, 0
     jmp .ret
-.L19:
+.L22:
     push qword [rbp+16]
     call f_PaymentTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L20
-.L18:
+    jmp .L23
+.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L24
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L21:
+.L24:
     test rax, rax
-    jz .L22
+    jz .L25
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_PaymentTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -423,26 +456,26 @@ f_PaymentTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L26
     mov rax, 0
     jmp .ret
-.L23:
+.L26:
     push qword [rbp+16]
     call f_PaymentTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-.L22:
-.L20:
+.L25:
+.L23:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L27
     mov rax, 0
     jmp .ret
-.L24:
+.L27:
     mov rax, 0
     jmp .ret
     xor eax, eax

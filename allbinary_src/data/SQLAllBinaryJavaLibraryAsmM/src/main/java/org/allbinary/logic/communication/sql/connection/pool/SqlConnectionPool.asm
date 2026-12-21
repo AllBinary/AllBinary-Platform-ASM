@@ -790,7 +790,7 @@ f_SqlConnectionPool__m_get_1__pS: ; jsig II>I
     jz .L27
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xConnection ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -807,7 +807,7 @@ f_SqlConnectionPool__m_get_1__pS: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1101,7 +1101,7 @@ f_SqlConnectionPool__m_get_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SqlConnectionPool__m_add_2__pSO: ; jsig III>I
+f_SqlConnectionPool__m_add_2__pSO__xString_Connection: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1168,7 +1168,7 @@ f_SqlConnectionPool__m_add_2__pSO: ; jsig III>I
 .L3:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xConnection ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1225,7 +1225,7 @@ f_SqlConnectionPool__m_add_2__pSO: ; jsig III>I
 .L7:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xConnection ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1243,7 +1243,7 @@ f_SqlConnectionPool__m_add_2__pSO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

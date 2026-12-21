@@ -151,10 +151,10 @@ f_AdvertisementAreaView__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_AdvertisementAreaView__m_toXmlNode_1__pO: ; jsig II>I
+f_AdvertisementAreaView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -194,6 +194,169 @@ f_AdvertisementAreaView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L0
 .L3:
     mov rax, 0
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-32]
+    jmp .ret
+    jmp .L0
+    jmp .L1
+.L0:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L5:
+    test rax, rax
+    jz .L6
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
+    mov qword [g_jexc], 0
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_XSLLOGGINGERROR ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    push qword [rbp+24]
+    call f_AdvertisementAreaView__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_AdvertisementAreaView__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_FAILURE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_jlit_54c2c814e0bd60a822e1 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
+.L7:
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_AdvertisementAreaView__m_addDomNodeInterfaces_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_jm_addDomNodeInterface_1__hO__xDomNodeInterface ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 6080306ba09febb0f7cd 6 118 105 101 119 40 41
+f_AdvertisementAreaView__m_view_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 16
+.L1:
+    push qword [rbp+16]
+    call f_jm_addDomNodeInterfaces_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    push qword [rbp+16]
+    call f_HttpStoreComponentView__m_view_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -212,13 +375,13 @@ f_AdvertisementAreaView__m_toXmlNode_1__pO: ; jsig II>I
     test rax, rax
     jz .L5
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_XSLLOGGINGERROR ; jsig I>I
+    call f_jgetf_TAGHELPERERROR ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_contains_1__hU ; jsig II>I
@@ -228,24 +391,24 @@ f_AdvertisementAreaView__m_toXmlNode_1__pO: ; jsig II>I
     movzx eax, al
     test rax, rax
     jz .L6
-    push qword [rbp+24]
+    push qword [rbp+16]
     call f_AdvertisementAreaView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp+24]
+    push qword [rbp+16]
     call f_AdvertisementAreaView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_FAILURE ; jsig I>I
+    call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp+24]
-    call f_jlit_54c2c814e0bd60a822e1 ; jsig >I
+    push qword [rbp+16]
+    call f_jlit_6080306ba09febb0f7cd ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -259,7 +422,7 @@ f_AdvertisementAreaView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .ret
 .L7:
 .L6:
-    push qword [rbp-32]
+    push qword [rbp-16]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -283,147 +446,6 @@ f_AdvertisementAreaView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
-    mov rax, 0
-    jmp .ret
-    xor eax, eax
-.ret:
-    mov rsp, rbp
-    pop rbp
-    ret
-f_AdvertisementAreaView__m_addDomNodeInterfaces_0: ; jsig I>I
-    push rbp
-    mov rbp, rsp
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_jm_addDomNodeInterface_1__hO ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    xor eax, eax
-.ret:
-    mov rsp, rbp
-    pop rbp
-    ret
-; jstr 6080306ba09febb0f7cd 6 118 105 101 119 40 41
-f_AdvertisementAreaView__m_view_0: ; jsig I>I
-    push rbp
-    mov rbp, rsp
-    sub rsp, 8
-.L1:
-    push qword [rbp+16]
-    call f_jm_addDomNodeInterfaces_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp+16]
-    call f_HttpStoreComponentView__m_view_0 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L3:
-    test rax, rax
-    jz .L4
-    mov rax, [g_jexc]
-    mov [rbp-8], rax
-    mov qword [g_jexc], 0
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_TAGHELPERERROR ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    push qword [rbp+16]
-    call f_AdvertisementAreaView__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_AdvertisementAreaView__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_jlit_6080306ba09febb0f7cd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-8]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax

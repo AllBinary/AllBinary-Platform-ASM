@@ -144,7 +144,7 @@ f_TransformInfoHttpStoreNoManipulation__m_setObjectConfigFile_1__pS: ; jsig II>I
     call f_jm_getInstance_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setObjectConfigInterface_1__hU ; jsig II>I
+    call f_jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

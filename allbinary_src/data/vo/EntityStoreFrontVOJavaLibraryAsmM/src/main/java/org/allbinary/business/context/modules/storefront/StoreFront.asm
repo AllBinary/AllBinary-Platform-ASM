@@ -884,7 +884,7 @@ f_StoreFront__init_1: ; jsig II>I
     call f_jm_toHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getFormData_1__hU ; jsig II>I
+    call f_jm_getFormData_1__hU__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -949,7 +949,7 @@ f_StoreFront__init_1: ; jsig II>I
     call f_jm_getInstance_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setContextConfigurationInterface_1__hU ; jsig II>I
+    call f_jm_setContextConfigurationInterface_1__hU__xContextConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1023,7 +1023,7 @@ f_StoreFront__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1082,10 +1082,10 @@ f_StoreFront__init_b_1: ; jsig II>I
     call f_ContextConfigurationInterfaceFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setContextConfigurationInterface_1__hU ; jsig II>I
+    call f_jm_setContextConfigurationInterface_1__hU__xContextConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1191,7 +1191,7 @@ f_StoreFront__m_isColumn_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFront__m_createPath_2__pSO: ; jsig III>I
+f_StoreFront__m_createPath_2__pSO__xString_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1206,7 +1206,7 @@ f_StoreFront__m_createPath_2__pSO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_create_3__hSSO ; jsig IIII>I
+    call f_jm_create_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
@@ -1224,7 +1224,7 @@ f_StoreFront__m_createPath_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFront__m_createPath_3__pSSO: ; jsig IIII>I
+f_StoreFront__m_createPath_3__pSSO__xString_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1238,7 +1238,7 @@ f_StoreFront__m_createPath_3__pSSO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_create_3__hSSO ; jsig IIII>I
+    call f_jm_create_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
@@ -1256,7 +1256,7 @@ f_StoreFront__m_createPath_3__pSSO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFront__m_get_2__pSO: ; jsig III>I
+f_StoreFront__m_get_2__pSO__xString_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1271,7 +1271,7 @@ f_StoreFront__m_get_2__pSO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_create_3__hSSO ; jsig IIII>I
+    call f_jm_create_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0
@@ -1281,7 +1281,7 @@ f_StoreFront__m_get_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFront__m_create_3__pSSO: ; jsig IIII>I
+f_StoreFront__m_create_3__pSSO__xString_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1357,7 +1357,7 @@ f_StoreFront__m_create_3__pSSO: ; jsig IIII>I
     pop rbp
     ret
 ; jstr 023e68d58c2f941e28e2 9 32 80 114 111 100 117 99 116 115
-f_StoreFront__m_getFormData_1__pO: ; jsig II>I
+f_StoreFront__m_getFormData_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1445,7 +1445,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_2__hSO ; jsig III>I
+    call f_jm_createPath_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     push rax
     call f_StoreFront__uset_homeHostNamePath ; jsig II>I
@@ -1488,7 +1488,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_2__hSO ; jsig III>I
+    call f_jm_createPath_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     push rax
     call f_StoreFront__uset_hostNamePath ; jsig II>I
@@ -1531,7 +1531,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_2__hSO ; jsig III>I
+    call f_jm_createPath_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     push rax
     call f_StoreFront__uset_testHomeHostNamePath ; jsig II>I
@@ -1574,7 +1574,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_2__hSO ; jsig III>I
+    call f_jm_createPath_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     push rax
     call f_StoreFront__uset_testHostNamePath ; jsig II>I
@@ -1598,7 +1598,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_3__hSSO ; jsig IIII>I
+    call f_jm_createPath_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     push rax
     call f_StoreFront__uset_imagePath ; jsig II>I
@@ -1633,7 +1633,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_3__hSSO ; jsig IIII>I
+    call f_jm_createPath_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     push rax
     call f_StoreFront__uset_staticPath ; jsig II>I
@@ -1657,7 +1657,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_3__hSSO ; jsig IIII>I
+    call f_jm_createPath_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     push rax
     call f_StoreFront__uset_categoryPath ; jsig II>I
@@ -1784,7 +1784,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_2__hSO ; jsig III>I
+    call f_jm_createPath_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     push rax
     call f_StoreFront__uset_ftpPath ; jsig II>I
@@ -1869,7 +1869,7 @@ f_StoreFront__m_getFormData_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_createPath_2__hSO ; jsig III>I
+    call f_jm_createPath_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     push rax
     call f_StoreFront__uset_testFtpPath ; jsig II>I
@@ -3031,7 +3031,7 @@ f_StoreFront__m_nameValidationInfo_0: ; jsig I>I
 f_StoreFront__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
@@ -3060,10 +3060,7 @@ f_StoreFront__m_validationInfo_0: ; jsig I>I
     call f_jm_nameValidationInfo_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4595,6 +4592,17 @@ f_StoreFront__m_validationInfo_0: ; jsig I>I
     push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L63
+    jmp .L0
+.L63:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -4605,15 +4613,15 @@ f_StoreFront__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L63
+    jz .L64
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L63:
+.L64:
     test rax, rax
-    jz .L64
+    jz .L65
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -4628,7 +4636,7 @@ f_StoreFront__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L65
+    jz .L66
     push qword [rbp+16]
     call f_StoreFront__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -4644,26 +4652,9 @@ f_StoreFront__m_validationInfo_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L66
-    mov rax, 0
-    jmp .ret
-.L66:
-.L65:
-    call f_jlit_131cb1af1cee80bec676 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L64:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -4674,6 +4665,23 @@ f_StoreFront__m_validationInfo_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L67:
+.L66:
+    call f_jlit_131cb1af1cee80bec676 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L65:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L68
+    mov rax, 0
+    jmp .ret
+.L68:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -5119,7 +5127,7 @@ f_StoreFront__m_getInventoryControl_0: ; jsig I>I
 f_StoreFront__m_getSubStores_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_CommonSeps__s_getInstance_0 ; jsig >I
     push rax
@@ -5145,7 +5153,7 @@ f_StoreFront__m_getSubStores_0: ; jsig I>I
     push rax
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -5158,6 +5166,17 @@ f_StoreFront__m_getSubStores_0: ; jsig I>I
     jmp .L0
 .L3:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -5168,30 +5187,19 @@ f_StoreFront__m_getSubStores_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
-    test rax, rax
-    jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-24]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L5:
     test rax, rax
     jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
+    mov rax, [g_jexc]
+    mov [rbp-32], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-32]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -5202,6 +5210,17 @@ f_StoreFront__m_getSubStores_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -6060,7 +6079,7 @@ f_StoreFront__m_createDirectories_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -6093,7 +6112,7 @@ f_StoreFront__m_createDirectories_0: ; jsig I>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -6126,7 +6145,7 @@ f_StoreFront__m_createDirectories_0: ; jsig I>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -6516,7 +6535,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -6587,7 +6606,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     test rax, rax
     jz .L26
     push qword [rbp-48]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -6627,7 +6646,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     push qword [rbp-56]
     push qword [rbp-8]
     push qword [rbp-88]
-    call f_jm_installViews_4__hOOII ; jsig IIIII>I
+    call f_jm_installViews_4__hOOII__xAbPath_AbPath_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6667,7 +6686,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_installViews_4__hOOII ; jsig IIIII>I
+    call f_jm_installViews_4__hOOII__xAbPath_AbPath_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6687,7 +6706,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     push qword [rbp-56]
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_installViews_4__hOOII ; jsig IIIII>I
+    call f_jm_installViews_4__hOOII__xAbPath_AbPath_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6727,7 +6746,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_installResources_3__hOII ; jsig IIII>I
+    call f_jm_installResources_3__hOII__xAbPath_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6756,7 +6775,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_installMedia_3__hOII ; jsig IIII>I
+    call f_jm_installMedia_3__hOII__xAbPath_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6864,7 +6883,7 @@ f_StoreFront__m_install_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFront__m_installViews_4__pOOII: ; jsig IIIII>I
+f_StoreFront__m_installViews_4__pOOII__xAbPath_AbPath_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -6884,7 +6903,7 @@ f_StoreFront__m_installViews_4__pOOII: ; jsig IIIII>I
     push 0
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_copyDirectoryPortion_6__hOOZZII ; jsig IIIIIII>I
+    call f_jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6904,7 +6923,7 @@ f_StoreFront__m_installViews_4__pOOII: ; jsig IIIII>I
     pop rbp
     ret
 ; jstr fe4edfa3f17ef5f22553 9 82 101 115 111 117 114 99 101 115
-f_StoreFront__m_installResources_3__pOII: ; jsig IIII>I
+f_StoreFront__m_installResources_3__pOII__xAbPath_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -7057,10 +7076,7 @@ f_StoreFront__m_installResources_3__pOII: ; jsig IIII>I
     call f_jm_getCurrentHomeHostNamePath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7095,10 +7111,7 @@ f_StoreFront__m_installResources_3__pOII: ; jsig IIII>I
     call f_jm_getCategoryPath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7140,7 +7153,7 @@ f_StoreFront__m_installResources_3__pOII: ; jsig IIII>I
     push 0
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_copyDirectoryPortion_6__hOOZZII ; jsig IIIIIII>I
+    call f_jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7160,7 +7173,7 @@ f_StoreFront__m_installResources_3__pOII: ; jsig IIII>I
     pop rbp
     ret
 ; jstr 3ad3fbb45ca42a197770 6 105 109 97 103 101 115
-f_StoreFront__m_installMedia_3__pOII: ; jsig IIII>I
+f_StoreFront__m_installMedia_3__pOII__xAbPath_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -7331,7 +7344,7 @@ f_StoreFront__m_installMedia_3__pOII: ; jsig IIII>I
     push 0
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_copyDirectoryPortion_6__hOOZZII ; jsig IIIIIII>I
+    call f_jm_copyDirectoryPortion_6__hOOZZII__xAbPath_AbPath_boolean_boolean_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -8598,7 +8611,7 @@ f_StoreFront__m_getContextConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFront__m_setContextConfigurationInterface_1__pO: ; jsig II>I
+f_StoreFront__m_setContextConfigurationInterface_1__pO__xContextConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -191,7 +191,7 @@ f_CommandUriAction__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandUriAction__m_add_2__pOS: ; jsig III>I
+f_CommandUriAction__m_add_2__pOS__xCommand_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -205,7 +205,7 @@ f_CommandUriAction__m_add_2__pOS: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hOS ; jsig III>I
+    call f_jm_put_2__hOS__xCommand_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -224,7 +224,7 @@ f_CommandUriAction__m_add_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandUriAction__m_process_1__pO: ; jsig II>I
+f_CommandUriAction__m_process_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -300,7 +300,7 @@ f_CommandUriAction__m_process_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CommandUriAction__m_getIntent_1__pO: ; jsig II>I
+f_CommandUriAction__m_getIntent_1__pO__xCommand: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -311,7 +311,7 @@ f_CommandUriAction__m_getIntent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

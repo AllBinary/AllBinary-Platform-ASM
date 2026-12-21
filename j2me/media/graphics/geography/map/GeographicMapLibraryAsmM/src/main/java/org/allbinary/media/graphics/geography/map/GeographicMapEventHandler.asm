@@ -159,7 +159,7 @@ f_GeographicMapEventHandler__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapEventHandler__m_addListener_1__pO: ; jsig II>I
+f_GeographicMapEventHandler__m_addListener_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -244,7 +244,7 @@ f_GeographicMapEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_GeographicMapEventHandler__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

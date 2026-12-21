@@ -146,7 +146,7 @@ f_RTSLayerInfoPaintable__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerInfoPaintable__m_paint_1__pO: ; jsig II>I
+f_RTSLayerInfoPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -176,7 +176,7 @@ f_RTSLayerInfoPaintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO: ; jsig II>I
+f_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO__xInitUpdatePaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -193,7 +193,7 @@ f_RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO: ; jsig II>I
+f_RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO__xSelectionHudPaintable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

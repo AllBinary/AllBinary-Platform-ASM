@@ -128,7 +128,7 @@ f_PGUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI: ; jsig IIIIIIIIIIIII>I
+f_PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int: ; jsig IIIIIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 192

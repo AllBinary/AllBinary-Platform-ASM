@@ -174,7 +174,7 @@ f_BasicProfileActionScriptOutput__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicProfileActionScriptOutput__m_toXmlNode_1__pO: ; jsig II>I
+f_BasicProfileActionScriptOutput__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

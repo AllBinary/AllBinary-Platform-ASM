@@ -122,7 +122,7 @@ f_UpgradeDowngradeTouchButtonsBuilder__new_0: ; jsig >I
 f_UpgradeDowngradeTouchButtonsBuilder__m_getList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 72
 .L1:
     push qword [rbp+16]
     call f_UpgradeDowngradeTouchButtonsBuilder__uget_logUtil ; jsig I>I
@@ -345,6 +345,17 @@ f_UpgradeDowngradeTouchButtonsBuilder__m_getList_0: ; jsig I>I
 .L13:
 .L8:
     mov rax, [rbp-8]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    jmp .L0
+.L14:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -355,15 +366,15 @@ f_UpgradeDowngradeTouchButtonsBuilder__m_getList_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L14:
+.L15:
     test rax, rax
-    jz .L15
+    jz .L16
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_UpgradeDowngradeTouchButtonsBuilder__uget_logUtil ; jsig I>I
@@ -384,25 +395,9 @@ f_UpgradeDowngradeTouchButtonsBuilder__m_getList_0: ; jsig I>I
     call f_jgetf_CONSTRUCTOR ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, 0
-    jmp .ret
-.L16:
-    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jm_getImmutableInstance_0 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L15:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -413,6 +408,22 @@ f_UpgradeDowngradeTouchButtonsBuilder__m_getList_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L17:
+    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_getImmutableInstance_0 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L16:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    mov rax, 0
+    jmp .ret
+.L18:
     mov rax, 0
     jmp .ret
     xor eax, eax

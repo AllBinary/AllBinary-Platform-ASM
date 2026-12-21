@@ -173,7 +173,7 @@ f_WaypointCellPositionHistory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_add_2__pOO: ; jsig III>I
+f_WaypointCellPositionHistory__m_add_2__pOO__xCellPosition_AllBinaryLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -222,7 +222,7 @@ f_WaypointCellPositionHistory__m_add_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_addList_2__pOO: ; jsig III>I
+f_WaypointCellPositionHistory__m_addList_2__pOO__xBasicArrayList_AllBinaryLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -305,7 +305,7 @@ f_WaypointCellPositionHistory__m_addList_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_remove_1__pO: ; jsig II>I
+f_WaypointCellPositionHistory__m_remove_1__pO__xCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -381,7 +381,7 @@ f_WaypointCellPositionHistory__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_removeLayer_1__pO: ; jsig II>I
+f_WaypointCellPositionHistory__m_removeLayer_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -521,7 +521,7 @@ f_WaypointCellPositionHistory__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO: ; jsig II>I
+f_WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO__xCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -542,7 +542,7 @@ f_WaypointCellPositionHistory__m_isCellPositionWithDrop_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO: ; jsig II>I
+f_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -623,7 +623,7 @@ f_WaypointCellPositionHistory__m_anyCellPositionWithDrop_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointCellPositionHistory__m_getLayerInterface_1__pO: ; jsig II>I
+f_WaypointCellPositionHistory__m_getLayerInterface_1__pO__xCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

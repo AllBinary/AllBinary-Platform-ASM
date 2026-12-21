@@ -153,7 +153,7 @@ f_RemoteHighScoresProcessor__new_0: ; jsig >I
 ; jstr 830ce39b01dc554cf199 33 66 101 103 105 110 32 82 101 109 111 116 101 32 72 105 103 104 83 99 111 114 101 115 32 82 101 116 114 105 101 118 97 108
 ; jstr f8b0040c0594cb955c48 24 104 105 103 104 115 99 111 114 101 115 115 101 114 118 105 99 101 115 115 108 46 112 104 112
 ; jstr 4e829c1ddf92c5652dc1 25 72 105 103 104 83 99 111 114 101 115 83 101 114 118 105 99 101 46 112 114 111 99 101 115 115
-f_RemoteHighScoresProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_RemoteHighScoresProcessor__m_process_3__pOOO__xRemoteHighScores_AbeClientInformationInterface_GameInfo: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -225,7 +225,7 @@ f_RemoteHighScoresProcessor__m_process_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_putAll_2__hUO ; jsig III>I
+    call f_jm_putAll_2__hUO__xABHashtable_ABHashtable ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -386,7 +386,7 @@ f_RemoteHighScoresProcessor__m_process_3__pOOO: ; jsig IIII>I
 .L10:
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

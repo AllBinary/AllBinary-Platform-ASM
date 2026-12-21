@@ -124,7 +124,7 @@ f_ShippingAddressTag__new_0: ; jsig >I
 f_ShippingAddressTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -558,6 +558,17 @@ f_ShippingAddressTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_StoreValidationTransformTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    jmp .L0
+.L32:
+    mov rax, [rbp-8]
     jmp .ret
 .L2:
     call f_jlit_f4a326b5ac1faccd1827 ; jsig >I
@@ -576,9 +587,9 @@ f_ShippingAddressTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L33
     jmp .L0
-.L32:
+.L33:
     jmp .L0
     jmp .L1
 .L0:
@@ -588,21 +599,21 @@ f_ShippingAddressTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L34
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L33:
+.L34:
     test rax, rax
-    jz .L34
+    jz .L35
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_ShippingAddressTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -611,55 +622,39 @@ f_ShippingAddressTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     mov rax, 0
     jmp .ret
-.L35:
+.L36:
     push qword [rbp+16]
     call f_ShippingAddressTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L36
-.L34:
+    jmp .L37
+.L35:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L38
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L37:
+.L38:
     test rax, rax
-    jz .L38
+    jz .L39
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_ShippingAddressTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L39
-    mov rax, 0
-    jmp .ret
-.L39:
-    push qword [rbp+16]
-    call f_ShippingAddressTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L38:
-.L36:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -670,6 +665,22 @@ f_ShippingAddressTag__m_doStartTag_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L40:
+    push qword [rbp+16]
+    call f_ShippingAddressTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L39:
+.L37:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L41
+    mov rax, 0
+    jmp .ret
+.L41:
     mov rax, 0
     jmp .ret
     xor eax, eax

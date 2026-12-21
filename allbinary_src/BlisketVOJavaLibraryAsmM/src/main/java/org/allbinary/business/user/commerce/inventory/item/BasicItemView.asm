@@ -166,7 +166,7 @@ f_BasicItemView__new_2: ; jsig II>I
     pop rbp
     ret
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_BasicItemView__m_toXmlNode_1__pO: ; jsig II>I
+f_BasicItemView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -411,10 +411,10 @@ f_BasicItemView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -455,7 +455,7 @@ f_BasicItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -470,7 +470,7 @@ f_BasicItemView__m_toXmlNode_1__pO: ; jsig II>I
 .L18:
     push qword [rbp-48]
     push qword [rbp-104]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -549,7 +549,7 @@ f_BasicItemView__m_toXmlNode_1__pO: ; jsig II>I
 .L25:
     push qword [rbp-128]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-136], rax
     mov rax, [g_jexc]
@@ -563,7 +563,7 @@ f_BasicItemView__m_toXmlNode_1__pO: ; jsig II>I
 .L26:
     push qword [rbp-48]
     push qword [rbp-136]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

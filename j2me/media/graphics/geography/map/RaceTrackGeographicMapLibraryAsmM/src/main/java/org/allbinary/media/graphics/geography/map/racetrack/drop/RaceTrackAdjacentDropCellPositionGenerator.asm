@@ -489,7 +489,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_getFirstNonRoadAdjacentCellPosit
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
+f_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -538,7 +538,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
+f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -941,10 +941,7 @@ f_RaceTrackAdjacentDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
 .L24:
     push qword [rbp-8]
     push qword [rbp-96]
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

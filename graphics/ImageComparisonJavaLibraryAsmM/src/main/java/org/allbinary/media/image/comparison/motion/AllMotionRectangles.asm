@@ -107,7 +107,7 @@ f_AllMotionRectangles__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_createMotionRectangles_1__hO ; jsig II>I
+    call f_jm_createMotionRectangles_1__hO__xImageComparisonResult ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -157,7 +157,7 @@ f_AllMotionRectangles__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllMotionRectangles__m_createMotionRectangles_1__pO: ; jsig II>I
+f_AllMotionRectangles__m_createMotionRectangles_1__pO__xImageComparisonResult: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -238,7 +238,7 @@ f_AllMotionRectangles__m_createMotionRectangles_1__pO: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_jm_addPixelDeltaToAMotionRectangle_1__hO ; jsig II>I
+    call f_jm_addPixelDeltaToAMotionRectangle_1__hO__xPixelDelta ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -268,7 +268,7 @@ f_AllMotionRectangles__m_createMotionRectangles_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO: ; jsig II>I
+f_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO__xPixelDelta: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -350,7 +350,7 @@ f_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO: ; jsig II
     push qword [rbp+24]
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO ; jsig III>I
+    call f_AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -526,7 +526,7 @@ f_AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO: ; jsig II
     mov rsp, rbp
     pop rbp
     ret
-f_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO: ; jsig II>I
+f_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO__xPixelDelta: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -534,7 +534,7 @@ f_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO ; jsig II>I
+    call f_AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO__xPixelDelta ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -592,7 +592,7 @@ f_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPixelDelta ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -609,7 +609,7 @@ f_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMotionRectangle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -630,7 +630,7 @@ f_AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 4a4a10b8bffd8e3557a0 22 80 105 120 101 108 65 98 111 118 101 84 104 101 82 101 99 116 97 110 103 108 101
-f_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO: ; jsig III>I
+f_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -720,7 +720,7 @@ f_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO: ; jsig II
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO ; jsig III>I
+    call f_jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO__xMotionRectangle_PixelDelta ; jsig III>I
     add rsp, 24
     jmp .ret
 .L3:
@@ -733,7 +733,7 @@ f_AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO: ; jsig II
     mov rsp, rbp
     pop rbp
     ret
-f_AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO: ; jsig III>I
+f_AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO__xMotionRectangle_PixelDelta: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

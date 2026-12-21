@@ -280,7 +280,7 @@ f_ImageUtil__m_create_2__pII: ; jsig III>I
     push qword [rbp-16]
     call f_Transparency__sget_TRANSLUCENT ; jsig >I
     push rax
-    call f_jm_createCompatibleImage_3__hIIU ; jsig IIII>I
+    call f_jm_createCompatibleImage_3__hIII ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0
@@ -290,7 +290,7 @@ f_ImageUtil__m_create_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImageForResize_3__pAIZ: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImageForResize_3__pAIZ__xBufferedImageA_int_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -416,7 +416,7 @@ f_ImageUtil__m_createBufferedImageForResize_3__pAIZ: ; jsig IIII>I
     push qword [rbp-72]
     push qword [rbp-80]
     push qword [rbp-24]
-    call f_jm_createBufferedImage_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jr_aset ; jsig III>I
@@ -451,7 +451,7 @@ f_ImageUtil__m_createBufferedImageForResize_3__pAIZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage2_3__pADZ: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImage2_3__pADZ__xBufferedImageA_float_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -593,7 +593,7 @@ f_ImageUtil__m_createBufferedImage2_3__pADZ: ; jsig IIII>I
     push qword [rbp-72]
     push qword [rbp-80]
     push qword [rbp-24]
-    call f_jm_createBufferedImage_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jr_aset ; jsig III>I
@@ -628,7 +628,7 @@ f_ImageUtil__m_createBufferedImage2_3__pADZ: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage3_4__pAIIZ: ; jsig IIIII>I
+f_ImageUtil__m_createBufferedImage3_4__pAIIZ__xBufferedImageA_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -735,7 +735,7 @@ f_ImageUtil__m_createBufferedImage3_4__pAIIZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImageForSave_3__pOII: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImageForSave_3__pOII__xBufferedImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -750,7 +750,7 @@ f_ImageUtil__m_createBufferedImageForSave_3__pOII: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 1
-    call f_jm_createBufferedImage_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -760,7 +760,7 @@ f_ImageUtil__m_createBufferedImageForSave_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImage_4__pOIIZ: ; jsig IIIII>I
+f_ImageUtil__m_createBufferedImage_4__pOIIZ__xBufferedImage_int_int_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -778,7 +778,7 @@ f_ImageUtil__m_createBufferedImage_4__pOIIZ: ; jsig IIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push 0
-    call f_jm_createBufferedImageAllowTranslate_5__hOIIZZ ; jsig IIIIII>I
+    call f_jm_createBufferedImageAllowTranslate_5__hOIIZZ__xBufferedImage_int_int_boolean_boolean ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0
@@ -788,7 +788,7 @@ f_ImageUtil__m_createBufferedImage_4__pOIIZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ: ; jsig IIIIII>I
+f_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ__xBufferedImage_int_int_boolean_boolean: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 144
@@ -984,7 +984,7 @@ f_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ: ; jsig IIIIII>I
     push qword [rbp-144]
     push qword [rbp-8]
     push qword [rbp-112]
-    call f_jm_drawRenderedImage_2__hOO ; jsig III>I
+    call f_jm_drawRenderedImage_2__hOO__xBufferedImage_AffineTransform ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1005,7 +1005,7 @@ f_ImageUtil__m_createBufferedImageAllowTranslate_5__pOIIZZ: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII: ; jsig IIII>I
+f_ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII__xBufferedImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -1172,7 +1172,7 @@ f_ImageUtil__m_createBufferedImageWithLargerCanvas_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_convertToBufferedImage_1__pO: ; jsig II>I
+f_ImageUtil__m_convertToBufferedImage_1__pO__xjava_awt_Image: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1269,7 +1269,7 @@ f_ImageUtil__m_convertToBufferedImage_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUtil__m_getBufferedImage_1__pO: ; jsig II>I
+f_ImageUtil__m_getBufferedImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1331,7 +1331,7 @@ f_ImageUtil__m_getBufferedImage_1__pO: ; jsig II>I
     ret
 ; jstr c16732044176892d0c50 16 32 66 117 102 102 101 114 101 100 73 109 97 103 101 32 45
 ; jstr 0af29f8e15d2fad53033 7 32 84 121 112 101 58 32
-f_ImageUtil__m_toString_1__pO: ; jsig II>I
+f_ImageUtil__m_toString_1__pO__xBufferedImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

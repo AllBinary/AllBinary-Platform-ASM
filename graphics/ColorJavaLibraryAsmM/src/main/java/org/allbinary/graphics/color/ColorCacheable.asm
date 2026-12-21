@@ -161,7 +161,7 @@ f_ColorCacheable__m_getColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorCacheable__m_setColor_1__pO: ; jsig II>I
+f_ColorCacheable__m_setColor_1__pO__xColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

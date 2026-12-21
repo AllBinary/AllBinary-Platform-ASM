@@ -770,7 +770,7 @@ f_NullVehicleLayer__m_getRotationAnimationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullVehicleLayer__m_setRotationAnimationInterface_1__pO: ; jsig II>I
+f_NullVehicleLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -941,7 +941,7 @@ f_NullVehicleLayer__m_getGeographicMapCellHistoryArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA: ; jsig II>I
+f_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA__xGeographicMapCellHistoryA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -968,7 +968,7 @@ f_NullVehicleLayer__m_setGeographicMapCellHistoryArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullVehicleLayer__m_paint_1__pO: ; jsig II>I
+f_NullVehicleLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -981,7 +981,7 @@ f_NullVehicleLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullVehicleLayer__m_paintThreed_1__pO: ; jsig II>I
+f_NullVehicleLayer__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

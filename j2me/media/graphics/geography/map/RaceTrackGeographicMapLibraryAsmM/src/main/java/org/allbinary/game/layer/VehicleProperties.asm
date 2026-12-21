@@ -134,7 +134,7 @@ f_VehicleProperties__m_getVehicleFrictionProperties_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VehicleProperties__m_setVehicleFrictionProperties_1__pO: ; jsig II>I
+f_VehicleProperties__m_setVehicleFrictionProperties_1__pO__xVehicleFrictionProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

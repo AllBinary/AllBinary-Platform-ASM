@@ -247,7 +247,7 @@ f_PathFindingNodeCost__m_getPathFindingNodeCostInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO: ; jsig II>I
+f_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO__xPathFindingNodeCostInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -264,7 +264,7 @@ f_PathFindingNodeCost__m_setPathFindingNodeCostInfo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingNodeCost__m_compareTo_1__pO: ; jsig II>I
+f_PathFindingNodeCost__m_compareTo_1__pO__xPathFindingNodeCost: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -307,7 +307,10 @@ f_PathFindingNodeCost__m_toString_0: ; jsig I>I
 .L0:
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

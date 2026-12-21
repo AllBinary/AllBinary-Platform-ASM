@@ -160,17 +160,17 @@ f_PaymentProcessorInterfaceFactory__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr dd075ff39573b8bbebac 39 69 114 114 111 114 32 71 101 116 116 105 110 103 32 80 97 121 109 101 110 116 80 114 111 99 101 115 115 111 114 73 110 116 101 114 102 97 99 101
-f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
+f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
     call f_PaymentTransactionInterfaceRequestFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xTransformInfoInterface ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -242,8 +242,19 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     push qword [rbp-40]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xTransformInfoInterface_PaymentTransactionInterface ; jsig III>I
     add rsp, 24
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-48]
     jmp .ret
 .L4:
     call f_jlit_dd075ff39573b8bbebac ; jsig >I
@@ -262,9 +273,9 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     jmp .L0
-.L7:
+.L8:
     jmp .L0
     jmp .L1
 .L0:
@@ -274,15 +285,15 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -297,35 +308,9 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp+24]
-    call f_PaymentProcessorInterfaceFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    push qword [rbp-56]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -336,10 +321,22 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L12:
-.L10:
-    push qword [rbp-48]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+24]
+    call f_PaymentProcessorInterfaceFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp-64]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -350,7 +347,10 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L13:
-.L9:
+.L11:
+    push qword [rbp-56]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -361,6 +361,17 @@ f_PaymentProcessorInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L14:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

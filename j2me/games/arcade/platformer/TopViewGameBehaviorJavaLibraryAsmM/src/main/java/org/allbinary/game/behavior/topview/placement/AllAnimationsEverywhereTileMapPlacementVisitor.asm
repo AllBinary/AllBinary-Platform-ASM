@@ -103,7 +103,7 @@ f_AllAnimationsEverywhereTileMapPlacementVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA: ; jsig III>I
+f_AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

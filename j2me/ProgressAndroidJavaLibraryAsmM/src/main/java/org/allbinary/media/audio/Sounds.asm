@@ -432,7 +432,10 @@ f_Sounds__m_init_0: ; jsig I>I
 .L18:
     push qword [rbp-56]
     push qword [rbp-80]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

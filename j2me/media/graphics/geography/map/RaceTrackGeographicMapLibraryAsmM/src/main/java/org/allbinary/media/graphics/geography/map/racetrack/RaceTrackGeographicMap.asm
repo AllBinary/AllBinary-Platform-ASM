@@ -184,7 +184,7 @@ f_RaceTrackGeographicMap__m_getCustomMapGenerator_0: ; jsig I>I
 ; jstr deacf8b85b939fc310f7 9 32 110 111 116 32 105 110 58 32
 ; jstr 0ec93f33dafb7cae321e 5 82 111 119 58 32
 ; jstr deacf8b85b939fc310f7 9 32 110 111 116 32 105 110 58 32
-f_RaceTrackGeographicMap__m_isValid_1__pO: ; jsig II>I
+f_RaceTrackGeographicMap__m_isValid_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

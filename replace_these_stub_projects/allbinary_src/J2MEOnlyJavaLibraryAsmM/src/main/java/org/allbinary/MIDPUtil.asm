@@ -162,7 +162,7 @@ f_MIDPUtil__m_createImageWH_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MIDPUtil__m_createImageFromByteArray_3__pAII: ; jsig IIII>I
+f_MIDPUtil__m_createImageFromByteArray_3__pAII__xbyteA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -185,7 +185,7 @@ f_MIDPUtil__m_createImageFromByteArray_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MIDPUtil__m_createImageFromInputStream_1__pO: ; jsig II>I
+f_MIDPUtil__m_createImageFromInputStream_1__pO__xInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -202,7 +202,7 @@ f_MIDPUtil__m_createImageFromInputStream_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MIDPUtil__m_createPlayerFromInputStream_2__pOS: ; jsig III>I
+f_MIDPUtil__m_createPlayerFromInputStream_2__pOS__xInputStream_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -222,7 +222,7 @@ f_MIDPUtil__m_createPlayerFromInputStream_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MIDPUtil__m_appendItem_2__pOO: ; jsig III>I
+f_MIDPUtil__m_appendItem_2__pOO__xForm_LcduiItem: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

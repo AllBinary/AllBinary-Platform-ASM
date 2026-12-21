@@ -119,7 +119,7 @@ f_BasicArrayListResetablePool__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListResetablePool__m_remove_1__pO: ; jsig II>I
+f_BasicArrayListResetablePool__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -104,7 +104,7 @@ f_CssElementsValidationFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CssElementsValidationFactory__s_getInstance_1__pO: ; jsig I>I
+f_CssElementsValidationFactory__s_getInstance_1__pO__xBasicArrayList: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -187,7 +187,7 @@ f_CssElementsValidationFactory__s_getInstance_1__pO: ; jsig I>I
     jmp .L2
 .L6:
     push qword [rbp-32]
-    call f_CssElementValidationFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CssElementValidationFactory__s_getInstance_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -201,7 +201,7 @@ f_CssElementsValidationFactory__s_getInstance_1__pO: ; jsig I>I
 .L7:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xValidationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -233,7 +233,7 @@ f_CssElementsValidationFactory__s_getInstance_1__pO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CssElementsValidationFactory__s_getInstance_1__pO: ; jsig I>I
+f_CssElementsValidationFactory__s_getInstance_1__pO__xHashMap: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

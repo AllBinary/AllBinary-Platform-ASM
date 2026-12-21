@@ -143,7 +143,7 @@ f_ImageScaleUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageScaleUtil__m_createImage2_7__pOODDDDZ: ; jsig IIIIIIII>I
+f_ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -180,7 +180,7 @@ f_ImageScaleUtil__m_createImage2_7__pOODDDDZ: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageScaleUtil__m_createImage3_8__pOODDDDZZ: ; jsig IIIIIIIII>I
+f_ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

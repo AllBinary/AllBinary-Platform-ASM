@@ -270,7 +270,7 @@ f_ResourceUtil__m_getContext_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_setContextFromActivity_1__pO: ; jsig II>I
+f_ResourceUtil__m_setContextFromActivity_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -287,7 +287,7 @@ f_ResourceUtil__m_setContextFromActivity_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_setContext_1__pO: ; jsig II>I
+f_ResourceUtil__m_setContext_1__pO__xContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -396,7 +396,7 @@ f_ResourceUtil__m_getResourceId_1__pS: ; jsig II>I
     ret
 ; jstr d75800b46eb79e79ca01 11 97 100 100 82 101 115 111 117 114 99 101
 ; jstr 14abb34095e2678cd870 26 70 111 117 110 100 32 68 117 112 108 105 99 97 116 101 32 82 101 115 111 117 114 99 101 58 32
-f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
+f_ResourceUtil__m_addResource_2__pSO__xString_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -462,7 +462,7 @@ f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_containsDuplicate_2__hSO ; jsig III>I
+    call f_jm_containsDuplicate_2__hSO__xString_Integer ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -507,7 +507,7 @@ f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -526,7 +526,7 @@ f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_containsDuplicate_2__pSO: ; jsig III>I
+f_ResourceUtil__m_containsDuplicate_2__pSO__xString_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -588,7 +588,7 @@ f_ResourceUtil__m_containsDuplicate_2__pSO: ; jsig III>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -671,7 +671,7 @@ f_ResourceUtil__m_containsDuplicate_2__pSO: ; jsig III>I
     ret
 ; jstr 02a9d31d4de8db9583d0 17 82 101 115 111 117 114 99 101 32 76 111 97 100 101 114 58 32
 ; jstr e4af7d3d0efb00a15877 12 115 101 116 82 101 115 111 117 114 99 101 115
-f_ResourceUtil__m_setResources_1__pO: ; jsig II>I
+f_ResourceUtil__m_setResources_1__pO__xResources: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -692,7 +692,10 @@ f_ResourceUtil__m_setResources_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

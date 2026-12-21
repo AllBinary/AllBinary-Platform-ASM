@@ -185,7 +185,7 @@ f_ImageUnifierProperties__m_getRows_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierProperties__m_setRows_1__pO: ; jsig II>I
+f_ImageUnifierProperties__m_setRows_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -216,7 +216,7 @@ f_ImageUnifierProperties__m_getColumns_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierProperties__m_setColumns_1__pO: ; jsig II>I
+f_ImageUnifierProperties__m_setColumns_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -247,7 +247,7 @@ f_ImageUnifierProperties__m_getImageUnifierCell_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierProperties__m_setImageUnifierCell_1__pO: ; jsig II>I
+f_ImageUnifierProperties__m_setImageUnifierCell_1__pO__xImageUnifierCell: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

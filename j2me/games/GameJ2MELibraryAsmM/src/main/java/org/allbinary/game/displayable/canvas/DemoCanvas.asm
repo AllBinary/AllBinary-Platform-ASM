@@ -5569,50 +5569,18 @@ f_DemoCanvas__m_run_0: ; jsig I>I
 .L35:
     jmp .L36
 .L31:
-.L38:
     push qword [rbp+16]
-    call f_jm_isRunning_0 ; jsig I>I
+    call f_jm_runCanvasLoop_0 ; jsig I>I
     add rsp, 8
-    test rax, rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
     jz .L37
-    push qword [rbp+16]
-    call f_jm_run3_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L39
-    jmp .L37
-.L39:
-    jmp .L38
+    jmp .L1
 .L37:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L40
-    jmp .L1
-.L40:
-    push qword [rbp+16]
-    call f_jm_end_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L41
-    jmp .L1
-.L41:
 .L36:
     jmp .L1
     jmp .L2
@@ -5623,13 +5591,13 @@ f_DemoCanvas__m_run_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L42
+    jz .L38
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L42:
+.L38:
     test rax, rax
-    jz .L43
+    jz .L39
     mov rax, [g_jexc]
     mov [rbp-48], rax
     mov qword [g_jexc], 0
@@ -5661,21 +5629,21 @@ f_DemoCanvas__m_run_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L44
+    jz .L40
     mov rax, 0
     jmp .ret
-.L44:
-.L43:
+.L40:
+.L39:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L45
+    jz .L41
     mov rax, 0
     jmp .ret
-.L45:
+.L41:
     push qword [rbp+16]
     call f_DemoCanvas__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -5703,10 +5671,66 @@ f_DemoCanvas__m_run_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L46
+    jz .L42
     mov rax, 0
     jmp .ret
-.L46:
+.L42:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_DemoCanvas__m_runCanvasLoop_0: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+.L1:
+    push qword [rbp+16]
+    call f_jm_isRunning_0 ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    push qword [rbp+16]
+    call f_jm_run3_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    jmp .L1
+.L0:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    mov rax, 0
+    jmp .ret
+.L3:
+    push qword [rbp+16]
+    call f_jm_end_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    mov rax, 0
+    jmp .ret
+.L4:
     mov rax, 0
     jmp .ret
     xor eax, eax

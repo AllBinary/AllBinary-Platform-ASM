@@ -106,7 +106,7 @@ f_AllBinarySpriteRotationAnimation__init_3: ; jsig IIII>I
     call f_jm_getFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_adjustAngle_1__hI ; jsig II>I
+    call f_jm_adjustAngle_1__hU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -188,7 +188,7 @@ f_AllBinarySpriteRotationAnimation__m_nextRotation_0: ; jsig I>I
     call f_jm_getFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_adjustAngle_1__hI ; jsig II>I
+    call f_jm_adjustAngle_1__hU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -237,7 +237,7 @@ f_AllBinarySpriteRotationAnimation__m_previousRotation_0: ; jsig I>I
     call f_jm_getFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_adjustAngle_1__hI ; jsig II>I
+    call f_jm_adjustAngle_1__hU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

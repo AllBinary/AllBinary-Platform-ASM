@@ -103,7 +103,6 @@ f_MusicManagerFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-; jstr db12636f80c53785a9d6 12 77 117 115 105 99 83 101 114 118 105 99 101
 f_MusicManagerFactory__s_createMusicManager_1__pO: ; jsig I>I
     push rbp
     mov rbp, rsp
@@ -111,9 +110,8 @@ f_MusicManagerFactory__s_createMusicManager_1__pO: ; jsig I>I
     call f_MusicManagerFactory__clinit ; jsig >I
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    call f_jlit_db12636f80c53785a9d6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_MusicService
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]

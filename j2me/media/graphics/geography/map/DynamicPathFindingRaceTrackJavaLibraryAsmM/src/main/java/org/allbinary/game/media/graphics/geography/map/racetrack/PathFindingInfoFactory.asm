@@ -307,7 +307,7 @@ f_PathFindingInfoFactory__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
+f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -361,7 +361,7 @@ f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_init_3__hOOA ; jsig IIII>I
+    call f_jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -387,7 +387,7 @@ f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xBasicGeographicMap ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_init_3__hOOU ; jsig IIII>I
@@ -428,7 +428,7 @@ f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
+f_PathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -442,7 +442,7 @@ f_PathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_BasePathFindingInfoFactory__m_init_3__hOOA ; jsig IIII>I
+    call f_BasePathFindingInfoFactory__m_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -458,7 +458,7 @@ f_PathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_buildPathFindingNodes_3__hOOA ; jsig IIII>I
+    call f_jm_buildPathFindingNodes_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -477,7 +477,7 @@ f_PathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: ; jsig IIIII>I
+f_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 144
@@ -639,7 +639,7 @@ f_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: ; jsi
     push qword [rbp-88]
     push qword [rbp-136]
     push qword [rbp-32]
-    call f_jm_getBorderingRow_2__hIO ; jsig III>I
+    call f_jm_getBorderingRow_2__hIO__xint_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -654,7 +654,7 @@ f_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: ; jsi
     push qword [rbp-88]
     push qword [rbp-136]
     push qword [rbp-32]
-    call f_jm_getBorderingColumn_2__hIO ; jsig III>I
+    call f_jm_getBorderingColumn_2__hIO__xint_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -764,7 +764,7 @@ f_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: ; jsi
     push qword [rbp-32]
     push qword [rbp-120]
     push qword [rbp-128]
-    call f_jm_create_5__hOOOII ; jsig IIIIII>I
+    call f_jm_create_5__hOOOII__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_int_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -795,7 +795,7 @@ f_PathFindingInfoFactory__m_buildPathFindingNodesForCellPosition_4__pOOAO: ; jsi
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA: ; jsig IIII>I
+f_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -933,7 +933,7 @@ f_PathFindingInfoFactory__m_buildPathFindingNodes_3__pOOA: ; jsig IIII>I
     call f_jm_getAt_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_buildPathFindingNodesForCellPosition_4__hOOAU ; jsig IIIII>I
+    call f_jm_buildPathFindingNodesForCellPosition_4__hOOAU__xBasicGeographicMap_PathFindingInfo_intAA_GeographicMapCellPosition ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

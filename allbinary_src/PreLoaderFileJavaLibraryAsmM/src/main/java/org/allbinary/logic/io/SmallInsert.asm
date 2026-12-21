@@ -166,7 +166,7 @@ f_SmallInsert__new_1: ; jsig I>I
 f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -220,6 +220,17 @@ f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
     jmp .L0
 .L4:
     mov rax, 1
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -230,15 +241,15 @@ f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -253,7 +264,7 @@ f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+24]
     call f_SmallInsert__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -271,23 +282,9 @@ f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -298,6 +295,20 @@ f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -311,7 +322,7 @@ f_SmallInsert__m_atBeginning_1__pS: ; jsig II>I
 f_SmallInsert__m_after_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 80
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -380,6 +391,17 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     jmp .L0
 .L4:
     mov rax, 0
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
 .L3:
     mov rax, [rbp-24]
@@ -400,9 +422,9 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     jmp .L0
-.L5:
+.L6:
     push qword [rbp+32]
     call f_SmallInsert__uget_string ; jsig I>I
     add rsp, 8
@@ -411,16 +433,16 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     push qword [rbp-24]
     call f_jm_substring_2__hII ; jsig III>I
     add rsp, 24
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     jmp .L0
-.L6:
+.L7:
     push qword [rbp+32]
     call f_SmallInsert__uget_string ; jsig I>I
     add rsp, 8
@@ -441,22 +463,6 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     push rax
     call f_jm_substring_2__hII ; jsig III>I
     add rsp, 24
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    push qword [rbp+32]
-    call f_SmallInsert__uget_fileName ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_FileOutputStream__new_1 ; jsig I>I
-    add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -467,8 +473,11 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     jz .L8
     jmp .L0
 .L8:
-    push qword [rbp-48]
-    call f_DataOutputStream__new_1 ; jsig I>I
+    push qword [rbp+32]
+    call f_SmallInsert__uget_fileName ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_FileOutputStream__new_1 ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -481,12 +490,25 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     jmp .L0
 .L9:
     push qword [rbp-56]
-    push qword [rbp-32]
+    call f_DataOutputStream__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    push qword [rbp-64]
+    push qword [rbp-40]
     push qword [rbp-8]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -498,22 +520,10 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
-    jmp .L0
-.L10:
-    push qword [rbp-56]
-    call f_jm_close_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L11
     jmp .L0
 .L11:
-    push qword [rbp-48]
+    push qword [rbp-64]
     call f_jm_close_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -525,7 +535,30 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     jz .L12
     jmp .L0
 .L12:
+    push qword [rbp-56]
+    call f_jm_close_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    jmp .L0
+.L13:
     mov rax, 1
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    jmp .L0
+.L14:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -536,15 +569,15 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L13:
+.L15:
     test rax, rax
-    jz .L14
+    jz .L16
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -559,7 +592,7 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     push qword [rbp+32]
     call f_SmallInsert__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -577,7 +610,7 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -586,24 +619,24 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L18
+    mov rax, 0
+    jmp .ret
+.L18:
+.L17:
     mov rax, 0
     jmp .ret
 .L16:
-.L15:
-    mov rax, 0
-    jmp .ret
-.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L19
     mov rax, 0
     jmp .ret
-.L17:
+.L19:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -615,7 +648,7 @@ f_SmallInsert__m_after_2__pSS: ; jsig III>I
 f_SmallInsert__m_atEnd_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -669,6 +702,17 @@ f_SmallInsert__m_atEnd_1__pS: ; jsig II>I
     jmp .L0
 .L4:
     mov rax, 1
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -679,15 +723,15 @@ f_SmallInsert__m_atEnd_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -702,7 +746,7 @@ f_SmallInsert__m_atEnd_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+24]
     call f_SmallInsert__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -720,23 +764,9 @@ f_SmallInsert__m_atEnd_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -747,6 +777,20 @@ f_SmallInsert__m_atEnd_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

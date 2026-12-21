@@ -232,7 +232,7 @@ f_AllBinaryAdjustedHTMLImageRotationAnimation__m_getDy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -268,7 +268,7 @@ f_AllBinaryAdjustedHTMLImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII ; jsig IIII>I
+    call f_AllBinaryHTMLImageRotationAnimation__m_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

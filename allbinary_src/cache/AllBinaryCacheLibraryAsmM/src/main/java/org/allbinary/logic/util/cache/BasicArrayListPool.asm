@@ -135,7 +135,7 @@ f_BasicArrayListPool__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListPool__m_remove_1__pO: ; jsig II>I
+f_BasicArrayListPool__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -200,7 +200,7 @@ f_BasicArrayListPool__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListPool__m_addAll_1__pO: ; jsig II>I
+f_BasicArrayListPool__m_addAll_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -294,7 +294,7 @@ f_BasicArrayListPool__m_addAll_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicArrayListPool__m_releaseUsedBackToPool_1__pO: ; jsig II>I
+f_BasicArrayListPool__m_releaseUsedBackToPool_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

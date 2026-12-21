@@ -113,7 +113,7 @@ f_UserDomNode__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserDomNode__m_toXmlNode_1__pO: ; jsig II>I
+f_UserDomNode__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -209,7 +209,7 @@ f_UserDomNode__m_toXmlNode_1__pO: ; jsig II>I
     call f_UserData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

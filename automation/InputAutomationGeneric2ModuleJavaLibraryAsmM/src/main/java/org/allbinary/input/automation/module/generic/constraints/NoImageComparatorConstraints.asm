@@ -120,7 +120,7 @@ f_NoImageComparatorConstraints__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoImageComparatorConstraints__m_isColorAllowed_3__pIOO: ; jsig IIII>I
+f_NoImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -139,7 +139,7 @@ f_NoImageComparatorConstraints__m_isColorAllowed_3__pIOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoImageComparatorConstraints__m_isImageValid_1__pO: ; jsig II>I
+f_NoImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

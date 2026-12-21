@@ -171,7 +171,7 @@ f_GeologicalResourceInfoHudPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -391,7 +391,7 @@ f_GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeologicalResourceInfoHudPaintable__m_paint_1__pO: ; jsig II>I
+f_GeologicalResourceInfoHudPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

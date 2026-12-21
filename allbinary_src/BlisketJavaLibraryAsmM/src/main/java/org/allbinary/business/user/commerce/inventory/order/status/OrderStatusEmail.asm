@@ -488,7 +488,7 @@ f_OrderStatusEmail__m_notifyStoreAdmin_0: ; jsig I>I
     push qword [rbp-72]
     push qword [rbp-56]
     push qword [rbp-40]
-    call f_jm_receiveEmailInfo_2__hOO ; jsig III>I
+    call f_jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -502,7 +502,7 @@ f_OrderStatusEmail__m_notifyStoreAdmin_0: ; jsig I>I
     push qword [rbp-64]
     push qword [rbp-56]
     push qword [rbp-48]
-    call f_jm_receiveEmailInfo_2__hOO ; jsig III>I
+    call f_jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -798,7 +798,7 @@ f_OrderStatusEmail__m_notifyUser_0: ; jsig I>I
     push qword [rbp-48]
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_receiveEmailInfo_2__hOO ; jsig III>I
+    call f_jm_receiveEmailInfo_2__hOO__xUserEmailEventNameData_EmailInfo ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

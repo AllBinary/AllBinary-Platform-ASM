@@ -390,7 +390,7 @@ f_WaypointRTSFormInput__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -438,7 +438,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -458,7 +458,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -478,7 +478,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -498,7 +498,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -518,7 +518,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -538,7 +538,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -557,7 +557,7 @@ f_WaypointRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointRTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
+f_WaypointRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -820,7 +820,7 @@ f_WaypointRTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointRTSFormInput__m_processCellPosition_3__pOOO: ; jsig IIII>I
+f_WaypointRTSFormInput__m_processCellPosition_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_GeographicMapCellPosition: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -1022,7 +1022,7 @@ f_WaypointRTSFormInput__m_processCellPosition_3__pOOO: ; jsig IIII>I
     ret
 ; jstr 9c4c2adde655a9e7d347 19 83 101 116 32 83 116 105 99 107 105 110 103 32 73 116 101 109 58 32
 ; jstr 6fc0567ae8b9a27a50f7 13 112 114 111 99 101 115 115 83 116 105 99 107 121
-f_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1150,7 +1150,7 @@ f_WaypointRTSFormInput__m_processStickyGameSpecific_5__pOOOOI: ; jsig IIIIII>I
 ; jstr 5ca9c623eb577b39e3e6 7 32 102 111 114 58 32 36
 ; jstr 21989ec32a29c9d088c6 6 32 119 105 116 104 32
 ; jstr 57b3670aff2d22f1695a 12 97 116 116 101 109 112 116 66 117 105 108 100
-f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
+f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 160
@@ -1283,7 +1283,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1420,7 +1420,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1809,10 +1809,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
 .L39:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1886,7 +1883,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1938,7 +1935,7 @@ f_WaypointRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointRTSFormInput__m_addWayPoint_1__pO: ; jsig II>I
+f_WaypointRTSFormInput__m_addWayPoint_1__pO__xWaypointLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

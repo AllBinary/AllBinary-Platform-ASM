@@ -151,7 +151,7 @@ f_ImageArrayRotationAnimationPool__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayRotationAnimationPool__m_remove_1__pO: ; jsig II>I
+f_ImageArrayRotationAnimationPool__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -181,7 +181,7 @@ f_ImageArrayRotationAnimationPool__m_remove_1__pO: ; jsig II>I
     call f_jm_getImageArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setImageArray_1__hU ; jsig II>I
+    call f_jm_setImageArray_1__hU__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

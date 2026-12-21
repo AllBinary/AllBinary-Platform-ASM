@@ -149,7 +149,7 @@ f_SearchRequest__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchRequest__m_setStoreFront_1__pO: ; jsig II>I
+f_SearchRequest__m_setStoreFront_1__pO__xStoreFrontInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -166,7 +166,7 @@ f_SearchRequest__m_setStoreFront_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchRequest__m_setParams_1__pO: ; jsig II>I
+f_SearchRequest__m_setParams_1__pO__xSearchParams: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -304,7 +304,7 @@ f_SearchRequest__m_getContentType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchRequest__m_getFileBaseNameNode_1__pO: ; jsig II>I
+f_SearchRequest__m_getFileBaseNameNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

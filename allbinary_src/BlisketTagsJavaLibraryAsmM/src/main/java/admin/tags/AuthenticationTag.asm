@@ -215,7 +215,7 @@ f_AuthenticationTag__m_setNewPassword_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AuthenticationTag__m_setRoles_1__pO: ; jsig II>I
+f_AuthenticationTag__m_setRoles_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -237,7 +237,7 @@ f_AuthenticationTag__m_setRoles_1__pO: ; jsig II>I
 f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_AuthenticationRequestHelperFactory__new_0 ; jsig >I
     push rax
@@ -262,7 +262,7 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -311,6 +311,17 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     push qword [rbp-32]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -321,17 +332,17 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -340,27 +351,27 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -375,7 +386,7 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -393,24 +404,9 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, 0
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -421,6 +417,21 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, 0
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -433,7 +444,7 @@ f_AuthenticationTag__m_changePassword_0: ; jsig I>I
 f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_AuthenticationRequestHelperFactory__new_0 ; jsig >I
     push rax
@@ -458,7 +469,7 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -507,6 +518,17 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     push qword [rbp-32]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -517,17 +539,17 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -536,27 +558,27 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -571,7 +593,7 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -589,24 +611,9 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, 0
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -617,6 +624,21 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, 0
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -629,7 +651,7 @@ f_AuthenticationTag__m_newPassword_0: ; jsig I>I
 f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -654,7 +676,7 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -703,6 +725,17 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     push qword [rbp-32]
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -713,17 +746,17 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -732,27 +765,27 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -767,7 +800,7 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -785,24 +818,9 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    call f_TagSupport__sget_SKIP_BODY ; jsig >I
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -813,6 +831,21 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    call f_TagSupport__sget_SKIP_BODY ; jsig >I
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -825,7 +858,7 @@ f_AuthenticationTag__m_invalidateSession_0: ; jsig I>I
 f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -850,7 +883,7 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -899,6 +932,17 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     push qword [rbp-32]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -909,17 +953,17 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -928,27 +972,27 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -963,7 +1007,7 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -981,24 +1025,9 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, 0
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1009,6 +1038,21 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, 0
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1021,7 +1065,7 @@ f_AuthenticationTag__m_isSessionOld_0: ; jsig I>I
 f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
 .L1:
     call f_AuthenticationRequestHelperFactory__new_0 ; jsig >I
     push rax
@@ -1046,7 +1090,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1066,7 +1110,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     call f_AuthenticationTag__uget_userName ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, [rsp]
     push rcx
@@ -1078,7 +1122,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     call f_AuthenticationTag__uget_password ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, [rsp]
     push rcx
@@ -1090,7 +1134,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     call f_AuthenticationTag__uget_roles ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, [rsp]
     push rcx
@@ -1116,7 +1160,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getMethod_2__hSA ; jsig III>I
+    call f_jm_getMethod_2__hSA__xString_ClassA ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1164,7 +1208,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_invoke_2__hOA ; jsig III>I
+    call f_jm_invoke_2__hOA__xAny_AnyA ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1179,6 +1223,17 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     push qword [rbp-48]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1189,17 +1244,17 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -1208,27 +1263,27 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
+.L10:
+    jmp .L11
 .L9:
-    jmp .L10
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1243,7 +1298,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1261,24 +1316,9 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1289,6 +1329,21 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
+.L14:
+    mov rax, 0
+    jmp .ret
+.L13:
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1302,7 +1357,7 @@ f_AuthenticationTag__m_isRoleValid_0: ; jsig I>I
 f_AuthenticationTag__m_validRole_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -1327,7 +1382,7 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1374,6 +1429,17 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1384,17 +1450,17 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -1403,33 +1469,33 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_9b16aa54aa868bba03c2 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1443,7 +1509,7 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1461,24 +1527,9 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, [rbp-48]
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1489,6 +1540,21 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, [rbp-56]
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1502,7 +1568,7 @@ f_AuthenticationTag__m_validRole_0: ; jsig I>I
 f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -1527,7 +1593,7 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1574,6 +1640,17 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1584,17 +1661,17 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -1603,33 +1680,33 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_44f24ea3fa725a9b29dc ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1643,7 +1720,7 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1661,24 +1738,9 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, [rbp-48]
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1689,6 +1751,21 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, [rbp-56]
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1701,7 +1778,7 @@ f_AuthenticationTag__m_invalidRole_0: ; jsig I>I
 f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -1726,7 +1803,7 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1746,7 +1823,7 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     call f_AuthenticationTag__uget_roles ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, [rsp]
     push rcx
@@ -1772,7 +1849,7 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getMethod_2__hSA ; jsig III>I
+    call f_jm_getMethod_2__hSA__xString_ClassA ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1802,7 +1879,7 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_invoke_2__hOA ; jsig III>I
+    call f_jm_invoke_2__hOA__xAny_AnyA ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1817,6 +1894,17 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     push qword [rbp-48]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1827,17 +1915,17 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -1846,27 +1934,27 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
+.L10:
+    jmp .L11
 .L9:
-    jmp .L10
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1881,7 +1969,7 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1899,24 +1987,9 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1927,6 +2000,21 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
+.L14:
+    mov rax, 0
+    jmp .ret
+.L13:
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1939,7 +2027,7 @@ f_AuthenticationTag__m_isAuthenticationSessionValid_0: ; jsig I>I
 f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -1964,7 +2052,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1984,7 +2072,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     call f_AuthenticationTag__uget_userName ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, [rsp]
     push rcx
@@ -1996,7 +2084,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     call f_AuthenticationTag__uget_password ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov rcx, [rsp]
     push rcx
@@ -2022,7 +2110,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getMethod_2__hSA ; jsig III>I
+    call f_jm_getMethod_2__hSA__xString_ClassA ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -2061,7 +2149,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_invoke_2__hOA ; jsig III>I
+    call f_jm_invoke_2__hOA__xAny_AnyA ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2076,6 +2164,17 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     push qword [rbp-48]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2086,17 +2185,17 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -2105,27 +2204,27 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
+.L10:
+    jmp .L11
 .L9:
-    jmp .L10
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2140,7 +2239,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2158,24 +2257,9 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2186,6 +2270,21 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
+.L14:
+    mov rax, 0
+    jmp .ret
+.L13:
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2198,7 +2297,7 @@ f_AuthenticationTag__m_processIfNewLogin_0: ; jsig I>I
 f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_AuthenticationHelperFactory__new_0 ; jsig >I
     push rax
@@ -2223,7 +2322,7 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -2272,6 +2371,17 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     push qword [rbp-32]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2282,17 +2392,17 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -2301,27 +2411,27 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2336,7 +2446,7 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2354,24 +2464,9 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, 0
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2382,6 +2477,21 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, 0
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2412,7 +2522,7 @@ f_AuthenticationTag__m_processInvalidation_0: ; jsig I>I
 f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 176
 .L1:
     call f_StringUtil__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
@@ -2653,8 +2763,19 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_AuthenticationTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    mov rax, [rbp-32]
     jmp .ret
-    jmp .L16
+    jmp .L17
 .L14:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
@@ -2676,15 +2797,26 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     jmp .L0
-.L17:
+.L18:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-40]
     jmp .ret
-.L16:
-    jmp .L18
+.L17:
+    jmp .L20
 .L11:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
@@ -2702,7 +2834,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L21
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2716,7 +2848,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L22
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2742,10 +2874,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L23
     jmp .L0
-.L21:
-.L20:
+.L23:
+.L22:
     push qword [rbp+16]
     call f_jm_changePassword_0 ; jsig I>I
     add rsp, 8
@@ -2756,7 +2888,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L24
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2777,15 +2909,26 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L25
     jmp .L0
-.L23:
+.L25:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    jmp .L0
+.L26:
+    mov rax, [rbp-48]
     jmp .ret
-    jmp .L24
-.L22:
+    jmp .L27
+.L24:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2806,16 +2949,27 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L28
     jmp .L0
-.L25:
+.L28:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L29
+    jmp .L0
+.L29:
+    mov rax, [rbp-56]
     jmp .ret
-.L24:
-    jmp .L26
-.L19:
+.L27:
+    jmp .L30
+.L21:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -2832,7 +2986,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L31
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2846,7 +3000,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L32
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2872,16 +3026,27 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L33
     jmp .L0
-.L29:
-.L28:
+.L33:
+.L32:
     push qword [rbp+16]
     call f_jm_invalidateSession_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L34
+    jmp .L0
+.L34:
+    mov rax, [rbp-64]
     jmp .ret
-    jmp .L30
-.L27:
+    jmp .L35
+.L31:
     push qword [rbp+16]
     call f_jm_isSessionOld_0 ; jsig I>I
     add rsp, 8
@@ -2889,7 +3054,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L36
     push qword [rbp+16]
     call f_jm_processInvalidation_0 ; jsig I>I
     add rsp, 8
@@ -2897,7 +3062,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L37
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2911,7 +3076,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L38
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2937,10 +3102,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L39
     jmp .L0
-.L34:
-.L33:
+.L39:
+.L38:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2961,9 +3126,9 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L40
     jmp .L0
-.L35:
+.L40:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -2980,16 +3145,38 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L41
     call f_TagSupport__sget_SKIP_BODY ; jsig >I
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L42
+    jmp .L0
+.L42:
+    mov rax, [rbp-72]
     jmp .ret
-    jmp .L37
-.L36:
+    jmp .L43
+.L41:
     call f_TagSupport__sget_EVAL_BODY_INCLUDE ; jsig >I
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L44
+    jmp .L0
+.L44:
+    mov rax, [rbp-80]
     jmp .ret
+.L43:
+    jmp .L45
 .L37:
-    jmp .L38
-.L32:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3003,7 +3190,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L39
+    jz .L46
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3029,10 +3216,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L47
     jmp .L0
-.L40:
-.L39:
+.L47:
+.L46:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -3049,90 +3236,112 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L48
     call f_TagSupport__sget_SKIP_BODY ; jsig >I
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L49
+    jmp .L0
+.L49:
+    mov rax, [rbp-88]
     jmp .ret
-    jmp .L42
-.L41:
+    jmp .L50
+.L48:
     call f_TagSupport__sget_EVAL_BODY_INCLUDE ; jsig >I
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L51
+    jmp .L0
+.L51:
+    mov rax, [rbp-96]
     jmp .ret
-.L42:
-.L38:
-.L31:
-    push qword [rbp+16]
-    call f_AuthenticationTag__uget_userName ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L43
-    push qword [rbp+16]
-    call f_AuthenticationTag__uget_userName ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_jgetf_EMPTY_STRING ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_compareTo_1__hS ; jsig II>I
-    add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L43:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L45
-    push qword [rbp+16]
-    call f_AuthenticationTag__uget_password ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L44
-    push qword [rbp+16]
-    call f_AuthenticationTag__uget_password ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_jgetf_EMPTY_STRING ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_compareTo_1__hS ; jsig II>I
-    add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L44:
-    test rax, rax
-    setne al
-    movzx eax, al
+.L50:
 .L45:
+.L36:
+    push qword [rbp+16]
+    call f_AuthenticationTag__uget_userName ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L46
+    jnz .L52
+    push qword [rbp+16]
+    call f_AuthenticationTag__uget_userName ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    call f_jgetf_EMPTY_STRING ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L52:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L54
+    push qword [rbp+16]
+    call f_AuthenticationTag__uget_password ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L53
+    push qword [rbp+16]
+    call f_AuthenticationTag__uget_password ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    call f_jgetf_EMPTY_STRING ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L53:
+    test rax, rax
+    setne al
+    movzx eax, al
+.L54:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L55
     push qword [rbp+16]
     call f_AuthenticationTag__uget_roles ; jsig I>I
     add rsp, 8
@@ -3143,24 +3352,24 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L46:
+.L55:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L47
+    jz .L56
     push qword [rbp+16]
     call f_jm_isAuthenticationSessionValid_0 ; jsig I>I
     add rsp, 8
     test rax, rax
     setne al
     movzx eax, al
-.L47:
+.L56:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L48
+    jz .L57
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3174,7 +3383,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L49
+    jz .L58
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3200,10 +3409,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L50
+    jz .L59
     jmp .L0
-.L50:
-.L49:
+.L59:
+.L58:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -3220,15 +3429,37 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L51
+    jz .L60
     call f_TagSupport__sget_EVAL_BODY_INCLUDE ; jsig >I
+    mov [rbp-104], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L61
+    jmp .L0
+.L61:
+    mov rax, [rbp-104]
     jmp .ret
-    jmp .L52
-.L51:
+    jmp .L62
+.L60:
     call f_TagSupport__sget_SKIP_BODY ; jsig >I
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L63
+    jmp .L0
+.L63:
+    mov rax, [rbp-112]
     jmp .ret
-.L52:
-.L48:
+.L62:
+.L57:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_userName ; jsig I>I
     add rsp, 8
@@ -3240,7 +3471,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L53
+    jz .L64
     push qword [rbp+16]
     call f_AuthenticationTag__uget_password ; jsig I>I
     add rsp, 8
@@ -3251,24 +3482,24 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L53:
+.L64:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L54
+    jz .L65
     push qword [rbp+16]
     call f_jm_processIfNewLogin_0 ; jsig I>I
     add rsp, 8
     test rax, rax
     setne al
     movzx eax, al
-.L54:
+.L65:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L55
+    jz .L66
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3282,7 +3513,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L56
+    jz .L67
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3308,10 +3539,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L57
+    jz .L68
     jmp .L0
-.L57:
-.L56:
+.L68:
+.L67:
     push qword [rbp+16]
     call f_jm_isRoleValid_0 ; jsig I>I
     add rsp, 8
@@ -3319,7 +3550,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L58
+    jz .L69
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3333,7 +3564,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L59
+    jz .L70
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3359,10 +3590,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L60
+    jz .L71
     jmp .L0
-.L60:
-.L59:
+.L71:
+.L70:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -3374,10 +3605,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     call f_AuthenticationTag__u_validRole_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_print_1 ; jsig II>I
+    call f_jm_print_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3385,9 +3613,9 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L61
+    jz .L72
     jmp .L0
-.L61:
+.L72:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -3404,20 +3632,42 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L62
+    jz .L73
     push qword [rbp+16]
     call f_AuthenticationTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-120], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L74
+    jmp .L0
+.L74:
+    mov rax, [rbp-120]
     jmp .ret
-    jmp .L63
-.L62:
+    jmp .L75
+.L73:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L76
+    jmp .L0
+.L76:
+    mov rax, [rbp-128]
     jmp .ret
-.L63:
-    jmp .L64
-.L58:
+.L75:
+    jmp .L77
+.L69:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3431,7 +3681,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L65
+    jz .L78
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3457,10 +3707,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L66
+    jz .L79
     jmp .L0
-.L66:
-.L65:
+.L79:
+.L78:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -3472,10 +3722,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     call f_AuthenticationTag__u_invalidRole_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_print_1 ; jsig II>I
+    call f_jm_print_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3483,9 +3730,9 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L67
+    jz .L80
     jmp .L0
-.L67:
+.L80:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -3502,21 +3749,43 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L68
+    jz .L81
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-136], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L82
+    jmp .L0
+.L82:
+    mov rax, [rbp-136]
     jmp .ret
-    jmp .L69
-.L68:
+    jmp .L83
+.L81:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L84
+    jmp .L0
+.L84:
+    mov rax, [rbp-144]
     jmp .ret
-.L69:
-.L64:
-    jmp .L70
-.L55:
+.L83:
+.L77:
+    jmp .L85
+.L66:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3530,7 +3799,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L71
+    jz .L86
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3556,10 +3825,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L72
+    jz .L87
     jmp .L0
-.L72:
-.L71:
+.L87:
+.L86:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_userName ; jsig I>I
     add rsp, 8
@@ -3571,7 +3840,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L73
+    jz .L88
     push qword [rbp+16]
     call f_AuthenticationTag__uget_userName ; jsig I>I
     add rsp, 8
@@ -3589,12 +3858,12 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L73:
+.L88:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L74
+    jz .L89
     push qword [rbp+16]
     call f_AuthenticationTag__uget_password ; jsig I>I
     add rsp, 8
@@ -3605,12 +3874,12 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L74:
+.L89:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L75
+    jz .L90
     push qword [rbp+16]
     call f_AuthenticationTag__uget_password ; jsig I>I
     add rsp, 8
@@ -3628,12 +3897,12 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L75:
+.L90:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L76
+    jz .L91
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -3654,11 +3923,11 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L77
+    jz .L92
     jmp .L0
-.L77:
-.L76:
-.L70:
+.L92:
+.L91:
+.L85:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3672,7 +3941,7 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L78
+    jz .L93
     push qword [rbp+16]
     call f_AuthenticationTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3743,10 +4012,10 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L79
+    jz .L94
     jmp .L0
-.L79:
-.L78:
+.L94:
+.L93:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_command ; jsig I>I
     add rsp, 8
@@ -3763,21 +4032,54 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L80
+    jz .L95
     call f_TagSupport__sget_SKIP_BODY ; jsig >I
+    mov [rbp-152], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L96
+    jmp .L0
+.L96:
+    mov rax, [rbp-152]
     jmp .ret
-    jmp .L81
-.L80:
+    jmp .L97
+.L95:
     call f_TagSupport__sget_EVAL_BODY_INCLUDE ; jsig >I
+    mov [rbp-160], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L98
+    jmp .L0
+.L98:
+    mov rax, [rbp-160]
     jmp .ret
-.L81:
+.L97:
+.L35:
 .L30:
-.L26:
-.L18:
+.L20:
 .L9:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-168], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L99
+    jmp .L0
+.L99:
+    mov rax, [rbp-168]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -3788,21 +4090,21 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L82
+    jz .L100
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L82:
+.L100:
     test rax, rax
-    jz .L83
+    jz .L101
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-176], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-176]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -3811,37 +4113,37 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L84
+    jz .L102
     mov rax, 0
     jmp .ret
-.L84:
+.L102:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L85
-.L83:
+    jmp .L103
+.L101:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L86
+    jz .L104
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L86:
+.L104:
     test rax, rax
-    jz .L87
+    jz .L105
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-176], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_AuthenticationTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-176]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -3850,26 +4152,26 @@ f_AuthenticationTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L88
+    jz .L106
     mov rax, 0
     jmp .ret
-.L88:
+.L106:
     push qword [rbp+16]
     call f_AuthenticationTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-.L87:
-.L85:
+.L105:
+.L103:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L89
+    jz .L107
     mov rax, 0
     jmp .ret
-.L89:
+.L107:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -249,7 +249,7 @@ f_ImageScaleUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageScaleUtil__m_createImage2_7__pOODDDDZ: ; jsig IIIIIIII>I
+f_ImageScaleUtil__m_createImage2_7__pOODDDDZ__xImageCache_Image_float_float_float_float_boolean: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -276,7 +276,7 @@ f_ImageScaleUtil__m_createImage2_7__pOODDDDZ: ; jsig IIIIIIII>I
     push qword [rbp-48]
     push qword [rbp-56]
     push 1
-    call f_jm_createImage3_8__hOODDDDZZ ; jsig IIIIIIIII>I
+    call f_jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean ; jsig IIIIIIIII>I
     add rsp, 72
     jmp .ret
     mov rax, 0
@@ -286,7 +286,7 @@ f_ImageScaleUtil__m_createImage2_7__pOODDDDZ: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageScaleUtil__m_createImage3_8__pOODDDDZZ: ; jsig IIIIIIIII>I
+f_ImageScaleUtil__m_createImage3_8__pOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -332,7 +332,7 @@ f_ImageScaleUtil__m_createImage3_8__pOODDDDZZ: ; jsig IIIIIIIII>I
     push qword [rbp-72]
     push qword [rbp-80]
     push qword [rbp-56]
-    call f_jm_createImage_5__hOODDZ ; jsig IIIIII>I
+    call f_jm_createImage_5__hOODDZ__xImageCache_Image_float_float_boolean ; jsig IIIIII>I
     add rsp, 48
     jmp .ret
     mov rax, 0
@@ -342,7 +342,7 @@ f_ImageScaleUtil__m_createImage3_8__pOODDDDZZ: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageScaleUtil__m_createImage_5__pOODDZ: ; jsig IIIIII>I
+f_ImageScaleUtil__m_createImage_5__pOODDZ__xImageCache_Image_float_float_boolean: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
@@ -439,7 +439,7 @@ f_ImageScaleUtil__m_createImage_5__pOODDZ: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -587,7 +587,7 @@ f_ImageScaleUtil__m_createImage_5__pOODDZ: ; jsig IIIIII>I
     push qword [rbp-64]
     push qword [rbp-72]
     push qword [rbp-40]
-    call f_jm_getScaledImage_7__hOODDIIZ ; jsig IIIIIIII>I
+    call f_jm_getScaledImage_7__hOODDIIZ__xImageCache_Image_float_float_int_int_boolean ; jsig IIIIIIII>I
     add rsp, 64
     mov [rbp-128], rax
     mov rax, [g_jexc]
@@ -605,7 +605,7 @@ f_ImageScaleUtil__m_createImage_5__pOODDZ: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -622,7 +622,7 @@ f_ImageScaleUtil__m_createImage_5__pOODDZ: ; jsig IIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-128]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -679,7 +679,7 @@ f_ImageScaleUtil__m_createImage_5__pOODDZ: ; jsig IIIIII>I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ: ; jsig IIIIIIII>I
+f_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ__xImageCache_Image_float_float_int_int_boolean: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -707,7 +707,10 @@ f_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ: ; jsig IIIIIIII>I
     jz .L0
     push qword [rbp-8]
     push qword [rbp+72]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -776,7 +779,7 @@ f_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ: ; jsig IIIIIIII>I
     push qword [rbp-72]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_scale_4__hOODD ; jsig IIIII>I
+    call f_jm_scale_4__hOODD__xImage_Matrix_float_float ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -799,7 +802,7 @@ f_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ: ; jsig IIIIIIII>I
     call f_ImageScaleUtil__uget_anchor ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_4__hOIII ; jsig IIIII>I
+    call f_jm_drawImage_4__hOIII__xImage_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -843,7 +846,7 @@ f_ImageScaleUtil__m_getScaledImage_7__pOODDIIZ: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageScaleUtil__m_scale_4__pOODD: ; jsig IIIII>I
+f_ImageScaleUtil__m_scale_4__pOODD__xImage_Matrix_float_float: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -886,7 +889,7 @@ f_ImageScaleUtil__m_scale_4__pOODD: ; jsig IIIII>I
 .L1:
     push qword [rbp-40]
     push qword [rbp-16]
-    call f_jm_concat_1__hO ; jsig II>I
+    call f_jm_concat_1__hO__xMatrix ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

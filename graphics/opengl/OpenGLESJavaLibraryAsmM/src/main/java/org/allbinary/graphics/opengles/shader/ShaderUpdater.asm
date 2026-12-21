@@ -173,7 +173,7 @@ f_ShaderUpdater__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderUpdater__m_onSurfaceCreated_2__pOO: ; jsig III>I
+f_ShaderUpdater__m_onSurfaceCreated_2__pOO__xGL10_EGLConfig: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

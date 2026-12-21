@@ -142,7 +142,7 @@ f_ModifierBaseProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ModifierBaseProcessor__m_updateColor_5__pOOOIO: ; jsig IIIIII>I
+f_ModifierBaseProcessor__m_updateColor_5__pOOOIO__xImageModifierUtil_Image_Image_int_BasicColor: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -163,7 +163,7 @@ f_ModifierBaseProcessor__m_updateColor_5__pOOOIO: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ModifierBaseProcessor__m_updateAlpha_5__pOOOII: ; jsig IIIIII>I
+f_ModifierBaseProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

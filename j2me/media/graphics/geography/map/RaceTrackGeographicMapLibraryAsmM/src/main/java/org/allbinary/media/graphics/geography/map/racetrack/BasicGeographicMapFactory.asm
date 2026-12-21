@@ -103,7 +103,7 @@ f_BasicGeographicMapFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapFactory__m_getInstance_5__pOOOOO: ; jsig IIIIII>I
+f_BasicGeographicMapFactory__m_getInstance_5__pOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

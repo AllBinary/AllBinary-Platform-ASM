@@ -181,7 +181,7 @@ f_ImageCompleteUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCompleteUtil__m_waitForImage_2__pOS: ; jsig III>I
+f_ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -197,7 +197,7 @@ f_ImageCompleteUtil__m_waitForImage_2__pOS: ; jsig III>I
     pop rbp
     ret
 ; jstr ce94157c2954803a1efa 29 87 97 105 116 105 110 103 32 102 111 114 32 78 111 116 32 82 101 97 100 121 32 73 109 97 103 101 58 32
-f_ImageCompleteUtil__m_isReady_3__pOSO: ; jsig IIII>I
+f_ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -290,7 +290,7 @@ f_ImageCompleteUtil__m_isReady_3__pOSO: ; jsig IIII>I
     call f_jm_getImage_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_1__hU ; jsig II>I
+    call f_jm_init_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

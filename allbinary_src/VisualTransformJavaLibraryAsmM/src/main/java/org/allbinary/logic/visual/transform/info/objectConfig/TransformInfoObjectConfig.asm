@@ -392,7 +392,7 @@ f_TransformInfoObjectConfig__init_2: ; jsig III>I
     jz .L2
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setOutputTypeName_1__hS ; jsig II>I
@@ -717,7 +717,7 @@ f_TransformInfoObjectConfig__init_3: ; jsig IIII>I
 .L4:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xAttr ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -974,7 +974,7 @@ f_TransformInfoObjectConfig__m_createDocument_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1021,7 +1021,7 @@ f_TransformInfoObjectConfig__m_toXmlDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoObjectConfig__m_setDocument_1__pO: ; jsig II>I
+f_TransformInfoObjectConfig__m_setDocument_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1038,7 +1038,7 @@ f_TransformInfoObjectConfig__m_setDocument_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoObjectConfig__m_containsView_1__pO: ; jsig II>I
+f_TransformInfoObjectConfig__m_containsView_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1663,7 +1663,7 @@ f_TransformInfoObjectConfig__m_getTransformDomNodes_1__pS: ; jsig II>I
     call f_TransformInfoDomNode__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTransformInfoDomNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1795,7 +1795,7 @@ f_TransformInfoObjectConfig__m_getTransforms_1__pS: ; jsig II>I
     call f_jm_getTransformInfoInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xTransformInfoInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2250,7 +2250,7 @@ f_TransformInfoObjectConfig__m_getTransformsGroup_1__pS: ; jsig II>I
     call f_TransformInfoDomNode__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xTransformInfoDomNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2530,7 +2530,7 @@ f_TransformInfoObjectConfig__m_getInputOutputTypeName_0: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -2556,7 +2556,7 @@ f_TransformInfoObjectConfig__m_getInputOutputTypeFile_0: ; jsig I>I
     call f_jm_getChildNodes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DomSearchHelper__s_getNode_2__hUU ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSU ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -2570,7 +2570,7 @@ f_TransformInfoObjectConfig__m_getInputOutputTypeFile_0: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -2610,7 +2610,7 @@ f_TransformInfoObjectConfig__m_getImportUriPath_0: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -2624,7 +2624,7 @@ f_TransformInfoObjectConfig__m_getImportUriPath_0: ; jsig I>I
 f_TransformInfoObjectConfig__m_toString_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 24
 .L1:
     push qword [rbp+16]
     call f_TransformInfoObjectConfig__uget_document ; jsig I>I
@@ -2644,12 +2644,34 @@ f_TransformInfoObjectConfig__m_toString_0: ; jsig I>I
     push rax
     call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
-    jmp .L3
+    jmp .L4
 .L2:
     mov rax, 0
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
-.L3:
+.L4:
     jmp .L0
     jmp .L1
 .L0:
@@ -2659,15 +2681,15 @@ f_TransformInfoObjectConfig__m_toString_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L6:
     test rax, rax
-    jz .L5
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2682,7 +2704,7 @@ f_TransformInfoObjectConfig__m_toString_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L8
     push qword [rbp+16]
     call f_TransformInfoObjectConfig__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2708,24 +2730,24 @@ f_TransformInfoObjectConfig__m_toString_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+.L8:
     mov rax, 0
     jmp .ret
 .L7:
-.L6:
-    mov rax, 0
-    jmp .ret
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L10
     mov rax, 0
     jmp .ret
-.L8:
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

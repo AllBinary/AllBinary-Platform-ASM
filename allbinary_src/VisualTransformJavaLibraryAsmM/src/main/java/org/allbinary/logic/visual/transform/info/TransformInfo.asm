@@ -421,7 +421,7 @@ f_TransformInfo__new_5: ; jsig IIIII>I
 ; jstr 66f5ac5d23734af2317e 15 45 62 84 114 97 110 115 102 111 114 109 73 110 102 111
 ; jstr f9c879d1c30248569b85 31 84 114 97 110 115 102 111 114 109 73 110 102 111 73 110 116 101 114 102 97 99 101 40 72 97 115 104 77 97 112 41
 ; jstr 5543cf82fbb233966795 8 111 118 101 114 114 105 100 101
-f_TransformInfo__m_override_1__pO: ; jsig II>I
+f_TransformInfo__m_override_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
@@ -882,7 +882,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -920,7 +920,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_isEmpty_1__hO ; jsig II>I
+    call f_jm_isEmpty_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -988,7 +988,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setObjectConfig_1__hO ; jsig II>I
+    call f_jm_setObjectConfig_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1143,7 +1143,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_TransformInfoObjectConfig__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setObjectConfigInterface_1__hO ; jsig II>I
+    call f_jm_setObjectConfigInterface_1__hO__xTransformInfoObjectConfig ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1309,7 +1309,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1475,7 +1475,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1753,10 +1753,7 @@ f_TransformInfo__m_override_1__pO: ; jsig II>I
     call f_jm_getObjectFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1978,10 +1975,7 @@ f_TransformInfo__m_log_0: ; jsig I>I
     call f_jm_getObjectConfigFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2121,10 +2115,7 @@ f_TransformInfo__m_log_0: ; jsig I>I
     call f_jm_getObjectFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2231,7 +2222,7 @@ f_TransformInfo__m_getStoreName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfo__m_setObject_1__pO: ; jsig II>I
+f_TransformInfo__m_setObject_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2341,7 +2332,7 @@ f_TransformInfo__m_setObjectConfigFile_1__pS: ; jsig II>I
     call f_jm_getInstance_3__hOOO ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setObjectConfigInterface_1__hU ; jsig II>I
+    call f_jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2392,7 +2383,7 @@ f_TransformInfo__m_setObjectConfig_1__pS: ; jsig II>I
     call f_jm_getInstance_3__hOOO ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setObjectConfigInterface_1__hU ; jsig II>I
+    call f_jm_setObjectConfigInterface_1__hU__xTransformInfoObjectConfigInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2865,7 +2856,7 @@ f_TransformInfo__m_getData_0: ; jsig I>I
     call f_DomDocumentHelper__s_create_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_XmlDocumentHelper__s_toString_1__hU ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hU__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -3425,7 +3416,7 @@ f_TransformInfo__m_toHashMap_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Encoder__s_encode_1__hU ; jsig I>I
+    call f_Encoder__s_encode_1__hU__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I
@@ -3515,7 +3506,7 @@ f_TransformInfo__m_toHashMap_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Encoder__s_encode_1__hU ; jsig I>I
+    call f_Encoder__s_encode_1__hU__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I
@@ -3705,7 +3696,7 @@ f_TransformInfo__m_toVector_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Encoder__s_encode_1__hU ; jsig I>I
+    call f_Encoder__s_encode_1__hU__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hS ; jsig II>I
@@ -3779,7 +3770,7 @@ f_TransformInfo__m_toVector_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Encoder__s_encode_1__hU ; jsig I>I
+    call f_Encoder__s_encode_1__hU__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hS ; jsig II>I
@@ -3922,7 +3913,7 @@ f_TransformInfo__m_getObjectConfigInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfo__m_setObjectConfigInterface_1__pO: ; jsig II>I
+f_TransformInfo__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

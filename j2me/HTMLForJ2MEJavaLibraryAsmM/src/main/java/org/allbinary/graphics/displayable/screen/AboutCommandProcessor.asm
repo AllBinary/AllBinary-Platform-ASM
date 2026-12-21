@@ -142,7 +142,7 @@ f_AboutCommandProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AboutCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_AboutCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -155,7 +155,7 @@ f_AboutCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_commandAction_2__hOO ; jsig III>I
+    call f_jm_commandAction_2__hOO__xCommand_Canvas ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

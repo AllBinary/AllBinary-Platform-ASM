@@ -126,10 +126,10 @@ f_MiniBasketView__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
+f_MiniBasketView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 88
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -204,7 +204,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,7 +252,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
 .L8:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -300,7 +300,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
 .L11:
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -313,7 +313,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
 .L12:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -326,7 +326,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
 .L13:
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -339,7 +339,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
 .L14:
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -351,6 +351,17 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L0
 .L15:
     mov rax, [rbp-24]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -361,15 +372,15 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L16:
+.L17:
     test rax, rax
-    jz .L17
+    jz .L18
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -384,7 +395,7 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L19
     push qword [rbp+24]
     call f_MiniBasketView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -402,23 +413,9 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    mov rax, 0
-    jmp .ret
-.L19:
-.L18:
-    push qword [rbp-80]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -429,7 +426,10 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L20:
-.L17:
+.L19:
+    push qword [rbp-88]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -440,6 +440,17 @@ f_MiniBasketView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L21:
+.L18:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    mov rax, 0
+    jmp .ret
+.L22:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -452,7 +463,7 @@ f_MiniBasketView__m_addDomNodeInterfaces_0: ; jsig I>I
     mov rbp, rsp
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_jm_addDomNodeInterface_1__hO ; jsig II>I
+    call f_jm_addDomNodeInterface_1__hO__xDomNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -475,7 +486,7 @@ f_MiniBasketView__m_addDomNodeInterfaces_0: ; jsig I>I
 f_MiniBasketView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_addDomNodeInterfaces_0 ; jsig I>I
@@ -492,6 +503,17 @@ f_MiniBasketView__m_view_0: ; jsig I>I
     push qword [rbp+16]
     call f_HttpStoreComponentView__m_view_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -502,15 +524,15 @@ f_MiniBasketView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -525,7 +547,7 @@ f_MiniBasketView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_MiniBasketView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -543,23 +565,9 @@ f_MiniBasketView__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-8]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -570,7 +578,10 @@ f_MiniBasketView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
-.L4:
+.L6:
+    push qword [rbp-16]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -581,6 +592,17 @@ f_MiniBasketView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

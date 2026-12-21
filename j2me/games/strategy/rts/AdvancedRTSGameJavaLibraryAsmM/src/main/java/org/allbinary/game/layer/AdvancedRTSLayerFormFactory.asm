@@ -116,7 +116,7 @@ f_AdvancedRTSLayerFormFactory__init_2: ; jsig III>I
 .L4:
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_RTSScrollSelectionFormFactory__s_getInstance_2__hSA ; jsig II>I
+    call f_RTSScrollSelectionFormFactory__s_getInstance_2__hSA__xString_ABCustomItemA ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -239,7 +239,7 @@ f_AdvancedRTSLayerFormFactory__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSLayerFormFactory__m_getInstance_1__pO: ; jsig II>I
+f_AdvancedRTSLayerFormFactory__m_getInstance_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

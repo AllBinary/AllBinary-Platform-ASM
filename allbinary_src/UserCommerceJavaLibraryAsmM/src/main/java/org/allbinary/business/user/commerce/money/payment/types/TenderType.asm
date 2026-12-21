@@ -113,7 +113,7 @@ f_TenderType__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TenderType__m_isEqual_1__pO: ; jsig II>I
+f_TenderType__m_isEqual_1__pO__xTenderType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

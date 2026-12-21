@@ -147,7 +147,7 @@ f_ParentInventoryTagHelper__s_getInstance_0: ; jsig >I
 ; jstr 9fcfc20e013f89ddc8a5 14 116 97 103 115 46 72 101 108 112 101 114 84 97 103
 ; jstr 3315e6020ca16d1174a3 10 32 97 115 32 112 97 114 101 110 116
 ; jstr 91e908c317463fcd5dfa 9 97 110 100 32 110 111 116 58 32
-f_ParentInventoryTagHelper__m_isValid_2__pOO: ; jsig III>I
+f_ParentInventoryTagHelper__m_isValid_2__pOO__xAny_Tag: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -288,7 +288,10 @@ f_ParentInventoryTagHelper__m_isValid_2__pOO: ; jsig III>I
 .L8:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

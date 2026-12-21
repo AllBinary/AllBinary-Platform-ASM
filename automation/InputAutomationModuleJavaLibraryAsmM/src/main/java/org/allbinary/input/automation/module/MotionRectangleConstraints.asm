@@ -133,7 +133,7 @@ f_MotionRectangleConstraints__m_getMaxDimension_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangleConstraints__m_isTooSmall_1__pO: ; jsig II>I
+f_MotionRectangleConstraints__m_isTooSmall_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -197,7 +197,7 @@ f_MotionRectangleConstraints__m_isTooSmall_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangleConstraints__m_isAreaTooSmall_1__pO: ; jsig II>I
+f_MotionRectangleConstraints__m_isAreaTooSmall_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -244,7 +244,7 @@ f_MotionRectangleConstraints__m_isAreaTooSmall_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangleConstraints__m_isTooBig_1__pO: ; jsig II>I
+f_MotionRectangleConstraints__m_isTooBig_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -308,7 +308,7 @@ f_MotionRectangleConstraints__m_isTooBig_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangleConstraints__m_isValid_3__pOOO: ; jsig IIII>I
+f_MotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -339,7 +339,7 @@ f_MotionRectangleConstraints__m_isValid_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangleConstraints__m_setMinDimension_1__pO: ; jsig II>I
+f_MotionRectangleConstraints__m_setMinDimension_1__pO__xDimension: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -356,7 +356,7 @@ f_MotionRectangleConstraints__m_setMinDimension_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangleConstraints__m_setMaxDimension_1__pO: ; jsig II>I
+f_MotionRectangleConstraints__m_setMaxDimension_1__pO__xDimension: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

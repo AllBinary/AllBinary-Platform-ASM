@@ -159,7 +159,7 @@ f_AllBinaryAndroidGameInitializationUtil__s_init_0: ; jsig >I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addResource_2__hSU ; jsig III>I
+    call f_jm_addResource_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -187,7 +187,7 @@ f_AllBinaryAndroidGameInitializationUtil__s_init_0: ; jsig >I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addResource_2__hSU ; jsig III>I
+    call f_jm_addResource_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -214,7 +214,7 @@ f_AllBinaryAndroidGameInitializationUtil__s_init_0: ; jsig >I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addResource_2__hSU ; jsig III>I
+    call f_jm_addResource_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

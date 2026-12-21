@@ -177,7 +177,7 @@ f_VectorMirrorGenerator__new_0: ; jsig >I
 f_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
+    sub rsp, 136
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -469,6 +469,17 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: ; jsig III>I
     jmp .L0
 .L24:
     mov rax, [rbp-112]
+    mov [rbp-120], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L25
+    jmp .L0
+.L25:
+    mov rax, [rbp-120]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -479,44 +490,18 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L25:
-    test rax, rax
-    jz .L26
-    mov rax, [g_jexc]
-    mov [rbp-120], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-128], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L26:
     test rax, rax
     jz .L27
-    mov rax, 0
-    jmp .ret
-.L27:
-    push qword [rbp+32]
-    call f_VectorMirrorGenerator__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-128]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    push qword [rbp-128]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-120]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-128], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-136], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -527,12 +512,22 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L28:
-    call f_NullUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_NULL_INT_ARRAY_ARRAY_ARRAY ; jsig I>I
+    push qword [rbp+32]
+    call f_VectorMirrorGenerator__uget_logUtil ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L26:
+    push rax
+    push qword [rbp-136]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    push qword [rbp-136]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-128]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -543,6 +538,22 @@ f_VectorMirrorGenerator__m_getInstance_2__pAI__xintAAA_int: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L29:
+    call f_NullUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_NULL_INT_ARRAY_ARRAY_ARRAY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L27:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L30
+    mov rax, 0
+    jmp .ret
+.L30:
     mov rax, 0
     jmp .ret
     xor eax, eax

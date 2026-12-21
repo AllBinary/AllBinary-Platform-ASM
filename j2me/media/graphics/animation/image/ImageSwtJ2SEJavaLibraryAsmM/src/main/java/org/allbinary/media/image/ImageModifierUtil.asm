@@ -1357,7 +1357,7 @@ f_ImageModifierUtil__m_setAlphaSWT_2__pOI__xImage_int: ; jsig III>I
 f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -1471,6 +1471,17 @@ f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     jmp .L0
 .L10:
     mov rax, [rbp-16]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1481,41 +1492,18 @@ f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
-    test rax, rax
-    jz .L12
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L12:
     test rax, rax
     jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp-72]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    call f_jlit_69ec0a32d9bc44124d8d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
-    add rsp, 32
+    mov rax, [g_jexc]
+    mov [rbp-72], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1526,9 +1514,19 @@ f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L14:
-    mov rax, [rbp-8]
-    jmp .ret
-.L12:
+    push qword [rbp-80]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_jlit_69ec0a32d9bc44124d8d ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1539,6 +1537,19 @@ f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L15:
+    mov rax, [rbp-8]
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax

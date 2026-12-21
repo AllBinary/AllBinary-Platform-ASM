@@ -164,7 +164,7 @@ f_TransformGeneratorUtil__new_0: ; jsig >I
 ; jstr 853d6515fb9730a25391 6 60 72 84 77 76 62
 ; jstr 195212baa5fa7fe0062c 25 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 97 32 118 105 101 119
 ; jstr 9589b49b5825ffb90d2a 10 103 101 110 101 114 97 116 101 40 41
-f_TransformGeneratorUtil__m_generate_3__pOOO: ; jsig IIII>I
+f_TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -231,7 +231,7 @@ f_TransformGeneratorUtil__m_generate_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_getInstance_3__hOSO ; jsig IIII>I
+    call f_jm_getInstance_3__hOSO__xAbeClientInformationInterface_String_TransformInfoInterface ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -458,7 +458,7 @@ f_TransformGeneratorUtil__m_generate_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformGeneratorUtil__m_generate_3__pOOO: ; jsig IIII>I
+f_TransformGeneratorUtil__m_generate_3__pOOO__xAbeClientInformationInterface_TransformInfoDomNode_TransformInfoInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -475,7 +475,7 @@ f_TransformGeneratorUtil__m_generate_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_generate_3__hOUO ; jsig IIII>I
+    call f_jm_generate_3__hOUO__xAbeClientInformationInterface_TransformInfoInterface_TransformInfoInterface ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

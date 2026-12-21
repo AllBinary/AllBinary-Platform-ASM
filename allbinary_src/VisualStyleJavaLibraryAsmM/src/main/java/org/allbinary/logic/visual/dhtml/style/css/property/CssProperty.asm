@@ -188,7 +188,7 @@ f_CssProperty__init_b_1: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_CssProperty__uset_propertyName ; jsig II>I
@@ -261,7 +261,7 @@ f_CssProperty__init_b_1: ; jsig II>I
     call f_jm_getChildNodes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DomSearchHelper__s_getNode_2__hUU ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSU ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -395,7 +395,7 @@ f_CssProperty__m_toHashMap_0: ; jsig I>I
     ret
 ; jstr 5a540bc383fb9a485ae5 17 67 115 115 86 105 101 119 32 72 97 115 104 77 97 112 58 32
 ; jstr dd783253a05324a0d09e 11 116 111 88 109 108 78 111 100 101 40 41
-f_CssProperty__m_toXmlNode_1__pO: ; jsig II>I
+f_CssProperty__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -474,7 +474,7 @@ f_CssProperty__m_toXmlNode_1__pO: ; jsig II>I
     call f_CssProperty__uget_propertyName ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -493,10 +493,10 @@ f_CssProperty__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

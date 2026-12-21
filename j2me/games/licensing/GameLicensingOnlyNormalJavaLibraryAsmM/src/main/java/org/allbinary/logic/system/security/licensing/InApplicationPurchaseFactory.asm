@@ -135,7 +135,7 @@ f_InApplicationPurchaseFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_init_2__pOO: ; jsig III>I
+f_InApplicationPurchaseFactory__m_init_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -150,7 +150,7 @@ f_InApplicationPurchaseFactory__m_init_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_onCreate_2__pOO: ; jsig III>I
+f_InApplicationPurchaseFactory__m_onCreate_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -175,7 +175,7 @@ f_InApplicationPurchaseFactory__m_onStart_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_onResult_3__pIIO: ; jsig IIII>I
+f_InApplicationPurchaseFactory__m_onResult_3__pIIO__xint_int_Any: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -192,7 +192,7 @@ f_InApplicationPurchaseFactory__m_onResult_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_onSaveState_1__pO: ; jsig II>I
+f_InApplicationPurchaseFactory__m_onSaveState_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -225,7 +225,7 @@ f_InApplicationPurchaseFactory__m_onDestroy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_purchase_1__pO: ; jsig II>I
+f_InApplicationPurchaseFactory__m_purchase_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -238,7 +238,7 @@ f_InApplicationPurchaseFactory__m_purchase_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_isPurchased_1__pO: ; jsig II>I
+f_InApplicationPurchaseFactory__m_isPurchased_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -253,7 +253,7 @@ f_InApplicationPurchaseFactory__m_isPurchased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InApplicationPurchaseFactory__m_add_1__pO: ; jsig II>I
+f_InApplicationPurchaseFactory__m_add_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

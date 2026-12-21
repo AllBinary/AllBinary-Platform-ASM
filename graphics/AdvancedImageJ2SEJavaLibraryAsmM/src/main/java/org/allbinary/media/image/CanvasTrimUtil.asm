@@ -173,10 +173,11 @@ f_CanvasTrimUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasTrimUtil__m_process_6__pOIIIIO: ; jsig IIIIIII>I
+f_CanvasTrimUtil__m_process_6__pOIIIIO__xImageProcessorInput_int_int_int_int_ImageProcessedVisitor: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
+    mov qword [rbp-64], 0
     mov rax, [rbp+56]
     mov [rbp-8], rax
     mov rax, [rbp+48]
@@ -209,6 +210,15 @@ f_CanvasTrimUtil__m_process_6__pOIIIIO: ; jsig IIIIIII>I
     push rax
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-64]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -304,7 +314,7 @@ f_CanvasTrimUtil__m_process_6__pOIIIIO: ; jsig IIIIIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getSubimage_4__hIIUU ; jsig IIIII>I
+    call f_jm_getSubimage_4__hIIII ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jr_aset ; jsig III>I
@@ -359,6 +369,11 @@ f_CanvasTrimUtil__m_process_6__pOIIIIO: ; jsig IIIIIII>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-64]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

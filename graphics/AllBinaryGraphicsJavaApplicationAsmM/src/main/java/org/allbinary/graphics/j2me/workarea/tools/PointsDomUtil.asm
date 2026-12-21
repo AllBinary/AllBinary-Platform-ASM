@@ -257,7 +257,7 @@ f_PointsDomUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
+f_PointsDomUtil__m_toDom_2__pOO__xCanvasDom_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -294,7 +294,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     call f_jm_createXY_2__hUU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_doTransforms_3__hOOU ; jsig IIII>I
+    call f_jm_doTransforms_3__hOOU__xBasicArrayList_Double_GPoint ; jsig IIII>I
     add rsp, 32
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -509,7 +509,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     call f_PointsDomUtil__uget_POINTONE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPointNode_2__hOS ; jsig III>I
+    call f_jm_getPointNode_2__hOS__xGPoint_String ; jsig III>I
     add rsp, 24
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -527,7 +527,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     call f_PointsDomUtil__uget_POINTTWO ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPointNode_2__hOS ; jsig III>I
+    call f_jm_getPointNode_2__hOS__xGPoint_String ; jsig III>I
     add rsp, 24
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -545,7 +545,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     call f_PointsDomUtil__uget_ROTATEDPOINTONE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPointNode_2__hOS ; jsig III>I
+    call f_jm_getPointNode_2__hOS__xGPoint_String ; jsig III>I
     add rsp, 24
     mov [rbp-128], rax
     mov rax, [g_jexc]
@@ -563,7 +563,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     call f_PointsDomUtil__uget_ROTATEDPOINTTWO ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPointNode_2__hOS ; jsig III>I
+    call f_jm_getPointNode_2__hOS__xGPoint_String ; jsig III>I
     add rsp, 24
     mov [rbp-136], rax
     mov rax, [g_jexc]
@@ -577,7 +577,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
 .L18:
     push qword [rbp-88]
     push qword [rbp-112]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -590,7 +590,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
 .L19:
     push qword [rbp-88]
     push qword [rbp-120]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -603,7 +603,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
 .L20:
     push qword [rbp-88]
     push qword [rbp-128]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -616,7 +616,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
 .L21:
     push qword [rbp-88]
     push qword [rbp-136]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -633,7 +633,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     mov [rbp-72], rax
     push qword [rbp-40]
     push qword [rbp-88]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -672,7 +672,7 @@ f_PointsDomUtil__m_toDom_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsDomUtil__m_getPointNode_2__pOS: ; jsig III>I
+f_PointsDomUtil__m_getPointNode_2__pOS__xGPoint_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -749,7 +749,7 @@ f_PointsDomUtil__m_getPointNode_2__pOS: ; jsig III>I
 .L3:
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -803,7 +803,7 @@ f_PointsDomUtil__m_getPointNode_2__pOS: ; jsig III>I
 .L6:
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -817,7 +817,7 @@ f_PointsDomUtil__m_getPointNode_2__pOS: ; jsig III>I
 .L7:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -831,7 +831,7 @@ f_PointsDomUtil__m_getPointNode_2__pOS: ; jsig III>I
 .L8:
     push qword [rbp-32]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

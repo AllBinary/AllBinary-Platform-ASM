@@ -154,7 +154,7 @@ f_LockedUtil__m_isLocked_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LockedUtil__m_isLockedFeature_1__pO: ; jsig II>I
+f_LockedUtil__m_isLockedFeature_1__pO__xLockableFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -264,7 +264,7 @@ f_BasicDirectionAIHelper__m_turnAI_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicDirectionAIHelper__m_getAIKeyPressed_1__pO: ; jsig II>I
+f_BasicDirectionAIHelper__m_getAIKeyPressed_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -332,7 +332,7 @@ f_BasicDirectionAIHelper__m_getAIKeyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO: ; jsig II>I
+f_BasicDirectionAIHelper__m_getAIKeyPressedFromDirection_1__pO__xDirection: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

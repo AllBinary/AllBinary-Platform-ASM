@@ -162,13 +162,24 @@ f_HardwareFactory__new_0: ; jsig >I
 f_HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
     push qword [rbp+24]
     call f_HardwareFactory__uget_SINGLETON ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -179,30 +190,19 @@ f_HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
-    test rax, rax
-    jz .L3
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-16]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L3:
     test rax, rax
     jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-.L3:
+    mov rax, [g_jexc]
+    mov [rbp-24], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-24]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -213,6 +213,17 @@ f_HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L5:
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    mov rax, 0
+    jmp .ret
+.L6:
     mov rax, 0
     jmp .ret
     xor eax, eax

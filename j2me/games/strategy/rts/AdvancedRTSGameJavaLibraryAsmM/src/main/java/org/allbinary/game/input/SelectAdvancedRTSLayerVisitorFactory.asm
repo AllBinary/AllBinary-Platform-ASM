@@ -143,7 +143,7 @@ f_SelectAdvancedRTSLayerVisitorFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO: ; jsig II>I
+f_SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO__xSelectedRTSLayersPlayerGameInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

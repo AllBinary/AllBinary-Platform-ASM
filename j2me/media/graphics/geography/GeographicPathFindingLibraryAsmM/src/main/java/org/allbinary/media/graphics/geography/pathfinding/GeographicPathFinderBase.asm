@@ -145,7 +145,7 @@ f_GeographicPathFinderBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicPathFinderBase__m_searchTotalPath_3__pOOI: ; jsig IIII>I
+f_GeographicPathFinderBase__m_searchTotalPath_3__pOOI__xBasicArrayList_BasicArrayList_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -176,7 +176,7 @@ f_GeographicPathFinderBase__m_searchTotalPath_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO: ; jsig IIIII>I
+f_GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO__xBasicArrayList_BasicArrayList_int_MultipassState: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

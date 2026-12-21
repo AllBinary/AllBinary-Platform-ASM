@@ -104,7 +104,7 @@ f_HealthBarAnimationInterfaceFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI: ; jsig III>I
+f_HealthBarAnimationInterfaceFactory__m_getInstanceByLocation_2__pOI__xAllBinaryLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -139,7 +139,7 @@ f_HealthBarAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
+f_HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -154,7 +154,7 @@ f_HealthBarAnimationInterfaceFactory__m_getInstanceAnimation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_HealthBarAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

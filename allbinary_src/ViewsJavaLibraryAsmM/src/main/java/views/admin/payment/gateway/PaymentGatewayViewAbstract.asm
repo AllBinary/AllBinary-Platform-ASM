@@ -80,7 +80,7 @@ f_PaymentGatewayViewAbstract__init_1: ; jsig II>I
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -130,7 +130,7 @@ f_PaymentGatewayViewAbstract__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaymentGatewayViewAbstract__m_getFormData_1__pO: ; jsig II>I
+f_PaymentGatewayViewAbstract__m_getFormData_1__pO__xHttpServletRequest: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -178,7 +178,7 @@ f_PaymentGatewayViewAbstract__m_getFormData_1__pO: ; jsig II>I
     call f_PaymentGatewayPrimaryKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPaymentGatewayPrimaryKey_1__hO ; jsig II>I
+    call f_jm_setPaymentGatewayPrimaryKey_1__hO__xPaymentGatewayPrimaryKey ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -211,7 +211,7 @@ f_PaymentGatewayViewAbstract__m_getPaymentGatewayPrimaryKey_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO: ; jsig II>I
+f_PaymentGatewayViewAbstract__m_setPaymentGatewayPrimaryKey_1__pO__xPaymentGatewayPrimaryKey: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

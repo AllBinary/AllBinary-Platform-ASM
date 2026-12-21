@@ -119,7 +119,7 @@ f_PlayerTopViewCharacterBehavior__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: ; jsig IIIIIII>I
+f_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -143,7 +143,7 @@ f_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: ; jsig IIIIIII>I
     call f_jm_getNextInstance_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_fireEvent_1__hU ; jsig II>I
+    call f_jm_fireEvent_1__hU__xTrackingEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -162,7 +162,7 @@ f_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII: ; jsig IIIII>I
+f_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -190,7 +190,7 @@ f_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_setPosition_3__hAII ; jsig IIII>I
+    call f_jm_setPosition_3__hAII__xBasicGeographicMapA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -209,7 +209,7 @@ f_PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII: ; jsig IIII>I
+f_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII__xAllBinaryLayer_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -226,7 +226,7 @@ f_PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII: ; jsig IIII>I
+f_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTiledLayer_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

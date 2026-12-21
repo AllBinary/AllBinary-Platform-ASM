@@ -116,7 +116,7 @@ f_AdvertisementCampaigns__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvertisementCampaigns__m_add_1__pO: ; jsig II>I
+f_AdvertisementCampaigns__m_add_1__pO__xAdvertisementInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -127,7 +127,7 @@ f_AdvertisementCampaigns__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xAdvertisementInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -196,7 +196,7 @@ f_AdvertisementCampaigns__m_isEnabled_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvertisementCampaigns__m_search_1__pO: ; jsig II>I
+f_AdvertisementCampaigns__m_search_1__pO__xAdvertisementSearchInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

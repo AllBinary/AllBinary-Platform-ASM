@@ -420,7 +420,7 @@ f_LogTableEntity__m_deleteWhere_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogTableEntity__m_insert_1__pO: ; jsig II>I
+f_LogTableEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -428,7 +428,7 @@ f_LogTableEntity__m_insert_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

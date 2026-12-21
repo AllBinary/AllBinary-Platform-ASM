@@ -201,7 +201,7 @@ f_GeographicMapDirectionUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO: ; jsig III>I
+f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -437,7 +437,7 @@ f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToAdjacentCellPositi
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO: ; jsig III>I
+f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -792,7 +792,7 @@ f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToAdjacentCellP
     ret
 ; jstr b94c0891000282f6307b 4 32 61 61 32
 ; jstr 8dfdd94fc8cfef0eecb1 7 69 114 114 111 114 58 32
-f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO: ; jsig III>I
+f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1038,7 +1038,7 @@ f_GeographicMapDirectionUtil__m_getDirectionFromCellPositionToCellPosition_2__pO
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO: ; jsig III>I
+f_GeographicMapDirectionUtil__m_getEightDirectionFromCellPositionToCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

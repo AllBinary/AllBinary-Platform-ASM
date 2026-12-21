@@ -546,7 +546,7 @@ f_CategoryRequestHelper__m_getXmlData_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -569,7 +569,7 @@ f_CategoryRequestHelper__m_getXmlData_0: ; jsig I>I
 .L18:
     push qword [rbp+16]
     push qword [rbp-72]
-    call f_jm_setCategoryLoader_1__hO ; jsig II>I
+    call f_jm_setCategoryLoader_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -629,7 +629,7 @@ f_CategoryRequestHelper__m_getXmlData_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-88]
-    call f_jm_getRootInstanceFromNode_1__hO ; jsig II>I
+    call f_jm_getRootInstanceFromNode_1__hO__xNode ; jsig II>I
     add rsp, 16
     push rax
     call f_CategoryRequestHelper__uset_categoryInterface ; jsig II>I
@@ -802,7 +802,7 @@ f_CategoryRequestHelper__m_getXmlData_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-96]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xNode ; jsig II>I
     add rsp, 16
     push rax
     call f_CategoryRequestHelper__uset_childCategoryInterface ; jsig II>I
@@ -967,7 +967,7 @@ f_CategoryRequestHelper__m_getXmlData_0: ; jsig I>I
     ret
 ; jstr d35e32b2d50fcb9ab0aa 18 84 114 97 110 115 102 111 114 109 73 110 102 111 32 110 117 108 108
 ; jstr 7b667f1d9ce0bfaa3bdb 18 83 116 111 114 101 32 78 97 109 101 32 69 114 114 111 114 58 32
-f_CategoryRequestHelper__m_setCategoryLoader_1__pO: ; jsig II>I
+f_CategoryRequestHelper__m_setCategoryLoader_1__pO__xNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1006,7 +1006,7 @@ f_CategoryRequestHelper__m_setCategoryLoader_1__pO: ; jsig II>I
     test rax, rax
     jz .L1
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1120,7 +1120,7 @@ f_CategoryRequestHelper__m_setCategoryLoader_1__pO: ; jsig II>I
 .L8:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_CategoryLoaderFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CategoryLoaderFactory__s_getInstance_1__hO__xStoreCategoryFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_CategoryRequestHelper__uset_categoryLoaderInterface ; jsig II>I
@@ -1179,7 +1179,7 @@ f_CategoryRequestHelper__m_setCategoryLoader_1__pO: ; jsig II>I
 f_CategoryRequestHelper__m_insert_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_jlit_c3e9e4ce89b5491fdd0d ; jsig >I
     push rax
@@ -1288,6 +1288,17 @@ f_CategoryRequestHelper__m_insert_0: ; jsig I>I
 .L6:
 .L5:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1298,21 +1309,21 @@ f_CategoryRequestHelper__m_insert_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_jlit_4315c5b156e1c9a452ab ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1326,7 +1337,7 @@ f_CategoryRequestHelper__m_insert_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1344,23 +1355,9 @@ f_CategoryRequestHelper__m_insert_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
-    mov rax, [rbp-24]
-    jmp .ret
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1371,6 +1368,20 @@ f_CategoryRequestHelper__m_insert_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L11:
+.L10:
+    mov rax, [rbp-32]
+    jmp .ret
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1390,7 +1401,7 @@ f_CategoryRequestHelper__m_insert_0: ; jsig I>I
 f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 48
 .L1:
     call f_jlit_a3fc039baf9c60352d75 ; jsig >I
     push rax
@@ -1537,6 +1548,17 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
 .L7:
 .L6:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1547,17 +1569,17 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
-.L11:
+.L12:
     call f_jlit_5ecbb73635f01f9d98bd ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -1575,16 +1597,16 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
-    jmp .L10
-.L12:
+    jz .L13
+    jmp .L11
+.L13:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1598,7 +1620,7 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1616,24 +1638,9 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    jmp .L10
-.L14:
-.L13:
-    mov rax, [rbp-24]
-    jmp .ret
-    jmp .L10
-    jmp .L11
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1641,20 +1648,46 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     movzx eax, al
     test rax, rax
     jz .L15
+    jmp .L11
+.L15:
+.L14:
+    mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L11
+.L16:
+    mov rax, [rbp-40]
+    jmp .ret
+    jmp .L11
+    jmp .L12
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L15:
+.L17:
     test rax, rax
-    jz .L16
+    jz .L18
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_14815f6394341782fbf1 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1668,7 +1701,7 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L19
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1686,34 +1719,9 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-.L17:
-    mov rax, [rbp-24]
-    jmp .ret
-.L16:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    mov rax, 0
-    jmp .ret
-.L19:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1724,6 +1732,31 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L20:
+.L19:
+    mov rax, [rbp-32]
+    jmp .ret
+.L18:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    mov rax, 0
+    jmp .ret
+.L21:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    mov rax, 0
+    jmp .ret
+.L22:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1737,7 +1770,7 @@ f_CategoryRequestHelper__m_delete_0: ; jsig I>I
 f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_childCategoryInterface ; jsig I>I
@@ -1759,7 +1792,7 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1809,6 +1842,17 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
 .L5:
 .L4:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1819,21 +1863,21 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_jlit_8b2ce3ab188c49c5dd76 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1847,7 +1891,7 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1865,23 +1909,9 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L8:
-    mov rax, [rbp-32]
-    jmp .ret
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1892,6 +1922,20 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L10:
+.L9:
+    mov rax, [rbp-40]
+    jmp .ret
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1905,7 +1949,7 @@ f_CategoryRequestHelper__m_viewCategory_0: ; jsig I>I
 f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -1959,6 +2003,17 @@ f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
 .L4:
 .L3:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1969,21 +2024,21 @@ f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_jlit_76d7b9c0dc81af878520 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1997,7 +2052,7 @@ f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2015,23 +2070,9 @@ f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-24]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2042,6 +2083,20 @@ f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-32]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2056,7 +2111,7 @@ f_CategoryRequestHelper__m_viewCategories_0: ; jsig I>I
 f_CategoryRequestHelper__m_update_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_jlit_15253e762e53ccc9f780 ; jsig >I
     push rax
@@ -2101,6 +2156,17 @@ f_CategoryRequestHelper__m_update_0: ; jsig I>I
 .L3:
 .L2:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2111,21 +2177,21 @@ f_CategoryRequestHelper__m_update_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_jlit_18109940dce3e1d841d7 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2139,7 +2205,7 @@ f_CategoryRequestHelper__m_update_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push qword [rbp+16]
     call f_CategoryRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2157,23 +2223,9 @@ f_CategoryRequestHelper__m_update_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
-    mov rax, [rbp-24]
-    jmp .ret
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2184,6 +2236,20 @@ f_CategoryRequestHelper__m_update_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    mov rax, [rbp-32]
+    jmp .ret
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

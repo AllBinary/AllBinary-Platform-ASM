@@ -131,10 +131,10 @@ f_XmlRpcAbeLicenseRetrievalClient__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
+f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO__xAny_CryptInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 104
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -293,7 +293,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
 .L10:
     push qword [rbp+32]
     push qword [rbp-48]
-    call f_jm_setClient_1__hO ; jsig II>I
+    call f_jm_setClient_1__hO__xXmlRpcClient ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -381,7 +381,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
 .L14:
     push qword [rbp-40]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -451,7 +451,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     mov rax, [rbp-64]
     mov [rbp-72], rax
     push qword [rbp-72]
-    call f_AbeClientLicense__s_hasRequiredKeys_1__hO ; jsig I>I
+    call f_AbeClientLicense__s_hasRequiredKeys_1__hO__xABHashtable ; jsig I>I
     add rsp, 8
     push rax
     call f_jnot ; jsig I>I
@@ -490,13 +490,8 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
 .L19:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
-    jmp .ret
-.L18:
-    push qword [rbp-72]
-    call f_AbeClientLicense__new_1 ; jsig I>I
-    add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -507,6 +502,22 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     jz .L20
     jmp .L0
 .L20:
+    mov rax, [rbp-80]
+    jmp .ret
+.L18:
+    push qword [rbp-72]
+    call f_AbeClientLicense__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
     push qword [rbp+32]
     call f_XmlRpcAbeLicenseRetrievalClient__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -541,14 +552,25 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     jmp .L0
-.L21:
+.L22:
     push qword [rbp+32]
     push 1
     call f_XmlRpcAbeLicenseRetrievalClient__uset_isOnline ; jsig II>I
     add rsp, 16
-    mov rax, [rbp-80]
+    mov rax, [rbp-88]
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
+    jmp .L0
+.L23:
+    mov rax, [rbp-96]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -559,15 +581,15 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L24
     push jcid_IOException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L22:
+.L24:
     test rax, rax
-    jz .L23
+    jz .L25
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-104], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_XmlRpcAbeLicenseRetrievalClient__uget_logUtil ; jsig I>I
@@ -585,7 +607,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-104]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -594,10 +616,10 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L26
     mov rax, 0
     jmp .ret
-.L24:
+.L26:
     push qword [rbp+32]
     call f_XmlRpcAbeLicenseRetrievalClient__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -611,7 +633,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     push rax
     call f_ExceptionUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-88]
+    push qword [rbp-104]
     call f_jm_getStackTrace_1__hU ; jsig II>I
     add rsp, 16
     push rax
@@ -634,11 +656,11 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L27
     mov rax, 0
     jmp .ret
-.L25:
-    push qword [rbp-88]
+.L27:
+    push qword [rbp-104]
     call f_jm_getMessage_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -655,14 +677,14 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L28
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L27
-.L26:
+    jmp .L29
+.L28:
     push qword [rbp+32]
     push 0
     call f_XmlRpcAbeLicenseRetrievalClient__uset_isOnline ; jsig II>I
@@ -682,28 +704,28 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L30
     mov rax, 0
     jmp .ret
-.L28:
-.L27:
-    jmp .L29
-.L23:
+.L30:
+.L29:
+    jmp .L31
+.L25:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L32
     push jcid_XmlRpcException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L30:
+.L32:
     test rax, rax
-    jz .L31
+    jz .L33
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-104], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_XmlRpcAbeLicenseRetrievalClient__uget_logUtil ; jsig I>I
@@ -721,7 +743,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-104]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -730,32 +752,32 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L34
     mov rax, 0
     jmp .ret
-.L32:
+.L34:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L33
-.L31:
+    jmp .L35
+.L33:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L36
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L34:
+.L36:
     test rax, rax
-    jz .L35
+    jz .L37
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-104], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_XmlRpcAbeLicenseRetrievalClient__uget_logUtil ; jsig I>I
@@ -773,7 +795,7 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-104]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -782,28 +804,28 @@ f_XmlRpcAbeLicenseRetrievalClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L38
     mov rax, 0
     jmp .ret
-.L36:
+.L38:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
+.L37:
 .L35:
-.L33:
-.L29:
+.L31:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L39
     mov rax, 0
     jmp .ret
-.L37:
+.L39:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -224,7 +224,7 @@ f_AdvancedPlayerOwnedRTSLayers__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -271,7 +271,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addUnit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -318,7 +318,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addWaypoint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -382,7 +382,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addBase_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -446,7 +446,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addGarrison_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -510,7 +510,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addHouse_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -574,7 +574,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addLab_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -638,7 +638,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_addFactory_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -685,7 +685,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_removeUnit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_removeWaypoint_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -899,7 +899,7 @@ f_AdvancedPlayerOwnedRTSLayers__m_getTotalBuildings_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO: ; jsig II>I
+f_AdvancedPlayerOwnedRTSLayers__m_removeBuilding_1__pO__xAllBinaryGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

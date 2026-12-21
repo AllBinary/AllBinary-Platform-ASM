@@ -145,7 +145,7 @@ f_GenericProfileActionScript__init_2: ; jsig III>I
     push qword [rbp+32]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_setProfileActionConditionInterfaceVector_1__hO ; jsig II>I
+    call f_jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -267,10 +267,10 @@ f_GenericProfileActionScript__init_2: ; jsig III>I
     jz .L10
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_ProfileActionScriptConditionFactory__s_getInstance_1__hO ; jsig I>I
+    call f_ProfileActionScriptConditionFactory__s_getInstance_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addCondition_1__hU ; jsig II>I
+    call f_jm_addCondition_1__hU__xProfileActionScriptConditionInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -385,7 +385,7 @@ f_GenericProfileActionScript__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_setProfileActionConditionInterfaceVector_1__hO ; jsig II>I
+    call f_jm_setProfileActionConditionInterfaceVector_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -436,7 +436,7 @@ f_GenericProfileActionScript__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr 9c4a19403304522e6717 12 97 100 100 67 111 110 100 105 116 105 111 110
-f_GenericProfileActionScript__m_addCondition_1__pO: ; jsig II>I
+f_GenericProfileActionScript__m_addCondition_1__pO__xProfileActionScriptNodeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -476,7 +476,7 @@ f_GenericProfileActionScript__m_addCondition_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xProfileActionScriptNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -490,7 +490,7 @@ f_GenericProfileActionScript__m_addCondition_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xProfileActionScriptNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -510,7 +510,7 @@ f_GenericProfileActionScript__m_addCondition_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 730b7588bd9b1d8730e9 15 114 101 109 111 118 101 67 111 110 100 105 116 105 111 110
-f_GenericProfileActionScript__m_removeCondition_1__pO: ; jsig II>I
+f_GenericProfileActionScript__m_removeCondition_1__pO__xProfileActionScriptNodeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -550,7 +550,7 @@ f_GenericProfileActionScript__m_removeCondition_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xProfileActionScriptNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -564,7 +564,7 @@ f_GenericProfileActionScript__m_removeCondition_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xProfileActionScriptNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -661,7 +661,7 @@ f_GenericProfileActionScript__m_getProfileActionConditionInterfaceVector_0: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO: ; jsig II>I
+f_GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -678,7 +678,7 @@ f_GenericProfileActionScript__m_setProfileActionConditionInterfaceVector_1__pO: 
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScript__m_toXmlNode_1__pO: ; jsig II>I
+f_GenericProfileActionScript__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -776,7 +776,7 @@ f_GenericProfileActionScript__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hU ; jsig II>I

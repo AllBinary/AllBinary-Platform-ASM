@@ -145,7 +145,7 @@ f_AbeHttpRequestInfo__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AbeHttpRequestInfo__uset_httpUserAgent ; jsig II>I
@@ -173,7 +173,7 @@ f_AbeHttpRequestInfo__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AbeHttpRequestInfo__uset_remoteAddress ; jsig II>I
@@ -201,7 +201,7 @@ f_AbeHttpRequestInfo__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AbeHttpRequestInfo__uset_remoteHost ; jsig II>I
@@ -229,7 +229,7 @@ f_AbeHttpRequestInfo__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AbeHttpRequestInfo__uset_remoteHostByAddr ; jsig II>I
@@ -257,7 +257,7 @@ f_AbeHttpRequestInfo__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AbeHttpRequestInfo__uset_remotePort ; jsig II>I
@@ -285,7 +285,7 @@ f_AbeHttpRequestInfo__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AbeHttpRequestInfo__uset_requestedFilePath ; jsig II>I

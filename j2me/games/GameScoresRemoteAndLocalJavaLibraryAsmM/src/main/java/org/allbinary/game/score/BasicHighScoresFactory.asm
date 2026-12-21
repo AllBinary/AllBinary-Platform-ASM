@@ -248,7 +248,7 @@ f_BasicHighScoresFactory__new_2: ; jsig II>I
     pop rbp
     ret
 ; jstr 4ee62af9d74c17e0f8a1 31 71 101 116 116 105 110 103 32 82 101 109 111 116 101 47 76 111 99 97 108 32 72 105 103 104 83 99 111 114 101 115
-f_BasicHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
+f_BasicHighScoresFactory__m_fetchHighScores_2__pOO__xGameInfo_HighScoresResultsListener: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -286,7 +286,7 @@ f_BasicHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push 1
-    call f_jm_fetchHighScoresPreload_3__hOOZ ; jsig IIII>I
+    call f_jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -305,7 +305,7 @@ f_BasicHighScoresFactory__m_fetchHighScores_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ: ; jsig IIII>I
+f_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ__xGameInfo_HighScoresResultsListener_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -324,7 +324,7 @@ f_BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ: ; jsig IIII>I
     call f_BasicHighScoresFactory_1__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xARunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -535,7 +535,7 @@ f_BasicHighScoresFactory_1__m_run_0: ; jsig I>I
     call f_ScoreComparator__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_RecordStoreHighScores__s_getInstance_6__hOOSSSO ; jsig IIIIII>I
+    call f_RecordStoreHighScores__s_getInstance_6__hOOSSSO__xAbeClientInformationInterface_GameInfo_String_String_String_ScoreComparator ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jr_aset ; jsig III>I
@@ -755,7 +755,7 @@ f_BasicHighScoresFactory_1__m_run_0: ; jsig I>I
     call f_BasicHighScoresFactory_1__uget_highScoresArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setHighScoresArray_1__hA ; jsig II>I
+    call f_jm_setHighScoresArray_1__hA__xHighScoresA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

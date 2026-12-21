@@ -158,7 +158,7 @@ f_OpenGLESGraphicsCompositeFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESGraphicsCompositeFactory__m_set_1__pO: ; jsig II>I
+f_OpenGLESGraphicsCompositeFactory__m_set_1__pO__xOpenGLESGraphicsFactory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

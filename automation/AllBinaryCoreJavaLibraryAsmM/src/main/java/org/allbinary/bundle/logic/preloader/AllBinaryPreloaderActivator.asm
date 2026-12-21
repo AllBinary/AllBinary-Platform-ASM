@@ -204,7 +204,7 @@ f_AllBinaryPreloaderActivator__s_getBundleContext_0: ; jsig >I
     ret
 ; jstr 76142b63055cf21a2f96 5 115 116 97 114 116
 ; jstr 76142b63055cf21a2f96 5 115 116 97 114 116
-f_AllBinaryPreloaderActivator__m_start_1__pO: ; jsig II>I
+f_AllBinaryPreloaderActivator__m_start_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -363,7 +363,7 @@ f_AllBinaryPreloaderActivator__m_registerAsService_0: ; jsig I>I
     call f_CryptServiceFactory__new_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_registerService_3__hSOO ; jsig IIII>I
+    call f_jm_registerService_3__hSOO__xString_CryptServiceFactory_ABHashtable ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -448,7 +448,7 @@ f_AllBinaryPreloaderActivator__m_registerAsService_0: ; jsig I>I
     pop rbp
     ret
 ; jstr b907083bd5ad1fd2061c 4 115 116 111 112
-f_AllBinaryPreloaderActivator__m_stop_1__pO: ; jsig II>I
+f_AllBinaryPreloaderActivator__m_stop_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

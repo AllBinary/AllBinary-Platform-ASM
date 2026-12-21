@@ -109,7 +109,7 @@ f_RectangleLayerBounds__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RectangleLayerBounds__m_visit_1__pO: ; jsig II>I
+f_RectangleLayerBounds__m_visit_1__pO__xBoundsVisitorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

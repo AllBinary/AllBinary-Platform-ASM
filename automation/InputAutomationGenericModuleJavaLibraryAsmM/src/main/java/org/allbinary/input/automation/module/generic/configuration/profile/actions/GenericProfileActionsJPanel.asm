@@ -331,7 +331,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -410,7 +410,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -450,7 +450,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -469,7 +469,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -482,7 +482,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -499,7 +499,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_okNewProfileActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -519,7 +519,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_newProfileActionJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -544,7 +544,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push 178
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -581,7 +581,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -600,7 +600,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_newProfileActionJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 21
@@ -619,7 +619,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -637,13 +637,13 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_okNewProfileActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -667,7 +667,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPreferredSize_1__hO ; jsig II>I
+    call f_jm_setPreferredSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -687,7 +687,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addListSelectionListener_1__hO ; jsig II>I
+    call f_jm_addListSelectionListener_1__hO__xListSelectionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -748,7 +748,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -789,7 +789,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -830,7 +830,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -851,7 +851,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -885,7 +885,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -904,7 +904,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -933,7 +933,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -977,7 +977,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -996,7 +996,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
@@ -1012,7 +1012,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push 95
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1033,7 +1033,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUI ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1047,7 +1047,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_newActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1062,7 +1062,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_deleteActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1077,7 +1077,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_saveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
@@ -1105,7 +1105,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
@@ -1125,21 +1125,21 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionsJPanel__uget_newActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_GenericProfileActionsJPanel__uget_deleteActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_GenericProfileActionsJPanel__uget_saveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1160,7 +1160,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -1171,7 +1171,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push 296
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -1183,7 +1183,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push 296
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1193,7 +1193,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addContainerGap_2__hUI ; jsig III>I
+    call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1227,7 +1227,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
 .L38:
     push qword [rbp+16]
     push qword [rbp-32]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1246,7 +1246,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-32]
@@ -1262,14 +1262,14 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push 596
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_GroupLayout__sget_DEFAULT_SIZE ; jsig >I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addContainerGap_2__hUI ; jsig III>I
+    call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1294,7 +1294,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1306,7 +1306,7 @@ f_GenericProfileActionsJPanel__m_initComponents_0: ; jsig I>I
     push 336
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -1372,7 +1372,7 @@ f_GenericProfileActionsJPanel__m_setModel_0: ; jsig I>I
     call f_jm_getListModel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setModel_1__hU ; jsig II>I
+    call f_jm_setModel_1__hU__xListModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1393,7 +1393,7 @@ f_GenericProfileActionsJPanel__m_setModel_0: ; jsig I>I
     pop rbp
     ret
 ; jstr e8ccacaec4ae79cf05f7 26 115 97 118 101 74 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_saveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1537,7 +1537,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     push qword [rbp+24]
     call f_GenericProfileActionJPanel__new_0 ; jsig >I
     push rax
-    call f_jm_setGenericProfileActionJPanel_1__hO ; jsig II>I
+    call f_jm_setGenericProfileActionJPanel_1__hO__xGenericProfileActionJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1554,7 +1554,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setGenericProfileAction_1__hO ; jsig II>I
+    call f_jm_setGenericProfileAction_1__hO__xGenericProfileAction ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1606,7 +1606,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -1626,7 +1626,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -1648,7 +1648,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -1668,7 +1668,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -1719,7 +1719,7 @@ f_GenericProfileActionsJPanel__m_updateProfileActionUI_1__pS: ; jsig II>I
     pop rbp
     ret
 ; jstr 6e119bd8c1e0fae31d31 38 103 101 110 101 114 105 99 80 114 111 102 105 108 101 65 99 116 105 111 110 115 74 76 105 115 116 86 97 108 117 101 67 104 97 110 103 101 100
-f_GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO__xListSelectionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1823,7 +1823,7 @@ f_GenericProfileActionsJPanel__m_genericProfileActionsJListValueChanged_1__pO: ;
     pop rbp
     ret
 ; jstr 2eb047300ea9a7375b26 40 111 107 78 101 119 80 114 111 102 105 108 101 65 99 116 105 111 110 74 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1988,7 +1988,7 @@ f_GenericProfileActionsJPanel__m_okNewProfileActionJButtonActionPerformed_1__pO:
     pop rbp
     ret
 ; jstr 15d9be3442dfcc0641fc 34 100 101 108 101 116 101 65 99 116 105 111 110 74 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_deleteActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -2241,7 +2241,7 @@ f_GenericProfileActionsJPanel__m_selectFirstElement_0: ; jsig I>I
     call f_jm_getElementAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_updateProfileActionUI_1__hO ; jsig II>I
+    call f_jm_updateProfileActionUI_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2309,7 +2309,7 @@ f_GenericProfileActionsJPanel__m_getGenericProfileActionJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_setGenericProfileActionJPanel_1__pO__xGenericProfileActionJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2340,7 +2340,7 @@ f_GenericProfileActionsJPanel__m_getGenericProfileActions_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO__xGenericProfileActions: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2357,7 +2357,7 @@ f_GenericProfileActionsJPanel__m_setGenericProfileActions_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel__m_newActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2456,7 +2456,7 @@ f_GenericProfileActionsJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2464,7 +2464,7 @@ f_GenericProfileActionsJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_GenericProfileActionsJPanel_1__u_okNewProfileActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2552,7 +2552,7 @@ f_GenericProfileActionsJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel_2__m_valueChanged_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel_2__m_valueChanged_1__pO__xListSelectionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2560,7 +2560,7 @@ f_GenericProfileActionsJPanel_2__m_valueChanged_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU ; jsig II>I
+    call f_GenericProfileActionsJPanel_2__u_genericProfileActionsJListValueChanged_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2648,7 +2648,7 @@ f_GenericProfileActionsJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2656,7 +2656,7 @@ f_GenericProfileActionsJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_GenericProfileActionsJPanel_3__u_newActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2744,7 +2744,7 @@ f_GenericProfileActionsJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2752,7 +2752,7 @@ f_GenericProfileActionsJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_GenericProfileActionsJPanel_4__u_deleteActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2840,7 +2840,7 @@ f_GenericProfileActionsJPanel_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionsJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
+f_GenericProfileActionsJPanel_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2848,7 +2848,7 @@ f_GenericProfileActionsJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU ; jsig II>I
+    call f_GenericProfileActionsJPanel_5__u_saveJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

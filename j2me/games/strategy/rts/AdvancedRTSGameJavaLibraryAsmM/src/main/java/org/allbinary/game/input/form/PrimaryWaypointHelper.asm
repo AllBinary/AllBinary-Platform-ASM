@@ -173,7 +173,7 @@ f_PrimaryWaypointHelper__m_getWaypointLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PrimaryWaypointHelper__m_setWaypointLayer_1__pO: ; jsig II>I
+f_PrimaryWaypointHelper__m_setWaypointLayer_1__pO__xWaypointLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

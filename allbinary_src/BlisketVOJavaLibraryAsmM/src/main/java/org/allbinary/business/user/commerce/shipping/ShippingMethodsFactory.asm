@@ -393,7 +393,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -523,7 +523,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     call f_ShippingMethodData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-88]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -554,7 +554,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     jmp .L13
 .L20:
     push qword [rbp-104]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -570,7 +570,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-112]
-    call f_jm_getInstance_2__hOS ; jsig III>I
+    call f_jm_getInstance_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -587,7 +587,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-120]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xShippingInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -617,7 +617,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     jmp .L13
 .L24:
     push qword [rbp-128]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-136], rax
     mov rax, [g_jexc]
@@ -730,7 +730,7 @@ f_ShippingMethodsFactory__init_2: ; jsig III>I
     push rax
     call f_NoShippingModuleView__new_0 ; jsig >I
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xNoShippingModuleView ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

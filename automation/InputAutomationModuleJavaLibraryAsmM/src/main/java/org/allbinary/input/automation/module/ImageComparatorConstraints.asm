@@ -93,7 +93,7 @@ f_ImageComparatorConstraints__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_setAvoidVector_1__hO ; jsig II>I
+    call f_jm_setAvoidVector_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -157,7 +157,7 @@ f_ImageComparatorConstraints__m_getAvoidVector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparatorConstraints__m_isColorAllowed_3__pIOO: ; jsig IIII>I
+f_ImageComparatorConstraints__m_isColorAllowed_3__pIOO__xint_GPoint_Color: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -188,7 +188,7 @@ f_ImageComparatorConstraints__m_isColorAllowed_3__pIOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO: ; jsig II>I
+f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -271,7 +271,7 @@ f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO: ; jsig II>
 .L6:
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_RectangleCollisionUtil__s_isCollision_2__hOO ; jsig II>I
+    call f_RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_Rectangle ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -301,7 +301,7 @@ f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO: ; jsig II>
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO: ; jsig II>I
+f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -384,7 +384,7 @@ f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO: ; jsig II>
 .L6:
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_RectangleCollisionUtil__s_isCollision_2__hOO ; jsig II>I
+    call f_RectangleCollisionUtil__s_isCollision_2__hOO__xRectangle_GPoint ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -415,7 +415,7 @@ f_ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO: ; jsig II>
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparatorConstraints__m_setAvoidVector_1__pO: ; jsig II>I
+f_ImageComparatorConstraints__m_setAvoidVector_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -578,7 +578,7 @@ f_ImageComparatorConstraints__m_isFrameAllowed_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparatorConstraints__m_isImageValid_1__pO: ; jsig II>I
+f_ImageComparatorConstraints__m_isImageValid_1__pO__xBufferedImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

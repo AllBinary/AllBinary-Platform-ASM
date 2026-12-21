@@ -123,7 +123,7 @@ f_OSGIActivatorUtil__s_registerAsService_3__pOOS: ; jsig III>I
     call f_jm_createHashtable_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_OSGIActivatorUtil__s_registerAsService_4__hOOSU ; jsig IIII>I
+    call f_OSGIActivatorUtil__s_registerAsService_4__hOOSU__xBundleContext_Any_String_ABHashtable ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -160,7 +160,7 @@ f_OSGIActivatorUtil__s_registerAsService_4__pOOSO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_registerService_3__hSOO ; jsig IIII>I
+    call f_jm_registerService_3__hSOO__xString_Any_ABHashtable ; jsig IIII>I
     add rsp, 32
     mov [rbp-40], rax
     mov rax, [g_jexc]

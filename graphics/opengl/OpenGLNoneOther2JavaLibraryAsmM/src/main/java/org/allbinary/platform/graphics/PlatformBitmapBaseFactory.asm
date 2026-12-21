@@ -129,7 +129,7 @@ f_PlatformBitmapBaseFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformBitmapBaseFactory__m_createBitmap_1__pO: ; jsig II>I
+f_PlatformBitmapBaseFactory__m_createBitmap_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

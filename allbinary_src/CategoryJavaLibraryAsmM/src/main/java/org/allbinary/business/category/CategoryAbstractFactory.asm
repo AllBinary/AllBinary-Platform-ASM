@@ -159,7 +159,7 @@ f_CategoryAbstractFactory__m_getRootInstance_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CategoryAbstractFactory__m_getRootInstance_1__pO: ; jsig II>I
+f_CategoryAbstractFactory__m_getRootInstance_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -186,7 +186,7 @@ f_CategoryAbstractFactory__m_getRootInstance_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
+f_CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO__xNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_CategoryAbstractFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
 f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -281,6 +281,17 @@ f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     push qword [rbp-16]
     call f_Category__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -291,15 +302,15 @@ f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -314,7 +325,7 @@ f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+24]
     call f_CategoryAbstractFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -332,23 +343,9 @@ f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -359,6 +356,20 @@ f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -368,10 +379,10 @@ f_CategoryAbstractFactory__m_getInstance_1__pS: ; jsig II>I
     ret
 ; jstr be02dc82fcfbbd620428 57 103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 83 116 114 105 110 103 41
 ; jstr 9afddf4e586a3b1b001c 63 103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 32 44 32 83 116 114 105 110 103 44 32 105 110 116 41
-f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
+f_CategoryAbstractFactory__m_getInstance_3__pOOS__xCategoryInterface_CategoryInterface_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -440,6 +451,17 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
     push qword [rbp-32]
     call f_Category__new_3 ; jsig III>I
     add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -450,15 +472,15 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -473,7 +495,7 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+40]
     call f_CategoryAbstractFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -491,23 +513,9 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -518,6 +526,20 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -527,10 +549,10 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOS: ; jsig IIII>I
     ret
 ; jstr f5ce94ed942e0d60d429 17 103 101 116 73 110 115 116 97 110 99 101 40 78 111 100 101 41
 ; jstr 4de9d0474640deef9917 22 103 101 116 73 110 115 116 97 110 99 101 40 78 111 100 101 44 32 105 110 116 41
-f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
+f_CategoryAbstractFactory__m_getInstance_1__pO__xNode: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -578,7 +600,7 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
 .L3:
 .L2:
     push qword [rbp-8]
-    call f_CategoryPropertiesFactory__new_1 ; jsig I>I
+    call f_CategoryPropertiesFactory__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -593,6 +615,17 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
     push qword [rbp-16]
     call f_Category__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -603,15 +636,15 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -626,7 +659,7 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+24]
     call f_CategoryAbstractFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -644,23 +677,9 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -671,6 +690,20 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -680,10 +713,10 @@ f_CategoryAbstractFactory__m_getInstance_1__pO: ; jsig II>I
     ret
 ; jstr 852671fa2497842afae1 55 103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 78 111 100 101 41
 ; jstr d49eb6a03f9c7925ccb4 60 103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 78 111 100 101 44 32 105 110 116 41
-f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_Node: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -735,7 +768,7 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
 .L3:
 .L2:
     push qword [rbp-24]
-    call f_CategoryPropertiesFactory__new_1 ; jsig I>I
+    call f_CategoryPropertiesFactory__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -752,6 +785,17 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     call f_Category__new_3 ; jsig III>I
     add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -762,15 +806,15 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -785,7 +829,7 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+40]
     call f_CategoryAbstractFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -803,23 +847,9 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -830,6 +860,20 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -839,10 +883,10 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     ret
 ; jstr 33bda21a06dc426326c6 58 103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 72 97 115 104 77 97 112 41
 ; jstr 33bda21a06dc426326c6 58 103 101 116 73 110 115 116 97 110 99 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 44 32 72 97 115 104 77 97 112 41
-f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_CategoryAbstractFactory__m_getInstance_3__pOOO__xCategoryInterface_CategoryInterface_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -894,7 +938,7 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
 .L3:
 .L2:
     push qword [rbp-24]
-    call f_CategoryPropertiesFactory__new_1 ; jsig I>I
+    call f_CategoryPropertiesFactory__new_c_1 ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -911,6 +955,17 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     call f_Category__new_3 ; jsig III>I
     add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -921,15 +976,15 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -944,7 +999,7 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+40]
     call f_CategoryAbstractFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -962,23 +1017,9 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, 0
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -989,6 +1030,20 @@ f_CategoryAbstractFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

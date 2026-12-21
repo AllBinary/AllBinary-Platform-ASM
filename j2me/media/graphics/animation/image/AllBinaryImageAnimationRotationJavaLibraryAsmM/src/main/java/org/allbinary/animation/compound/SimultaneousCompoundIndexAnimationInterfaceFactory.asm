@@ -217,7 +217,7 @@ f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI: ; jsi
 .L6:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_getOrCreate_1__hA ; jsig II>I
+    call f_jm_getOrCreate_1__hA__xIndexedAnimationA ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -227,7 +227,7 @@ f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getInstance_1__pI: ; jsi
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA: ; jsig II>I
+f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getOrCreate_1__pA__xIndexedAnimationA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -265,7 +265,7 @@ f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_getBasicAnimationInterfa
     mov rsp, rbp
     pop rbp
     ret
-f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_SimultaneousCompoundIndexAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

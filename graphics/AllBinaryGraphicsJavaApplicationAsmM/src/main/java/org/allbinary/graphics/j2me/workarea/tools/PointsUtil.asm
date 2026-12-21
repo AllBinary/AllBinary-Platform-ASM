@@ -142,7 +142,7 @@ f_PointsUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PointsUtil__m_doTransforms_3__pOOO: ; jsig IIII>I
+f_PointsUtil__m_doTransforms_3__pOOO__xBasicArrayList_Double_GPoint: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -172,7 +172,7 @@ f_PointsUtil__m_doTransforms_3__pOOO: ; jsig IIII>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getListAtAngle_4__hIIOU ; jsig IIIII>I
+    call f_jm_getListAtAngle_4__hIIOU__xint_int_BasicArrayList_Angle ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0

@@ -118,7 +118,7 @@ f_CryptService__init_0: ; jsig I>I
     call f_Globals__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getClassLoader_0 ; jsig I>I
@@ -212,10 +212,10 @@ f_CryptService__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
+f_CryptService__m_getDecryptedInputStream_3__pOSO__xAbeClientInformationInterface_String_InputStream: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -227,7 +227,7 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getKey_2__hOS ; jsig III>I
+    call f_jm_getKey_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -245,7 +245,7 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     push rax
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_decrypt_2__hOS ; jsig III>I
+    call f_jm_decrypt_2__hOS__xInputStream_String ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -260,6 +260,17 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     push qword [rbp-40]
     call f_ByteArrayInputStream__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -270,20 +281,20 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+40]
     push qword [rbp-8]
-    push qword [rbp-48]
-    call f_jm_showLicenseDialog_2__hOU ; jsig III>I
+    push qword [rbp-56]
+    call f_jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -291,45 +302,33 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, 0
     jmp .ret
+.L7:
+    jmp .L8
 .L6:
-    jmp .L7
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+40]
     push qword [rbp-8]
-    push qword [rbp-48]
-    call f_jm_showLicenseDialog_2__hOU ; jsig III>I
+    push qword [rbp-56]
+    call f_jm_showLicenseDialog_2__hOU__xAbeClientInformationInterface_Exception ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -340,6 +339,18 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L11:
+.L10:
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     mov rax, 0
@@ -350,7 +361,7 @@ f_CryptService__m_getDecryptedInputStream_3__pOSO: ; jsig IIII>I
     pop rbp
     ret
 ; jstr e5701a0172f9eb759484 20 83 117 98 115 99 114 105 112 116 105 111 110 32 73 110 118 97 108 105 100
-f_CryptService__m_showLicenseDialog_2__pOO: ; jsig III>I
+f_CryptService__m_showLicenseDialog_2__pOO__xAbeClientInformationInterface_Exception: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -410,7 +421,7 @@ f_CryptService__m_showLicenseDialog_2__pOO: ; jsig III>I
     call f_AbeLicenseInterfaceFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getLicenseInstance_1__hO ; jsig II>I
+    call f_jm_getLicenseInstance_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -525,7 +536,7 @@ f_CryptService__m_showLicenseDialog_2__pOO: ; jsig III>I
     push qword [rbp-24]
     call f_ExitCloseListener__new_0 ; jsig >I
     push rax
-    call f_jm_addCloseListener_1__hO ; jsig II>I
+    call f_jm_addCloseListener_1__hO__xExitCloseListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -141,7 +141,7 @@ f_ImageArrayRotationAnimationInfo__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayRotationAnimationInfo__m_setImageArray_1__pA: ; jsig II>I
+f_ImageArrayRotationAnimationInfo__m_setImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -142,7 +142,7 @@ f_RTSLayer2LogHelper__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_steeringUp_1__pO: ; jsig II>I
+f_RTSLayer2LogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -155,7 +155,7 @@ f_RTSLayer2LogHelper__m_steeringUp_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_steeringFireOrStop_1__pO: ; jsig II>I
+f_RTSLayer2LogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -168,7 +168,7 @@ f_RTSLayer2LogHelper__m_steeringFireOrStop_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_buildingAbove_1__pO: ; jsig II>I
+f_RTSLayer2LogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -181,7 +181,7 @@ f_RTSLayer2LogHelper__m_buildingAbove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI: ; jsig III>I
+f_RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -196,7 +196,7 @@ f_RTSLayer2LogHelper__m_buildingChaseLeft_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_buildingChaseRight_2__pOI: ; jsig III>I
+f_RTSLayer2LogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -211,7 +211,7 @@ f_RTSLayer2LogHelper__m_buildingChaseRight_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_buildingDown_1__pO: ; jsig II>I
+f_RTSLayer2LogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -224,7 +224,7 @@ f_RTSLayer2LogHelper__m_buildingDown_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_buildingChaseDown_2__pOI: ; jsig III>I
+f_RTSLayer2LogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -239,7 +239,7 @@ f_RTSLayer2LogHelper__m_buildingChaseDown_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer2LogHelper__m_buildingChaseUp_2__pOI: ; jsig III>I
+f_RTSLayer2LogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -164,10 +164,10 @@ f_TagWorkFlowFactory__new_0: ; jsig >I
 ; jstr 4046b8e7ea8e484f0535 2 45 62
 ; jstr 7f2f4d2e94904c14ee7b 24 70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101 58 32
 ; jstr 4046b8e7ea8e484f0535 2 45 62
-f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_TagWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -219,7 +219,7 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-48]
     push 0
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
@@ -243,7 +243,7 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getClass_2__hOS ; jsig III>I
+    call f_jm_getClass_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_aset ; jsig III>I
@@ -291,8 +291,19 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-48]
     push qword [rbp-40]
-    call f_jm_getInstance_4__hOSAA ; jsig IIIII>I
+    call f_jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA ; jsig IIIII>I
     add rsp, 40
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -303,15 +314,15 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -326,7 +337,7 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push qword [rbp-16]
     call f_DynamicObjectData__sget_NAME ; jsig >I
     push rax
@@ -339,23 +350,23 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, 0
     jmp .ret
-.L12:
+.L13:
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     mov rax, 0
     jmp .ret
-.L13:
-    push qword [rbp-64]
+.L14:
+    push qword [rbp-72]
     call f_jlit_7f2f4d2e94904c14ee7b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -369,30 +380,12 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-    push qword [rbp-64]
-    push qword [rbp-32]
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L15
     mov rax, 0
     jmp .ret
 .L15:
-    push qword [rbp-64]
-    call f_jlit_4046b8e7ea8e484f0535 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
+    push qword [rbp-72]
+    push qword [rbp-32]
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -405,10 +398,10 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L16:
-    push qword [rbp-64]
-    call f_TagWorkFlowFactory__sget_instance ; jsig >I
+    push qword [rbp-72]
+    call f_jlit_4046b8e7ea8e484f0535 ; jsig >I
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -423,8 +416,17 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L17:
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_TagWorkFlowFactory__sget_instance ; jsig >I
+    push rax
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -435,22 +437,8 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L18:
-    push qword [rbp+40]
-    call f_TagWorkFlowFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+40]
-    push qword [rbp-72]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -461,10 +449,22 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L19:
-.L11:
-    push qword [rbp-56]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+40]
+    call f_TagWorkFlowFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+40]
+    push qword [rbp-80]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -475,23 +475,37 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L20:
-    jmp .L21
-.L10:
+.L12:
+    push qword [rbp-64]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L21
+    mov rax, 0
+    jmp .ret
+.L21:
+    jmp .L22
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L22:
+.L23:
     test rax, rax
-    jz .L23
+    jz .L24
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -506,7 +520,7 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     push qword [rbp-16]
     call f_DynamicObjectData__sget_NAME ; jsig >I
     push rax
@@ -519,23 +533,23 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     mov rax, 0
     jmp .ret
-.L25:
+.L26:
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     mov rax, 0
     jmp .ret
-.L26:
-    push qword [rbp-64]
+.L27:
+    push qword [rbp-72]
     call f_jlit_7f2f4d2e94904c14ee7b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -549,30 +563,12 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
-    mov rax, 0
-    jmp .ret
-.L27:
-    push qword [rbp-64]
-    push qword [rbp-32]
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L28
     mov rax, 0
     jmp .ret
 .L28:
-    push qword [rbp-64]
-    call f_jlit_4046b8e7ea8e484f0535 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
+    push qword [rbp-72]
+    push qword [rbp-32]
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -585,10 +581,10 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L29:
-    push qword [rbp-64]
-    call f_TagWorkFlowFactory__sget_instance ; jsig >I
+    push qword [rbp-72]
+    call f_jlit_4046b8e7ea8e484f0535 ; jsig >I
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -603,8 +599,17 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L30:
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_TagWorkFlowFactory__sget_instance ; jsig >I
+    push rax
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -615,22 +620,8 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L31:
-    push qword [rbp+40]
-    call f_TagWorkFlowFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+40]
-    push qword [rbp-72]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -641,10 +632,22 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L32:
-.L24:
-    push qword [rbp-56]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+40]
+    call f_TagWorkFlowFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+40]
+    push qword [rbp-80]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -655,8 +658,10 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L33:
-.L23:
-.L21:
+.L25:
+    push qword [rbp-64]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -667,6 +672,18 @@ f_TagWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L34:
+.L24:
+.L22:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    mov rax, 0
+    jmp .ret
+.L35:
     mov rax, 0
     jmp .ret
     xor eax, eax

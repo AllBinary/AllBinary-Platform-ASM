@@ -143,7 +143,7 @@ f_LogFormatUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogFormatUtil__m_get_4__pSSSO: ; jsig IIIII>I
+f_LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -207,7 +207,7 @@ f_LogFormatUtil__m_getS_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogFormatUtil__m_getO_1__pO: ; jsig II>I
+f_LogFormatUtil__m_getO_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

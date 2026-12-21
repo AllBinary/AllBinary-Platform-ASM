@@ -248,7 +248,7 @@ f_TerrainEventHandler__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventHandler__m_addListener_1__pO: ; jsig II>I
+f_TerrainEventHandler__m_addListener_1__pO__xTerrainEventListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -333,7 +333,7 @@ f_TerrainEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_TerrainEventHandler__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -377,7 +377,7 @@ f_TerrainEventHandler__m_removeListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventHandler__m_fireEvent_1__pO: ; jsig II>I
+f_TerrainEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -534,7 +534,7 @@ f_TerrainEventHandler__m_fireEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventHandler__m_process_2__pOO: ; jsig III>I
+f_TerrainEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

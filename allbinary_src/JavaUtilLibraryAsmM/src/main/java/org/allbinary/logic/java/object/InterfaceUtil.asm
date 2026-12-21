@@ -439,7 +439,7 @@ f_InterfaceUtil__s_isImplemented_2__pOO: ; jsig II>I
     mov rax, [rbp+16]
     mov [rbp-16], rax
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getInterfaces_0 ; jsig I>I
@@ -548,7 +548,7 @@ f_InterfaceUtil__s_isImplemented_2__pSO: ; jsig II>I
     mov rax, [rbp+16]
     mov [rbp-16], rax
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getInterfaces_0 ; jsig I>I
@@ -668,7 +668,7 @@ f_InterfaceUtil__s_isImplementedView_2__pOO: ; jsig II>I
     jmp .ret
 .L0:
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getInterfaces_0 ; jsig I>I

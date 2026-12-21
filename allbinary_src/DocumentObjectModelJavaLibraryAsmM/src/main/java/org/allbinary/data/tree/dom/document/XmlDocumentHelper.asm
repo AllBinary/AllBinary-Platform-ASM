@@ -219,7 +219,7 @@ f_XmlDocumentHelper__m_init_2__pIZ: ; jsig III>I
 f_XmlDocumentHelper__m_createTransformer_2__pIZ: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -236,7 +236,10 @@ f_XmlDocumentHelper__m_createTransformer_2__pIZ: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L0:
-    call f_TransformerFactory__s_newInstance_0 ; jsig >I
+    call f_XslHelper__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_newTransformerFactory_0 ; jsig I>I
+    add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -248,6 +251,7 @@ f_XmlDocumentHelper__m_createTransformer_2__pIZ: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L1:
+.L3:
     push qword [rbp-32]
     push qword [rbp+32]
     call f_XmlDocumentHelper__uget_INDENT_NUMBER ; jsig I>I
@@ -262,65 +266,29 @@ f_XmlDocumentHelper__m_createTransformer_2__pIZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp-32]
-    call f_jm_newTransformer_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp-40]
-    call f_OutputKeys__sget_ENCODING ; jsig >I
-    push rax
-    call f_CharacterSetData__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_UTF_8 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_setOutputProperty_2__hUS ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L4
-    mov rax, 0
-    jmp .ret
+    jmp .L2
 .L4:
-    push qword [rbp-40]
-    call f_OutputKeys__sget_OMIT_XML_DECLARATION ; jsig >I
-    push rax
-    mov rax, [rbp-16]
-    test rax, rax
+    jmp .L2
+    jmp .L3
+.L2:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
     jz .L5
-    push qword [rbp-24]
-    call f_jgetf_YES ; jsig I>I
+    push jcid_IllegalArgumentException
+    call f_jr_catch ; jsig I>B
     add rsp, 8
-    jmp .L6
 .L5:
-    push qword [rbp-24]
-    call f_jgetf_NO ; jsig I>I
-    add rsp, 8
+    test rax, rax
+    jz .L6
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
+    mov qword [g_jexc], 0
 .L6:
-    push rax
-    call f_jm_setOutputProperty_2__hUU ; jsig III>I
-    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -331,7 +299,72 @@ f_XmlDocumentHelper__m_createTransformer_2__pIZ: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L7:
-    push qword [rbp-40]
+    push qword [rbp-32]
+    call f_jm_newTransformer_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
+    push qword [rbp-48]
+    call f_OutputKeys__sget_ENCODING ; jsig >I
+    push rax
+    call f_CharacterSetData__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_UTF_8 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_setOutputProperty_2__hSS ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+    push qword [rbp-48]
+    call f_OutputKeys__sget_OMIT_XML_DECLARATION ; jsig >I
+    push rax
+    mov rax, [rbp-16]
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    push qword [rbp-24]
+    call f_jgetf_YES ; jsig I>I
+    add rsp, 8
+    jmp .L11
+.L10:
+    push qword [rbp-24]
+    call f_jgetf_NO ; jsig I>I
+    add rsp, 8
+.L11:
+    push rax
+    call f_jm_setOutputProperty_2__hSU ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
+    push qword [rbp-48]
     call f_OutputKeys__sget_INDENT ; jsig >I
     push rax
     push qword [rbp-24]
@@ -346,11 +379,11 @@ f_XmlDocumentHelper__m_createTransformer_2__pIZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L13
     mov rax, 0
     jmp .ret
-.L8:
-    mov rax, [rbp-40]
+.L13:
+    mov rax, [rbp-48]
     jmp .ret
     mov rax, 0
     jmp .ret
@@ -410,7 +443,7 @@ f_XmlDocumentHelper__m_format_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlDocumentHelper__m_formatWithTransformer_2__pSO: ; jsig III>I
+f_XmlDocumentHelper__m_formatWithTransformer_2__pSO__xString_Transformer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -441,7 +474,7 @@ f_XmlDocumentHelper__m_formatWithTransformer_2__pSO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_parse_1__hO ; jsig II>I
+    call f_jm_parse_1__hO__xInputSource ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -475,7 +508,7 @@ f_XmlDocumentHelper__m_formatWithTransformer_2__pSO: ; jsig III>I
     call f_StreamResult__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_transform_2__hOO ; jsig III>I
+    call f_jm_transform_2__hOO__xDOMSource_StreamResult ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -501,7 +534,7 @@ f_XmlDocumentHelper__m_formatWithTransformer_2__pSO: ; jsig III>I
 f_XmlDocumentHelper__s_toString_1__pO: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
     call f_XmlDocumentHelper__clinit ; jsig >I
     mov rax, [rbp+16]
     mov [rbp-8], rax
@@ -543,7 +576,10 @@ f_XmlDocumentHelper__s_toString_1__pO: ; jsig I>I
     jz .L4
     jmp .L0
 .L4:
-    call f_TransformerFactory__s_newInstance_0 ; jsig >I
+    call f_XslHelper__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_newTransformerFactory_0 ; jsig I>I
+    add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -570,7 +606,7 @@ f_XmlDocumentHelper__s_toString_1__pO: ; jsig I>I
     push qword [rbp-48]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_transform_2__hOO ; jsig III>I
+    call f_jm_transform_2__hOO__xDOMSource_StreamResult ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -584,6 +620,17 @@ f_XmlDocumentHelper__s_toString_1__pO: ; jsig I>I
     push qword [rbp-24]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -594,30 +641,19 @@ f_XmlDocumentHelper__s_toString_1__pO: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
-    test rax, rax
-    jz .L9
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-56]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L9:
     test rax, rax
     jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
+    mov rax, [g_jexc]
+    mov [rbp-64], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-64]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -628,6 +664,17 @@ f_XmlDocumentHelper__s_toString_1__pO: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L11:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -324,7 +324,7 @@ f_LogConfigTypes__s_init_0: ; jsig >I
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_addAllList_1__hO ; jsig II>I
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -449,7 +449,7 @@ f_LogConfigTypes__s_getInstance_1__pO: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -495,7 +495,7 @@ f_LogConfigTypes__s_getInstance_1__pO: ; jsig I>I
     test rax, rax
     jz .L3
     push qword [rbp-32]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]

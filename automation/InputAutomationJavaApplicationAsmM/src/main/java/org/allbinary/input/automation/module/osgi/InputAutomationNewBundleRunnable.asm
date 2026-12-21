@@ -273,7 +273,7 @@ f_InputAutomationNewBundleRunnable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationNewBundleRunnable__m_setThread_1__pO: ; jsig II>I
+f_InputAutomationNewBundleRunnable__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -418,7 +418,7 @@ f_InputAutomationNewBundleRunnable__m_updateModules_0: ; jsig I>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_install_1__hO ; jsig II>I
+    call f_jm_install_1__hO__xURL ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -738,7 +738,7 @@ f_InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0: ; jsig I>I
     call f_URL__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_URL ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -985,10 +985,10 @@ f_InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0: ; jsig I
     push rax
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_FileWrapperUtil__s_wrapFile_1__hO ; jsig I>I
+    call f_FileWrapperUtil__s_wrapFile_1__hO__xFile ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_search_2__hOU ; jsig III>I
+    call f_jm_search_2__hOU__xFileFilter_AbFile ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -1548,7 +1548,7 @@ f_InputAutomationNewBundleRunnable__m_findNewModules_0: ; jsig I>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xObject ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1582,7 +1582,7 @@ f_InputAutomationNewBundleRunnable__m_findNewModules_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 75d6bff3d496373f812f 7 105 110 115 116 97 108 108
-f_InputAutomationNewBundleRunnable__m_install_1__pO: ; jsig II>I
+f_InputAutomationNewBundleRunnable__m_install_1__pO__xURL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -164,7 +164,7 @@ f_SaveMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO: ; jsig II>I
+f_SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -175,7 +175,7 @@ f_SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsE
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMotionRectanglesResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -207,7 +207,7 @@ f_SaveMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsE
     mov rsp, rbp
     pop rbp
     ret
-f_SaveMotionRectanglesResultsWorker__m_onEvent_1__pO: ; jsig II>I
+f_SaveMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -215,7 +215,7 @@ f_SaveMotionRectanglesResultsWorker__m_onEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionRectanglesImageComparisonResultsEvent_1__hO ; jsig II>I
+    call f_jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -375,7 +375,7 @@ f_SaveMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     call f_jm_getFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_save_2__hOU ; jsig III>I
+    call f_jm_save_2__hOU__xMotionRectangles_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -391,7 +391,7 @@ f_SaveMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xMotionRectangles ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

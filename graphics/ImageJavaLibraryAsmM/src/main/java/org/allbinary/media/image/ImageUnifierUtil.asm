@@ -221,7 +221,7 @@ f_ImageUnifierUtil__m_getDefaultConfiguration_0: ; jsig I>I
 ; jstr ff8b008f3c0e274c180f 4 32 120 58 32
 ; jstr cde30ef03a33059f6562 4 32 121 58 32
 ; jstr 93edcb91e5cd29a7895c 8 103 101 116 73 109 97 103 101
-f_ImageUnifierUtil__m_getImage_2__pAO: ; jsig III>I
+f_ImageUnifierUtil__m_getImage_2__pAO__xBufferedImageA_ImageUnifierProperties: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -286,7 +286,7 @@ f_ImageUnifierUtil__m_getImage_2__pAO: ; jsig III>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -303,7 +303,7 @@ f_ImageUnifierUtil__m_getImage_2__pAO: ; jsig III>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I

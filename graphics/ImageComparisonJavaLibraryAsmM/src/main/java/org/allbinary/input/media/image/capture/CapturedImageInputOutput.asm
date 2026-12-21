@@ -120,7 +120,7 @@ f_CapturedImageInputOutput__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr efc14d861a9870f1f617 8 83 97 118 105 110 103 58 32
-f_CapturedImageInputOutput__m_save_1__pO: ; jsig II>I
+f_CapturedImageInputOutput__m_save_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -141,7 +141,7 @@ f_CapturedImageInputOutput__m_save_1__pO: ; jsig II>I
     call f_CapturedBufferedImagesCacheSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -193,7 +193,7 @@ f_CapturedImageInputOutput__m_save_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_save_2__hUO ; jsig III>I
+    call f_jm_save_2__hUO__xBufferedImage_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -213,7 +213,7 @@ f_CapturedImageInputOutput__m_save_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 32a81872b34447d5e86f 17 73 109 97 103 101 32 70 105 108 101 32 80 97 116 104 58 32
-f_CapturedImageInputOutput__m_save_2__pOO: ; jsig III>I
+f_CapturedImageInputOutput__m_save_2__pOO__xBufferedImage_Long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -342,7 +342,7 @@ f_CapturedImageInputOutput__m_save_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xBufferedImage ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_concat ; jsig II>I
@@ -380,7 +380,7 @@ f_CapturedImageInputOutput__m_save_2__pOO: ; jsig III>I
     push qword [rbp-56]
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_jm_saveWithImageIO_2__hSO ; jsig III>I
+    call f_jm_saveWithImageIO_2__hSO__xString_BufferedImage ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

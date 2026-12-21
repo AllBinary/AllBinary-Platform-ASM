@@ -187,7 +187,7 @@ f_TransactionEntity__m_remove_2__pSS: ; jsig III>I
     call f_OrderData__sget_ID ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -215,7 +215,7 @@ f_TransactionEntity__m_remove_2__pSS: ; jsig III>I
 .L4:
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_AbSqlBean__m_deleteWhere_1__hO ; jsig II>I
+    call f_AbSqlBean__m_deleteWhere_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -353,7 +353,7 @@ f_TransactionEntity__m_remove_2__pSS: ; jsig III>I
     ret
 ; jstr ca677246a9cde1b0c205 3 97 100 100
 ; jstr ca677246a9cde1b0c205 3 97 100 100
-f_TransactionEntity__m_add_3__pSSO: ; jsig IIII>I
+f_TransactionEntity__m_add_3__pSSO__xString_String_PaymentTransactionInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -478,7 +478,7 @@ f_TransactionEntity__m_add_3__pSSO: ; jsig IIII>I
 .L9:
     push qword [rbp+40]
     push qword [rbp-32]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

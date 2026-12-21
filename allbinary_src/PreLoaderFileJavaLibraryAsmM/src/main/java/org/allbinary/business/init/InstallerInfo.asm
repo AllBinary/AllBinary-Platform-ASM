@@ -318,7 +318,7 @@ f_InstallerInfo__m_write_0: ; jsig I>I
 .L0:
 .L2:
     push qword [rbp-8]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -345,7 +345,7 @@ f_InstallerInfo__m_write_0: ; jsig I>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -405,7 +405,7 @@ f_InstallerInfo__m_write_0: ; jsig I>I
 .L7:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -421,7 +421,7 @@ f_InstallerInfo__m_write_0: ; jsig I>I
 .L8:
     push qword [rbp-24]
     push qword [rbp-40]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -562,7 +562,7 @@ f_InstallerInfo__m_read_0: ; jsig I>I
 .L0:
 .L2:
     push qword [rbp-8]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -655,7 +655,7 @@ f_InstallerInfo__m_read_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setUserName_1__hU ; jsig II>I
+    call f_jm_setUserName_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -675,7 +675,7 @@ f_InstallerInfo__m_read_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPassword_1__hU ; jsig II>I
+    call f_jm_setPassword_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

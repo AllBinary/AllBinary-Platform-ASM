@@ -141,7 +141,7 @@ f_WorkWaypoint__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkWaypoint__m_visit_1__pO: ; jsig II>I
+f_WorkWaypoint__m_visit_1__pO__xUnitLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -312,7 +312,7 @@ f_WorkWaypoint__m_visit_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-48]
     push qword [rbp-72]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

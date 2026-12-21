@@ -62,7 +62,7 @@ f_AbFileLocalInputStream__init_1: ; jsig II>I
     call f_jm_getPath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbFileInputStream__init_1 ; jsig II>I
+    call f_AbFileInputStream__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

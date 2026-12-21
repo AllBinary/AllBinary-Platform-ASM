@@ -196,7 +196,7 @@ f_KeyboardActionScriptInputJPanel__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -214,7 +214,7 @@ f_KeyboardActionScriptInputJPanel__init_1: ; jsig II>I
     push rax
     call f_KeyNameDefaultComboBoxModelFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setModel_1__hU ; jsig II>I
+    call f_jm_setModel_1__hU__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -232,7 +232,7 @@ f_KeyboardActionScriptInputJPanel__init_1: ; jsig II>I
     push rax
     call f_KeyCharDefaultComboBoxModelFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setModel_1__hU ; jsig II>I
+    call f_jm_setModel_1__hU__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -688,7 +688,7 @@ f_KeyboardActionScriptInputJPanel__m_updateInputType_0: ; jsig I>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setInputRobotInterface_1__hU ; jsig II>I
+    call f_jm_setInputRobotInterface_1__hU__xInputRobotInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -912,7 +912,7 @@ f_KeyboardActionScriptInputJPanel__m_getKeyActionJDialog_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_setKeyActionJDialog_1__pO__xJDialog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1286,7 +1286,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1304,7 +1304,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_SwingConstants__sget_CENTER ; jsig >I
     push rax
-    call f_jm_setHorizontalAlignment_1__hU ; jsig II>I
+    call f_jm_setHorizontalAlignment_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1366,7 +1366,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1557,7 +1557,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1580,7 +1580,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1600,7 +1600,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1644,7 +1644,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1667,7 +1667,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1687,7 +1687,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1748,7 +1748,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1771,7 +1771,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1791,7 +1791,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1852,7 +1852,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1875,7 +1875,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1895,7 +1895,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1939,7 +1939,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1962,7 +1962,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1982,7 +1982,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2021,7 +2021,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_SwingConstants__sget_CENTER ; jsig >I
     push rax
-    call f_jm_setHorizontalTextPosition_1__hU ; jsig II>I
+    call f_jm_setHorizontalTextPosition_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2041,7 +2041,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_7__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2081,7 +2081,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_8__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2121,7 +2121,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2140,7 +2140,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2156,7 +2156,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2170,7 +2170,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -2183,7 +2183,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUI ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJLabel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -2196,7 +2196,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUI ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJLabel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2216,7 +2216,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2227,7 +2227,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 148
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -2244,7 +2244,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 148
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp-8]
@@ -2259,7 +2259,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 101
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2279,7 +2279,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 41
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2300,7 +2300,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 60
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJLabel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp-8]
@@ -2311,7 +2311,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_normalJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2326,7 +2326,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_pressJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2341,7 +2341,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2352,7 +2352,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 48
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUIU ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2371,7 +2371,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_holdTimeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 22
@@ -2389,10 +2389,10 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 113
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp-8]
@@ -2403,7 +2403,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2426,7 +2426,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 68
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2440,7 +2440,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2455,7 +2455,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2484,7 +2484,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 229
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJLabel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2496,7 +2496,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 229
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -2518,7 +2518,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2529,7 +2529,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2553,7 +2553,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_inputTypeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2566,7 +2566,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2593,7 +2593,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_addKeyJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2606,7 +2606,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -2619,7 +2619,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2646,7 +2646,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_testJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2659,7 +2659,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2686,21 +2686,21 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_pressJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_KeyboardActionScriptInputJPanel__uget_normalJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_KeyboardActionScriptInputJPanel__uget_releaseJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2727,7 +2727,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_holdTimeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2740,7 +2740,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2767,7 +2767,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_delayBetweenJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2780,7 +2780,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2807,14 +2807,14 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_simultaneousJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_KeyboardActionScriptInputJPanel__uget_sequenceJRadioButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJRadioButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2838,7 +2838,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
@@ -2865,7 +2865,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_KeyboardActionScriptInputJPanel__u_setMinimumSize_1__hO ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2906,7 +2906,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel_9__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2955,7 +2955,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
 .L69:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2974,7 +2974,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -2985,7 +2985,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3003,7 +3003,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_keyActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3028,7 +3028,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -3044,14 +3044,14 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_KeyboardActionScriptInputJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_KeyboardActionScriptInputJPanel__uget_keyActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3078,7 +3078,7 @@ f_KeyboardActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     ret
 ; jstr c4ba5a9031309c618d90 2 38 35
 ; jstr ae915e2c4a21c7f481d0 1 59
-f_KeyboardActionScriptInputJPanel__m_prependText_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_prependText_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3159,7 +3159,7 @@ f_KeyboardActionScriptInputJPanel__m_prependText_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3192,7 +3192,7 @@ f_KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO: ;
     call f_jm_getSelectedIndex_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setSelectedIndex_1__hU ; jsig II>I
+    call f_jm_setSelectedIndex_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3211,7 +3211,7 @@ f_KeyboardActionScriptInputJPanel__m_keyIntegerJComboBoxActionPerformed_1__pO: ;
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3274,7 +3274,7 @@ f_KeyboardActionScriptInputJPanel__m_sequenceJRadioButtonActionPerformed_1__pO: 
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3337,7 +3337,7 @@ f_KeyboardActionScriptInputJPanel__m_simultaneousJRadioButtonActionPerformed_1__
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3359,7 +3359,7 @@ f_KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO: ; js
 .L0:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_prependText_1__hO ; jsig II>I
+    call f_jm_prependText_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3382,7 +3382,7 @@ f_KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO: ; js
     call f_jm_getSelectedIndex_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setSelectedIndex_1__hU ; jsig II>I
+    call f_jm_setSelectedIndex_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3402,7 +3402,7 @@ f_KeyboardActionScriptInputJPanel__m_keyNameJComboBoxActionPerformed_1__pO: ; js
     pop rbp
     ret
 ; jstr 3d4be0d97d3dbead691f 23 111 107 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3504,7 +3504,7 @@ f_KeyboardActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3534,7 +3534,7 @@ f_KeyboardActionScriptInputJPanel__m_keyActionJButtonActionPerformed_1__pO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3609,7 +3609,7 @@ f_KeyboardActionScriptInputJPanel__m_normalJRadioButtonActionPerformed_1__pO: ; 
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3702,7 +3702,7 @@ f_KeyboardActionScriptInputJPanel__m_releaseJRadioButtonActionPerformed_1__pO: ;
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel__m_pressJRadioButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3864,7 +3864,7 @@ f_KeyboardActionScriptInputJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3872,7 +3872,7 @@ f_KeyboardActionScriptInputJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_1__u_keyNameJComboBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3960,7 +3960,7 @@ f_KeyboardActionScriptInputJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3968,7 +3968,7 @@ f_KeyboardActionScriptInputJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_2__u_pressJRadioButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4056,7 +4056,7 @@ f_KeyboardActionScriptInputJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4064,7 +4064,7 @@ f_KeyboardActionScriptInputJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_3__u_releaseJRadioButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4152,7 +4152,7 @@ f_KeyboardActionScriptInputJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4160,7 +4160,7 @@ f_KeyboardActionScriptInputJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_4__u_normalJRadioButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4248,7 +4248,7 @@ f_KeyboardActionScriptInputJPanel_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4256,7 +4256,7 @@ f_KeyboardActionScriptInputJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_5__u_simultaneousJRadioButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4344,7 +4344,7 @@ f_KeyboardActionScriptInputJPanel_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4352,7 +4352,7 @@ f_KeyboardActionScriptInputJPanel_6__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_6__u_sequenceJRadioButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4440,7 +4440,7 @@ f_KeyboardActionScriptInputJPanel_7__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4448,7 +4448,7 @@ f_KeyboardActionScriptInputJPanel_7__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_7__u_okJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4536,7 +4536,7 @@ f_KeyboardActionScriptInputJPanel_8__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4544,7 +4544,7 @@ f_KeyboardActionScriptInputJPanel_8__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_8__u_keyIntegerJComboBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4632,7 +4632,7 @@ f_KeyboardActionScriptInputJPanel_9__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO: ; jsig II>I
+f_KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4640,7 +4640,7 @@ f_KeyboardActionScriptInputJPanel_9__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_KeyboardActionScriptInputJPanel_9__u_keyActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

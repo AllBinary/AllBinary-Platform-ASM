@@ -347,7 +347,7 @@ f_AdvancedRTSGameLayer__new_18: ; jsig IIIIIIIIIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
+f_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -397,7 +397,7 @@ f_AdvancedRTSGameLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSGameLayer__m_initVisibility_1__pO: ; jsig II>I
+f_AdvancedRTSGameLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -473,7 +473,7 @@ f_AdvancedRTSGameLayer__m_initVisibility_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSGameLayer__m_construct_1__pO: ; jsig II>I
+f_AdvancedRTSGameLayer__m_construct_1__pO__xRTSPlayerLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -516,7 +516,7 @@ f_AdvancedRTSGameLayer__m_construct_1__pO: ; jsig II>I
     call f_jm_getWaypoint_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addListenerInterface_1__hU ; jsig II>I
+    call f_jm_addListenerInterface_1__hU__xWaypointBase ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -572,7 +572,7 @@ f_AdvancedRTSGameLayer__m_setDestroyed_1__pZ: ; jsig II>I
     call f_jm_getWaypoint_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_removeListener_1__hU ; jsig II>I
+    call f_jm_removeListener_1__hU__xWaypointBase ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -623,7 +623,7 @@ f_AdvancedRTSGameLayer__m_setDestroyed_1__pZ: ; jsig II>I
     call f_jm_getOwnedWaypointList_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_destroyAndClear_1__hU ; jsig II>I
+    call f_jm_destroyAndClear_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -657,7 +657,7 @@ f_AdvancedRTSGameLayer__m_getParentLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSGameLayer__m_setParentLayer_1__pO: ; jsig II>I
+f_AdvancedRTSGameLayer__m_setParentLayer_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -688,7 +688,7 @@ f_AdvancedRTSGameLayer__m_getWaypointBehavior_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO: ; jsig II>I
+f_AdvancedRTSGameLayer__m_setWaypointBehavior_1__pO__xWaypointBehaviorBase: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -822,7 +822,7 @@ f_AdvancedRTSGameLayer__m_isWaypointListEmptyOrOnlyTargets_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
+f_AdvancedRTSGameLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1000,7 +1000,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1056,7 +1056,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1170,7 +1170,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1226,7 +1226,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1339,7 +1339,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1395,7 +1395,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1508,7 +1508,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1564,7 +1564,7 @@ f_AdvancedRTSGameLayer__m_buildingChase_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1814,7 +1814,7 @@ f_AdvancedRTSGameLayer__m_setSelected_1__pZ: ; jsig II>I
     pop rbp
     ret
 ; jstr e1e86321b99cd76e2db0 11 111 110 68 101 115 116 114 111 121 101 100
-f_AdvancedRTSGameLayer__m_onDestroyed_1__pO: ; jsig II>I
+f_AdvancedRTSGameLayer__m_onDestroyed_1__pO__xDestroyedEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

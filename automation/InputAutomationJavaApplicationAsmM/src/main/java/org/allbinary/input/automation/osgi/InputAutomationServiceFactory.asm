@@ -175,7 +175,7 @@ f_InputAutomationServiceFactory__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr b2fafe0bcd56c2236e74 10 103 101 116 83 101 114 118 105 99 101
-f_InputAutomationServiceFactory__m_getService_2__pOO: ; jsig III>I
+f_InputAutomationServiceFactory__m_getService_2__pOO__xBundle_ServiceRegistration: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -221,7 +221,7 @@ f_InputAutomationServiceFactory__m_getService_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationServiceFactory__m_ungetService_3__pOOO: ; jsig IIII>I
+f_InputAutomationServiceFactory__m_ungetService_3__pOOO__xBundle_ServiceRegistration_Any: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

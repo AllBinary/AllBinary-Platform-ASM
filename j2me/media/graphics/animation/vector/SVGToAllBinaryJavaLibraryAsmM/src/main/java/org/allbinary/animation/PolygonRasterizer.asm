@@ -128,7 +128,7 @@ f_PolygonRasterizer__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: ; jsig IIIIIII>I
+f_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII__xString_intA_intA_intA_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -151,7 +151,7 @@ f_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: ; jsig IIIIIII>I
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_PathParser__s_parsePath_4__hSAAI ; jsig IIII>I
+    call f_PathParser__s_parsePath_4__hSAAI__xString_intA_intA_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -243,7 +243,7 @@ f_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: ; jsig IIIIIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_fillPolygon_7__hAAIAIII ; jsig IIIIIIII>I
+    call f_jm_fillPolygon_7__hAAIAIII__xintA_intA_int_intA_int_int_int ; jsig IIIIIIII>I
     add rsp, 64
     mov rax, [g_jexc]
     mov rcx, 0
@@ -264,10 +264,13 @@ f_PolygonRasterizer__m_getPixelBuffer_6__pSAAAII: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PolygonRasterizer__m_fillPolygon_7__pAAIAIII: ; jsig IIIIIIII>I
+f_PolygonRasterizer__m_fillPolygon_7__pAAIAIII__xintA_intA_int_intA_int_int_int: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 280
+    mov qword [rbp-72], 0
+    mov qword [rbp-80], 0
+    mov qword [rbp-120], 0
     mov rax, [rbp+64]
     mov [rbp-8], rax
     mov rax, [rbp+56]
@@ -310,6 +313,15 @@ f_PolygonRasterizer__m_fillPolygon_7__pAAIAIII: ; jsig IIIIIIII>I
     push qword [rbp-24]
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-72]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -324,6 +336,15 @@ f_PolygonRasterizer__m_fillPolygon_7__pAAIAIII: ; jsig IIIIIIII>I
     push qword [rbp-24]
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-80]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -515,6 +536,15 @@ f_PolygonRasterizer__m_fillPolygon_7__pAAIAIII: ; jsig IIIIIIII>I
     push qword [rbp-24]
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-120]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-120], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1142,11 +1172,22 @@ f_PolygonRasterizer__m_fillPolygon_7__pAAIAIII: ; jsig IIIIIIII>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-72]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    push qword [rbp-80]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    push qword [rbp-120]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret
 ; jstr a672600a2b3c2d686c3b 370 77 32 51 50 46 49 51 57 56 49 50 44 56 49 46 53 53 52 53 55 53 32 49 52 46 52 53 48 49 50 56 44 55 52 46 50 57 52 51 55 50 32 86 32 53 48 46 48 48 48 48 51 52 32 50 53 46 55 48 53 54 57 55 32 108 32 49 55 46 55 51 50 51 49 44 45 55 46 50 54 56 51 50 57 32 67 32 52 49 46 57 51 53 50 48 57 44 49 52 46 52 51 57 55 56 56 32 52 57 46 57 53 51 49 49 50 44 49 49 46 49 54 56 56 57 56 32 53 48 44 49 49 46 49 54 56 55 50 51 32 99 32 48 46 48 52 54 56 57 44 45 49 46 55 52 101 45 52 32 56 46 48 54 52 55 57 49 44 51 46 50 55 48 50 51 56 32 49 55 46 56 49 55 53 54 50 44 55 46 50 54 55 53 56 51 32 108 32 49 55 46 55 51 50 51 49 44 55 46 50 54 55 56 57 57 32 86 32 53 48 32 55 52 46 50 57 53 55 57 53 32 108 32 45 49 55 46 55 51 50 51 49 44 55 46 50 54 55 57 32 99 32 45 57 46 55 53 50 55 55 49 44 51 46 57 57 55 51 52 52 32 45 49 55 46 55 56 57 56 53 53 44 55 46 50 54 52 49 49 54 32 45 49 55 46 56 54 48 49 56 56 44 55 46 50 53 57 52 57 50 32 45 48 46 48 55 48 51 51 44 45 48 46 48 48 52 54 32 45 56 46 48 56 56 50 51 53 44 45 51 46 50 55 53 52 57 57 32 45 49 55 46 56 49 55 53 54 50 44 45 55 46 50 54 56 54 49 50 32 122
-f_PolygonRasterizer__m_main_1__pA: ; jsig II>I
+f_PolygonRasterizer__m_main_1__pA__xStringA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1217,7 +1258,7 @@ f_PolygonRasterizer__m_main_1__pA: ; jsig II>I
     push qword [rbp-48]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getPixelBuffer_6__hSAAAII ; jsig IIIIIII>I
+    call f_jm_getPixelBuffer_6__hSAAAII__xString_intA_intA_intA_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0

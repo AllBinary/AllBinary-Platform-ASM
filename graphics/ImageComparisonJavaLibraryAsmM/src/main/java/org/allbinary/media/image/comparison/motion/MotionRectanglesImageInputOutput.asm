@@ -135,7 +135,7 @@ f_MotionRectanglesImageInputOutput__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr e5f925a0fa3a7bc5c011 39 78 111 32 77 111 116 105 111 110 32 82 101 99 116 97 110 103 108 101 32 82 101 115 117 108 116 115 32 102 111 114 32 70 114 97 109 101 58 32
-f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
+f_MotionRectanglesImageInputOutput__m_save_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -156,7 +156,7 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
     call f_AllMotionRectanglesResultsCacheSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -196,7 +196,7 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_save_2__hOO ; jsig III>I
+    call f_jm_save_2__hOO__xMotionRectangles_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -211,7 +211,7 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
     call f_ConsolidatedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -241,7 +241,7 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_save_2__hOO ; jsig III>I
+    call f_jm_save_2__hOO__xMotionRectangles_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -256,7 +256,7 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
     call f_ConstrainedMotionRectanglesResultsCacheSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -286,7 +286,7 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_save_2__hOO ; jsig III>I
+    call f_jm_save_2__hOO__xMotionRectangles_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -347,10 +347,12 @@ f_MotionRectanglesImageInputOutput__m_save_1__pO: ; jsig II>I
 ; jstr 6e00bebded5fb6bcd9f0 26 77 111 116 105 111 110 32 73 109 97 103 101 32 70 105 108 101 32 80 97 116 104 32 49 58 32
 ; jstr 9a5a16b7c5cc844c5c8d 26 77 111 116 105 111 110 32 73 109 97 103 101 32 70 105 108 101 32 80 97 116 104 32 50 58 32
 ; jstr 9a5a16b7c5cc844c5c8d 26 77 111 116 105 111 110 32 73 109 97 103 101 32 70 105 108 101 32 80 97 116 104 32 50 58 32
-f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
+f_MotionRectanglesImageInputOutput__m_save_2__pOO__xMotionRectangles_Long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 192
+    mov qword [rbp-64], 0
+    mov qword [rbp-120], 0
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -740,6 +742,15 @@ f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
     push rax
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-64]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -795,7 +806,7 @@ f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
     call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_BufferedImageInfoFactory__s_getInstance_3__hIIU ; jsig III>I
+    call f_BufferedImageInfoFactory__s_getInstance_3__hIII ; jsig III>I
     add rsp, 24
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -860,7 +871,7 @@ f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
     push qword [rbp-104]
     push qword [rbp-96]
     push qword [rbp-88]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xBufferedImageInfo ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_aset ; jsig III>I
@@ -962,6 +973,15 @@ f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
 .L33:
 .L32:
     mov rax, 0
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-120]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-120], rax
     push qword [rbp+32]
     call f_MotionRectanglesImageInputOutput__uget_NUMBER_OF_IMAGES ; jsig I>I
@@ -969,6 +989,15 @@ f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
     push rax
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-120]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-120], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1364,6 +1393,14 @@ f_MotionRectanglesImageInputOutput__m_save_2__pOO: ; jsig III>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-64]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    push qword [rbp-120]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

@@ -150,7 +150,7 @@ f_AbeClientLicense__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Any ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -272,7 +272,7 @@ f_AbeClientLicense__init_1: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -317,7 +317,7 @@ f_AbeClientLicense__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setSpecial_1__hS ; jsig II>I
@@ -341,7 +341,7 @@ f_AbeClientLicense__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -664,10 +664,7 @@ f_AbeClientLicense__m_toString_0: ; jsig I>I
     call f_jm_getLicenseId_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

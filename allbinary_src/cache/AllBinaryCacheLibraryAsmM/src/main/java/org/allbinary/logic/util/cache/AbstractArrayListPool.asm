@@ -175,7 +175,7 @@ f_AbstractArrayListPool__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractArrayListPool__m_remove_1__pO: ; jsig II>I
+f_AbstractArrayListPool__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -210,7 +210,7 @@ f_AbstractArrayListPool__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractArrayListPool__m_add_1__pO: ; jsig II>I
+f_AbstractArrayListPool__m_add_1__pO__xCacheableInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -240,7 +240,7 @@ f_AbstractArrayListPool__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractArrayListPool__m_addArray_1__pA: ; jsig II>I
+f_AbstractArrayListPool__m_addArray_1__pA__xCacheableInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

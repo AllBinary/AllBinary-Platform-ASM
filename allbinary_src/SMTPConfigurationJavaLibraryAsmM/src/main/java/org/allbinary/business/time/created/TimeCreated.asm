@@ -59,7 +59,7 @@ f_TimeCreated__init_1: ; jsig II>I
     call f_Long__s_parseLong_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_Time__init_1 ; jsig II>I
+    call f_Time__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -120,7 +120,7 @@ f_TimeCreated__init_b_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Time__init_1 ; jsig II>I
+    call f_Time__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -178,7 +178,7 @@ f_ZipFileUtil__s_getInstance_0: ; jsig >I
 ; jstr 3d70cc3506bfc5cd8489 32 83 107 105 112 112 105 110 103 32 70 105 108 101 32 40 80 114 111 98 97 98 108 121 32 76 111 99 97 108 41 58 32
 ; jstr 6e00c92b5a2a89393176 8 99 114 101 97 116 101 40 41
 ; jstr 5063fe67fa58a8c706bd 6 99 114 101 97 116 101
-f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
+f_ZipFileUtil__m_create_2__pSO__xString_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -234,7 +234,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
     jmp .L0
 .L5:
     push qword [rbp-24]
-    call f_AbFileOutputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_ZipOutputStream__new_1 ; jsig I>I
@@ -454,7 +454,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
 .L23:
 .L25:
     push qword [rbp-104]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -474,7 +474,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
     call f_ZipEntry__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putNextEntry_1__hO ; jsig II>I
+    call f_jm_putNextEntry_1__hO__xZipEntry ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -489,7 +489,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
     push qword [rbp-64]
     push qword [rbp-32]
     push qword [rbp-56]
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xAbFileInputStream_ZipOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -514,7 +514,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
 .L29:
     push qword [rbp-40]
     push qword [rbp-64]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbFileInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -609,7 +609,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
 .L35:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xZipOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -692,7 +692,7 @@ f_ZipFileUtil__m_create_2__pSO: ; jsig III>I
 ; jstr 5b5831b4592a81a4f9ef 14 32 105 115 68 105 114 101 99 116 111 114 121 58 32
 ; jstr 8ac38a559a6aa4fc6c43 12 32 103 101 116 80 97 114 101 110 116 58 32
 ; jstr 7da9769ade9705a34906 5 117 110 122 105 112
-f_ZipFileUtil__m_unzip_3__pSOS: ; jsig IIII>I
+f_ZipFileUtil__m_unzip_3__pSOS__xString_AbFile_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -720,7 +720,7 @@ f_ZipFileUtil__m_unzip_3__pSOS: ; jsig IIII>I
     mov [rbp-40], rax
 .L2:
     push qword [rbp-16]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_ZipInputStream__new_1 ; jsig I>I
@@ -987,7 +987,7 @@ f_ZipFileUtil__m_unzip_3__pSOS: ; jsig IIII>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-80]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -1003,7 +1003,7 @@ f_ZipFileUtil__m_unzip_3__pSOS: ; jsig IIII>I
     push qword [rbp-40]
     push qword [rbp-88]
     push qword [rbp-32]
-    call f_jm_write_3__hOOA ; jsig IIII>I
+    call f_jm_write_3__hOOA__xZipInputStream_AbDataOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1047,7 +1047,7 @@ f_ZipFileUtil__m_unzip_3__pSOS: ; jsig IIII>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xZipInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

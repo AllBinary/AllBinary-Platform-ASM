@@ -86,7 +86,7 @@ f_QuoteRequestTag__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_QuoteHelperFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setTagHelperFactory_1__hO ; jsig II>I
+    call f_jm_setTagHelperFactory_1__hO__xQuoteHelperFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -101,7 +101,7 @@ f_QuoteRequestTag__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_QuoteRequestHelperFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setTagRequestHelperFactory_1__hO ; jsig II>I
+    call f_jm_setTagRequestHelperFactory_1__hO__xQuoteRequestHelperFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -173,7 +173,7 @@ f_QuoteRequestTag__m_setStoreName_1__pS: ; jsig II>I
 f_QuoteRequestTag__m_email_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     call f_QuoteHelperFactory__new_0 ; jsig >I
     push rax
@@ -198,7 +198,7 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -245,6 +245,17 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -255,17 +266,17 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -274,33 +285,33 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
+    jmp .L10
 .L8:
-    jmp .L9
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_b66d37f6d9d8f5dba6ea ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -314,7 +325,7 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -332,24 +343,9 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    mov rax, [rbp-48]
-    jmp .ret
-.L11:
-.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -360,6 +356,21 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+.L13:
+    mov rax, [rbp-56]
+    jmp .ret
+.L12:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -371,7 +382,7 @@ f_QuoteRequestTag__m_email_0: ; jsig I>I
 f_QuoteRequestTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 32
 .L1:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -444,18 +455,51 @@ f_QuoteRequestTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-8]
     jmp .ret
-    jmp .L6
+    jmp .L7
 .L4:
     push qword [rbp+16]
     call f_TableTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-16]
     jmp .ret
-.L6:
+.L7:
 .L2:
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -466,21 +510,21 @@ f_QuoteRequestTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L10
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L10:
     test rax, rax
-    jz .L8
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -489,37 +533,37 @@ f_QuoteRequestTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L12
     mov rax, 0
     jmp .ret
-.L9:
+.L12:
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L10
-.L8:
+    jmp .L13
+.L11:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L14
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L14:
     test rax, rax
-    jz .L12
+    jz .L15
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -528,26 +572,26 @@ f_QuoteRequestTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L16
     mov rax, 0
     jmp .ret
-.L13:
+.L16:
     push qword [rbp+16]
     call f_QuoteRequestTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-.L12:
-.L10:
+.L15:
+.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L17
     mov rax, 0
     jmp .ret
-.L14:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

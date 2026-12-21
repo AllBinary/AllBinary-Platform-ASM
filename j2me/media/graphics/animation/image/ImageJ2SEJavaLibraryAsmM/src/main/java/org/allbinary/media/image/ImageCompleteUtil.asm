@@ -142,7 +142,7 @@ f_ImageCompleteUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCompleteUtil__m_waitForImage_2__pOS: ; jsig III>I
+f_ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

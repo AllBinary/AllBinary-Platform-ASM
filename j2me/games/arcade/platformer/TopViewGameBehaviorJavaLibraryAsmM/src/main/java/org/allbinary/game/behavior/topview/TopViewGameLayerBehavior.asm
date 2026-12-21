@@ -208,7 +208,7 @@ f_TopViewGameLayerBehavior__m_gravity_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewGameLayerBehavior__m_land_1__pO: ; jsig II>I
+f_TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -277,7 +277,7 @@ f_TopViewGameLayerBehavior__m_landReset_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewGameLayerBehavior__m_up_4__pOOOI: ; jsig IIIII>I
+f_TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -425,7 +425,7 @@ f_TopViewGameLayerBehavior__m_up_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewGameLayerBehavior__m_inputFrames_1__pO: ; jsig II>I
+f_TopViewGameLayerBehavior__m_inputFrames_1__pO__xVelocityProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

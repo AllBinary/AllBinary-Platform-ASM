@@ -162,7 +162,7 @@ f_CategoryComponent__m_getTransformInfoInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CategoryComponent__m_setTransformDocumentInterface_1__pO: ; jsig II>I
+f_CategoryComponent__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -200,10 +200,10 @@ f_CategoryComponent__m_toXmlDoc_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

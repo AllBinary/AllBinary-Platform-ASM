@@ -313,7 +313,7 @@ f_InventoryUploadMediaUtil__new_2: ; jsig II>I
 ; jstr cf2e7a78bdfc5b27dbf7 20 83 97 118 105 110 103 32 83 109 97 108 108 32 73 109 97 103 101 58 32
 ; jstr fc65233d94543aa82be7 11 115 97 118 101 70 105 108 101 115 40 41
 ; jstr fc65233d94543aa82be7 11 115 97 118 101 70 105 108 101 115 40 41
-f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
+f_InventoryUploadMediaUtil__m_saveFiles_3__pASO__xbyteA_String_MediaData: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -705,7 +705,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xByteArrayInputStream_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1189,7 +1189,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     call f_InventoryUploadMediaUtil__uget_SMALLHEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_saveImageFile_6__hOSSOII ; jsig IIIIIII>I
+    call f_jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1223,7 +1223,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     call f_InventoryUploadMediaUtil__uget_MEDIUMHEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_saveImageFile_6__hOSSOII ; jsig IIIIIII>I
+    call f_jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1257,7 +1257,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     call f_InventoryUploadMediaUtil__uget_LARGEHEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_saveImageFile_6__hOSSOII ; jsig IIIIIII>I
+    call f_jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1273,7 +1273,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
 .L46:
     push qword [rbp-24]
     push qword [rbp-88]
-    call f_jm_isConvertableTo_1__hO ; jsig II>I
+    call f_jm_isConvertableTo_1__hO__xMediaData ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -1527,7 +1527,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     call f_InventoryUploadMediaUtil__uget_SMALLHEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_saveImageFile_6__hOSSOII ; jsig IIIIIII>I
+    call f_jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1561,7 +1561,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     call f_InventoryUploadMediaUtil__uget_MEDIUMHEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_saveImageFile_6__hOSSOII ; jsig IIIIIII>I
+    call f_jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1595,7 +1595,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     call f_InventoryUploadMediaUtil__uget_LARGEHEIGHT ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_saveImageFile_6__hOSSOII ; jsig IIIIIII>I
+    call f_jm_saveImageFile_6__hOSSOII__xAbFile_String_String_MediaData_int_int ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1648,7 +1648,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-112]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xByteArrayInputStream_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1699,7 +1699,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-120]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xByteArrayInputStream_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1750,7 +1750,7 @@ f_InventoryUploadMediaUtil__m_saveFiles_3__pASO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-128]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xByteArrayInputStream_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

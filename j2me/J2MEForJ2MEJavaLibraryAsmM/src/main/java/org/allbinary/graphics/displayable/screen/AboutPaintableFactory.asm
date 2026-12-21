@@ -235,7 +235,7 @@ f_AboutPaintableFactory__init_0: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_AboutPaintable__s_getInstance_2__hAA ; jsig II>I
+    call f_AboutPaintable__s_getInstance_2__hAA__xStringA_StringA ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getPaintableArrayInstance_0 ; jsig I>I

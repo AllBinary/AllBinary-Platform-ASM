@@ -202,7 +202,7 @@ f_NewUserFactory__s_getInstance_1__pO: ; jsig I>I
     jmp .ret
 .L3:
     push qword [rbp-32]
-    call f_CreateUserFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CreateUserFactory__s_getInstance_1__hO__xHashMap ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -288,7 +288,7 @@ f_NewUserFactory__s_getInstance_2__pOO: ; jsig II>I
     jmp .ret
 .L3:
     push qword [rbp-24]
-    call f_CreateUserFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CreateUserFactory__s_getInstance_1__hO__xHashMap ; jsig I>I
     add rsp, 8
     jmp .ret
     jmp .L4

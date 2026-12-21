@@ -93,7 +93,7 @@ f_GenericProfile__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setName_1__hS ; jsig II>I
@@ -165,7 +165,7 @@ f_GenericProfile__init_1: ; jsig II>I
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -257,7 +257,7 @@ f_GenericProfile__init_1: ; jsig II>I
     test rax, rax
     jz .L10
     push qword [rbp-40]
-    call f_GenericProfileDataWorkerType__s_getInstance_1__hO ; jsig I>I
+    call f_GenericProfileDataWorkerType__s_getInstance_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -307,7 +307,7 @@ f_GenericProfile__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGenericProfileDataWorkerType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -472,7 +472,7 @@ f_GenericProfile__m_getGenericProfileDataWorkerTypeVector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfile__m_add_1__pO: ; jsig II>I
+f_GenericProfile__m_add_1__pO__xGenericProfileDataWorkerType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -483,7 +483,7 @@ f_GenericProfile__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGenericProfileDataWorkerType ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -498,7 +498,7 @@ f_GenericProfile__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGenericProfileDataWorkerType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -518,7 +518,7 @@ f_GenericProfile__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfile__m_remove_1__pO: ; jsig II>I
+f_GenericProfile__m_remove_1__pO__xGenericProfileDataWorkerType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -529,7 +529,7 @@ f_GenericProfile__m_remove_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xGenericProfileDataWorkerType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -548,7 +548,7 @@ f_GenericProfile__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfile__m_toXmlNode_1__pO: ; jsig II>I
+f_GenericProfile__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -561,7 +561,7 @@ f_GenericProfile__m_toXmlNode_1__pO: ; jsig II>I
     call f_GenericProfile__uget_name ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -642,10 +642,10 @@ f_GenericProfile__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -722,7 +722,7 @@ f_GenericProfile__m_getGenericProfileActions_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfile__m_setGenericProfileActions_1__pO: ; jsig II>I
+f_GenericProfile__m_setGenericProfileActions_1__pO__xGenericProfileActions: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -297,7 +297,7 @@ f_OverrideStoreTransformInfoObjectConfig__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OverrideStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
+f_OverrideStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -305,7 +305,7 @@ f_OverrideStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericStoreTransformInfoObjectConfig__m_generate_1__hO ; jsig II>I
+    call f_GenericStoreTransformInfoObjectConfig__m_generate_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

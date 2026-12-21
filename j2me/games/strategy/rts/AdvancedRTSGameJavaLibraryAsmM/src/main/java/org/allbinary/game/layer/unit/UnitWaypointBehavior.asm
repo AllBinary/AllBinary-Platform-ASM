@@ -315,7 +315,7 @@ f_UnitWaypointBehavior__init_2: ; jsig III>I
     call f_jm_getImmutableInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setWaypointPathsList_1__hU ; jsig II>I
+    call f_jm_setWaypointPathsList_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -406,7 +406,7 @@ f_UnitWaypointBehavior__m_initRange_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_onEvent_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -437,7 +437,7 @@ f_UnitWaypointBehavior__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_onWaypointEvent_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_onWaypointEvent_1__pO__xRTSLayerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -539,7 +539,7 @@ f_UnitWaypointBehavior__m_onWaypointEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_addWaypointFromUser_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -553,7 +553,7 @@ f_UnitWaypointBehavior__m_addWaypointFromUser_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 055a33724eedddf61e5a 22 84 114 121 105 110 103 32 116 111 32 97 100 100 32 97 32 100 101 97 100 58 32
-f_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO__xAdvancedRTSGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -741,7 +741,7 @@ f_UnitWaypointBehavior__m_isWaypointListEmptyOrOnlyTargets_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 055a33724eedddf61e5a 22 84 114 121 105 110 103 32 116 111 32 97 100 100 32 97 32 100 101 97 100 58 32
-f_UnitWaypointBehavior__m_insertWaypoint_2__pIO: ; jsig III>I
+f_UnitWaypointBehavior__m_insertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -950,7 +950,7 @@ f_UnitWaypointBehavior__m_move_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1042,7 +1042,7 @@ f_UnitWaypointBehavior__m_setRandomGeographicMapCellHistory_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1170,7 +1170,7 @@ f_UnitWaypointBehavior__m_setGeographicMapCellHistoryPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO: ; jsig III>I
+f_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO__xint_CollidableDestroyableDamageableLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1222,7 +1222,7 @@ f_UnitWaypointBehavior__m_canInsertWaypoint_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_addBuildingChase_2__pOO: ; jsig III>I
+f_UnitWaypointBehavior__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1237,7 +1237,7 @@ f_UnitWaypointBehavior__m_addBuildingChase_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_moveAwayFromBuilding_1__pO__xBuildingLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1849,7 +1849,7 @@ f_UnitWaypointBehavior__m_setMovingFromStopped_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setWaypointPathsList_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setWaypointPathsList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1939,7 +1939,7 @@ f_UnitWaypointBehavior__m_getPossibleTargetList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setLastPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1970,7 +1970,7 @@ f_UnitWaypointBehavior__m_getLastPathGeographicMapCellPosition_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setCurrentPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2001,7 +2001,7 @@ f_UnitWaypointBehavior__m_getCurrentPathGeographicMapCellPosition_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setSensorAction_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setSensorAction_1__pO__xSensorAction: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2032,7 +2032,7 @@ f_UnitWaypointBehavior__m_getSensorAction_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO: ; jsig II>I
+f_UnitWaypointBehavior__m_setCurrentTargetLayerInterface_1__pO__xCollidableDestroyableDamageableLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

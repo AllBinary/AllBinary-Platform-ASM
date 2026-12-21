@@ -313,7 +313,7 @@ f_GeographicMapCellHistory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_updateMeasurement_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -427,7 +427,7 @@ f_GeographicMapCellHistory__m_getSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_trackAll_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_trackAll_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -560,7 +560,7 @@ f_GeographicMapCellHistory__m_trackAll_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_track_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_track_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -657,7 +657,7 @@ f_GeographicMapCellHistory__m_getVisited_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_getAfterIfNotLast_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -961,7 +961,7 @@ f_GeographicMapCellHistory__m_getFirstUnvisitedIndex_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1091,7 +1091,7 @@ f_GeographicMapCellHistory__m_getInPathButNotTracked_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_isVisited_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_isVisited_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1176,7 +1176,7 @@ f_GeographicMapCellHistory__m_isVisited_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_visit_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_visit_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1365,7 +1365,7 @@ f_GeographicMapCellHistory__m_isAllVisited2_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_isPortionVisited_1__pO: ; jsig II>I
+f_GeographicMapCellHistory__m_isPortionVisited_1__pO__xBasicDecimal: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1573,7 +1573,7 @@ f_GeographicMapCellHistory__m_reset_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO: ; jsig IIII>I
+f_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO__xGraphics_AllBinaryTiledLayer_GPoint: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1728,7 +1728,7 @@ f_GeographicMapCellHistory__m_paintNotVisitedRelativeToPoint_3__pOOO: ; jsig III
     pop rbp
     ret
 ; jstr a14caaaebc4240776965 15 112 97 105 110 116 78 111 116 86 105 115 105 116 101 100
-f_GeographicMapCellHistory__m_paintNotVisited_2__pOO: ; jsig III>I
+f_GeographicMapCellHistory__m_paintNotVisited_2__pOO__xGraphics_BasicGeographicMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -1866,7 +1866,7 @@ f_GeographicMapCellHistory__m_paintNotVisited_2__pOO: ; jsig III>I
     call f_jm_getPoint_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_paintNotVisitedRelativeToPoint_3__hOUU ; jsig IIII>I
+    call f_jm_paintNotVisitedRelativeToPoint_3__hOUU__xGraphics_AllBinaryTiledLayer_GPoint ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

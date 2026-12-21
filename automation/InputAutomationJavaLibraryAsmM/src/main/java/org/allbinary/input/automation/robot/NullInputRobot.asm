@@ -222,7 +222,7 @@ f_NullInputRobot__m_getMousePoint_0: ; jsig I>I
     ret
 ; jstr 84c084595a2c1fe7e332 9 75 101 121 67 111 100 101 58 32
 ; jstr 9bfb95cc01051286767b 8 107 101 121 80 114 101 115 115
-f_NullInputRobot__m_keyPress_1__pO: ; jsig II>I
+f_NullInputRobot__m_keyPress_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -271,7 +271,7 @@ f_NullInputRobot__m_keyPress_1__pO: ; jsig II>I
     ret
 ; jstr 84c084595a2c1fe7e332 9 75 101 121 67 111 100 101 58 32
 ; jstr 821e452561101cf0558b 10 107 101 121 82 101 108 101 97 115 101
-f_NullInputRobot__m_keyRelease_1__pO: ; jsig II>I
+f_NullInputRobot__m_keyRelease_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -321,7 +321,7 @@ f_NullInputRobot__m_keyRelease_1__pO: ; jsig II>I
 ; jstr 48e1207d20ba93175edb 3 88 58 32
 ; jstr 456c9631206d9bd6bdde 4 32 89 58 32
 ; jstr ea8bd4e85d20abec32aa 9 109 111 117 115 101 77 111 118 101
-f_NullInputRobot__m_mouseMove_2__pOO: ; jsig III>I
+f_NullInputRobot__m_mouseMove_2__pOO__xInteger_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -387,7 +387,7 @@ f_NullInputRobot__m_mouseMove_2__pOO: ; jsig III>I
     ret
 ; jstr 102154f3dfb275449e50 9 66 117 116 116 111 110 115 58 32
 ; jstr 7f50a01efea05e330607 10 109 111 117 115 101 80 114 101 115 115
-f_NullInputRobot__m_mousePress_1__pO: ; jsig II>I
+f_NullInputRobot__m_mousePress_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -436,7 +436,7 @@ f_NullInputRobot__m_mousePress_1__pO: ; jsig II>I
     ret
 ; jstr 102154f3dfb275449e50 9 66 117 116 116 111 110 115 58 32
 ; jstr b86a1444ae04c5ccdd77 12 109 111 117 115 101 82 101 108 101 97 115 101
-f_NullInputRobot__m_mouseRelease_1__pO: ; jsig II>I
+f_NullInputRobot__m_mouseRelease_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -483,7 +483,7 @@ f_NullInputRobot__m_mouseRelease_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_createScreenCapture_1__pO: ; jsig II>I
+f_NullInputRobot__m_createScreenCapture_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -498,7 +498,7 @@ f_NullInputRobot__m_createScreenCapture_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_delay_1__pO: ; jsig II>I
+f_NullInputRobot__m_delay_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -523,7 +523,7 @@ f_NullInputRobot__m_getAutoDelay_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_getPixelColor_2__pOO: ; jsig III>I
+f_NullInputRobot__m_getPixelColor_2__pOO__xInteger_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -552,7 +552,7 @@ f_NullInputRobot__m_isAutoWaitForIdle_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_mouseWheel_1__pO: ; jsig II>I
+f_NullInputRobot__m_mouseWheel_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -565,7 +565,7 @@ f_NullInputRobot__m_mouseWheel_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_setAutoDelay_1__pO: ; jsig II>I
+f_NullInputRobot__m_setAutoDelay_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -617,7 +617,7 @@ f_NullInputRobot__m_waitForIdle_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_mouseMove_1__pO: ; jsig II>I
+f_NullInputRobot__m_mouseMove_1__pO__xPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -625,7 +625,7 @@ f_NullInputRobot__m_mouseMove_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbstractInputRobot__m_mouseMove_1__hO ; jsig II>I
+    call f_AbstractInputRobot__m_mouseMove_1__hO__xPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -644,7 +644,7 @@ f_NullInputRobot__m_mouseMove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_mouseMoveToTarget_1__pO: ; jsig II>I
+f_NullInputRobot__m_mouseMoveToTarget_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -652,7 +652,7 @@ f_NullInputRobot__m_mouseMoveToTarget_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbstractInputRobot__m_mouseMoveToTarget_1__hO ; jsig II>I
+    call f_AbstractInputRobot__m_mouseMoveToTarget_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -671,7 +671,7 @@ f_NullInputRobot__m_mouseMoveToTarget_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullInputRobot__m_mouseMoveToTarget_3__pOOO: ; jsig IIII>I
+f_NullInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -685,7 +685,7 @@ f_NullInputRobot__m_mouseMoveToTarget_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_AbstractInputRobot__m_mouseMoveToTarget_3__hOOO ; jsig IIII>I
+    call f_AbstractInputRobot__m_mouseMoveToTarget_3__hOOO__xRectangle_Integer_Integer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

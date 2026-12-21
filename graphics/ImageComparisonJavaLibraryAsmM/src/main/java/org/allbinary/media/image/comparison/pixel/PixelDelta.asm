@@ -75,7 +75,7 @@ f_PixelDelta__init_2: ; jsig III>I
     add rsp, 8
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setPoint_1__hO ; jsig II>I
+    call f_jm_setPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -89,7 +89,7 @@ f_PixelDelta__init_2: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setColorDelta_1__hO ; jsig II>I
+    call f_jm_setColorDelta_1__hO__xColorDelta ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -192,7 +192,7 @@ f_PixelDelta__s_getKey_2__pOO: ; jsig II>I
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_hashCode_1__hO ; jsig II>I
+    call f_jm_hashCode_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendint_1__hI ; jsig II>I
@@ -240,7 +240,7 @@ f_PixelDelta__m_getPoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PixelDelta__m_setPoint_1__pO: ; jsig II>I
+f_PixelDelta__m_setPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -271,7 +271,7 @@ f_PixelDelta__m_getColorDelta_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PixelDelta__m_setColorDelta_1__pO: ; jsig II>I
+f_PixelDelta__m_setColorDelta_1__pO__xColorDelta: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

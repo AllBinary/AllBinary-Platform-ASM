@@ -158,7 +158,7 @@ f_LayerCoveringCellPositionsUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO: ; jsig IIIIII>I
+f_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -203,7 +203,7 @@ f_LayerCoveringCellPositionsUtil__m_getAllXY_5__pOOIIO: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO: ; jsig IIIII>I
+f_LayerCoveringCellPositionsUtil__m_getAll_4__pOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

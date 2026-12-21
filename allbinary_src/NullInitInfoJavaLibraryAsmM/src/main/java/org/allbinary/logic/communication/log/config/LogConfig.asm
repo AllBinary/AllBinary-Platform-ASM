@@ -183,7 +183,7 @@ f_LogConfig__init_1: ; jsig II>I
     jmp .ret
 .L1:
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -250,7 +250,7 @@ f_LogConfig__init_1: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_LogConfig__uset_name ; jsig II>I
@@ -288,7 +288,7 @@ f_LogConfig__init_1: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_LogConfig__uset_description ; jsig II>I
@@ -326,7 +326,7 @@ f_LogConfig__init_1: ; jsig II>I
 .L9:
     push qword [rbp+24]
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_LogConfig__uset_fileName ; jsig II>I

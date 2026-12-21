@@ -104,14 +104,14 @@ f_UserFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_UserFactory__m_getInstance_1__pO: ; jsig II>I
+f_UserFactory__m_getInstance_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_User__new_1 ; jsig I>I
+    call f_User__new_b_1 ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

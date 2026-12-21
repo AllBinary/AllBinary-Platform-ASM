@@ -89,7 +89,7 @@ f_BooleanFileVisitor__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setFilterStringBasicArrayList_1__hO ; jsig II>I
+    call f_jm_setFilterStringBasicArrayList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -174,7 +174,7 @@ f_BooleanFileVisitor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_BooleanFileVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -182,7 +182,7 @@ f_BooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -192,7 +192,7 @@ f_BooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_BooleanFileVisitor__m_visit_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -276,7 +276,7 @@ f_BooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_visit_2__hOS ; jsig III>I
+    call f_jm_visit_2__hOS__xAbFile_String ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_booleanValue_0 ; jsig I>I
@@ -324,7 +324,7 @@ f_BooleanFileVisitor__m_getFilterStringBasicArrayList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO: ; jsig II>I
+f_BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -341,7 +341,7 @@ f_BooleanFileVisitor__m_setFilterStringBasicArrayList_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BooleanFileVisitor__m_visit_2__pOS: ; jsig III>I
+f_BooleanFileVisitor__m_visit_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

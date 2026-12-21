@@ -142,7 +142,7 @@ f_J2SEUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_J2SEUtil__m_getHashMapAsArray_1__pO: ; jsig II>I
+f_J2SEUtil__m_getHashMapAsArray_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -174,7 +174,7 @@ f_J2SEUtil__m_getHashMapAsArray_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2SEUtil__m_getMapAsArray_1__pO: ; jsig II>I
+f_J2SEUtil__m_getMapAsArray_1__pO__xMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -206,7 +206,7 @@ f_J2SEUtil__m_getMapAsArray_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_J2SEUtil__m_getSetAsArray_1__pO: ; jsig II>I
+f_J2SEUtil__m_getSetAsArray_1__pO__xSet: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

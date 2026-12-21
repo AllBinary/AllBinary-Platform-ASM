@@ -233,7 +233,7 @@ f_RTSLayerCostAnimation__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerCostAnimation__m_updateMeasurement_1__pO: ; jsig II>I
+f_RTSLayerCostAnimation__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -313,7 +313,7 @@ f_RTSLayerCostAnimation__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerCostAnimation__m_onEvent_1__pO: ; jsig II>I
+f_RTSLayerCostAnimation__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -345,7 +345,7 @@ f_RTSLayerCostAnimation__m_onEvent_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 591db2311f70106c254b 11 111 110 84 101 99 104 69 118 101 110 116
-f_RTSLayerCostAnimation__m_onTechEvent_1__pO: ; jsig II>I
+f_RTSLayerCostAnimation__m_onTechEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -501,7 +501,7 @@ f_RTSLayerCostAnimation__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerCostAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_RTSLayerCostAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

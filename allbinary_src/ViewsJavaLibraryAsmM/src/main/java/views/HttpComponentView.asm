@@ -195,7 +195,7 @@ f_HttpComponentView__init_1: ; jsig II>I
     call f_TransformHttpRequestDocumentFactory__s_getInstance_2__hUU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setTransformDocumentInterface_1__hU ; jsig II>I
+    call f_jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -273,7 +273,7 @@ f_HttpComponentView__m_getTransformDocumentInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HttpComponentView__m_setTransformDocumentInterface_1__pO: ; jsig II>I
+f_HttpComponentView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -290,7 +290,7 @@ f_HttpComponentView__m_setTransformDocumentInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HttpComponentView__m_addDomNodeInterface_1__pO: ; jsig II>I
+f_HttpComponentView__m_addDomNodeInterface_1__pO__xDomNodeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -301,7 +301,7 @@ f_HttpComponentView__m_addDomNodeInterface_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDomNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -324,7 +324,7 @@ f_HttpComponentView__m_addDomNodeInterface_1__pO: ; jsig II>I
 f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_HttpComponentView__uget_domNodeInterfaceVector ; jsig I>I
@@ -405,10 +405,10 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     call f_jm_getDoc_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toXmlNode_1__hU ; jsig II>I
+    call f_jm_toXmlNode_1__hU__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -436,6 +436,17 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     push rax
     call f_jm_getDoc_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -446,15 +457,15 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -469,7 +480,7 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+16]
     call f_HttpComponentView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -487,23 +498,9 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -514,7 +511,10 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
-.L11:
+.L13:
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -525,6 +525,17 @@ f_HttpComponentView__m_toXmlDoc_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
+.L12:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -554,7 +565,7 @@ f_HttpComponentView__m_getDoc_0: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getFirstChildElement_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getFirstChildElement_1__hO__xDocument ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -586,7 +597,7 @@ f_HttpComponentView__m_getDoc_0: ; jsig I>I
     push rax
     push qword [rbp-16]
     push 1
-    call f_jm_importNode_2__hOZ ; jsig III>I
+    call f_jm_importNode_2__hOZ__xNode_boolean ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -617,7 +628,7 @@ f_HttpComponentView__m_getDoc_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -649,7 +660,7 @@ f_HttpComponentView__m_getDoc_0: ; jsig I>I
 f_HttpComponentView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     push qword [rbp+16]
     call f_jm_toXmlDoc_0 ; jsig I>I
@@ -704,6 +715,17 @@ f_HttpComponentView__m_view_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -714,15 +736,15 @@ f_HttpComponentView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -737,7 +759,7 @@ f_HttpComponentView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_HttpComponentView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -755,23 +777,9 @@ f_HttpComponentView__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    push qword [rbp-24]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -782,7 +790,10 @@ f_HttpComponentView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
-.L6:
+.L8:
+    push qword [rbp-32]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -793,6 +804,17 @@ f_HttpComponentView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L10:
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax

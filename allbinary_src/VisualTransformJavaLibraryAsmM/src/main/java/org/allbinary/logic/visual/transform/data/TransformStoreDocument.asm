@@ -167,7 +167,7 @@ f_TransformStoreDocument__init_2: ; jsig III>I
     call f_jm_toXmlNode_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -196,7 +196,7 @@ f_TransformStoreDocument__init_2: ; jsig III>I
     call f_jm_toXmlNode_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -381,7 +381,7 @@ f_TransformStoreDocument__init_1: ; jsig II>I
     call f_jm_toXmlNode_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -224,7 +224,7 @@ f_DomSearchHelper__s_getNode_2__pSO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNodeNoThrow_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -294,7 +294,7 @@ f_DomSearchHelper__s_getChildNodeList_2__pSO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -330,7 +330,7 @@ f_DomSearchHelper__s_getAllNodes_2__pSO: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getAllNodesNoThrow_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -487,7 +487,7 @@ f_DomSearchHelper__s_getAllNodesNoThrow_2__pSO: ; jsig II>I
     jz .L7
     push qword [rbp-24]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

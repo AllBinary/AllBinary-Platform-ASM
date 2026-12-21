@@ -115,7 +115,7 @@ f_CompoundTransform__init_1: ; jsig II>I
     call f_StoreUriResolver__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setURIResolver_1__hO ; jsig II>I
+    call f_jm_setURIResolver_1__hO__xURIResolver ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -225,7 +225,7 @@ f_CompoundTransform__init_1: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_setInputStream_1__hO ; jsig II>I
+    call f_jm_setInputStream_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

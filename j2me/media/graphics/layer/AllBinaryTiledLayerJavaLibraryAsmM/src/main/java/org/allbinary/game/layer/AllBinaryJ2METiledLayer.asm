@@ -125,7 +125,7 @@ f_AllBinaryJ2METiledLayer__init_4: ; jsig IIIII>I
     add rsp, 16
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_jm_setCells_1__hA ; jsig II>I
+    call f_jm_setCells_1__hA__xintAA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -178,7 +178,7 @@ f_AllBinaryJ2METiledLayer__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryJ2METiledLayer__m_paint_1__pO: ; jsig II>I
+f_AllBinaryJ2METiledLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -208,7 +208,7 @@ f_AllBinaryJ2METiledLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryJ2METiledLayer__m_paintDebug_1__pO: ; jsig II>I
+f_AllBinaryJ2METiledLayer__m_paintDebug_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 144

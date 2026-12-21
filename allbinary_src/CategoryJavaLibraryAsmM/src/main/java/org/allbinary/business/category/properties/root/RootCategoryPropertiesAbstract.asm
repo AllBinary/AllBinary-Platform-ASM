@@ -218,7 +218,7 @@ f_RootCategoryPropertiesAbstract__m_setValue_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO: ; jsig II>I
+f_RootCategoryPropertiesAbstract__m_setRootFilePath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -373,7 +373,7 @@ f_RootCategoryPropertiesAbstract__m_isRoot_0: ; jsig I>I
     pop rbp
     ret
 ; jstr eab9bfb3f73d293ef9fa 8 78 111 116 32 82 111 111 116
-f_RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO: ; jsig II>I
+f_RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO__xCategoryHierarchyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -406,7 +406,7 @@ f_RootCategoryPropertiesAbstract__m_getWebAppPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootCategoryPropertiesAbstract__m_getPath_1__pO: ; jsig II>I
+f_RootCategoryPropertiesAbstract__m_getPath_1__pO__xCategoryHierarchyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -551,7 +551,7 @@ f_RootCategoryPropertiesAbstract__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_RootCategoryPropertiesAbstract__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

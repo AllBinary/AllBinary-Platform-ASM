@@ -122,7 +122,7 @@ f_NoButtonsBuilder__new_0: ; jsig >I
 f_NoButtonsBuilder__m_getList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     push qword [rbp+16]
     call f_NoButtonsBuilder__uget_logUtil ; jsig I>I
@@ -169,6 +169,17 @@ f_NoButtonsBuilder__m_getList_0: ; jsig I>I
     jmp .L0
 .L3:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -179,15 +190,15 @@ f_NoButtonsBuilder__m_getList_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_NoButtonsBuilder__uget_logUtil ; jsig I>I
@@ -208,25 +219,9 @@ f_NoButtonsBuilder__m_getList_0: ; jsig I>I
     call f_jgetf_GET_LIST ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jm_getImmutableInstance_0 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -237,6 +232,22 @@ f_NoButtonsBuilder__m_getList_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
+    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_getImmutableInstance_0 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax

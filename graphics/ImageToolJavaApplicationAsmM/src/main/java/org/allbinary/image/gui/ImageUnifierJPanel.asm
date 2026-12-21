@@ -160,7 +160,7 @@ f_ImageUnifierJPanel__init_1: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setImageProcessorInput_1__hO ; jsig II>I
+    call f_jm_setImageProcessorInput_1__hO__xImageProcessorInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -441,7 +441,7 @@ f_ImageUnifierJPanel__m_init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultListModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -727,7 +727,7 @@ f_ImageUnifierJPanel__m_updateImage_0: ; jsig I>I
     push rax
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_getAverage_2__hAI ; jsig III>I
+    call f_jm_getAverage_2__hAI__xBufferedImageA_int ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -821,7 +821,7 @@ f_ImageUnifierJPanel__m_updateImage_0: ; jsig I>I
     push rax
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_isEqual_2__hAI ; jsig III>I
+    call f_jm_isEqual_2__hAI__xBufferedImageA_int ; jsig III>I
     add rsp, 24
     push rax
     call f_jnot ; jsig I>I
@@ -859,7 +859,7 @@ f_ImageUnifierJPanel__m_updateImage_0: ; jsig I>I
 .L19:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_updateImage_1__hA ; jsig II>I
+    call f_jm_updateImage_1__hA__xBufferedImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1131,7 +1131,7 @@ f_ImageUnifierJPanel__m_updateImageWithFudgedImages_0: ; jsig I>I
     push rax
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_getAverage_2__hAI ; jsig III>I
+    call f_jm_getAverage_2__hAI__xBufferedImageA_int ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1150,7 +1150,7 @@ f_ImageUnifierJPanel__m_updateImageWithFudgedImages_0: ; jsig I>I
     push qword [rbp-16]
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_fudge_3__hAID ; jsig IIII>I
+    call f_jm_fudge_3__hAID__xBufferedImageA_int_double ; jsig IIII>I
     add rsp, 32
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1164,7 +1164,7 @@ f_ImageUnifierJPanel__m_updateImageWithFudgedImages_0: ; jsig I>I
 .L14:
     push qword [rbp+16]
     push qword [rbp-72]
-    call f_jm_updateImage_1__hA ; jsig II>I
+    call f_jm_updateImage_1__hA__xBufferedImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1242,7 +1242,7 @@ f_ImageUnifierJPanel__m_updateImageWithFudgedImages_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_updateImage_1__pA: ; jsig II>I
+f_ImageUnifierJPanel__m_updateImage_1__pA__xBufferedImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1310,7 +1310,7 @@ f_ImageUnifierJPanel__m_updateImage_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1459,7 +1459,7 @@ f_ImageUnifierJPanel__m_updateOnPropertiesChange_0: ; jsig I>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setRows_1__hO ; jsig II>I
+    call f_jm_setRows_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1485,7 +1485,7 @@ f_ImageUnifierJPanel__m_updateOnPropertiesChange_0: ; jsig I>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setColumns_1__hO ; jsig II>I
+    call f_jm_setColumns_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1535,7 +1535,7 @@ f_ImageUnifierJPanel__m_updateOnPropertiesChange_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setImageUnifierCell_1__hO ; jsig II>I
+    call f_jm_setImageUnifierCell_1__hO__xImageUnifierCell ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2023,7 +2023,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_ImageUnifierJPanel__u_setMinimumSize_1__hO ; jsig II>I
+    call f_ImageUnifierJPanel__u_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2041,7 +2041,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_ImageUnifierJPanel__u_setPreferredSize_1__hO ; jsig II>I
+    call f_ImageUnifierJPanel__u_setPreferredSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2062,7 +2062,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2123,7 +2123,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2164,7 +2164,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2205,7 +2205,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2246,7 +2246,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2307,7 +2307,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2327,7 +2327,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addPropertyChangeListener_1__hO ; jsig II>I
+    call f_jm_addPropertyChangeListener_1__hO__xPropertyChangeListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2347,7 +2347,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_7__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addKeyListener_1__hO ; jsig II>I
+    call f_jm_addKeyListener_1__hO__xKeyAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2408,7 +2408,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_8__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2470,7 +2470,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_9__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2532,7 +2532,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_10__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2651,7 +2651,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_11__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2692,7 +2692,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel_12__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2726,7 +2726,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2745,7 +2745,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -2766,7 +2766,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2778,7 +2778,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJButton_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp-16]
@@ -2794,7 +2794,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 71
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJButton_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2817,7 +2817,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 70
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJButton_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2837,7 +2837,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJButton_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -2853,7 +2853,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2864,10 +2864,10 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 99
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUIU ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -2883,7 +2883,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel4 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2894,10 +2894,10 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 96
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUIU ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -2914,7 +2914,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2931,7 +2931,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJLabel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2948,7 +2948,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2965,7 +2965,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJLabel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2982,7 +2982,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2999,7 +2999,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -3016,7 +3016,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJButton_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -3034,21 +3034,21 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageUnifierJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageUnifierJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3068,7 +3068,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -3080,7 +3080,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 103
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp-16]
@@ -3096,7 +3096,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 102
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push 1
@@ -3111,7 +3111,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGroup_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -3123,7 +3123,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 151
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJButton_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3132,7 +3132,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -3154,7 +3154,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -3168,7 +3168,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jButton1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3192,14 +3192,14 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_upJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageUnifierJPanel__uget_downJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3217,7 +3217,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jButtonOrder ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3232,7 +3232,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_fudgeItJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3256,7 +3256,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -3269,7 +3269,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3296,7 +3296,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -3309,7 +3309,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3327,7 +3327,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3348,7 +3348,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3363,7 +3363,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel4 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3384,7 +3384,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3399,7 +3399,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jButton2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3414,7 +3414,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel5 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3426,7 +3426,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUUI ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
     push qword [rbp+16]
@@ -3439,7 +3439,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push 7
@@ -3452,7 +3452,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageUnifierJPanel__uget_jLabel6 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3473,7 +3473,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push 66
@@ -3513,7 +3513,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
 .L61:
     push qword [rbp+16]
     push qword [rbp-24]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3532,7 +3532,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
@@ -3548,7 +3548,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 84
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3569,7 +3569,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -3589,7 +3589,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 527
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3614,7 +3614,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -3632,7 +3632,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -3648,7 +3648,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 445
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUIII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJPanel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -3665,7 +3665,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 445
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJScrollPane_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -3682,7 +3682,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     push 445
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJScrollPane_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -3691,7 +3691,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -3713,7 +3713,7 @@ f_ImageUnifierJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3739,7 +3739,7 @@ f_ImageUnifierJPanel__m_jButton2ActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3752,7 +3752,7 @@ f_ImageUnifierJPanel__m_columnsJTextFieldKeyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3765,7 +3765,7 @@ f_ImageUnifierJPanel__m_columnsJTextFieldKeyTyped_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO__xPropertyChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3778,7 +3778,7 @@ f_ImageUnifierJPanel__m_columnsJTextFieldPropertyChange_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3804,7 +3804,7 @@ f_ImageUnifierJPanel__m_fudgeItJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3830,7 +3830,7 @@ f_ImageUnifierJPanel__m_cellHeightJTextFieldActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3856,7 +3856,7 @@ f_ImageUnifierJPanel__m_cellWidthJTextFieldActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3882,7 +3882,7 @@ f_ImageUnifierJPanel__m_columnsJTextFieldActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3912,7 +3912,7 @@ f_ImageUnifierJPanel__m_rowsJTextFieldActionPerformed_1__pO: ; jsig II>I
 ; jstr 65e5c87709d4daec0329 8 95 85 110 105 102 105 101 100
 ; jstr 8e504f86aaae41530b03 15 78 101 119 32 70 105 108 101 32 80 97 116 104 58 32
 ; jstr 5756fbc3285c114cdeac 23 106 66 117 116 116 111 110 49 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -4011,7 +4011,7 @@ f_ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendint_1__hU ; jsig II>I
+    call f_jm_appendint_1__hU__xInteger ; jsig II>I
     add rsp, 16
     push rax
     call f_jlit_72faec485a6c59883aba ; jsig >I
@@ -4032,7 +4032,7 @@ f_ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendint_1__hU ; jsig II>I
+    call f_jm_appendint_1__hU__xInteger ; jsig II>I
     add rsp, 16
     push rax
     call f_jlit_65e5c87709d4daec0329 ; jsig >I
@@ -4111,7 +4111,7 @@ f_ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     call f_ImagePersistanceUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-48]
-    call f_FileWrapperUtil__s_wrapFile_1__hO ; jsig I>I
+    call f_FileWrapperUtil__s_wrapFile_1__hO__xFile ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
@@ -4196,7 +4196,7 @@ f_ImageUnifierJPanel__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -4272,7 +4272,7 @@ f_ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO: ; jsig II>I
     jz .L3
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -4294,7 +4294,7 @@ f_ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_insertElementAt_2__hOI ; jsig III>I
+    call f_jm_insertElementAt_2__hOI__xImageIconUnique_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4350,7 +4350,7 @@ f_ImageUnifierJPanel__m_downJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -4402,7 +4402,7 @@ f_ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO: ; jsig II>I
 .L2:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -4424,7 +4424,7 @@ f_ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_insertElementAt_2__hOI ; jsig III>I
+    call f_jm_insertElementAt_2__hOI__xImageIconUnique_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4480,7 +4480,7 @@ f_ImageUnifierJPanel__m_upJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -4557,7 +4557,7 @@ f_ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -4578,7 +4578,7 @@ f_ImageUnifierJPanel__m_jButtonOrderActionPerformed_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_insertElementAt_2__hOI ; jsig III>I
+    call f_jm_insertElementAt_2__hOI__xImageIconUnique_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4663,7 +4663,7 @@ f_ImageUnifierJPanel__m_getImageProcessorInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel__m_setImageProcessorInput_1__pO: ; jsig II>I
+f_ImageUnifierJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4762,7 +4762,7 @@ f_ImageUnifierJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4770,7 +4770,7 @@ f_ImageUnifierJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_1__u_jButton1ActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4858,7 +4858,7 @@ f_ImageUnifierJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4866,7 +4866,7 @@ f_ImageUnifierJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_2__u_upJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4954,7 +4954,7 @@ f_ImageUnifierJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4962,7 +4962,7 @@ f_ImageUnifierJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_3__u_downJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5050,7 +5050,7 @@ f_ImageUnifierJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5058,7 +5058,7 @@ f_ImageUnifierJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_4__u_fudgeItJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5146,7 +5146,7 @@ f_ImageUnifierJPanel_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5154,7 +5154,7 @@ f_ImageUnifierJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_5__u_columnsJTextFieldActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5242,7 +5242,7 @@ f_ImageUnifierJPanel_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_6__m_propertyChange_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_6__m_propertyChange_1__pO__xPropertyChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5250,7 +5250,7 @@ f_ImageUnifierJPanel_6__m_propertyChange_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_6__u_columnsJTextFieldPropertyChange_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5338,7 +5338,7 @@ f_ImageUnifierJPanel_7__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_7__m_keyPressed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_7__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5346,7 +5346,7 @@ f_ImageUnifierJPanel_7__m_keyPressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_7__u_columnsJTextFieldKeyPressed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5365,7 +5365,7 @@ f_ImageUnifierJPanel_7__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_7__m_keyTyped_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_7__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5373,7 +5373,7 @@ f_ImageUnifierJPanel_7__m_keyTyped_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_7__u_columnsJTextFieldKeyTyped_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5461,7 +5461,7 @@ f_ImageUnifierJPanel_8__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_8__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5469,7 +5469,7 @@ f_ImageUnifierJPanel_8__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_8__u_rowsJTextFieldActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5557,7 +5557,7 @@ f_ImageUnifierJPanel_9__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_9__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_9__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5565,7 +5565,7 @@ f_ImageUnifierJPanel_9__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_9__u_cellWidthJTextFieldActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5653,7 +5653,7 @@ f_ImageUnifierJPanel_10__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_10__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_10__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5661,7 +5661,7 @@ f_ImageUnifierJPanel_10__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_10__u_cellHeightJTextFieldActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5749,7 +5749,7 @@ f_ImageUnifierJPanel_11__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_11__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_11__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5757,7 +5757,7 @@ f_ImageUnifierJPanel_11__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_11__u_jButton2ActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5845,7 +5845,7 @@ f_ImageUnifierJPanel_12__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierJPanel_12__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageUnifierJPanel_12__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5853,7 +5853,7 @@ f_ImageUnifierJPanel_12__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU ; jsig II>I
+    call f_ImageUnifierJPanel_12__u_jButtonOrderActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

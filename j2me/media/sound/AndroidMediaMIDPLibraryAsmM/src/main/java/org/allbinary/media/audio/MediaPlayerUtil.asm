@@ -160,7 +160,7 @@ f_MediaPlayerUtil__s_getInstance_0: ; jsig >I
     ret
 ; jstr d340786e39727fd29f7c 19 78 111 116 32 83 116 111 112 112 101 100 32 87 97 105 116 105 110 103
 ; jstr 489d9a42ff4d9e11bacf 4 119 97 105 116
-f_MediaPlayerUtil__m_waitForMediaPlayer_1__pO: ; jsig II>I
+f_MediaPlayerUtil__m_waitForMediaPlayer_1__pO__xMediaPlayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

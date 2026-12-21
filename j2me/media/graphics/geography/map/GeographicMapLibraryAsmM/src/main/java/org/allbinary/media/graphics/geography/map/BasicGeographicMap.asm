@@ -209,7 +209,7 @@ f_BasicGeographicMap__new_9: ; jsig IIIIIIIII>I
     pop rbp
     ret
 ; jstr c08d11e4adc70592e15a 20 79 110 108 121 32 70 111 117 114 32 68 105 114 101 99 116 105 111 110 115
-f_BasicGeographicMap__m_getCellPosition_2__pIO: ; jsig III>I
+f_BasicGeographicMap__m_getCellPosition_2__pIO__xint_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -381,7 +381,7 @@ f_BasicGeographicMap__m_getCellPosition_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: ; jsig III>I
+f_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO__xint_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -640,7 +640,7 @@ f_BasicGeographicMap__m_getCellPositionNoThrow_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMap__m_isOfFourDirections_2__pOO: ; jsig III>I
+f_BasicGeographicMap__m_isOfFourDirections_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -811,7 +811,7 @@ f_BasicGeographicMap__m_getCellPositionAtXY_2__pII: ; jsig III>I
 f_BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -917,6 +917,17 @@ f_BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII: ; jsig III>I
     push qword [rbp-40]
     call f_jm_getAt_2__hII ; jsig III>I
     add rsp, 24
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L5
+.L7:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L5
     jmp .L6
@@ -927,34 +938,34 @@ f_BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
     jmp .ret
-.L8:
+.L9:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
-    jmp .L10
+.L10:
+    jmp .L11
 .L4:
     call f_SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION ; jsig >I
     jmp .ret
-.L10:
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -962,7 +973,7 @@ f_BasicGeographicMap__m_getCellPositionAtXYNoThrow_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMap__m_isOnMap_1__pO: ; jsig II>I
+f_BasicGeographicMap__m_isOnMap_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1052,7 +1063,7 @@ f_BasicGeographicMap__m_isOnMap_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO: ; jsig IIIIII>I
+f_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO__xint_int_int_int_BasicArrayList: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -1303,7 +1314,7 @@ f_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO: ; jsig IIIIII>I
     call f_jm_getAt_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1347,7 +1358,7 @@ f_BasicGeographicMap__m_getCellPositionAtNoThrow_5__pIIIIO: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMap__m_getCellPositionsAt_3__pOAA: ; jsig IIII>I
+f_BasicGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -1750,7 +1761,7 @@ f_BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMap__m_getCellTypeAt_1__pO: ; jsig II>I
+f_BasicGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

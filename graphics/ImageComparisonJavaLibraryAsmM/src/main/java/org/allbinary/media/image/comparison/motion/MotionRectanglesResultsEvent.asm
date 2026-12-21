@@ -82,7 +82,7 @@ f_MotionRectanglesResultsEvent__init_3: ; jsig IIII>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_jm_setMotionRectangles_1__hO ; jsig II>I
+    call f_jm_setMotionRectangles_1__hO__xMotionRectangles ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -148,7 +148,7 @@ f_MotionRectanglesResultsEvent__m_getMotionRectangles_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO: ; jsig II>I
+f_MotionRectanglesResultsEvent__m_setMotionRectangles_1__pO__xMotionRectangles: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

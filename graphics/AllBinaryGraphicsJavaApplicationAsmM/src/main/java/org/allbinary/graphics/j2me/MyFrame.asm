@@ -378,7 +378,7 @@ f_MyFrame__init_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -399,7 +399,7 @@ f_MyFrame__init_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -420,7 +420,7 @@ f_MyFrame__init_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1271,7 +1271,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyFrame__u_addWindowListener_1__hO ; jsig II>I
+    call f_MyFrame__u_addWindowListener_1__hO__xWindowAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1312,7 +1312,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1373,7 +1373,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1434,7 +1434,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1495,7 +1495,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1761,7 +1761,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1822,7 +1822,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_7__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1885,7 +1885,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1906,7 +1906,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1927,7 +1927,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1947,7 +1947,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_8__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addChangeListener_1__hO ; jsig II>I
+    call f_jm_addChangeListener_1__hO__xChangeListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2030,7 +2030,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2130,7 +2130,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_9__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2171,7 +2171,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_10__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2232,7 +2232,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_11__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2293,7 +2293,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_12__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2395,7 +2395,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_13__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2456,7 +2456,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_14__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2558,7 +2558,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_15__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2619,7 +2619,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_16__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2721,7 +2721,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_17__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2802,7 +2802,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_18__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3130,7 +3130,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_19__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3232,7 +3232,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_20__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3334,7 +3334,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_21__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3395,7 +3395,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     call f_MyFrame_22__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3608,7 +3608,7 @@ f_MyFrame__m_initComponents_0: ; jsig I>I
     pop rbp
     ret
 ; jstr d74f190d635eb189a6d4 31 101 120 112 108 111 100 101 65 108 108 74 77 101 110 117 73 116 101 109 77 111 117 115 101 80 114 101 115 115 101 100
-f_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3624,7 +3624,7 @@ f_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO: ; jsig II>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3703,7 +3703,7 @@ f_MyFrame__m_explodeAllJMenuItemMousePressed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 12d39531f3cbc3e09757 32 97 117 116 111 69 120 112 108 111 100 101 74 77 101 110 117 73 116 101 109 77 111 117 115 101 80 114 101 115 115 101 100
-f_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3719,7 +3719,7 @@ f_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO: ; jsig II>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3797,7 +3797,7 @@ f_MyFrame__m_autoExplodeJMenuItemMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_stopJjButtonMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_stopJjButtonMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3826,7 +3826,7 @@ f_MyFrame__m_stopJjButtonMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_playJButtonMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_playJButtonMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3855,7 +3855,7 @@ f_MyFrame__m_playJButtonMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3885,7 +3885,7 @@ f_MyFrame__m_autoRotateGenerationJMenuItemMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_zoomOutJMenuItemMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_zoomOutJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3915,7 +3915,7 @@ f_MyFrame__m_zoomOutJMenuItemMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_zoomInJMenuItemMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_zoomInJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3945,7 +3945,7 @@ f_MyFrame__m_zoomInJMenuItemMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_openJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_openJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3971,7 +3971,7 @@ f_MyFrame__m_openJMenuItemActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_exportJMenuItem1ActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_exportJMenuItem1ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3997,7 +3997,7 @@ f_MyFrame__m_exportJMenuItem1ActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_saveJMenuItemMousePressed_1__pO: ; jsig II>I
+f_MyFrame__m_saveJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4023,7 +4023,7 @@ f_MyFrame__m_saveJMenuItemMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_jTabbedPaneStateChanged_1__pO: ; jsig II>I
+f_MyFrame__m_jTabbedPaneStateChanged_1__pO__xChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4049,7 +4049,7 @@ f_MyFrame__m_jTabbedPaneStateChanged_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_frameJMenuActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_frameJMenuActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4062,7 +4062,7 @@ f_MyFrame__m_frameJMenuActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_exitJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_exitJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4088,7 +4088,7 @@ f_MyFrame__m_exitJMenuItemActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_newJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_newJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4114,7 +4114,7 @@ f_MyFrame__m_newJMenuItemActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_fileJMenuActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4127,7 +4127,7 @@ f_MyFrame__m_fileJMenuActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_exitForm_1__pO: ; jsig II>I
+f_MyFrame__m_exitForm_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4153,7 +4153,7 @@ f_MyFrame__m_exitForm_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_openJButtonActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_openJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4179,7 +4179,7 @@ f_MyFrame__m_openJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_jButton2ActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_jButton2ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4206,7 +4206,7 @@ f_MyFrame__m_jButton2ActionPerformed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 647ffa73bb55adc8647c 30 99 101 110 116 101 114 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_MyFrame__m_centerJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_centerJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4222,7 +4222,7 @@ f_MyFrame__m_centerJMenuItemActionPerformed_1__pO: ; jsig II>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4300,7 +4300,7 @@ f_MyFrame__m_centerJMenuItemActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_saveJButtonActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_saveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4326,7 +4326,7 @@ f_MyFrame__m_saveJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_jButton1ActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_jButton1ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4353,7 +4353,7 @@ f_MyFrame__m_jButton1ActionPerformed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 647ffa73bb55adc8647c 30 99 101 110 116 101 114 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_MyFrame__m_jMenuItem1ActionPerformed_1__pO: ; jsig II>I
+f_MyFrame__m_jMenuItem1ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4445,7 +4445,7 @@ f_MyFrame__m_jMenuItem1ActionPerformed_1__pO: ; jsig II>I
 ; jstr 181bc4ec2608d0792018 9 82 101 97 100 105 110 103 58 32
 ; jstr ffa9ee3828a1071e7fcf 7 111 110 70 105 108 101 115
 ; jstr ffa9ee3828a1071e7fcf 7 111 110 70 105 108 101 115
-f_MyFrame__m_onFiles_1__pA: ; jsig II>I
+f_MyFrame__m_onFiles_1__pA__xFileA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -4566,7 +4566,7 @@ f_MyFrame__m_onFiles_1__pA: ; jsig II>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4579,7 +4579,7 @@ f_MyFrame__m_onFiles_1__pA: ; jsig II>I
 .L9:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xWorkAreaJPanelInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5026,7 +5026,7 @@ f_MyFrame__m_export_0: ; jsig I>I
     call f_DomHelper__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_concat ; jsig II>I
@@ -5072,7 +5072,7 @@ f_MyFrame__m_export_0: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_export_3__hOSO ; jsig IIII>I
+    call f_jm_export_3__hOSO__xFile_String_Document ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5217,7 +5217,7 @@ f_MyFrame__m_save_0: ; jsig I>I
     call f_jm_toDocument_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_save_2__hOU ; jsig III>I
+    call f_jm_save_2__hOU__xFile_Document ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5307,7 +5307,7 @@ f_MyFrame__m_save_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_onHashMap_1__pO: ; jsig II>I
+f_MyFrame__m_onHashMap_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5318,7 +5318,7 @@ f_MyFrame__m_onHashMap_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -5336,7 +5336,7 @@ f_MyFrame__m_onHashMap_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -5539,7 +5539,7 @@ f_MyFrame__m_updateSelectedWorkArea_0: ; jsig I>I
     pop rbp
     ret
 ; jstr e2dab58c3ebb48b4571d 12 97 100 100 78 101 119 67 97 110 118 97 115
-f_MyFrame__m_add_1__pO: ; jsig II>I
+f_MyFrame__m_add_1__pO__xWorkAreaJPanelInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5596,7 +5596,7 @@ f_MyFrame__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addTab_2__hSO ; jsig III>I
+    call f_jm_addTab_2__hSO__xString_JPanel ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5612,7 +5612,7 @@ f_MyFrame__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setSelectedComponent_1__hO ; jsig II>I
+    call f_jm_setSelectedComponent_1__hO__xJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5737,7 +5737,7 @@ f_MyFrame__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_keyPressed_1__pO: ; jsig II>I
+f_MyFrame__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5748,7 +5748,7 @@ f_MyFrame__m_keyPressed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_keyPressed_1__hO ; jsig II>I
+    call f_jm_keyPressed_1__hO__xAwtKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5767,7 +5767,7 @@ f_MyFrame__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_keyReleased_1__pO: ; jsig II>I
+f_MyFrame__m_keyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5780,7 +5780,7 @@ f_MyFrame__m_keyReleased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame__m_keyTyped_1__pO: ; jsig II>I
+f_MyFrame__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5981,7 +5981,7 @@ f_MyFrame_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_1__m_windowClosing_1__pO: ; jsig II>I
+f_MyFrame_1__m_windowClosing_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5989,7 +5989,7 @@ f_MyFrame_1__m_windowClosing_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_1__u_exitForm_1__hU ; jsig II>I
+    call f_MyFrame_1__u_exitForm_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6077,7 +6077,7 @@ f_MyFrame_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_2__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6085,7 +6085,7 @@ f_MyFrame_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_2__u_jButton2ActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_2__u_jButton2ActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6173,7 +6173,7 @@ f_MyFrame_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_3__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6181,7 +6181,7 @@ f_MyFrame_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_3__u_saveJButtonActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_3__u_saveJButtonActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6269,7 +6269,7 @@ f_MyFrame_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_4__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6277,7 +6277,7 @@ f_MyFrame_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_4__u_jButton1ActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_4__u_jButton1ActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6365,7 +6365,7 @@ f_MyFrame_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_5__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6373,7 +6373,7 @@ f_MyFrame_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_5__u_openJButtonActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_5__u_openJButtonActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6461,7 +6461,7 @@ f_MyFrame_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_6__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_6__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6469,7 +6469,7 @@ f_MyFrame_6__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_6__u_playJButtonMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_6__u_playJButtonMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6557,7 +6557,7 @@ f_MyFrame_7__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_7__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_7__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6565,7 +6565,7 @@ f_MyFrame_7__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_7__u_stopJjButtonMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_7__u_stopJjButtonMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6653,7 +6653,7 @@ f_MyFrame_8__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_8__m_stateChanged_1__pO: ; jsig II>I
+f_MyFrame_8__m_stateChanged_1__pO__xChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6661,7 +6661,7 @@ f_MyFrame_8__m_stateChanged_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_8__u_jTabbedPaneStateChanged_1__hU ; jsig II>I
+    call f_MyFrame_8__u_jTabbedPaneStateChanged_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6749,7 +6749,7 @@ f_MyFrame_9__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_9__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_9__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6757,7 +6757,7 @@ f_MyFrame_9__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_9__u_fileJMenuActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_9__u_fileJMenuActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6845,7 +6845,7 @@ f_MyFrame_10__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_10__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_10__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6853,7 +6853,7 @@ f_MyFrame_10__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_10__u_newJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_10__u_newJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6941,7 +6941,7 @@ f_MyFrame_11__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_11__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_11__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6949,7 +6949,7 @@ f_MyFrame_11__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_11__u_openJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_11__u_openJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7037,7 +7037,7 @@ f_MyFrame_12__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_12__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_12__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7045,7 +7045,7 @@ f_MyFrame_12__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_12__u_saveJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_12__u_saveJMenuItemMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7133,7 +7133,7 @@ f_MyFrame_13__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_13__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_13__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7141,7 +7141,7 @@ f_MyFrame_13__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_13__u_exportJMenuItem1ActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7229,7 +7229,7 @@ f_MyFrame_14__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_14__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_14__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7237,7 +7237,7 @@ f_MyFrame_14__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_14__u_exitJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_14__u_exitJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7325,7 +7325,7 @@ f_MyFrame_15__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_15__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_15__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7333,7 +7333,7 @@ f_MyFrame_15__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_15__u_zoomInJMenuItemMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7421,7 +7421,7 @@ f_MyFrame_16__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_16__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_16__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7429,7 +7429,7 @@ f_MyFrame_16__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_16__u_zoomOutJMenuItemMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7517,7 +7517,7 @@ f_MyFrame_17__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_17__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_17__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7525,7 +7525,7 @@ f_MyFrame_17__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_17__u_explodeAllJMenuItemMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7613,7 +7613,7 @@ f_MyFrame_18__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_18__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_18__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7621,7 +7621,7 @@ f_MyFrame_18__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_18__u_frameJMenuActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_18__u_frameJMenuActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7709,7 +7709,7 @@ f_MyFrame_19__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_19__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_19__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7717,7 +7717,7 @@ f_MyFrame_19__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_19__u_centerJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_19__u_centerJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7805,7 +7805,7 @@ f_MyFrame_20__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_20__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_20__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7813,7 +7813,7 @@ f_MyFrame_20__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_20__u_autoExplodeJMenuItemMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7901,7 +7901,7 @@ f_MyFrame_21__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_21__m_actionPerformed_1__pO: ; jsig II>I
+f_MyFrame_21__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7909,7 +7909,7 @@ f_MyFrame_21__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_21__u_jMenuItem1ActionPerformed_1__hU ; jsig II>I
+    call f_MyFrame_21__u_jMenuItem1ActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7997,7 +7997,7 @@ f_MyFrame_22__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MyFrame_22__m_mousePressed_1__pO: ; jsig II>I
+f_MyFrame_22__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -8005,7 +8005,7 @@ f_MyFrame_22__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_MyFrame_22__u_autoRotateGenerationJMenuItemMousePressed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

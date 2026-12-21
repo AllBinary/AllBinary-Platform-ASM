@@ -466,7 +466,7 @@ f_BuildingInfoHudPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -571,7 +571,7 @@ f_BuildingInfoHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -666,7 +666,7 @@ f_BuildingInfoHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__m_paint_1__pO: ; jsig II>I
+f_BuildingInfoHudPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -966,7 +966,7 @@ f_BuildingInfoHudPaintable__m_updateSelectionInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingInfoHudPaintable__m_setRtsLayer_1__pO: ; jsig II>I
+f_BuildingInfoHudPaintable__m_setRtsLayer_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1134,7 +1134,7 @@ f_BuildingNumberHud__new_9: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingNumberHud__m_updateMeasurement_1__pO: ; jsig II>I
+f_BuildingNumberHud__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

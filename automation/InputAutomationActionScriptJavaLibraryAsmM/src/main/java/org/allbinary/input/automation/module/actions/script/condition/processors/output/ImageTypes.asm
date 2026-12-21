@@ -225,7 +225,7 @@ f_ImageTypes__init_1: ; jsig II>I
     test rax, rax
     jz .L7
     push qword [rbp-40]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -245,7 +245,7 @@ f_ImageTypes__init_1: ; jsig II>I
     call f_InputImageType__s_getInstance_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInputImageType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -388,7 +388,7 @@ f_ImageTypes__s_valueOf_1__pA: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_InputImageType__s_getInstance_1__hO ; jsig I>I
+    call f_InputImageType__s_getInstance_1__hO__xString ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -405,7 +405,7 @@ f_ImageTypes__s_valueOf_1__pA: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInputImageType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -451,7 +451,7 @@ f_ImageTypes__m_getVector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageTypes__m_toXmlNode_1__pO: ; jsig II>I
+f_ImageTypes__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -546,10 +546,10 @@ f_ImageTypes__m_toXmlNode_1__pO: ; jsig II>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

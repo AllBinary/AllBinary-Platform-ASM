@@ -142,7 +142,7 @@ f_OpenGLESImageTranslate__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
+f_OpenGLESImageTranslate__m_translate_4__pOODD__xGL10_OpenGLESImage_float_float: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -161,7 +161,7 @@ f_OpenGLESImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_translate_3__hODD ; jsig IIII>I
+    call f_jm_translate_3__hODD__xGL10_float_float ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -180,7 +180,7 @@ f_OpenGLESImageTranslate__m_translate_4__pOODD: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImageTranslate__m_translate2_2__pOO: ; jsig III>I
+f_OpenGLESImageTranslate__m_translate2_2__pOO__xGL10_OpenGLESImage: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

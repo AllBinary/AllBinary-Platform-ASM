@@ -223,7 +223,7 @@ f_PathFindingInfo__m_getPathFinder_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfo__m_addStartPathFindingNode_1__pO: ; jsig II>I
+f_PathFindingInfo__m_addStartPathFindingNode_1__pO__xPathFindingNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -253,7 +253,7 @@ f_PathFindingInfo__m_addStartPathFindingNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfo__m_addEndPathFindingNode_1__pO: ; jsig II>I
+f_PathFindingInfo__m_addEndPathFindingNode_1__pO__xPathFindingNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -283,7 +283,7 @@ f_PathFindingInfo__m_addEndPathFindingNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfo__m_setPathFinder_1__pO: ; jsig II>I
+f_PathFindingInfo__m_setPathFinder_1__pO__xGeographicPathFinderBase: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

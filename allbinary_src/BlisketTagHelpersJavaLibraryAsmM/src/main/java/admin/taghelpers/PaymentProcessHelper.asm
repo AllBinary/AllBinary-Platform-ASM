@@ -75,7 +75,7 @@ f_PaymentProcessHelper__init_2: ; jsig III>I
     add rsp, 8
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_TransformInfoHttpFactory__s_getInstance_2__hOO ; jsig II>I
+    call f_TransformInfoHttpFactory__s_getInstance_2__hOO__xHashMap_PageContext ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

@@ -120,7 +120,7 @@ f_GenericProfileAction__init_2: ; jsig III>I
     jz .L2
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_GenericProfileAction__uset_name ; jsig II>I
@@ -167,7 +167,7 @@ f_GenericProfileAction__init_2: ; jsig III>I
     call f_GenericProfileActionScript__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setGenericProfileActionScript_1__hO ; jsig II>I
+    call f_jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,7 +252,7 @@ f_GenericProfileAction__init_1: ; jsig II>I
     call f_GenericProfileActionScript__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGenericProfileActionScript_1__hO ; jsig II>I
+    call f_jm_setGenericProfileActionScript_1__hO__xGenericProfileActionScript ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -416,7 +416,7 @@ f_GenericProfileAction__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileAction__m_toXmlNode_1__pO: ; jsig II>I
+f_GenericProfileAction__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -448,10 +448,10 @@ f_GenericProfileAction__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -486,7 +486,7 @@ f_GenericProfileAction__m_getGenericProfileActionScript_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileAction__m_setGenericProfileActionScript_1__pO: ; jsig II>I
+f_GenericProfileAction__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -189,7 +189,7 @@ f_FileUtil2__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil2__m_loadFileAsList_3__pOIA: ; jsig IIII>I
+f_FileUtil2__m_loadFileAsList_3__pOIA__xAbFile_int_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -203,7 +203,7 @@ f_FileUtil2__m_loadFileAsList_3__pOIA: ; jsig IIII>I
     mov [rbp-32], rax
 .L1:
     push qword [rbp-8]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -282,7 +282,7 @@ f_FileUtil2__m_loadFileAsList_3__pOIA: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_loadFileAsList_3__hOIA ; jsig IIII>I
+    call f_jm_loadFileAsList_3__hOIA__xAbFileInputStream_int_byteA ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

@@ -105,7 +105,7 @@ f_TerrainEventListener__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventListener__m_onEvent_1__pO: ; jsig II>I
+f_TerrainEventListener__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -136,7 +136,7 @@ f_TerrainEventListener__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventListener__m_onTerrainEvent_1__pO: ; jsig II>I
+f_TerrainEventListener__m_onTerrainEvent_1__pO__xTerrainEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -182,7 +182,7 @@ f_OrderedIntArrayPermutationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderedIntArrayPermutationUtil__m_getNext_1__pA: ; jsig II>I
+f_OrderedIntArrayPermutationUtil__m_getNext_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -313,7 +313,7 @@ f_OrderedIntArrayPermutationUtil__m_getNext_1__pA: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_swap_3__hAII ; jsig IIII>I
+    call f_jm_swap_3__hAII__xintA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -361,7 +361,7 @@ f_OrderedIntArrayPermutationUtil__m_getNext_1__pA: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_swap_3__hAII ; jsig IIII>I
+    call f_jm_swap_3__hAII__xintA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -405,7 +405,7 @@ f_OrderedIntArrayPermutationUtil__m_getNext_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderedIntArrayPermutationUtil__m_swap_3__pAII: ; jsig IIII>I
+f_OrderedIntArrayPermutationUtil__m_swap_3__pAII__xintA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -537,7 +537,7 @@ f_OrderedIntArrayPermutationUtil__m_factorial_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderedIntArrayPermutationUtil__m_generate_2__pAO: ; jsig III>I
+f_OrderedIntArrayPermutationUtil__m_generate_2__pAO__xintA_Visitor: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -632,7 +632,7 @@ f_OrderedIntArrayPermutationUtil__m_generate_2__pAO: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getNext_1__hA ; jsig II>I
+    call f_jm_getNext_1__hA__xintA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -808,7 +808,7 @@ f_OrderedIntArrayPermutationUtil__s_main_1__pA: ; jsig I>I
     push qword [rbp-24]
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    call f_jm_print_2__hAO ; jsig III>I
+    call f_jm_print_2__hAO__xintA_StringMaker ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -824,7 +824,7 @@ f_OrderedIntArrayPermutationUtil__s_main_1__pA: ; jsig I>I
     push rax
     push qword [rbp-24]
     push qword [rbp-48]
-    call f_jm_generate_2__hAO ; jsig III>I
+    call f_jm_generate_2__hAO__xintA_IntPermutationVisitor ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

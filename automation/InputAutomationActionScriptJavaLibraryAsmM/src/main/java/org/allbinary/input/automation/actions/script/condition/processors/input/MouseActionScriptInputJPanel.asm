@@ -216,7 +216,7 @@ f_MouseActionScriptInputJPanel__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -602,7 +602,7 @@ f_MouseActionScriptInputJPanel__m_updateInputType_0: ; jsig I>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setInputRobotInterface_1__hU ; jsig II>I
+    call f_jm_setInputRobotInterface_1__hU__xInputRobotInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -663,7 +663,7 @@ f_MouseActionScriptInputJPanel__m_update_0: ; jsig I>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setTime_1__hU ; jsig II>I
+    call f_jm_setTime_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -762,7 +762,7 @@ f_MouseActionScriptInputJPanel__m_update_0: ; jsig I>I
     pop rax
     or rax, rcx
     push rax
-    call f_jm_setButtonClicks_1__hU ; jsig II>I
+    call f_jm_setButtonClicks_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -853,7 +853,7 @@ f_MouseActionScriptInputJPanel__m_update_0: ; jsig I>I
     pop rax
     xor rax, rcx
     push rax
-    call f_jm_setButtonClicks_1__hU ; jsig II>I
+    call f_jm_setButtonClicks_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -954,7 +954,7 @@ f_MouseActionScriptInputJPanel__m_update_0: ; jsig I>I
     pop rax
     or rax, rcx
     push rax
-    call f_jm_setButtonClicks_1__hU ; jsig II>I
+    call f_jm_setButtonClicks_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1045,7 +1045,7 @@ f_MouseActionScriptInputJPanel__m_update_0: ; jsig I>I
     pop rax
     xor rax, rcx
     push rax
-    call f_jm_setButtonClicks_1__hU ; jsig II>I
+    call f_jm_setButtonClicks_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1272,7 +1272,7 @@ f_MouseActionScriptInputJPanel__m_getMouseActionJDialog_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel__m_setMouseActionJDialog_1__pO__xJDialog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1568,7 +1568,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1630,7 +1630,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1716,7 +1716,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1739,7 +1739,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1783,7 +1783,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1806,7 +1806,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1826,7 +1826,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2013,7 +2013,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2032,7 +2032,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2048,14 +2048,14 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_inputTypeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -2073,7 +2073,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -2089,7 +2089,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 25
@@ -2098,7 +2098,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp-8]
@@ -2111,21 +2111,21 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_jLabel6 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2151,7 +2151,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2168,7 +2168,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 154
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp-8]
@@ -2179,7 +2179,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 45
@@ -2216,10 +2216,10 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 154
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp-8]
@@ -2230,7 +2230,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_button1JCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2245,7 +2245,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_button2JCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2261,7 +2261,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2280,7 +2280,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2294,7 +2294,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel4 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2317,7 +2317,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 59
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2338,7 +2338,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel5 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2358,7 +2358,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 62
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2367,7 +2367,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGroup_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2398,7 +2398,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2409,7 +2409,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2433,7 +2433,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_inputTypeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2446,7 +2446,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2466,7 +2466,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2478,7 +2478,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push 15
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJLabel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp-8]
@@ -2494,14 +2494,14 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_button1JCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_button2JCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2531,7 +2531,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel6 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2544,7 +2544,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2571,21 +2571,21 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_jLabel4 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_jLabel5 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2598,7 +2598,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -2611,7 +2611,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2626,14 +2626,14 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUUI ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
@@ -2660,7 +2660,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_MouseActionScriptInputJPanel__u_setMinimumSize_1__hO ; jsig II>I
+    call f_MouseActionScriptInputJPanel__u_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2701,7 +2701,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2750,7 +2750,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
 .L45:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2769,7 +2769,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -2780,7 +2780,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2798,7 +2798,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_mouseActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2823,7 +2823,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -2839,14 +2839,14 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     call f_MouseActionScriptInputJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MouseActionScriptInputJPanel__uget_mouseActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2871,7 +2871,7 @@ f_MouseActionScriptInputJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2885,7 +2885,7 @@ f_MouseActionScriptInputJPanel__m_button2JCheckBoxActionPerformed_1__pO: ; jsig 
     pop rbp
     ret
 ; jstr 3d4be0d97d3dbead691f 23 111 107 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2987,7 +2987,7 @@ f_MouseActionScriptInputJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel__m_mouseActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3086,7 +3086,7 @@ f_MouseActionScriptInputJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3094,7 +3094,7 @@ f_MouseActionScriptInputJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU ; jsig II>I
+    call f_MouseActionScriptInputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3182,7 +3182,7 @@ f_MouseActionScriptInputJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3190,7 +3190,7 @@ f_MouseActionScriptInputJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU ; jsig II>I
+    call f_MouseActionScriptInputJPanel_2__u_button2JCheckBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3278,7 +3278,7 @@ f_MouseActionScriptInputJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
+f_MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3286,7 +3286,7 @@ f_MouseActionScriptInputJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_MouseActionScriptInputJPanel_3__u_mouseActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

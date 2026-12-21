@@ -264,7 +264,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L10
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -315,7 +315,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L14
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -366,7 +366,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L18
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -386,7 +386,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMinRed_1__hU ; jsig II>I
+    call f_jm_setMinRed_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -417,7 +417,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L22
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -437,7 +437,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMaxRed_1__hU ; jsig II>I
+    call f_jm_setMaxRed_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -468,7 +468,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L26
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -488,7 +488,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMinGreen_1__hU ; jsig II>I
+    call f_jm_setMinGreen_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -519,7 +519,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L30
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -539,7 +539,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMaxGreen_1__hU ; jsig II>I
+    call f_jm_setMaxGreen_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -570,7 +570,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L34
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -590,7 +590,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMinBlue_1__hU ; jsig II>I
+    call f_jm_setMinBlue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -621,7 +621,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L38
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -641,7 +641,7 @@ f_ColorAtActionScriptCondition__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMaxBlue_1__hU ; jsig II>I
+    call f_jm_setMaxBlue_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -876,7 +876,7 @@ f_ColorAtActionScriptCondition__m_getPoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptCondition__m_setPoint_1__pO: ; jsig II>I
+f_ColorAtActionScriptCondition__m_setPoint_1__pO__xPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1187,7 +1187,7 @@ f_ColorAtActionScriptCondition__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptCondition__m_toXmlNode_1__pO: ; jsig II>I
+f_ColorAtActionScriptCondition__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1195,7 +1195,7 @@ f_ColorAtActionScriptCondition__m_toXmlNode_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicProfileActionScriptCondition__m_toXmlNode_1__hO ; jsig II>I
+    call f_BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1219,7 +1219,7 @@ f_ColorAtActionScriptCondition__m_toXmlNode_1__pO: ; jsig II>I
     call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1309,7 +1309,7 @@ f_ColorAtActionScriptCondition__m_shouldProcess_1__pL: ; jsig II>I
     call f_jm_getRGB_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -1324,7 +1324,7 @@ f_ColorAtActionScriptCondition__m_shouldProcess_1__pL: ; jsig II>I
 .L3:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1356,7 +1356,7 @@ f_ColorAtActionScriptCondition__m_shouldProcess_1__pL: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_isInRange_1__hO ; jsig II>I
+    call f_jm_isInRange_1__hO__xColor ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1479,7 +1479,7 @@ f_ColorAtActionScriptCondition__m_getColorRangeInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO: ; jsig II>I
+f_ColorAtActionScriptCondition__m_setColorRangeInterface_1__pO__xColorRangeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

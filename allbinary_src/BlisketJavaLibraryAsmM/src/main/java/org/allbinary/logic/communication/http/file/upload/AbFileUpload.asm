@@ -109,7 +109,7 @@ f_AbFileUpload__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFileUpload__m_getItemIterator_1__pO: ; jsig II>I
+f_AbFileUpload__m_getItemIterator_1__pO__xHttpServletRequest: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -120,7 +120,7 @@ f_AbFileUpload__m_getItemIterator_1__pO: ; jsig II>I
     call f_ServletRequestContext__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_FileUpload__m_getItemIterator_1__hO ; jsig II>I
+    call f_FileUpload__m_getItemIterator_1__hO__xServletRequestContext ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

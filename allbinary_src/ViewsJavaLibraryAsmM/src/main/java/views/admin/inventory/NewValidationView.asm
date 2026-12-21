@@ -132,9 +132,20 @@ f_NewValidationView__new_1: ; jsig I>I
 f_NewValidationView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     mov rax, 1
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -145,19 +156,19 @@ f_NewValidationView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L3:
+.L4:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -177,7 +188,7 @@ f_NewValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NewValidationView__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_NewValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

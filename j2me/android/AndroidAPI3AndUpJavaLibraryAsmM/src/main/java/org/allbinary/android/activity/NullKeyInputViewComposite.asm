@@ -129,7 +129,7 @@ f_NullKeyInputViewComposite__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NullKeyInputViewComposite__m_setKeyInputView_1__pO: ; jsig II>I
+f_NullKeyInputViewComposite__m_setKeyInputView_1__pO__xView: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -190,7 +190,7 @@ f_NullKeyInputViewComposite__m_getView_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullKeyInputViewComposite__m_runOnUiThread_1__pO: ; jsig II>I
+f_NullKeyInputViewComposite__m_runOnUiThread_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

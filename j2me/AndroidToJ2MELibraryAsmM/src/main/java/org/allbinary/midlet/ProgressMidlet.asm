@@ -84,7 +84,7 @@ f_ProgressMidlet__init_1: ; jsig II>I
     call f_jgetf_EMPTY_STRING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_2__hUS ; jsig III>I
+    call f_jm_init_2__hUS__xClassLoader_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -227,7 +227,7 @@ f_ProgressMidlet__m_exitProgress_1__pZ: ; jsig II>I
 .L4:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

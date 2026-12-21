@@ -143,7 +143,7 @@ f_RTSGameLayerPositionFinder__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSGameLayerPositionFinder__m_getLayerInterface_1__pO: ; jsig II>I
+f_RTSGameLayerPositionFinder__m_getLayerInterface_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

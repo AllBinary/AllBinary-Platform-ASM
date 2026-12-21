@@ -253,7 +253,7 @@ f_TableTag__m_isEnabled_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TableTag__m_setTagHelperFactory_1__pO: ; jsig II>I
+f_TableTag__m_setTagHelperFactory_1__pO__xTagHelperFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -284,7 +284,7 @@ f_TableTag__m_getTagHelperFactoryInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TableTag__m_setTagRequestHelperFactory_1__pO: ; jsig II>I
+f_TableTag__m_setTagRequestHelperFactory_1__pO__xTagHelperFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -315,7 +315,7 @@ f_TableTag__m_getTagRequestHelperFactoryInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TableTag__m_setCurrent_1__pO: ; jsig II>I
+f_TableTag__m_setCurrent_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -346,7 +346,7 @@ f_TableTag__m_getCurrent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TableTag__m_setTotal_1__pO: ; jsig II>I
+f_TableTag__m_setTotal_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -382,7 +382,7 @@ f_TableTag__m_getTotal_0: ; jsig I>I
 f_TableTag__m_drop_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     push qword [rbp+16]
     call f_jm_getTagHelperFactoryInterface_0 ; jsig I>I
@@ -409,7 +409,7 @@ f_TableTag__m_drop_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -456,6 +456,17 @@ f_TableTag__m_drop_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -466,21 +477,21 @@ f_TableTag__m_drop_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_42e1c80f62f87fb0d567 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -494,7 +505,7 @@ f_TableTag__m_drop_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -514,23 +525,9 @@ f_TableTag__m_drop_0: ; jsig I>I
     call f_jgetf_DROP ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L8:
-    mov rax, [rbp-48]
-    jmp .ret
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -541,6 +538,20 @@ f_TableTag__m_drop_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L10:
+.L9:
+    mov rax, [rbp-56]
+    jmp .ret
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -554,7 +565,7 @@ f_TableTag__m_drop_0: ; jsig I>I
 f_TableTag__m_create_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     push qword [rbp+16]
     call f_jm_getTagHelperFactoryInterface_0 ; jsig I>I
@@ -581,7 +592,7 @@ f_TableTag__m_create_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -628,6 +639,17 @@ f_TableTag__m_create_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -638,21 +660,21 @@ f_TableTag__m_create_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_40a21ec3470b68c37be8 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -666,7 +688,7 @@ f_TableTag__m_create_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -684,23 +706,9 @@ f_TableTag__m_create_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L8:
-    mov rax, [rbp-48]
-    jmp .ret
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -711,6 +719,20 @@ f_TableTag__m_create_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L10:
+.L9:
+    mov rax, [rbp-56]
+    jmp .ret
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -724,7 +746,7 @@ f_TableTag__m_create_0: ; jsig I>I
 f_TableTag__m_restore_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     push qword [rbp+16]
     call f_jm_getTagHelperFactoryInterface_0 ; jsig I>I
@@ -751,7 +773,7 @@ f_TableTag__m_restore_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -798,6 +820,17 @@ f_TableTag__m_restore_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -808,21 +841,21 @@ f_TableTag__m_restore_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_03e4ac36192734cdef0d ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -836,7 +869,7 @@ f_TableTag__m_restore_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -854,23 +887,9 @@ f_TableTag__m_restore_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L8:
-    mov rax, [rbp-48]
-    jmp .ret
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -881,6 +900,20 @@ f_TableTag__m_restore_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L10:
+.L9:
+    mov rax, [rbp-56]
+    jmp .ret
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -894,7 +927,7 @@ f_TableTag__m_restore_0: ; jsig I>I
 f_TableTag__m_backup_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
 .L1:
     push qword [rbp+16]
     call f_jm_getTagHelperFactoryInterface_0 ; jsig I>I
@@ -921,7 +954,7 @@ f_TableTag__m_backup_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -968,6 +1001,17 @@ f_TableTag__m_backup_0: ; jsig I>I
     jmp .L0
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -978,21 +1022,21 @@ f_TableTag__m_backup_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_fa89dadc7017dadf97e1 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1006,7 +1050,7 @@ f_TableTag__m_backup_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1024,23 +1068,9 @@ f_TableTag__m_backup_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L8:
-    mov rax, [rbp-48]
-    jmp .ret
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1051,6 +1081,20 @@ f_TableTag__m_backup_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L10:
+.L9:
+    mov rax, [rbp-56]
+    jmp .ret
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1064,13 +1108,13 @@ f_TableTag__m_backup_0: ; jsig I>I
 f_TableTag__m_insert_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_TableTag__uget_requestObject ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -1120,6 +1164,17 @@ f_TableTag__m_insert_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1130,21 +1185,21 @@ f_TableTag__m_insert_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_8072b3b9b34b7f2e3cd0 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1158,7 +1213,7 @@ f_TableTag__m_insert_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1176,23 +1231,9 @@ f_TableTag__m_insert_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-40]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1203,6 +1244,20 @@ f_TableTag__m_insert_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-48]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1215,13 +1270,13 @@ f_TableTag__m_insert_0: ; jsig I>I
 f_TableTag__m_delete_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_TableTag__uget_requestObject ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -1273,6 +1328,17 @@ f_TableTag__m_delete_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1283,21 +1349,21 @@ f_TableTag__m_delete_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_c8401f85620e53218de1 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1311,7 +1377,7 @@ f_TableTag__m_delete_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1329,23 +1395,9 @@ f_TableTag__m_delete_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-40]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1356,6 +1408,20 @@ f_TableTag__m_delete_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-48]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1369,13 +1435,13 @@ f_TableTag__m_delete_0: ; jsig I>I
 f_TableTag__m_update_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     push qword [rbp+16]
     call f_TableTag__uget_requestObject ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -1425,6 +1491,17 @@ f_TableTag__m_update_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1435,21 +1512,21 @@ f_TableTag__m_update_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_d79de11f239b3f5143c9 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1463,7 +1540,7 @@ f_TableTag__m_update_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_TableTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1481,23 +1558,9 @@ f_TableTag__m_update_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-40]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1508,6 +1571,20 @@ f_TableTag__m_update_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-48]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1532,7 +1609,7 @@ f_TableTag__m_update_0: ; jsig I>I
 f_TableTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 72
 .L1:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1597,7 +1674,10 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     call f_jm_getTagHelperFactoryInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1711,7 +1791,10 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     call f_jm_getTagRequestHelperFactoryInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -2238,8 +2321,19 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_TableTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L40
+    jmp .L0
+.L40:
+    mov rax, [rbp-32]
     jmp .ret
-    jmp .L40
+    jmp .L41
 .L36:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -2257,7 +2351,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L42
     push qword [rbp+16]
     call f_jm_getPropertiesHashMap_0 ; jsig I>I
     add rsp, 8
@@ -2279,9 +2373,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L42
+    jz .L43
     jmp .L0
-.L42:
+.L43:
     push qword [rbp+16]
     call f_jm_getPropertiesHashMap_0 ; jsig I>I
     add rsp, 8
@@ -2303,9 +2397,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L43
+    jz .L44
     jmp .L0
-.L43:
+.L44:
     push qword [rbp+16]
     call f_jm_restore_0 ; jsig I>I
     add rsp, 8
@@ -2316,9 +2410,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L44
+    jz .L45
     jmp .L0
-.L44:
+.L45:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2332,7 +2426,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L45
+    jz .L46
     push qword [rbp+16]
     call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2357,16 +2451,27 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L46
+    jz .L47
     jmp .L0
+.L47:
 .L46:
-.L45:
     push qword [rbp+16]
     call f_TableTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L48
+    jmp .L0
+.L48:
+    mov rax, [rbp-40]
     jmp .ret
-    jmp .L47
-.L41:
+    jmp .L49
+.L42:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
     add rsp, 8
@@ -2388,7 +2493,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L48
+    jz .L50
     push qword [rbp+16]
     call f_jm_drop_0 ; jsig I>I
     add rsp, 8
@@ -2399,9 +2504,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L49
+    jz .L51
     jmp .L0
-.L49:
+.L51:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2415,7 +2520,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L50
+    jz .L52
     push qword [rbp+16]
     call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2440,16 +2545,27 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L51
+    jz .L53
     jmp .L0
-.L51:
-.L50:
+.L53:
+.L52:
     push qword [rbp+16]
     call f_TableTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L54
+    jmp .L0
+.L54:
+    mov rax, [rbp-48]
     jmp .ret
-    jmp .L52
-.L48:
+    jmp .L55
+.L50:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
     add rsp, 8
@@ -2471,7 +2587,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L53
+    jz .L56
     push qword [rbp+16]
     call f_jm_create_0 ; jsig I>I
     add rsp, 8
@@ -2482,9 +2598,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L54
+    jz .L57
     jmp .L0
-.L54:
+.L57:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2498,7 +2614,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L55
+    jz .L58
     push qword [rbp+16]
     call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2523,16 +2639,27 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L56
+    jz .L59
     jmp .L0
-.L56:
-.L55:
+.L59:
+.L58:
     push qword [rbp+16]
     call f_TableTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L60
+    jmp .L0
+.L60:
+    mov rax, [rbp-56]
     jmp .ret
-    jmp .L57
-.L53:
+    jmp .L61
+.L56:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
     add rsp, 8
@@ -2554,7 +2681,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L58
+    jz .L62
     push qword [rbp+16]
     call f_jm_insert_0 ; jsig I>I
     add rsp, 8
@@ -2565,9 +2692,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L59
+    jz .L63
     jmp .L0
-.L59:
+.L63:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2581,7 +2708,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L60
+    jz .L64
     push qword [rbp+16]
     call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2606,12 +2733,12 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L61
+    jz .L65
     jmp .L0
-.L61:
-.L60:
-    jmp .L62
-.L58:
+.L65:
+.L64:
+    jmp .L66
+.L62:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
     add rsp, 8
@@ -2633,7 +2760,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L63
+    jz .L67
     push qword [rbp+16]
     call f_jm_delete_0 ; jsig I>I
     add rsp, 8
@@ -2644,9 +2771,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L64
+    jz .L68
     jmp .L0
-.L64:
+.L68:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2660,7 +2787,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L65
+    jz .L69
     push qword [rbp+16]
     call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2685,12 +2812,12 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L66
+    jz .L70
     jmp .L0
-.L66:
-.L65:
-    jmp .L67
-.L63:
+.L70:
+.L69:
+    jmp .L71
+.L67:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
     add rsp, 8
@@ -2712,7 +2839,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L68
+    jz .L72
     push qword [rbp+16]
     call f_jm_update_0 ; jsig I>I
     add rsp, 8
@@ -2723,9 +2850,9 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L69
+    jz .L73
     jmp .L0
-.L69:
+.L73:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -2739,7 +2866,7 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L70
+    jz .L74
     push qword [rbp+16]
     call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -2764,22 +2891,33 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L71
+    jz .L75
     jmp .L0
+.L75:
+.L74:
+.L72:
 .L71:
-.L70:
-.L68:
-.L67:
-.L62:
-.L57:
-.L52:
-.L47:
-.L40:
+.L66:
+.L61:
+.L55:
+.L49:
+.L41:
 .L19:
 .L18:
     push qword [rbp+16]
     call f_TableTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L76
+    jmp .L0
+.L76:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2790,78 +2928,23 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L72
+    jz .L77
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L72:
-    test rax, rax
-    jz .L73
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    push qword [rbp+16]
-    call f_TableTag__uget_pageContext ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L74
-    mov rax, 0
-    jmp .ret
-.L74:
-    push qword [rbp+16]
-    call f_TableTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    jmp .L75
-.L73:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L76
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L76:
-    test rax, rax
-    jz .L77
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    push qword [rbp+16]
-    call f_TableTag__uget_pageContext ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L77:
     test rax, rax
     jz .L78
-    mov rax, 0
-    jmp .ret
-.L78:
+    mov rax, [g_jexc]
+    mov [rbp-72], rax
+    mov qword [g_jexc], 0
     push qword [rbp+16]
-    call f_TableTag__uget_SKIP_BODY ; jsig I>I
+    call f_TableTag__uget_pageContext ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L77:
-.L75:
+    push rax
+    push qword [rbp-72]
+    call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2872,6 +2955,61 @@ f_TableTag__m_doStartTag_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L79:
+    push qword [rbp+16]
+    call f_TableTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    jmp .L80
+.L78:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L81
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L81:
+    test rax, rax
+    jz .L82
+    mov rax, [g_jexc]
+    mov [rbp-72], rax
+    mov qword [g_jexc], 0
+    push qword [rbp+16]
+    call f_TableTag__uget_pageContext ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L83
+    mov rax, 0
+    jmp .ret
+.L83:
+    push qword [rbp+16]
+    call f_TableTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L82:
+.L80:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L84
+    mov rax, 0
+    jmp .ret
+.L84:
     mov rax, 0
     jmp .ret
     xor eax, eax

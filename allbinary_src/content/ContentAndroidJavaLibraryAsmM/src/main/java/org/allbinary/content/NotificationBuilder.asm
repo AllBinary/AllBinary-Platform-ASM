@@ -129,7 +129,7 @@ f_NotificationBuilder__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NotificationBuilder__m_build_5__pOOSOO: ; jsig IIIIII>I
+f_NotificationBuilder__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

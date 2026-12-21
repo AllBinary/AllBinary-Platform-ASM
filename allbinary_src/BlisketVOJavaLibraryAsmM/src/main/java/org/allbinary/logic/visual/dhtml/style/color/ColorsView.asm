@@ -162,7 +162,7 @@ f_ColorsView__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorsView__m_getColorNode_4__pOIII: ; jsig IIIII>I
+f_ColorsView__m_getColorNode_4__pOIII__xDocument_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -367,7 +367,7 @@ f_ColorsView__m_getColorNode_4__pOIII: ; jsig IIIII>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -392,7 +392,7 @@ f_ColorsView__m_getColorNode_4__pOIII: ; jsig IIIII>I
 ; jstr ff1ad55a792e2979cc87 17 82 71 66 32 67 111 108 111 114 115 32 73 110 32 72 101 120
 ; jstr 150cc623e59bea391573 6 48 48 48 48 48 48
 ; jstr 89d99182a8b6affffea7 6 70 70 70 70 70 70
-f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
+f_ColorsView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 184
@@ -409,7 +409,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -433,7 +433,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -448,7 +448,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -687,7 +687,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -701,7 +701,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
 .L17:
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -735,7 +735,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -750,7 +750,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
 .L20:
     push qword [rbp-16]
     push qword [rbp-64]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -905,7 +905,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-104]
     push qword [rbp-88]
     push qword [rbp-72]
-    call f_jm_getColorNode_4__hOIII ; jsig IIIII>I
+    call f_jm_getColorNode_4__hOIII__xDocument_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -1096,7 +1096,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-104]
     push qword [rbp-88]
     push qword [rbp-72]
-    call f_jm_getColorNode_4__hOIII ; jsig IIIII>I
+    call f_jm_getColorNode_4__hOIII__xDocument_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -1287,7 +1287,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-104]
     push qword [rbp-88]
     push qword [rbp-72]
-    call f_jm_getColorNode_4__hOIII ; jsig IIIII>I
+    call f_jm_getColorNode_4__hOIII__xDocument_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -1488,7 +1488,7 @@ f_ColorsView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-104]
     push qword [rbp-88]
     push qword [rbp-72]
-    call f_jm_getColorNode_4__hOIII ; jsig IIIII>I
+    call f_jm_getColorNode_4__hOIII__xDocument_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I

@@ -177,7 +177,7 @@ f_InputAutomationJFrame__init_0: ; jsig I>I
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_0ae6e144978bf67be358 ; jsig >I
@@ -238,7 +238,7 @@ f_InputAutomationJFrame__init_0: ; jsig I>I
     call f_JavaHelpUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getHelpSet_1__hO ; jsig II>I
+    call f_jm_getHelpSet_1__hO__xURL ; jsig II>I
     add rsp, 16
     push rax
     call f_InputAutomationJFrame__uset_helpSet ; jsig II>I
@@ -254,7 +254,7 @@ f_InputAutomationJFrame__init_0: ; jsig I>I
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_2086a6ed39c9b3af34cb ; jsig >I
@@ -294,7 +294,7 @@ f_InputAutomationJFrame__init_0: ; jsig I>I
     call f_jm_getImage_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setIconImage_1__hU ; jsig II>I
+    call f_jm_setIconImage_1__hU__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -356,7 +356,7 @@ f_InputAutomationJFrame__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_helpSetAdded_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_helpSetAdded_1__pO__xHelpSetEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -389,7 +389,7 @@ f_InputAutomationJFrame__m_helpSetAdded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_helpSetRemoved_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_helpSetRemoved_1__pO__xHelpSetEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -441,7 +441,7 @@ f_InputAutomationJFrame__m_init_0: ; jsig I>I
     push qword [rbp-8]
     call f_InputAutomationClientInformationFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_init_1__hU ; jsig II>I
+    call f_jm_init_1__hU__xInputAutomationClientInformation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -901,7 +901,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -962,7 +962,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -981,7 +981,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -995,14 +995,14 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame__uget_noModuleSelectedJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_DEFAULT_SIZE ; jsig >I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addContainerGap_2__hUI ; jsig III>I
+    call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1027,7 +1027,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1044,7 +1044,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     push 48
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJLabel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -1062,7 +1062,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     push qword [rbp+16]
     call f_WindowConstants__sget_EXIT_ON_CLOSE ; jsig >I
     push rax
-    call f_InputAutomationJFrame__u_setDefaultCloseOperation_1__hU ; jsig II>I
+    call f_InputAutomationJFrame__u_setDefaultCloseOperation_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1080,7 +1080,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1111,7 +1111,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_InputAutomationJFrame__u_addWindowFocusListener_1__hO ; jsig II>I
+    call f_InputAutomationJFrame__u_addWindowFocusListener_1__hO__xWindowFocusListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1128,7 +1128,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_InputAutomationJFrame__u_addFocusListener_1__hO ; jsig II>I
+    call f_InputAutomationJFrame__u_addFocusListener_1__hO__xFocusAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1149,7 +1149,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1170,7 +1170,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1190,7 +1190,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addListSelectionListener_1__hO ; jsig II>I
+    call f_jm_addListSelectionListener_1__hO__xListSelectionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1244,7 +1244,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1263,7 +1263,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -1279,7 +1279,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     push 199
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push 367
@@ -1310,7 +1310,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -1326,14 +1326,14 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     push 330
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_GroupLayout__sget_DEFAULT_SIZE ; jsig >I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addContainerGap_2__hUI ; jsig III>I
+    call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1364,7 +1364,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame__uget_inputAutomationModuleJPanel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addTab_2__hSO ; jsig III>I
+    call f_jm_addTab_2__hSO__xString_JPanel ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1398,7 +1398,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1417,7 +1417,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -1446,7 +1446,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -1481,7 +1481,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame__uget_automationModuleConfigurationJPanel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addTab_2__hSO ; jsig III>I
+    call f_jm_addTab_2__hSO__xString_JPanel ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1566,7 +1566,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1627,7 +1627,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1708,7 +1708,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1783,7 +1783,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_7__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1885,7 +1885,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_8__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1946,7 +1946,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_9__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2007,7 +2007,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_10__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2068,7 +2068,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_11__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2129,7 +2129,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_InputAutomationJFrame_12__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2220,7 +2220,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2239,7 +2239,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2256,7 +2256,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     push 571
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTabbedPane_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -2278,7 +2278,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2295,7 +2295,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     push 359
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTabbedPane_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -2331,7 +2331,7 @@ f_InputAutomationJFrame__m_initComponents_0: ; jsig I>I
     pop rbp
     ret
 ; jstr f2d72b1ca1b584f7fcfe 36 115 117 98 115 99 114 105 112 116 105 111 110 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2423,7 +2423,7 @@ f_InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO: ; jsig II
     pop rbp
     ret
 ; jstr d0bbb5f6906e79fdaa49 31 117 112 100 97 116 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2515,7 +2515,7 @@ f_InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr a0f13feea82496331659 33 67 111 112 121 114 105 103 104 116 32 40 99 41 32 50 48 48 50 45 50 48 48 55 32 65 108 108 66 105 110 97 114 121
-f_InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2575,7 +2575,7 @@ f_InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr e739e3eab1b5e8c2a168 31 109 111 100 117 108 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2662,7 +2662,7 @@ f_InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2693,7 +2693,7 @@ f_InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2706,7 +2706,7 @@ f_InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO: ; 
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2721,7 +2721,7 @@ f_InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO: ; jsig II>I
     ret
 ; jstr fba6c37833226ffbb439 7 78 111 116 104 105 110 103
 ; jstr 215043494756e8a253ae 9 102 111 99 117 115 76 111 115 116
-f_InputAutomationJFrame__m_formWindowLostFocus_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_formWindowLostFocus_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2763,7 +2763,7 @@ f_InputAutomationJFrame__m_formWindowLostFocus_1__pO: ; jsig II>I
     ret
 ; jstr 1c00679f284a0e681d09 8 83 116 111 112 112 105 110 103
 ; jstr 14e2dfbeb4b9bbb86978 11 102 111 99 117 115 71 97 105 110 101 100
-f_InputAutomationJFrame__m_formWindowGainedFocus_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_formWindowGainedFocus_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2845,7 +2845,7 @@ f_InputAutomationJFrame__m_formWindowGainedFocus_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_formFocusLost_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_formFocusLost_1__pO__xAwtFocusEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2858,7 +2858,7 @@ f_InputAutomationJFrame__m_formFocusLost_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_formFocusGained_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_formFocusGained_1__pO__xAwtFocusEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2877,7 +2877,7 @@ f_InputAutomationJFrame__m_formFocusGained_1__pO: ; jsig II>I
 ; jstr d9306a14e332ef9e52dd 20 77 111 100 117 108 101 32 110 97 109 101 32 119 97 115 32 110 117 108 108
 ; jstr 358a856e4d33f9b00f7e 42 103 97 109 101 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 77 111 100 117 108 101 74 76 105 115 116 86 97 108 117 101 67 104 97 110 103 101 100
 ; jstr 358a856e4d33f9b00f7e 42 103 97 109 101 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 77 111 100 117 108 101 74 76 105 115 116 86 97 108 117 101 67 104 97 110 103 101 100
-f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO__xListSelectionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2968,7 +2968,7 @@ f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO: ; jsig 
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -2991,7 +2991,7 @@ f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO: ; jsig 
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hUUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hUIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -3012,7 +3012,7 @@ f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO: ; jsig 
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -3035,7 +3035,7 @@ f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO: ; jsig 
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hUUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hUIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -3217,7 +3217,7 @@ f_InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO: ; jsig 
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3303,7 +3303,7 @@ f_InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO: ; jsig II>I
 ; jstr 8a4baffe818afb0acf07 39 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 73 110 116 101 114 102 97 99 101 32 119 97 115 32 110 117 108 108
 ; jstr aa7786ebfc537125f4d5 29 115 116 97 114 116 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr aa7786ebfc537125f4d5 29 115 116 97 114 116 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3713,7 +3713,7 @@ f_InputAutomationJFrame__s_create_1__pO: ; jsig I>I
     jmp .ret
 .L2:
     push qword [rbp-16]
-    call f_URLGLOBALS__s_init_1__hO ; jsig I>I
+    call f_URLGLOBALS__s_init_1__hO__xAppUrlGlobals ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3726,7 +3726,7 @@ f_InputAutomationJFrame__s_create_1__pO: ; jsig I>I
     jmp .ret
 .L3:
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getClassLoader_0 ; jsig I>I
@@ -3749,7 +3749,7 @@ f_InputAutomationJFrame__s_create_1__pO: ; jsig I>I
     call f_InputAutomationJFrame_13__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_EventQueue__s_invokeLater_1__hO ; jsig I>I
+    call f_EventQueue__s_invokeLater_1__hO__xARunnable ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3809,7 +3809,7 @@ f_InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3828,7 +3828,7 @@ f_InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO: ; jsig 
     ret
 ; jstr 0034690b1027c526b518 5 111 110 65 100 100
 ; jstr 0034690b1027c526b518 5 111 110 65 100 100
-f_InputAutomationJFrame__m_onAdd_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationRobotChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3952,7 +3952,7 @@ f_InputAutomationJFrame__m_onAdd_1__pO: ; jsig II>I
     ret
 ; jstr 760f069f3d38bfcd53d1 8 111 110 82 101 109 111 118 101
 ; jstr 760f069f3d38bfcd53d1 8 111 110 82 101 109 111 118 101
-f_InputAutomationJFrame__m_onRemove_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationRobotChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4076,7 +4076,7 @@ f_InputAutomationJFrame__m_onRemove_1__pO: ; jsig II>I
     ret
 ; jstr 0034690b1027c526b518 5 111 110 65 100 100
 ; jstr 0034690b1027c526b518 5 111 110 65 100 100
-f_InputAutomationJFrame__m_onAdd_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_onAdd_1__pO__xInputAutomationConfigurationModuleChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4119,7 +4119,7 @@ f_InputAutomationJFrame__m_onAdd_1__pO: ; jsig II>I
     call f_jm_getInputAutomationModuleConfiguration_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInputAutomationModuleConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4212,7 +4212,7 @@ f_InputAutomationJFrame__m_onAdd_1__pO: ; jsig II>I
 ; jstr 760f069f3d38bfcd53d1 8 111 110 82 101 109 111 118 101
 ; jstr 2c1029498604d0019149 40 105 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 67 111 110 102 105 103 117 114 97 116 105 111 110 76 105 115 116 58 32
 ; jstr 760f069f3d38bfcd53d1 8 111 110 82 101 109 111 118 101
-f_InputAutomationJFrame__m_onRemove_1__pO: ; jsig II>I
+f_InputAutomationJFrame__m_onRemove_1__pO__xInputAutomationConfigurationModuleChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -4370,7 +4370,7 @@ f_InputAutomationJFrame__m_onRemove_1__pO: ; jsig II>I
     call f_jm_getInputAutomationModuleConfiguration_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_remove_1__hU ; jsig II>I
+    call f_jm_remove_1__hU__xInputAutomationModuleConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4529,7 +4529,7 @@ f_InputAutomationJFrame_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_1__m_windowGainedFocus_1__pO: ; jsig II>I
+f_InputAutomationJFrame_1__m_windowGainedFocus_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4537,7 +4537,7 @@ f_InputAutomationJFrame_1__m_windowGainedFocus_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4556,7 +4556,7 @@ f_InputAutomationJFrame_1__m_windowGainedFocus_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_1__m_windowLostFocus_1__pO: ; jsig II>I
+f_InputAutomationJFrame_1__m_windowLostFocus_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4564,7 +4564,7 @@ f_InputAutomationJFrame_1__m_windowLostFocus_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_1__u_formWindowLostFocus_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_1__u_formWindowLostFocus_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4652,7 +4652,7 @@ f_InputAutomationJFrame_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_2__m_focusGained_1__pO: ; jsig II>I
+f_InputAutomationJFrame_2__m_focusGained_1__pO__xAwtFocusEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4660,7 +4660,7 @@ f_InputAutomationJFrame_2__m_focusGained_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_2__u_formFocusGained_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_2__u_formFocusGained_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4679,7 +4679,7 @@ f_InputAutomationJFrame_2__m_focusGained_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_2__m_focusLost_1__pO: ; jsig II>I
+f_InputAutomationJFrame_2__m_focusLost_1__pO__xAwtFocusEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4687,7 +4687,7 @@ f_InputAutomationJFrame_2__m_focusLost_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_2__u_formFocusLost_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_2__u_formFocusLost_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4775,7 +4775,7 @@ f_InputAutomationJFrame_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_3__m_valueChanged_1__pO: ; jsig II>I
+f_InputAutomationJFrame_3__m_valueChanged_1__pO__xListSelectionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4783,7 +4783,7 @@ f_InputAutomationJFrame_3__m_valueChanged_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4871,7 +4871,7 @@ f_InputAutomationJFrame_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_4__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4879,7 +4879,7 @@ f_InputAutomationJFrame_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4967,7 +4967,7 @@ f_InputAutomationJFrame_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_5__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4975,7 +4975,7 @@ f_InputAutomationJFrame_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5063,7 +5063,7 @@ f_InputAutomationJFrame_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_6__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_6__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5071,7 +5071,7 @@ f_InputAutomationJFrame_6__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5159,7 +5159,7 @@ f_InputAutomationJFrame_7__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_7__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_7__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5167,7 +5167,7 @@ f_InputAutomationJFrame_7__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5255,7 +5255,7 @@ f_InputAutomationJFrame_8__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_8__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5263,7 +5263,7 @@ f_InputAutomationJFrame_8__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5351,7 +5351,7 @@ f_InputAutomationJFrame_9__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_9__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_9__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5359,7 +5359,7 @@ f_InputAutomationJFrame_9__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5447,7 +5447,7 @@ f_InputAutomationJFrame_10__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_10__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_10__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5455,7 +5455,7 @@ f_InputAutomationJFrame_10__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5543,7 +5543,7 @@ f_InputAutomationJFrame_11__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_11__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_11__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5551,7 +5551,7 @@ f_InputAutomationJFrame_11__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5639,7 +5639,7 @@ f_InputAutomationJFrame_12__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationJFrame_12__m_actionPerformed_1__pO: ; jsig II>I
+f_InputAutomationJFrame_12__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5647,7 +5647,7 @@ f_InputAutomationJFrame_12__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU__xAwtWindowEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5809,7 +5809,7 @@ f_InputAutomationJFrame_13__m_run_0: ; jsig I>I
     push rax
     call f_InputAutomationJFrame__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_addListener_1__hU ; jsig II>I
+    call f_jm_addListener_1__hU__xInputAutomationJFrame ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

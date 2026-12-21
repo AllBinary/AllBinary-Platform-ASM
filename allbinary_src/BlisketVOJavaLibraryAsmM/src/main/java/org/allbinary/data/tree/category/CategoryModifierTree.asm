@@ -206,7 +206,7 @@ f_CategoryModifierTree__new_1: ; jsig I>I
 ; jstr 90f51d2511b08461bf0f 8 105 110 115 101 114 116 40 41
 ; jstr fd4dc599ea8a7e86e19b 26 87 105 108 108 32 78 111 116 32 65 100 100 32 78 117 108 108 32 67 97 116 101 103 111 114 121
 ; jstr 78249a5fad75b8938f7d 6 105 110 115 101 114 116
-f_CategoryModifierTree__m_insert_2__pOO: ; jsig III>I
+f_CategoryModifierTree__m_insert_2__pOO__xCategoryInterface_CategoryInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -269,7 +269,7 @@ f_CategoryModifierTree__m_insert_2__pOO: ; jsig III>I
     jz .L4
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_addChild_1__hO ; jsig II>I
+    call f_jm_addChild_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -319,7 +319,7 @@ f_CategoryModifierTree__m_insert_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -373,7 +373,7 @@ f_CategoryModifierTree__m_insert_2__pOO: ; jsig III>I
 .L8:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -386,7 +386,7 @@ f_CategoryModifierTree__m_insert_2__pOO: ; jsig III>I
 .L10:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -502,7 +502,7 @@ f_CategoryModifierTree__m_insert_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr fd4dc599ea8a7e86e19b 26 87 105 108 108 32 78 111 116 32 65 100 100 32 78 117 108 108 32 67 97 116 101 103 111 114 121
-f_CategoryModifierTree__m_delete_2__pOO: ; jsig III>I
+f_CategoryModifierTree__m_delete_2__pOO__xCategoryInterface_CategoryInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -524,7 +524,7 @@ f_CategoryModifierTree__m_delete_2__pOO: ; jsig III>I
     jz .L2
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_addChild_1__hO ; jsig II>I
+    call f_jm_addChild_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -571,7 +571,7 @@ f_CategoryModifierTree__m_delete_2__pOO: ; jsig III>I
 .L4:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_delete_1__hO ; jsig II>I
+    call f_jm_delete_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -584,7 +584,7 @@ f_CategoryModifierTree__m_delete_2__pOO: ; jsig III>I
 .L5:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_removeChild_1__hO ; jsig II>I
+    call f_jm_removeChild_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -597,7 +597,7 @@ f_CategoryModifierTree__m_delete_2__pOO: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -613,7 +613,7 @@ f_CategoryModifierTree__m_delete_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

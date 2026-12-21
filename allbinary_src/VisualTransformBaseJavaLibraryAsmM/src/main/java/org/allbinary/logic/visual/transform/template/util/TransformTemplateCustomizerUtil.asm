@@ -364,7 +364,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -394,7 +394,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -423,7 +423,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -452,7 +452,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -481,7 +481,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -510,7 +510,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -539,7 +539,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -568,7 +568,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -597,7 +597,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -626,7 +626,7 @@ f_TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS: ; jsig III>I
     pop rax
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

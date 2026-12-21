@@ -213,7 +213,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
@@ -341,7 +341,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L8:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -384,7 +384,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L11:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -443,7 +443,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L14:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -523,7 +523,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L18:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -614,7 +614,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L23:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -696,7 +696,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L27:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -777,7 +777,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L31:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -859,7 +859,7 @@ f_ResourceUtil__m_getResourceAsStream_1__pS: ; jsig II>I
     jmp .ret
 .L35:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -959,11 +959,21 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
+    mov qword [rbp-24], 0
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
     mov [rbp-16], rax
     call f_StringMaker__new_0 ; jsig >I
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-24]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-24], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1016,7 +1026,7 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     jmp .ret
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
@@ -1052,10 +1062,15 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-24]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
+f_ResourceUtil__m_addResource_2__pSO__xString_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

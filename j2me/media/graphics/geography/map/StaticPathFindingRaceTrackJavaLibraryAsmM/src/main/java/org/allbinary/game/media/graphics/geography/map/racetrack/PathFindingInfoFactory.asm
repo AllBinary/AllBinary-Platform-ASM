@@ -143,7 +143,7 @@ f_PathFindingInfoFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
+f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -225,7 +225,7 @@ f_PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-32]
     push qword [rbp-16]
-    call f_jm_init_3__hOOA ; jsig IIII>I
+    call f_jm_init_3__hOOA__xBasicGeographicMap_PathFindingInfo_intAA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

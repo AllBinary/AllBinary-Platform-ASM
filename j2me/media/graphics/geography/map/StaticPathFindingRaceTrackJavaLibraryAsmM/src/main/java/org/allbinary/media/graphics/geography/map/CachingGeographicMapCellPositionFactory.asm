@@ -231,7 +231,7 @@ f_CachingGeographicMapCellPositionFactory__m_createInstance_4__pIIII: ; jsig III
     push qword [rbp-40]
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Any ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

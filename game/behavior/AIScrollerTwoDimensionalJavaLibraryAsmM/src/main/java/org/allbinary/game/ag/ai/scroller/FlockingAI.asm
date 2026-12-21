@@ -150,7 +150,7 @@ f_FlockingAI__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FlockingAI__m_processAI_1__pO: ; jsig II>I
+f_FlockingAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -517,7 +517,7 @@ f_FlockingAI__m_processAI_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FlockingAI__m_getXYDistance_1__pO: ; jsig II>I
+f_FlockingAI__m_getXYDistance_1__pO__xAllBinaryLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

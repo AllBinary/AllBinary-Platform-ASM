@@ -148,7 +148,7 @@ f_FontDebugBase__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FontDebugBase__m_debugMetrics_4__pODOO: ; jsig IIIII>I
+f_FontDebugBase__m_debugMetrics_4__pODOO__xFont_float_Any_StringMaker: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -167,7 +167,7 @@ f_FontDebugBase__m_debugMetrics_4__pODOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_FontDebugBase__m_debugDpi_2__pIO: ; jsig III>I
+f_FontDebugBase__m_debugDpi_2__pIO__xint_StringMaker: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -182,7 +182,7 @@ f_FontDebugBase__m_debugDpi_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FontDebugBase__m_debugDimension_4__pODIO: ; jsig IIIII>I
+f_FontDebugBase__m_debugDimension_4__pODIO__xFont_float_int_StringMaker: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -240,7 +240,7 @@ f_AbSqlTable__m_getTableName_0: ; jsig I>I
 f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -328,6 +328,17 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -338,15 +349,15 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -361,7 +372,7 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+24]
     call f_AbSqlTable__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -395,7 +406,7 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     call f_AbSqlTable__uget_METHOD_CREATED_TABLE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -404,11 +415,11 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
 .L8:
-.L7:
     call f_jlit_f7f5874577abbb50231e ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -429,17 +440,17 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -452,7 +463,7 @@ f_AbSqlTable__m_createTable_1__pS: ; jsig II>I
 f_AbSqlTable__m_dropTable_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     push qword [rbp+16]
     call f_AbSqlTable__uget_sqlStrings ; jsig I>I
     add rsp, 8
@@ -537,6 +548,17 @@ f_AbSqlTable__m_dropTable_0: ; jsig I>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -547,15 +569,15 @@ f_AbSqlTable__m_dropTable_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -570,7 +592,7 @@ f_AbSqlTable__m_dropTable_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_AbSqlTable__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -591,7 +613,7 @@ f_AbSqlTable__m_dropTable_0: ; jsig I>I
     call f_AbSqlTable__uget_METHOD_DROP_TABLE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -600,11 +622,11 @@ f_AbSqlTable__m_dropTable_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
 .L8:
-.L7:
     call f_jlit_03ae5000dc358b6b70ee ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -625,17 +647,17 @@ f_AbSqlTable__m_dropTable_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

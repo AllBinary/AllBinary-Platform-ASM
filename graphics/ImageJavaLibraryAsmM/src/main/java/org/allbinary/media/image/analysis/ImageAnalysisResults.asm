@@ -149,7 +149,7 @@ f_ImageAnalysisResults__m_getImageColorRangeResults_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageAnalysisResults__m_setImageColorRangeResults_1__pO: ; jsig II>I
+f_ImageAnalysisResults__m_setImageColorRangeResults_1__pO__xImageColorRangeResults: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -211,7 +211,7 @@ f_ImageAnalysisResults__m_getImageColorResults_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageAnalysisResults__m_setImageColorResults_1__pO: ; jsig II>I
+f_ImageAnalysisResults__m_setImageColorResults_1__pO__xImageColorResults: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

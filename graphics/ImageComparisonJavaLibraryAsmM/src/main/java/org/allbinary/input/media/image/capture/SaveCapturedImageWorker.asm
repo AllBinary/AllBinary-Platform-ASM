@@ -181,7 +181,7 @@ f_SaveCapturedImageWorker__m_setRunning_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SaveCapturedImageWorker__m_onCaptureEvent_1__pO: ; jsig II>I
+f_SaveCapturedImageWorker__m_onCaptureEvent_1__pO__xCapturedImageWorkerResultsEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -192,7 +192,7 @@ f_SaveCapturedImageWorker__m_onCaptureEvent_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCapturedImageWorkerResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -224,7 +224,7 @@ f_SaveCapturedImageWorker__m_onCaptureEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SaveCapturedImageWorker__m_onEvent_1__pO: ; jsig II>I
+f_SaveCapturedImageWorker__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -232,7 +232,7 @@ f_SaveCapturedImageWorker__m_onEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onCaptureEvent_1__hO ; jsig II>I
+    call f_jm_onCaptureEvent_1__hO__xCapturedImageWorkerResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -361,7 +361,7 @@ f_SaveCapturedImageWorker__m_run_0: ; jsig I>I
     call f_jm_getFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_save_2__hOU ; jsig III>I
+    call f_jm_save_2__hOU__xBufferedImage_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -377,7 +377,7 @@ f_SaveCapturedImageWorker__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xCapturedImageWorkerResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

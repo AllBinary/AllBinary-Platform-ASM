@@ -122,7 +122,7 @@ f_ABTextItem__m_keyPressed_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABTextItem__m_paintUnselected_3__pOII: ; jsig IIII>I
+f_ABTextItem__m_paintUnselected_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -193,7 +193,7 @@ f_ABTextItem__m_getLabel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABTextItem__m_paintXY_3__pOII: ; jsig IIII>I
+f_ABTextItem__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

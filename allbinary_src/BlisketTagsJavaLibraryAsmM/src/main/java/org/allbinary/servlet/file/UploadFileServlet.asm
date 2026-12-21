@@ -139,7 +139,7 @@ f_UploadFileServlet__new_0: ; jsig >I
 ; jstr d7cdbbdaf0295bc15a4b 22 89 111 117 32 97 114 101 32 110 111 116 32 65 117 116 104 111 114 105 122 101 100
 ; jstr 43edb54059d1bac8a3a1 12 80 108 101 97 115 101 32 76 111 103 105 110
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
-f_UploadFileServlet__m_processRequest_2__pOO: ; jsig III>I
+f_UploadFileServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -155,7 +155,7 @@ f_UploadFileServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_BlisketServletUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,7 +252,7 @@ f_UploadFileServlet__m_processRequest_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xHashMap_HttpServletRequest ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -276,7 +276,7 @@ f_UploadFileServlet__m_processRequest_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-56]
     push qword [rbp-40]
-    call f_jm_isAuthorized_2__hOS ; jsig III>I
+    call f_jm_isAuthorized_2__hOS__xAuthenticationHelper_String ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -325,7 +325,7 @@ f_UploadFileServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_1__hU ; jsig II>I
+    call f_jm_write_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -496,7 +496,7 @@ f_UploadFileServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -791,7 +791,7 @@ f_UploadFileServlet__m_saveFile_1__pS: ; jsig II>I
 .L15:
 .L9:
     push qword [rbp-24]
-    call f_HttpFileUploadUtil__s_log_1__hO ; jsig I>I
+    call f_HttpFileUploadUtil__s_log_1__hO__xFileItem ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -849,7 +849,7 @@ f_UploadFileServlet__m_saveFile_1__pS: ; jsig II>I
 .L20:
 .L18:
     push qword [rbp-32]
-    call f_AbFileOutputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -863,7 +863,7 @@ f_UploadFileServlet__m_saveFile_1__pS: ; jsig II>I
 .L21:
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_write_1__hA ; jsig II>I
+    call f_jm_write_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -932,7 +932,7 @@ f_UploadFileServlet__m_saveFile_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UploadFileServlet__m_doGet_2__pOO: ; jsig III>I
+f_UploadFileServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -943,7 +943,7 @@ f_UploadFileServlet__m_doGet_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processRequest_2__hOO ; jsig III>I
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -962,7 +962,7 @@ f_UploadFileServlet__m_doGet_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UploadFileServlet__m_doPost_2__pOO: ; jsig III>I
+f_UploadFileServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -973,7 +973,7 @@ f_UploadFileServlet__m_doPost_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processRequest_2__hOO ; jsig III>I
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

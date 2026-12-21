@@ -177,7 +177,7 @@ f_StoreCategoryFactory__new_1: ; jsig I>I
 f_StoreCategoryFactory__m_getRootInstance_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     push qword [rbp+16]
     call f_StoreCategoryFactory__uget_transformInfoInterface ; jsig I>I
@@ -198,6 +198,17 @@ f_StoreCategoryFactory__m_getRootInstance_0: ; jsig I>I
     push qword [rbp-8]
     call f_Category__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -208,142 +219,15 @@ f_StoreCategoryFactory__m_getRootInstance_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
-    test rax, rax
-    jz .L4
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_ENTITYFACTORYERROR ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+.L4:
     test rax, rax
     jz .L5
-    push qword [rbp+16]
-    call f_StoreCategoryFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_StoreCategoryFactory__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_jlit_88d3573b647a24f3ee47 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
     mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-    mov rax, 0
-    jmp .ret
-    xor eax, eax
-.ret:
-    mov rsp, rbp
-    pop rbp
-    ret
-; jstr 88d3573b647a24f3ee47 24 103 101 116 73 110 115 116 97 110 99 101 40 83 116 114 105 110 103 44 32 105 110 116 41
-f_StoreCategoryFactory__m_getRootInstance_1__pO: ; jsig II>I
-    push rbp
-    mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-.L1:
-    push qword [rbp-8]
-    call f_CategoryUtil__s_getPathLevel_1__hO ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp+24]
-    call f_StoreCategoryFactory__uget_transformInfoInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_RootStoreCategoryPropertiesFactory__new_2 ; jsig II>I
-    add rsp, 16
     mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-24]
-    push qword [rbp-16]
-    call f_Category__new_2 ; jsig II>I
-    add rsp, 16
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L4:
-    test rax, rax
-    jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -359,24 +243,24 @@ f_StoreCategoryFactory__m_getRootInstance_1__pO: ; jsig II>I
     movzx eax, al
     test rax, rax
     jz .L6
-    push qword [rbp+24]
+    push qword [rbp+16]
     call f_StoreCategoryFactory__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp+24]
+    push qword [rbp+16]
     call f_StoreCategoryFactory__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp+24]
+    push qword [rbp+16]
     call f_jlit_88d3573b647a24f3ee47 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -411,20 +295,16 @@ f_StoreCategoryFactory__m_getRootInstance_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 88d3573b647a24f3ee47 24 103 101 116 73 110 115 116 97 110 99 101 40 83 116 114 105 110 103 44 32 105 110 116 41
-f_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
+f_StoreCategoryFactory__m_getRootInstance_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
-    push qword [rbp+24]
-    call f_StoreCategoryFactory__uget_transformInfoInterface ; jsig I>I
-    add rsp, 8
-    push rax
     push qword [rbp-8]
-    call f_RootStoreCategoryPropertiesFactory__new_2 ; jsig II>I
-    add rsp, 16
+    call f_CategoryUtil__s_getPathLevel_1__hO__xAbPath ; jsig I>I
+    add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -435,16 +315,12 @@ f_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
     jz .L2
     jmp .L0
 .L2:
+    push qword [rbp+24]
+    call f_StoreCategoryFactory__uget_transformInfoInterface ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-8]
-    call f_CategoryUtil__s_getNameFromNode_1__hO ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_StringUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbPath__new_2 ; jsig II>I
+    call f_RootStoreCategoryPropertiesFactory__new_2 ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -457,8 +333,9 @@ f_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
     jmp .L0
 .L3:
     push qword [rbp-24]
-    call f_CategoryUtil__s_getPathLevel_1__hO ; jsig I>I
-    add rsp, 8
+    push qword [rbp-16]
+    call f_Category__new_2 ; jsig II>I
+    add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -469,10 +346,7 @@ f_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
     jz .L4
     jmp .L0
 .L4:
-    push qword [rbp-16]
-    push qword [rbp-32]
-    call f_Category__new_2 ; jsig II>I
-    add rsp, 16
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -551,6 +425,165 @@ f_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
+    mov rax, 0
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+; jstr 88d3573b647a24f3ee47 24 103 101 116 73 110 115 116 97 110 99 101 40 83 116 114 105 110 103 44 32 105 110 116 41
+f_StoreCategoryFactory__m_getRootInstanceFromNode_1__pO__xNode: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    sub rsp, 48
+    mov rax, [rbp+16]
+    mov [rbp-8], rax
+.L1:
+    push qword [rbp+24]
+    call f_StoreCategoryFactory__uget_transformInfoInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    call f_RootStoreCategoryPropertiesFactory__new_b_2 ; jsig II>I
+    add rsp, 16
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    push qword [rbp-8]
+    call f_CategoryUtil__s_getNameFromNode_1__hO__xNode ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_EMPTY_STRING ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbPath__new_2 ; jsig II>I
+    add rsp, 16
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    push qword [rbp-24]
+    call f_CategoryUtil__s_getPathLevel_1__hO__xAbPath ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    push qword [rbp-16]
+    push qword [rbp-32]
+    call f_Category__new_2 ; jsig II>I
+    add rsp, 16
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
+    jmp .ret
+    jmp .L0
+    jmp .L1
+.L0:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L6:
+    test rax, rax
+    jz .L7
+    mov rax, [g_jexc]
+    mov [rbp-48], rax
+    mov qword [g_jexc], 0
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_ENTITYFACTORYERROR ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    push qword [rbp+24]
+    call f_StoreCategoryFactory__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_StoreCategoryFactory__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    call f_jlit_88d3573b647a24f3ee47 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+.L8:
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

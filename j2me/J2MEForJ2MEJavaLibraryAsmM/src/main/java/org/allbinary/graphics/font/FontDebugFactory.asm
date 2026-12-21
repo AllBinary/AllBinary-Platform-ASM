@@ -142,7 +142,7 @@ f_FontDebugFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FontDebugFactory__m_setFont_2__pOO: ; jsig III>I
+f_FontDebugFactory__m_setFont_2__pOO__xFont_Graphics: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

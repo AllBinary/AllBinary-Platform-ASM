@@ -103,7 +103,7 @@ f_NoGeographicMapCellPositionFactoryInitVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO: ; jsig III>I
+f_NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

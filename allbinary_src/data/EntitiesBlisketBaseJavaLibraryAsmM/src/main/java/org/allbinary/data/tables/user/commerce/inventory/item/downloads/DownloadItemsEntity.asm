@@ -173,7 +173,7 @@ f_DownloadItemsEntity__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DownloadItemsEntity__m_insert_1__pO: ; jsig II>I
+f_DownloadItemsEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -182,7 +182,7 @@ f_DownloadItemsEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -467,7 +467,7 @@ f_DownloadItemsEntity__m_delete_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownloadItemsEntity__m_update_1__pO: ; jsig II>I
+f_DownloadItemsEntity__m_update_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -483,7 +483,7 @@ f_DownloadItemsEntity__m_update_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_AbSqlBean__m_updateWhere_3__hSOO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -560,7 +560,7 @@ f_DownloadItemsEntity__m_getForItem_1__pS: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -634,10 +634,10 @@ f_DownloadItemsEntity__m_getForItem_1__pS: ; jsig II>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-64]
-    call f_DownloadableItem__new_1 ; jsig I>I
+    call f_DownloadableItem__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDownloadableItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -794,7 +794,7 @@ f_DownloadItemsEntity__m_getForItem_2__pSS: ; jsig III>I
 .L3:
     push qword [rbp+32]
     push qword [rbp-32]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -868,10 +868,10 @@ f_DownloadItemsEntity__m_getForItem_2__pSS: ; jsig III>I
 .L10:
     push qword [rbp-24]
     push qword [rbp-72]
-    call f_DownloadableItem__new_1 ; jsig I>I
+    call f_DownloadableItem__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDownloadableItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -576,7 +576,7 @@ f_RegistrationConfiguration__m_write_0: ; jsig I>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -633,10 +633,7 @@ f_RegistrationConfiguration__m_toString_0: ; jsig I>I
     call f_jm_getRegistrationCode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I

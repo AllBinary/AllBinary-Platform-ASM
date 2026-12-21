@@ -129,7 +129,7 @@ f_VirtualKeyboard__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VirtualKeyboard__m_onEvent_1__pO: ; jsig II>I
+f_VirtualKeyboard__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -160,7 +160,7 @@ f_VirtualKeyboard__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO: ; jsig II>I
+f_VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO__xVirtualKeyboardEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

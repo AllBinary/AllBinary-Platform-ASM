@@ -714,7 +714,7 @@ f_SearchParams__m_getEndPageInt_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
+f_SearchParams__m_getParamsNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -725,7 +725,7 @@ f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
     push rax
     call f_SearchData__sget_PARAMS ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -741,7 +741,7 @@ f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getFieldsNode_1__hO ; jsig II>I
+    call f_jm_getFieldsNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -759,7 +759,7 @@ f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getOrderNode_1__hO ; jsig II>I
+    call f_jm_getOrderNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -777,7 +777,7 @@ f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getSortByNode_1__hO ; jsig II>I
+    call f_jm_getSortByNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -795,7 +795,7 @@ f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getLengthNode_1__hO ; jsig II>I
+    call f_jm_getLengthNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hO ; jsig II>I
@@ -819,7 +819,7 @@ f_SearchParams__m_getParamsNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchParams__m_getFieldsNode_1__pO: ; jsig II>I
+f_SearchParams__m_getFieldsNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -841,7 +841,7 @@ f_SearchParams__m_getFieldsNode_1__pO: ; jsig II>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -960,10 +960,10 @@ f_SearchParams__m_getFieldsNode_1__pO: ; jsig II>I
     call f_ToDomHelper__s_convertNull_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_4__hOSSS ; jsig IIII>I
+    call f_ModDomHelper__s_createNameValueNodes_4__hOSSS__xDocument_String_String_String ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -995,7 +995,7 @@ f_SearchParams__m_getFieldsNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchParams__m_getOrderNode_1__pO: ; jsig II>I
+f_SearchParams__m_getOrderNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1011,7 +1011,7 @@ f_SearchParams__m_getOrderNode_1__pO: ; jsig II>I
     call f_ToDomHelper__s_convertNull_1__hO ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -1021,7 +1021,7 @@ f_SearchParams__m_getOrderNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchParams__m_getSortByNode_1__pO: ; jsig II>I
+f_SearchParams__m_getSortByNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1037,7 +1037,7 @@ f_SearchParams__m_getSortByNode_1__pO: ; jsig II>I
     call f_ToDomHelper__s_convertNull_1__hO ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -1047,7 +1047,7 @@ f_SearchParams__m_getSortByNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SearchParams__m_getLengthNode_1__pO: ; jsig II>I
+f_SearchParams__m_getLengthNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1063,7 +1063,7 @@ f_SearchParams__m_getLengthNode_1__pO: ; jsig II>I
     call f_ToDomHelper__s_convertNull_1__hO ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

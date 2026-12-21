@@ -109,7 +109,7 @@ f_TransformInfoHttpFactory__new_0: ; jsig >I
 f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 72
     call f_TransformInfoHttpFactory__clinit ; jsig >I
     mov rax, [rbp+24]
     mov [rbp-8], rax
@@ -187,10 +187,21 @@ f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     push qword [rbp-40]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_TransformInfoHttpStore__new_3 ; jsig III>I
+    call f_TransformInfoHttpStore__new_b_3 ; jsig III>I
     add rsp, 24
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L1
+.L7:
+    mov rax, [rbp-48]
     jmp .ret
-    jmp .L7
+    jmp .L8
 .L6:
     call f_jlit_1b3bc3cb9caf09cc1504 ; jsig >I
     push rax
@@ -215,18 +226,29 @@ f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     jmp .L1
+.L9:
 .L8:
-.L7:
-    jmp .L9
+    jmp .L10
 .L4:
     push qword [rbp-8]
     push qword [rbp-16]
     call f_TransformInfoHttpContext__new_2 ; jsig II>I
     add rsp, 16
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L1
+.L11:
+    mov rax, [rbp-56]
     jmp .ret
-.L9:
+.L10:
     jmp .L1
     jmp .L2
 .L1:
@@ -236,15 +258,15 @@ f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L12:
     test rax, rax
-    jz .L11
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -259,50 +281,9 @@ f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp-24]
-    push qword [rbp-56]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_fbd2e4f904fcd61a2983 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jm_put_4__hSSSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L12:
-    push qword [rbp-48]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -313,7 +294,23 @@ f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L15:
-.L11:
+    push qword [rbp-24]
+    push qword [rbp-72]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_fbd2e4f904fcd61a2983 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jm_put_4__hSSSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -324,6 +321,31 @@ f_TransformInfoHttpFactory__s_getInstance_2__pOO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L16:
+.L14:
+    push qword [rbp-64]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    mov rax, 0
+    jmp .ret
+.L18:
     mov rax, 0
     jmp .ret
     xor eax, eax

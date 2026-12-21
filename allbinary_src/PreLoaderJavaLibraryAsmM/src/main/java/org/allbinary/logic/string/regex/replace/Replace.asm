@@ -208,7 +208,7 @@ f_Replace__init_2: ; jsig III>I
     add rsp, 24
     pop rax
     push rax
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -307,7 +307,7 @@ f_Replace__init_b_2: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hAA ; jsig III>I
+    call f_jm_put_2__hAA__xStringA_StringA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -544,7 +544,7 @@ f_Replace__m_upTo_2__pSI: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_get_1__hA ; jsig II>I
+    call f_jm_get_1__hA__xStringA ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1533,7 +1533,7 @@ f_Replace__s_main_1__pA: ; jsig I>I
     jmp .L0
 .L4:
     push qword [rbp-24]
-    call f_URLGLOBALS__s_init_1__hO ; jsig I>I
+    call f_URLGLOBALS__s_init_1__hO__xAppUrlGlobals ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

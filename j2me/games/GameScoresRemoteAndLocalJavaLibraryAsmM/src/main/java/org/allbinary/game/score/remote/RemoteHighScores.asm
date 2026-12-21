@@ -177,7 +177,7 @@ f_RemoteHighScores__init_7: ; jsig IIIIIIII>I
     add rsp, 16
     push qword [rbp+72]
     push qword [rbp-48]
-    call f_jm_setAscending_1__hO ; jsig II>I
+    call f_jm_setAscending_1__hO__xBoolean ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -284,7 +284,7 @@ f_RemoteHighScores__s_getInstance_6__pOOOSSO: ; jsig IIIIII>I
     push qword [rbp-40]
     push qword [rbp-48]
     push 1
-    call f_RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ ; jsig IIIIIII>I
+    call f_RemoteHighScores__s_getInstancePreload_7__hOOOSSOZ__xAbeClientInformationInterface_SoftwareInformation_GameInfo_String_String_Boolean_boolean ; jsig IIIIIII>I
     add rsp, 56
     jmp .ret
     mov rax, 0
@@ -297,7 +297,7 @@ f_RemoteHighScores__s_getInstance_6__pOOOSSO: ; jsig IIIIII>I
 f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 96
     call f_RemoteHighScores__clinit ; jsig >I
     mov rax, [rbp+64]
     mov [rbp-8], rax
@@ -329,7 +329,7 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     call f_RemoteHighScores__sget_hashTable ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xGameInfo ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -374,7 +374,7 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     push rax
     push qword [rbp-24]
     push qword [rbp-72]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xGameInfo_HighScores ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -387,6 +387,17 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
 .L6:
 .L4:
     mov rax, [rbp-72]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L1
+.L7:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -397,42 +408,18 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
-    test rax, rax
-    jz .L8
-    mov rax, [g_jexc]
-    mov [rbp-80], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L8:
     test rax, rax
     jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-    push qword [rbp-64]
-    push qword [rbp-88]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RemoteErrorHighScoresSingletonFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-88]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-80]
-    call f_jm_put_4__hSUSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-88], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -443,9 +430,20 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     mov rax, 0
     jmp .ret
 .L10:
+    push qword [rbp-64]
+    push qword [rbp-96]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
     call f_RemoteErrorHighScoresSingletonFactory__s_getInstance_0 ; jsig >I
-    jmp .ret
-.L8:
+    push rax
+    push qword [rbp-96]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-88]
+    call f_jm_put_4__hSUSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -456,6 +454,19 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     mov rax, 0
     jmp .ret
 .L11:
+    call f_RemoteErrorHighScoresSingletonFactory__s_getInstance_0 ; jsig >I
+    jmp .ret
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -463,7 +474,7 @@ f_RemoteHighScores__s_getInstancePreload_7__pOOOSSOZ: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RemoteHighScores__m_addHighScore_1__pO: ; jsig II>I
+f_RemoteHighScores__m_addHighScore_1__pO__xHighScore: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -497,7 +508,7 @@ f_RemoteHighScores__m_addHighScore_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 8f4e5cf7b494569d1d63 9 69 108 101 109 101 110 116 58 32
-f_RemoteHighScores__m_update_1__pO: ; jsig II>I
+f_RemoteHighScores__m_update_1__pO__xABHashtable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -525,7 +536,7 @@ f_RemoteHighScores__m_update_1__pO: ; jsig II>I
     call f_jgetf_HIGH_SCORES ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -669,7 +680,7 @@ f_RemoteHighScores__m_update_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHighScore ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -759,7 +770,7 @@ f_RemoteHighScores__m_update_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-104]
-    call f_jm_hasMoreElements_1__hO ; jsig II>I
+    call f_jm_hasMoreElements_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -771,7 +782,7 @@ f_RemoteHighScores__m_update_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-104]
-    call f_jm_nextElement_1__hO ; jsig II>I
+    call f_jm_nextElement_1__hO__xEnumeration ; jsig II>I
     add rsp, 16
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -831,7 +842,7 @@ f_RemoteHighScores__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RemoteHighScores__m_setAscending_1__pO: ; jsig II>I
+f_RemoteHighScores__m_setAscending_1__pO__xBoolean: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -121,14 +121,14 @@ f_InterfaceCastProxy__s_newInstance_1__pO: ; jsig I>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getClassLoader_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getInterfaces_0 ; jsig I>I
@@ -148,7 +148,7 @@ f_InterfaceCastProxy__s_newInstance_1__pO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InterfaceCastProxy__m_invoke_3__pOOA: ; jsig IIII>I
+f_InterfaceCastProxy__m_invoke_3__pOOA__xAny_Method_AnyA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -176,7 +176,7 @@ f_InterfaceCastProxy__m_invoke_3__pOOA: ; jsig IIII>I
     call f_InterfaceCastProxy__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-32]
@@ -184,7 +184,7 @@ f_InterfaceCastProxy__m_invoke_3__pOOA: ; jsig IIII>I
     call f_jm_getParameterTypes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getMethod_2__hSU ; jsig III>I
+    call f_jm_getMethod_2__hSU__xString_ClassA ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]

@@ -345,7 +345,7 @@ f_BasicTopViewGeographicMapCellType__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicTopViewGeographicMapCellType__m_isType_1__pO: ; jsig II>I
+f_BasicTopViewGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

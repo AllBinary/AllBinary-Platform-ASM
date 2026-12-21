@@ -135,7 +135,7 @@ f_ImageModifierUtil__s_getInstanceOrCreate_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
+f_ImageModifierUtil__m_setColor_4__pOOIO__xImage_Image_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -163,7 +163,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
     call f_PorterDuffColorFilter__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setColorFilter_1__hO ; jsig II>I
+    call f_jm_setColorFilter_1__hO__xPorterDuffColorFilter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -182,7 +182,7 @@ f_ImageModifierUtil__m_setColor_4__pOOIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
+f_ImageModifierUtil__m_changeColor_4__pOOIO__xImage_Image_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -210,7 +210,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
     call f_PorterDuffColorFilter__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setColorFilter_1__hO ; jsig II>I
+    call f_jm_setColorFilter_1__hO__xPorterDuffColorFilter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -229,7 +229,7 @@ f_ImageModifierUtil__m_changeColor_4__pOOIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_setAlpha_4__pOOII: ; jsig IIIII>I
+f_ImageModifierUtil__m_setAlpha_4__pOOII__xImage_Image_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -284,7 +284,7 @@ f_ImageModifierUtil__m_setAlpha_4__pOOII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
+f_ImageModifierUtil__m_getImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -299,7 +299,7 @@ f_ImageModifierUtil__m_getImageArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageModifierUtil__m_handleImage_3__pAIO: ; jsig IIII>I
+f_ImageModifierUtil__m_handleImage_3__pAIO__xImageA_int_Image: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

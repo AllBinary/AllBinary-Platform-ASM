@@ -107,7 +107,10 @@ f_BaseDropCellPositionGenerator__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -117,7 +120,7 @@ f_BaseDropCellPositionGenerator__m_getName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
+f_BaseDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -132,7 +135,7 @@ f_BaseDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO: ; jsig II>I
+f_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -147,7 +150,7 @@ f_BaseDropCellPositionGenerator__m_isDropAllowedAt_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseDropCellPositionGenerator__m_processTick_1__pO: ; jsig II>I
+f_BaseDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

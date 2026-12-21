@@ -144,7 +144,7 @@ f_BufferedImageUtil2__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BufferedImageUtil2__m_createSpriteImage_1__pA: ; jsig II>I
+f_BufferedImageUtil2__m_createSpriteImage_1__pA__xBufferedImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -239,7 +239,7 @@ f_BufferedImageUtil2__m_createSpriteImage_1__pA: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_create_2__hUU ; jsig III>I
+    call f_jm_create_2__hII ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -398,7 +398,7 @@ f_BufferedImageUtil2__m_createSpriteImage_1__pA: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hOUUUUN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hOIIIIN ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0

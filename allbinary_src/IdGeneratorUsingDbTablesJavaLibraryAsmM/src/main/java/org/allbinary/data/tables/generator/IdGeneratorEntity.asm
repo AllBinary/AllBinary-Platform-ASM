@@ -344,7 +344,7 @@ f_IdGeneratorEntity__m_get_1__pS: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRow_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -427,7 +427,7 @@ f_IdGeneratorEntity__m_get_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_IdGeneratorEntity__m_insert_1__pO: ; jsig II>I
+f_IdGeneratorEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -436,7 +436,7 @@ f_IdGeneratorEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -663,7 +663,7 @@ f_IdGeneratorEntity__m_delete_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_IdGeneratorEntity__m_update_2__pSO: ; jsig III>I
+f_IdGeneratorEntity__m_update_2__pSO__xString_Long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -727,7 +727,7 @@ f_IdGeneratorEntity__m_update_2__pSO: ; jsig III>I
 .L2:
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_jm_update_1__hO ; jsig II>I
+    call f_jm_update_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -746,7 +746,7 @@ f_IdGeneratorEntity__m_update_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_IdGeneratorEntity__m_update_1__pO: ; jsig II>I
+f_IdGeneratorEntity__m_update_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -766,7 +766,7 @@ f_IdGeneratorEntity__m_update_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_AbSqlBean__m_updateWhere_3__hSOO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

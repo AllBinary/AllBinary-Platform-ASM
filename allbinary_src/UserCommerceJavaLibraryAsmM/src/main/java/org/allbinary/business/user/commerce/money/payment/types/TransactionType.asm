@@ -113,7 +113,7 @@ f_TransactionType__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransactionType__m_isEqual_1__pO: ; jsig II>I
+f_TransactionType__m_isEqual_1__pO__xTransactionType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -197,7 +197,7 @@ f_TaxFactory__new_0: ; jsig >I
 ; jstr 5a33d857d048d57b7f6e 5 116 97 120 101 115
 ; jstr 6cc8399f78cc23ac3b73 15 67 108 97 115 115 32 78 111 100 101 32 78 117 108 108
 ; jstr dfb7dce34da7288345fd 27 84 97 120 32 78 97 109 101 32 78 111 100 101 32 78 111 100 101 32 67 104 105 108 100 114 101 110
-f_TaxFactory__m_getInstance_2__pOO: ; jsig III>I
+f_TaxFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_StoreFrontInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -402,7 +402,7 @@ f_TaxFactory__m_getInstance_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -521,7 +521,7 @@ f_TaxFactory__m_getInstance_2__pOO: ; jsig III>I
     call f_DynamicObjectData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-96]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -544,7 +544,7 @@ f_TaxFactory__m_getInstance_2__pOO: ; jsig III>I
     test rax, rax
     jz .L22
     push qword [rbp-104]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -560,7 +560,7 @@ f_TaxFactory__m_getInstance_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-112]
-    call f_jm_getInstance_2__hOS ; jsig III>I
+    call f_jm_getInstance_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     jmp .ret
     jmp .L24

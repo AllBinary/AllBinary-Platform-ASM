@@ -336,7 +336,7 @@ f_HeadingValidation__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -386,7 +386,7 @@ f_HeadingValidation__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HeadingValidation__m_getFormData_1__pO: ; jsig II>I
+f_HeadingValidation__m_getFormData_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -394,7 +394,7 @@ f_HeadingValidation__m_getFormData_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_TitleValidation__new_1 ; jsig I>I
+    call f_TitleValidation__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_HeadingValidation__uset_title ; jsig II>I
@@ -411,7 +411,7 @@ f_HeadingValidation__m_getFormData_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_LogoValidation__new_1 ; jsig I>I
+    call f_LogoValidation__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_HeadingValidation__uset_logo ; jsig II>I
@@ -438,7 +438,7 @@ f_HeadingValidation__m_getFormData_1__pO: ; jsig II>I
 f_HeadingValidation__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     mov rax, 1
     mov [rbp-8], rax
@@ -625,6 +625,17 @@ f_HeadingValidation__m_isValid_0: ; jsig I>I
 .L11:
 .L10:
     mov rax, [rbp-8]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -635,15 +646,15 @@ f_HeadingValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L12:
+.L13:
     test rax, rax
-    jz .L13
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -658,7 +669,7 @@ f_HeadingValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     push qword [rbp+16]
     call f_HeadingValidation__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -676,23 +687,9 @@ f_HeadingValidation__m_isValid_0: ; jsig I>I
     call f_jgetf_IS_VALID ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-.L14:
-    mov rax, 0
-    jmp .ret
-.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -703,6 +700,20 @@ f_HeadingValidation__m_isValid_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L16:
+.L15:
+    mov rax, 0
+    jmp .ret
+.L14:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -717,7 +728,7 @@ f_HeadingValidation__m_isValid_0: ; jsig I>I
 f_HeadingValidation__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     mov rax, 1
     mov [rbp-8], rax
@@ -834,6 +845,17 @@ f_HeadingValidation__m_validationInfo_0: ; jsig I>I
     push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -844,15 +866,15 @@ f_HeadingValidation__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -867,7 +889,7 @@ f_HeadingValidation__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push qword [rbp+16]
     call f_HeadingValidation__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -883,26 +905,9 @@ f_HeadingValidation__m_validationInfo_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L11:
-    call f_jlit_131cb1af1cee80bec676 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -913,6 +918,23 @@ f_HeadingValidation__m_validationInfo_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    call f_jlit_131cb1af1cee80bec676 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -932,7 +954,7 @@ f_HeadingValidation__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HeadingValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_HeadingValidation__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -947,7 +969,7 @@ f_HeadingValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HeadingValidation__m_toXmlNode_1__pO: ; jsig II>I
+f_HeadingValidation__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -975,10 +997,10 @@ f_HeadingValidation__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -996,7 +1018,7 @@ f_HeadingValidation__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hU ; jsig II>I

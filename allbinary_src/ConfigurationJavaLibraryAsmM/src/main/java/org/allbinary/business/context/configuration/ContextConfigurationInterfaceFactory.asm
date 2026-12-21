@@ -143,7 +143,7 @@ f_ContextConfigurationInterfaceFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ContextConfigurationInterfaceFactory__m_getInstance_1__pO: ; jsig II>I
+f_ContextConfigurationInterfaceFactory__m_getInstance_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -240,7 +240,7 @@ f_ContextConfigurationInterfaceFactory__m_getInstance_1__pS: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -269,7 +269,7 @@ f_ContextConfigurationInterfaceFactory__m_getInstance_1__pS: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xDocument ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

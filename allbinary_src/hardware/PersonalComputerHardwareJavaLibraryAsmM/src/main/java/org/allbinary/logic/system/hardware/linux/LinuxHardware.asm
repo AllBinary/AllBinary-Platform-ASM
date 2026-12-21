@@ -323,7 +323,7 @@ f_LinuxHardware__init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCpu ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -340,7 +340,7 @@ f_LinuxHardware__init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCpu ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -454,7 +454,7 @@ f_LinuxHardware__m_init_1__pS: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_init_2__hOS ; jsig III>I
+    call f_jm_init_2__hOS__xLineNumberReader_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -571,7 +571,7 @@ f_LinuxHardware__m_init_1__pS: ; jsig II>I
 ; jstr 839cfb1b0e799645a505 14 80 67 73 32 70 105 108 101 32 70 111 117 110 100
 ; jstr 4061eab97816f755f030 23 70 111 117 110 100 32 72 97 114 100 119 97 114 101 32 68 101 118 105 99 101 58 32
 ; jstr 5f153675f11029e9ee26 23 67 111 117 108 100 32 110 111 116 32 108 111 97 100 32 80 67 73 32 70 105 108 101
-f_LinuxHardware__m_init_2__pOS: ; jsig III>I
+f_LinuxHardware__m_init_2__pOS__xLineNumberReader_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -795,7 +795,7 @@ f_LinuxHardware__m_init_2__pOS: ; jsig III>I
     call f_AbFile__s_createAbFile_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_search_2__hSU ; jsig III>I
+    call f_jm_search_2__hSU__xString_AbFile ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1247,7 +1247,7 @@ f_LinuxHardware__m_init_2__pOS: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHardwareComponentInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1823,7 +1823,7 @@ f_LinuxHardware__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinuxHardware__m_compareTo_1__pO: ; jsig II>I
+f_LinuxHardware__m_compareTo_1__pO__xHardwareInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1838,7 +1838,7 @@ f_LinuxHardware__m_compareTo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinuxHardware__m_difference_1__pO: ; jsig II>I
+f_LinuxHardware__m_difference_1__pO__xHardwareInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

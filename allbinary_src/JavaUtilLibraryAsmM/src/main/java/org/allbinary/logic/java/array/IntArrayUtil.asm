@@ -105,7 +105,7 @@ f_IntArrayUtil__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 7e5b7db3e0de85a2adce 2 44 32
-f_IntArrayUtil__s_toString_1__pA: ; jsig I>I
+f_IntArrayUtil__s_toString_1__pA__xintA: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -237,7 +237,7 @@ f_IntArrayUtil__s_toString_1__pA: ; jsig I>I
 ; jstr 7e5b7db3e0de85a2adce 2 44 32
 ; jstr e1542bf1157a45fa5434 1 125
 ; jstr 5b924370c355a33d3ff1 3 44 32 10
-f_IntArrayUtil__s_toString_1__pA: ; jsig I>I
+f_IntArrayUtil__s_toString_1__pA__xintAA: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -511,7 +511,7 @@ f_IntArrayUtil__s_toString_1__pA: ; jsig I>I
 ; jstr 7e5b7db3e0de85a2adce 2 44 32
 ; jstr e1542bf1157a45fa5434 1 125
 ; jstr 5b924370c355a33d3ff1 3 44 32 10
-f_IntArrayUtil__s_toString_1__pA: ; jsig I>I
+f_IntArrayUtil__s_toString_1__pA__xintAAA: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

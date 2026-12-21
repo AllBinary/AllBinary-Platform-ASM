@@ -649,7 +649,7 @@ f_XmlRpcAbeClient__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlRpcAbeClient__m_get_1__pO: ; jsig II>I
+f_XmlRpcAbeClient__m_get_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -688,7 +688,7 @@ f_XmlRpcAbeClient__m_get_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 4e2dcda2d4c23dd0bcff 34 84 114 105 101 100 32 65 108 108 32 83 101 114 118 101 114 115 32 66 117 116 32 83 116 105 108 108 32 70 97 105 108 101 100
-f_XmlRpcAbeClient__m_tryAnother_1__pO: ; jsig II>I
+f_XmlRpcAbeClient__m_tryAnother_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -784,7 +784,7 @@ f_XmlRpcAbeClient__m_tryAnother_1__pO: ; jsig II>I
     jz .L5
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     jmp .L6
@@ -859,7 +859,7 @@ f_XmlRpcAbeClient__m_getClient_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlRpcAbeClient__m_setClient_1__pO: ; jsig II>I
+f_XmlRpcAbeClient__m_setClient_1__pO__xXmlRpcClient: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

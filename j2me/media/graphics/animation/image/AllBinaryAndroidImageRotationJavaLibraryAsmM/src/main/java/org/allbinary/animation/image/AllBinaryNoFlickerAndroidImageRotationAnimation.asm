@@ -244,7 +244,7 @@ f_AllBinaryNoFlickerAndroidImageRotationAnimation__init_5: ; jsig IIIIII>I
     call f_ImageCopyUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_aset ; jsig III>I
@@ -301,7 +301,7 @@ f_AllBinaryNoFlickerAndroidImageRotationAnimation__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -375,7 +375,7 @@ f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO: ; jsi
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageBaseRotationAnimation__m_setBasicColorP_1__hO ; jsig II>I
+    call f_ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -452,7 +452,7 @@ f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO: ; jsi
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO: ; jsig II>I
+f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -460,7 +460,7 @@ f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO: ; j
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1065,7 +1065,7 @@ f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_swap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_AllBinaryNoFlickerAndroidImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

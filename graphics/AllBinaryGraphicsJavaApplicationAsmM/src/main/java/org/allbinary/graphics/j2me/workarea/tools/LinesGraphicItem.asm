@@ -662,7 +662,7 @@ f_LinesGraphicItem__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_searchNodeList_2__hSO ; jsig III>I
+    call f_jm_searchNodeList_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -716,7 +716,7 @@ f_LinesGraphicItem__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_searchNodeList_2__hSO ; jsig III>I
+    call f_jm_searchNodeList_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1024,7 +1024,7 @@ f_LinesGraphicItem__m_translate_2__pII: ; jsig III>I
     call f_jm_getMatrix_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addPoints_1__hU ; jsig II>I
+    call f_jm_addPoints_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1281,7 +1281,7 @@ f_LinesGraphicItem__s_getStaticName_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_addPoint_1__pO__xNodeList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1290,7 +1290,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     call f_DomHelper__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getWithoutTextNodes_1__hO ; jsig II>I
+    call f_jm_getWithoutTextNodes_1__hO__xNodeList ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1311,7 +1311,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_searchNodeList_2__hSO ; jsig III>I
+    call f_jm_searchNodeList_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1363,7 +1363,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_searchNodeList_2__hSO ; jsig III>I
+    call f_jm_searchNodeList_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1432,7 +1432,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-72]
-    call f_jm_addPoint_1__hO ; jsig II>I
+    call f_jm_addPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1452,7 +1452,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 0607a4efa73341c5f3c7 8 97 100 100 80 111 105 110 116
-f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_addPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1466,7 +1466,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1515,7 +1515,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     call f_DefaultMutableTreeNode__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1550,7 +1550,7 @@ f_LinesGraphicItem__m_addPoint_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1677,7 +1677,7 @@ f_LinesGraphicItem__m_removePoint_0: ; jsig I>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1694,7 +1694,7 @@ f_LinesGraphicItem__m_removePoint_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1759,7 +1759,7 @@ f_LinesGraphicItem__m_activate_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_duplicatePoints_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_duplicatePoints_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1854,7 +1854,7 @@ f_LinesGraphicItem__m_duplicatePoints_1__pO: ; jsig II>I
     call f_jm_createXY_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1876,7 +1876,7 @@ f_LinesGraphicItem__m_duplicatePoints_1__pO: ; jsig II>I
     call f_DefaultMutableTreeNode__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1910,7 +1910,7 @@ f_LinesGraphicItem__m_duplicatePoints_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1965,7 +1965,7 @@ f_LinesGraphicItem__m_duplicate_0: ; jsig I>I
     call f_jm_getPoints_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_duplicatePoints_1__hU ; jsig II>I
+    call f_jm_duplicatePoints_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2016,7 +2016,7 @@ f_LinesGraphicItem__m_getAngle_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_setFulcrumPoint_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_setFulcrumPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2034,7 +2034,7 @@ f_LinesGraphicItem__m_setFulcrumPoint_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 4caebbe8f440bb3bfb46 10 109 111 117 115 101 77 111 118 101 100
-f_LinesGraphicItem__m_paint_5__pOOOII: ; jsig IIIIII>I
+f_LinesGraphicItem__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -2072,7 +2072,7 @@ f_LinesGraphicItem__m_paint_5__pOOOII: ; jsig IIIIII>I
     call f_BasicStroke__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setStroke_1__hO ; jsig II>I
+    call f_jm_setStroke_1__hO__xBasicStroke ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2153,7 +2153,7 @@ f_LinesGraphicItem__m_paint_5__pOOOII: ; jsig IIIIII>I
     call f_jm_createXY_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_doTransforms_3__hUOU ; jsig IIII>I
+    call f_jm_doTransforms_3__hUOU__xBasicArrayList_Double_GPoint ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -2481,7 +2481,7 @@ f_LinesGraphicItem__m_paint_5__pOOOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_toDom_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_toDom_1__pO__xCanvasDom: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2497,7 +2497,7 @@ f_LinesGraphicItem__m_toDom_1__pO: ; jsig II>I
     call f_jm_getPoints_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toDom_2__hOU ; jsig III>I
+    call f_jm_toDom_2__hOU__xCanvasDom_BasicArrayList ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -2538,7 +2538,7 @@ f_LinesGraphicItem__m_getPointsInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_setPointsInterface_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_setPointsInterface_1__pO__xPoints: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2569,7 +2569,7 @@ f_LinesGraphicItem__m_getColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_setColor_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_setColor_1__pO__xColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2589,7 +2589,7 @@ f_LinesGraphicItem__m_setColor_1__pO: ; jsig II>I
 ; jstr 12bcdf4bce8da71af806 18 76 105 110 101 32 80 111 105 110 116 32 65 100 100 101 100 58 32
 ; jstr cfc6446f132be6ed0845 18 76 105 110 101 32 80 111 105 110 116 32 82 101 109 111 118 101 100
 ; jstr 4caebbe8f440bb3bfb46 10 109 111 117 115 101 77 111 118 101 100
-f_LinesGraphicItem__m_mouseClicked_3__pOII: ; jsig IIII>I
+f_LinesGraphicItem__m_mouseClicked_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -2709,7 +2709,7 @@ f_LinesGraphicItem__m_mouseClicked_3__pOII: ; jsig IIII>I
 .L5:
     push qword [rbp+40]
     push qword [rbp-40]
-    call f_jm_addPoint_1__hO ; jsig II>I
+    call f_jm_addPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2849,7 +2849,7 @@ f_LinesGraphicItem__m_mouseClicked_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_mouseEntered_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_mouseEntered_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2862,7 +2862,7 @@ f_LinesGraphicItem__m_mouseEntered_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_mouseExited_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_mouseExited_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2875,7 +2875,7 @@ f_LinesGraphicItem__m_mouseExited_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_mousePressed_3__pOII: ; jsig IIII>I
+f_LinesGraphicItem__m_mousePressed_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2892,7 +2892,7 @@ f_LinesGraphicItem__m_mousePressed_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_mouseReleased_3__pOII: ; jsig IIII>I
+f_LinesGraphicItem__m_mouseReleased_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2909,7 +2909,7 @@ f_LinesGraphicItem__m_mouseReleased_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_mouseDragged_3__pOII: ; jsig IIII>I
+f_LinesGraphicItem__m_mouseDragged_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2927,7 +2927,7 @@ f_LinesGraphicItem__m_mouseDragged_3__pOII: ; jsig IIII>I
     pop rbp
     ret
 ; jstr 4caebbe8f440bb3bfb46 10 109 111 117 115 101 77 111 118 101 100
-f_LinesGraphicItem__m_mouseMoved_3__pOII: ; jsig IIII>I
+f_LinesGraphicItem__m_mouseMoved_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -3068,7 +3068,7 @@ f_LinesGraphicItem__m_mouseMoved_3__pOII: ; jsig IIII>I
     pop rbp
     ret
 ; jstr b846319e0f66e99bc4d1 11 68 101 97 99 116 105 118 97 116 101 100
-f_LinesGraphicItem__m_keyPressed_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -3331,7 +3331,7 @@ f_LinesGraphicItem__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_keyReleased_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_keyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3344,7 +3344,7 @@ f_LinesGraphicItem__m_keyReleased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LinesGraphicItem__m_keyTyped_1__pO: ; jsig II>I
+f_LinesGraphicItem__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

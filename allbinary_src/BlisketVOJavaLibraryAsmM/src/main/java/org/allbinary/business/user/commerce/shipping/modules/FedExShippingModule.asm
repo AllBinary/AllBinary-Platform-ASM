@@ -143,7 +143,7 @@ f_FedExShippingModule__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FedExShippingModule__m_getCost_1__pO: ; jsig II>I
+f_FedExShippingModule__m_getCost_1__pO__xOrderInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -146,7 +146,7 @@ f_GeographicMapCellPositionEventUtil__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionEventUtil__m_update_1__pO: ; jsig II>I
+f_GeographicMapCellPositionEventUtil__m_update_1__pO__xGeographicMapCellPositionTracking: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -160,7 +160,7 @@ f_GeographicMapCellPositionEventUtil__m_update_1__pO: ; jsig II>I
     call f_jm_getCurrentGeographicMapCellPosition_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGeographicMapCellPosition_1__hU ; jsig II>I
+    call f_jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -199,7 +199,7 @@ f_GeographicMapCellPositionEventUtil__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionEventUtil__m_remove_1__pO: ; jsig II>I
+f_GeographicMapCellPositionEventUtil__m_remove_1__pO__xGeographicMapCellPositionTracking: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -213,7 +213,7 @@ f_GeographicMapCellPositionEventUtil__m_remove_1__pO: ; jsig II>I
     call f_jm_getCurrentGeographicMapCellPosition_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGeographicMapCellPosition_1__hU ; jsig II>I
+    call f_jm_setGeographicMapCellPosition_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

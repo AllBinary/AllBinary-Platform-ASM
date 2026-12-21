@@ -223,7 +223,7 @@ f_AbSqlColumn__new_1: ; jsig I>I
 f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 88
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -613,6 +613,17 @@ f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
 .L26:
 .L20:
     mov rax, [rbp-72]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L11
+.L27:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L11
     jmp .L12
@@ -623,15 +634,15 @@ f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L27:
+.L28:
     test rax, rax
-    jz .L28
+    jz .L29
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -646,7 +657,7 @@ f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L30
     push qword [rbp+40]
     call f_AbSqlColumn__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -667,25 +678,9 @@ f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
     call f_AbSqlColumn__uget_METHOD_GET_LARGETS_INTEGER_IN_COLUMN ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-.L29:
-    push qword [rbp+40]
-    call f_AbSqlColumn__uget_INVALID_RESULT ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L28:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -696,6 +691,22 @@ f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L31:
+.L30:
+    push qword [rbp+40]
+    call f_AbSqlColumn__uget_INVALID_RESULT ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L29:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    mov rax, 0
+    jmp .ret
+.L32:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -706,7 +717,7 @@ f_AbSqlColumn__m_getLargestIntegerInColumnWhere_3__pSSS: ; jsig IIII>I
 f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_BasicArrayListD__new_0 ; jsig >I
@@ -1007,6 +1018,17 @@ f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
 .L21:
 .L15:
     mov rax, [rbp-16]
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    jmp .L7
+.L22:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L7
     jmp .L8
@@ -1017,15 +1039,15 @@ f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L23
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L22:
+.L23:
     test rax, rax
-    jz .L23
+    jz .L24
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1040,7 +1062,7 @@ f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     push qword [rbp+24]
     call f_AbSqlColumn__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1061,23 +1083,9 @@ f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
     call f_AbSqlColumn__uget_METHOD_GET_COLUMN ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    mov rax, 0
-    jmp .ret
-.L25:
-.L24:
-    mov rax, [rbp-16]
-    jmp .ret
-.L23:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1088,6 +1096,20 @@ f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L26:
+.L25:
+    mov rax, [rbp-16]
+    jmp .ret
+.L24:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    mov rax, 0
+    jmp .ret
+.L27:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1098,7 +1120,7 @@ f_AbSqlColumn__m_getColumn_1__pS: ; jsig II>I
 f_AbSqlColumn__m_getColumnWhere_3__pSSS: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -1495,6 +1517,17 @@ f_AbSqlColumn__m_getColumnWhere_3__pSSS: ; jsig IIII>I
 .L26:
 .L20:
     mov rax, [rbp-48]
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L12
+.L27:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L12
     jmp .L13
@@ -1505,15 +1538,15 @@ f_AbSqlColumn__m_getColumnWhere_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L27:
+.L28:
     test rax, rax
-    jz .L28
+    jz .L29
     mov rax, [g_jexc]
-    mov [rbp-72], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1528,7 +1561,7 @@ f_AbSqlColumn__m_getColumnWhere_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L30
     push qword [rbp+40]
     call f_AbSqlColumn__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1549,23 +1582,9 @@ f_AbSqlColumn__m_getColumnWhere_3__pSSS: ; jsig IIII>I
     call f_AbSqlColumn__uget_METHOD_GET_COLUMN_WHERE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-.L29:
-    mov rax, [rbp-48]
-    jmp .ret
-.L28:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1576,6 +1595,20 @@ f_AbSqlColumn__m_getColumnWhere_3__pSSS: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L31:
+.L30:
+    mov rax, [rbp-48]
+    jmp .ret
+.L29:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    mov rax, 0
+    jmp .ret
+.L32:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -184,7 +184,7 @@ f_CustomUriTransformView__init_1: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setTransformInfoInterface_1__hO ; jsig II>I
+    call f_jm_setTransformInfoInterface_1__hO__xTransformInfoInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -199,7 +199,7 @@ f_CustomUriTransformView__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_TransformDocumentFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setTransformDocumentInterface_1__hU ; jsig II>I
+    call f_jm_setTransformDocumentInterface_1__hU__xTransformDocumentInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -277,7 +277,7 @@ f_CustomUriTransformView__m_getTransformInfoInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomUriTransformView__m_setTransformInfoInterface_1__pO: ; jsig II>I
+f_CustomUriTransformView__m_setTransformInfoInterface_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -308,7 +308,7 @@ f_CustomUriTransformView__m_getTransformDocumentInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomUriTransformView__m_setTransformDocumentInterface_1__pO: ; jsig II>I
+f_CustomUriTransformView__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -406,7 +406,7 @@ f_CustomUriTransformView__m_getDoc_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -437,7 +437,7 @@ f_CustomUriTransformView__m_getDoc_0: ; jsig I>I
 f_CustomUriTransformView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     push qword [rbp+16]
     call f_jm_getDoc_0 ; jsig I>I
@@ -480,6 +480,17 @@ f_CustomUriTransformView__m_view_0: ; jsig I>I
     jmp .L0
 .L3:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -490,15 +501,15 @@ f_CustomUriTransformView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -513,7 +524,7 @@ f_CustomUriTransformView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push qword [rbp+16]
     call f_CustomUriTransformView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -531,23 +542,9 @@ f_CustomUriTransformView__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
-    push qword [rbp-24]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -558,7 +555,10 @@ f_CustomUriTransformView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
-.L5:
+.L7:
+    push qword [rbp-32]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -569,6 +569,17 @@ f_CustomUriTransformView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

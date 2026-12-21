@@ -115,7 +115,7 @@ f_NoLicense__s_init_2__pOS: ; jsig II>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Globals__s_init_2__hOS ; jsig II>I
+    call f_Globals__s_init_2__hOS__xClassLoader_String ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

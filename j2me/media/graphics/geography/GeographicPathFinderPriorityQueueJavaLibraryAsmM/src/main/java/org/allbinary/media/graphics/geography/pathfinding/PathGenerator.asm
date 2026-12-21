@@ -143,7 +143,7 @@ f_PathGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PathGenerator__m_init_2__pOI: ; jsig III>I
+f_PathGenerator__m_init_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -158,7 +158,7 @@ f_PathGenerator__m_init_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathGenerator__m_getInstanceNoCache_3__pOOI: ; jsig IIII>I
+f_PathGenerator__m_getInstanceNoCache_3__pOOI__xBasicGeographicMap_PathFindingInfo_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -194,7 +194,7 @@ f_PathGenerator__m_getInstanceNoCache_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
+f_PathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -227,7 +227,7 @@ f_PathGenerator__m_createList_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathGenerator__m_create_3__pOOI: ; jsig IIII>I
+f_PathGenerator__m_create_3__pOOI__xBasicGeographicMap_PathFindingInfo_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -305,7 +305,7 @@ f_PathGenerator__m_create_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathGenerator__m_createN_4__pOOIO: ; jsig IIIII>I
+f_PathGenerator__m_createN_4__pOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -386,7 +386,7 @@ f_PathGenerator__m_createN_4__pOOIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathGenerator__m_isValid_2__pOO: ; jsig III>I
+f_PathGenerator__m_isValid_2__pOO__xBasicArrayList_GeographicMapCellHistory: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

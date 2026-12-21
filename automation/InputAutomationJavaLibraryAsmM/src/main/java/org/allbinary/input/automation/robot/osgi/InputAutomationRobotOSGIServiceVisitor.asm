@@ -135,7 +135,7 @@ f_InputAutomationRobotOSGIServiceVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
+f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -143,7 +143,7 @@ f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xOSGIServiceInterface ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -157,10 +157,10 @@ f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
 ; jstr 4532221ac64acce745a5 8 65 100 100 105 110 103 58 32
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
+f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO__xOSGIServiceInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -310,6 +310,17 @@ f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
     jmp .L0
 .L10:
     mov rax, 1
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -320,15 +331,15 @@ f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_InputAutomationRobotOSGIServiceVisitor__uget_logUtil ; jsig I>I
@@ -347,22 +358,9 @@ f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -373,6 +371,19 @@ f_InputAutomationRobotOSGIServiceVisitor__m_visit_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L14:
+    mov rax, 0
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

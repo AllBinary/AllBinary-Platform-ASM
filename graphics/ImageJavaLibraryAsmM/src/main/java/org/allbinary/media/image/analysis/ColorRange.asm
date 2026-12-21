@@ -315,7 +315,7 @@ f_ColorRange__m_setMaxBlue_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorRange__m_isInRange_1__pO: ; jsig II>I
+f_ColorRange__m_isInRange_1__pO__xColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

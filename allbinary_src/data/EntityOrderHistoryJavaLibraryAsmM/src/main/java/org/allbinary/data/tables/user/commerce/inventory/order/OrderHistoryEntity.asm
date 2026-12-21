@@ -159,7 +159,7 @@ f_OrderHistoryEntity__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 3c5a15524b0c048bcad7 16 67 111 109 109 97 110 100 32 70 97 105 108 101 100 58 32
-f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
+f_OrderHistoryEntity__m_insert_2__pSO__xString_Order: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 168
@@ -277,7 +277,7 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
 .L8:
     push qword [rbp-72]
     push qword [rbp-16]
-    call f_jm_getCost_1__hO ; jsig II>I
+    call f_jm_getCost_1__hO__xOrder ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -319,12 +319,12 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
     push rax
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xAbeClientInformationInterface_StoreFrontInterface ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_getTaxRate_2__hOO ; jsig III>I
+    call f_jm_getTaxRate_2__hOO__xStreetAddress_StoreFrontInterface ; jsig III>I
     add rsp, 24
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -408,7 +408,7 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
 .L17:
     push qword [rbp-112]
     push qword [rbp-104]
-    call f_jm_multiply_1__hO ; jsig II>I
+    call f_jm_multiply_1__hO__xFloat ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -687,7 +687,7 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
     call f_jm_getExpiration_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -726,7 +726,7 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1360,7 +1360,7 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
 .L84:
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_jm_insert_1__hO ; jsig II>I
+    call f_jm_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1499,7 +1499,7 @@ f_OrderHistoryEntity__m_insert_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistoryEntity__m_insert_1__pO: ; jsig II>I
+f_OrderHistoryEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1508,7 +1508,7 @@ f_OrderHistoryEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1781,7 +1781,7 @@ f_OrderHistoryEntity__m_setStatus_2__pSS: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_AbSqlBean__m_updateWhere_3__hSSO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1966,7 +1966,7 @@ f_OrderHistoryEntity__m_setPaymentMethod_2__pSS: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_AbSqlBean__m_updateWhere_3__hSSO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2059,7 +2059,7 @@ f_OrderHistoryEntity__m_setPaymentMethod_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistoryEntity__m_getStoreOrders_1__pO: ; jsig II>I
+f_OrderHistoryEntity__m_getStoreOrders_1__pO__xStoreFrontInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -2116,7 +2116,7 @@ f_OrderHistoryEntity__m_getStoreOrders_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -2191,7 +2191,7 @@ f_OrderHistoryEntity__m_getStoreOrders_1__pO: ; jsig II>I
     call f_Basket__new_0 ; jsig >I
     push rax
     push qword [rbp-64]
-    call f_OrderHistory__new_2 ; jsig II>I
+    call f_OrderHistory__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -2205,7 +2205,7 @@ f_OrderHistoryEntity__m_getStoreOrders_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xOrderHistory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2288,7 +2288,7 @@ f_OrderHistoryEntity__m_getOrders_1__pS: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -2363,7 +2363,7 @@ f_OrderHistoryEntity__m_getOrders_1__pS: ; jsig II>I
     call f_Basket__new_0 ; jsig >I
     push rax
     push qword [rbp-64]
-    call f_OrderHistory__new_2 ; jsig II>I
+    call f_OrderHistory__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -2377,7 +2377,7 @@ f_OrderHistoryEntity__m_getOrders_1__pS: ; jsig II>I
 .L10:
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xOrderHistory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2468,7 +2468,7 @@ f_OrderHistoryEntity__m_getOrders_3__pSSS: ; jsig IIII>I
     push rax
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_AbSqlBean__m_getRowsWhereBetween_4__hOSSS ; jsig IIIII>I
+    call f_AbSqlBean__m_getRowsWhereBetween_4__hOSSS__xHashMap_String_String_String ; jsig IIIII>I
     add rsp, 40
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2543,7 +2543,7 @@ f_OrderHistoryEntity__m_getOrders_3__pSSS: ; jsig IIII>I
     call f_Basket__new_0 ; jsig >I
     push rax
     push qword [rbp-80]
-    call f_OrderHistory__new_2 ; jsig II>I
+    call f_OrderHistory__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -2557,7 +2557,7 @@ f_OrderHistoryEntity__m_getOrders_3__pSSS: ; jsig IIII>I
 .L10:
     push qword [rbp-32]
     push qword [rbp-88]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xOrderHistory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2689,7 +2689,7 @@ f_OrderHistoryEntity__m_getOrders_2__pSS: ; jsig III>I
     call f_Basket__new_0 ; jsig >I
     push rax
     push qword [rbp-64]
-    call f_OrderHistory__new_2 ; jsig II>I
+    call f_OrderHistory__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -2703,7 +2703,7 @@ f_OrderHistoryEntity__m_getOrders_2__pSS: ; jsig III>I
 .L8:
     push qword [rbp-24]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xOrderHistory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2774,7 +2774,7 @@ f_OrderHistoryEntity__m_getOrder_1__pS: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRow_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -2800,7 +2800,7 @@ f_OrderHistoryEntity__m_getOrder_1__pS: ; jsig II>I
     call f_Basket__new_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_OrderHistory__new_2 ; jsig II>I
+    call f_OrderHistory__new_b_2 ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -4303,7 +4303,7 @@ f_OrderHistoryEntity__m_dropTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistoryEntity__m_update_2__pOO: ; jsig III>I
+f_OrderHistoryEntity__m_update_2__pOO__xHashMap_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4315,7 +4315,7 @@ f_OrderHistoryEntity__m_update_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_OrderHistoryEntity__u_updateWhere_2__hOO ; jsig III>I
+    call f_OrderHistoryEntity__u_updateWhere_2__hOO__xHashMap_HashMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

@@ -175,7 +175,7 @@ f_InventoryColumnUtil__s_getInstance_0: ; jsig >I
     ret
 ; jstr ea1d2fa6552b171e9de9 16 83 116 97 114 116 32 67 97 116 101 103 111 114 121 58 32
 ; jstr b1d13cd5d90ef3da65a2 11 103 101 116 75 101 121 119 111 114 100 115
-f_InventoryColumnUtil__m_getColumnWhereLike_3__pOSS: ; jsig IIII>I
+f_InventoryColumnUtil__m_getColumnWhereLike_3__pOSS__xInventoryEntity_String_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -353,7 +353,7 @@ f_InventoryColumnUtil__m_getColumnWhereLike_3__pOSS: ; jsig IIII>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xObject ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

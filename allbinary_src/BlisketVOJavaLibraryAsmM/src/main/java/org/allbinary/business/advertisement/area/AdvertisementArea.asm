@@ -368,7 +368,7 @@ f_AdvertisementArea__m_setDescription_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvertisementArea__m_setConstraints_1__pO: ; jsig II>I
+f_AdvertisementArea__m_setConstraints_1__pO__xAdvertisementAreaConstraintsInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -145,7 +145,7 @@ f_PlatformTextureBaseFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformTextureBaseFactory__m_load_6__pOIIOIZ: ; jsig IIIIIII>I
+f_PlatformTextureBaseFactory__m_load_6__pOIIOIZ__xGL10_int_int_Image_int_boolean: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

@@ -260,7 +260,7 @@ f_ScrollSelectionForm__initFields: ; jsig I>I
 f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 88
     call f_ScrollSelectionForm__clinit ; jsig >I
     mov rax, [rbp+56]
     mov [rbp-8], rax
@@ -297,10 +297,6 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     push qword [rbp-48]
     call f_ScrollSelectionForm__new_7 ; jsig IIIIIII>I
     add rsp, 56
-    jmp .ret
-    jmp .L3
-.L2:
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
     mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -308,10 +304,14 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L3
     jmp .L0
-.L4:
-    call f_LogUtil__s_getInstance_0 ; jsig >I
+.L3:
+    mov rax, [rbp-56]
+    jmp .ret
+    jmp .L4
+.L2:
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
     mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -322,13 +322,24 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     jz .L5
     jmp .L0
 .L5:
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    push qword [rbp-72]
     push qword [rbp-64]
-    push qword [rbp-56]
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
+    push qword [rbp-72]
     push qword [rbp-64]
-    push qword [rbp-56]
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
@@ -340,12 +351,23 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     jmp .L0
-.L6:
+.L7:
     call f_PaintableForm__s_getNullPaintableForm_0 ; jsig >I
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-80]
     jmp .ret
-.L3:
+.L4:
     jmp .L0
     jmp .L1
 .L0:
@@ -355,53 +377,18 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
-    test rax, rax
-    jz .L8
-    mov rax, [g_jexc]
-    mov [rbp-72], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
 .L9:
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-    push qword [rbp-64]
-    push qword [rbp-56]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    push qword [rbp-56]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-72]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-88], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -412,9 +399,8 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     mov rax, 0
     jmp .ret
 .L11:
-    call f_PaintableForm__s_getNullPaintableForm_0 ; jsig >I
-    jmp .ret
-.L8:
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -425,6 +411,42 @@ f_ScrollSelectionForm__s_createForm_6__pSAOIOO: ; jsig IIIIII>I
     mov rax, 0
     jmp .ret
 .L12:
+    push qword [rbp-72]
+    push qword [rbp-64]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    push qword [rbp-64]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-88]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    mov rax, 0
+    jmp .ret
+.L13:
+    call f_PaintableForm__s_getNullPaintableForm_0 ; jsig >I
+    jmp .ret
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
     mov rax, 0
     jmp .ret
     xor eax, eax

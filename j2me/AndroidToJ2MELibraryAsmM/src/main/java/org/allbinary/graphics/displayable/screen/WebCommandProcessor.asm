@@ -208,7 +208,7 @@ f_WebCommandProcessor__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr 2f87bba8eb4a1e523cce 7 112 114 111 99 101 115 115
-f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -277,7 +277,7 @@ f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
     call f_jm_removeAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_putExtra_2__hSO ; jsig III>I
+    call f_jm_putExtra_2__hSO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -304,7 +304,7 @@ f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
 .L5:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_startActivity_1__hO ; jsig II>I
+    call f_jm_startActivity_1__hO__xIntent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

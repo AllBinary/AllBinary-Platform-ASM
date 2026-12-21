@@ -142,7 +142,7 @@ f_AndroidImageUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidImageUtil__m_paintBitmap_3__pOOO: ; jsig IIII>I
+f_AndroidImageUtil__m_paintBitmap_3__pOOO__xBitmap_Bitmap_Paint: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -181,7 +181,7 @@ f_AndroidImageUtil__m_paintBitmap_3__pOOO: ; jsig IIII>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_setBitmap_1__hO ; jsig II>I
+    call f_jm_setBitmap_1__hO__xBitmap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -200,7 +200,7 @@ f_AndroidImageUtil__m_paintBitmap_3__pOOO: ; jsig IIII>I
     mov rax, __?float64?__(0.0)
     push rax
     push qword [rbp-24]
-    call f_jm_drawBitmap_4__hODDO ; jsig IIIII>I
+    call f_jm_drawBitmap_4__hODDO__xBitmap_float_float_Paint ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -219,7 +219,7 @@ f_AndroidImageUtil__m_paintBitmap_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidImageUtil__m_paint_3__pOOO: ; jsig IIII>I
+f_AndroidImageUtil__m_paint_3__pOOO__xImage_Image_Paint: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -275,7 +275,7 @@ f_AndroidImageUtil__m_paint_3__pOOO: ; jsig IIII>I
     mov rax, __?float64?__(0.0)
     push rax
     push qword [rbp-24]
-    call f_jm_drawBitmap_4__hUDDO ; jsig IIIII>I
+    call f_jm_drawBitmap_4__hUDDO__xBitmap_float_float_Paint ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -294,7 +294,7 @@ f_AndroidImageUtil__m_paint_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidImageUtil__m_rotate_4__pOOOO: ; jsig IIIII>I
+f_AndroidImageUtil__m_rotate_4__pOOOO__xImage_Image_Matrix_Paint: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -342,7 +342,7 @@ f_AndroidImageUtil__m_rotate_4__pOOOO: ; jsig IIIII>I
 .L1:
     push qword [rbp-48]
     push qword [rbp-24]
-    call f_jm_concat_1__hO ; jsig II>I
+    call f_jm_concat_1__hO__xMatrix ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -366,7 +366,7 @@ f_AndroidImageUtil__m_rotate_4__pOOOO: ; jsig IIIII>I
     mov rax, __?float64?__(0.0)
     push rax
     push qword [rbp-32]
-    call f_jm_drawBitmap_4__hUDDO ; jsig IIIII>I
+    call f_jm_drawBitmap_4__hUDDO__xBitmap_float_float_Paint ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

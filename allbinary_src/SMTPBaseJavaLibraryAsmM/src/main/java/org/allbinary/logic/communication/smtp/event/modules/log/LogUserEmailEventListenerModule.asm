@@ -122,7 +122,7 @@ f_LogUserEmailEventListenerModule__new_0: ; jsig >I
     ret
 ; jstr b03d614fbc870d8f64c7 56 76 111 103 103 105 110 103 32 69 109 97 105 108 69 118 101 110 116 32 45 32 84 101 109 112 111 114 97 114 121 32 76 105 115 116 101 110 101 114 32 102 111 114 32 100 101 98 117 103 103 105 110 103 46 10 10
 ; jstr 129d9d02e78c3248e1c8 18 111 110 69 109 97 105 108 83 101 110 100 82 101 113 117 101 115 116
-f_LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO: ; jsig II>I
+f_LogUserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

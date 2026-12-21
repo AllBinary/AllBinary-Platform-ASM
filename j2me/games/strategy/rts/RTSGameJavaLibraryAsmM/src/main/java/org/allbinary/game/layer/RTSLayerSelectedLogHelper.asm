@@ -209,7 +209,7 @@ f_RTSLayerSelectedLogHelper__s_getInstance_0: ; jsig >I
     ret
 ; jstr 18039b2621ea34e19401 4 32 45 62 32
 ; jstr bd1cc3f4aca809148359 44 115 101 108 101 99 116 101 100 58 32 115 101 116 67 108 111 115 101 115 116 71 101 111 103 114 97 112 104 105 99 77 97 112 67 101 108 108 72 105 115 116 111 114 121
-f_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: ; jsig III>I
+f_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -372,7 +372,7 @@ f_RTSLayerSelectedLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: ; jsig
     pop rbp
     ret
 ; jstr 7dc84bbc270db1d52002 17 115 101 108 101 99 116 101 100 58 32 116 114 97 99 107 84 111
-f_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: ; jsig IIIIII>I
+f_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -614,7 +614,7 @@ f_RTSLayerSelectedLogHelper__m_trackTo_5__pOOIIS: ; jsig IIIIII>I
 ; jstr bec195615dde74fc499f 16 32 109 111 118 101 109 101 110 116 65 110 103 108 101 58 32
 ; jstr 56fc017ad4d150fbeb2c 17 32 97 110 103 108 101 73 110 99 114 101 109 101 110 116 58 32
 ; jstr 2d783fecb51a16b30053 10 32 69 118 97 100 105 110 103 58 32
-f_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI: ; jsig IIIIIIIII>I
+f_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -998,7 +998,7 @@ f_RTSLayerSelectedLogHelper__m_turnTo_8__pOIIOIOZI: ; jsig IIIIIIIII>I
     pop rbp
     ret
 ; jstr 983aa5ec49f3967a74ad 27 32 115 116 101 101 114 105 110 103 32 45 32 100 111 110 101 32 109 111 118 105 110 103 32 48 44 48
-f_RTSLayerSelectedLogHelper__m_doneMoving_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1053,7 +1053,7 @@ f_RTSLayerSelectedLogHelper__m_doneMoving_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 7e88fa3d5512fce6f5a6 24 32 115 116 101 101 114 105 110 103 32 45 32 99 108 111 115 101 32 101 110 111 117 103 104
-f_RTSLayerSelectedLogHelper__m_closeEnough_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1108,7 +1108,7 @@ f_RTSLayerSelectedLogHelper__m_closeEnough_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr a54f7b4b40d2425a452d 28 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 76 101 102 116
-f_RTSLayerSelectedLogHelper__m_movingLeft_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1163,7 +1163,7 @@ f_RTSLayerSelectedLogHelper__m_movingLeft_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr a1ffffb3aa61fb2c4d92 29 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 82 105 103 104 116
-f_RTSLayerSelectedLogHelper__m_movingRight_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1218,7 +1218,7 @@ f_RTSLayerSelectedLogHelper__m_movingRight_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 873333e02c35e8b95694 26 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 85 112
-f_RTSLayerSelectedLogHelper__m_movingUp_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1273,7 +1273,7 @@ f_RTSLayerSelectedLogHelper__m_movingUp_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 51b09bd395c41f6a4f2b 28 32 115 116 101 101 114 105 110 103 32 45 32 97 108 108 111 119 32 109 111 118 105 110 103 68 111 119 110
-f_RTSLayerSelectedLogHelper__m_movingDown_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1328,7 +1328,7 @@ f_RTSLayerSelectedLogHelper__m_movingDown_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 466cade5b92aaddfddc6 96 32 115 116 101 101 114 105 110 103 32 45 32 99 111 114 114 101 99 116 32 97 110 103 108 101 44 32 98 117 116 32 109 111 118 101 109 101 110 116 32 110 111 116 32 110 101 101 100 101 100 32 102 111 114 32 99 117 114 114 101 110 116 32 100 101 108 116 97 115 32 115 111 32 114 101 115 101 116 105 110 103 32 109 111 118 101 109 101 110 116 32 97 110 103 108 101
-f_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1383,7 +1383,7 @@ f_RTSLayerSelectedLogHelper__m_currentMoveEnded_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr d2cabb2138c3c739e65f 17 32 115 116 101 101 114 105 110 103 32 45 32 101 118 97 100 101
-f_RTSLayerSelectedLogHelper__m_evade_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_evade_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1438,7 +1438,7 @@ f_RTSLayerSelectedLogHelper__m_evade_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr ff7e978dedf910c56801 25 32 115 116 101 101 114 105 110 103 32 45 32 114 111 116 97 116 105 110 103 32 108 101 102 116
-f_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1493,7 +1493,7 @@ f_RTSLayerSelectedLogHelper__m_rotateLeft_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr d820d0b09039a6674ea2 26 32 115 116 101 101 114 105 110 103 32 45 32 114 111 116 97 116 105 110 103 32 114 105 103 104 116
-f_RTSLayerSelectedLogHelper__m_rotateRight_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1548,7 +1548,7 @@ f_RTSLayerSelectedLogHelper__m_rotateRight_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 248ae37e2d4e7c4eb4e4 27 32 115 116 101 101 114 105 110 103 32 45 32 109 111 118 101 109 101 110 116 65 110 103 108 101 58 32
-f_RTSLayerSelectedLogHelper__m_handle_2__pOO: ; jsig III>I
+f_RTSLayerSelectedLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1629,7 +1629,7 @@ f_RTSLayerSelectedLogHelper__m_handle_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr 0ed61f6e0647fb8cf21d 25 32 115 116 101 101 114 105 110 103 32 45 32 68 111 32 110 111 116 32 114 111 116 97 116 101
-f_RTSLayerSelectedLogHelper__m_noRotation_1__pO: ; jsig II>I
+f_RTSLayerSelectedLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1685,7 +1685,7 @@ f_RTSLayerSelectedLogHelper__m_noRotation_1__pO: ; jsig II>I
     ret
 ; jstr 52346bfe7b4c3e310b0e 35 32 45 32 116 114 121 105 110 103 32 116 111 32 109 111 118 101 32 98 117 116 32 110 111 116 32 111 110 32 112 97 116 104 58 32
 ; jstr 735be1e9bbb4eb06d1e2 6 116 117 114 110 84 111
-f_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO: ; jsig IIIII>I
+f_RTSLayerSelectedLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

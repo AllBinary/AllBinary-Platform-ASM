@@ -162,7 +162,7 @@ f_PacePatrolAI__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PacePatrolAI__m_processAI_1__pO: ; jsig II>I
+f_PacePatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -800,7 +800,7 @@ f_PacePatrolAI__m_disable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PacePatrolAI__m_onEvent_1__pO: ; jsig II>I
+f_PacePatrolAI__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -831,7 +831,7 @@ f_PacePatrolAI__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PacePatrolAI__m_onMovement_1__pO: ; jsig II>I
+f_PacePatrolAI__m_onMovement_1__pO__xTrackingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

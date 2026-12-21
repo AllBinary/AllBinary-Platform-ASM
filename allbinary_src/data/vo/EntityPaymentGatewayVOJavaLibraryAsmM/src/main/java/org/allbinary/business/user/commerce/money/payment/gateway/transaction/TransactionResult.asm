@@ -128,7 +128,7 @@ f_TransactionResult__init_1: ; jsig II>I
     push qword [rbp-8]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -159,7 +159,7 @@ f_TransactionResult__init_1: ; jsig II>I
 .L5:
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_getTokens_1__hO ; jsig II>I
+    call f_jm_getTokens_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -176,7 +176,7 @@ f_TransactionResult__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_putAll_1__hO ; jsig II>I
+    call f_jm_putAll_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -971,7 +971,7 @@ f_TransactionResult__m_getValues_0: ; jsig I>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xObject ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

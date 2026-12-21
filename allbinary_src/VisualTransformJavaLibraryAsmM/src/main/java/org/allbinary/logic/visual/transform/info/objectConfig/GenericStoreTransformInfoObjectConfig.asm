@@ -325,7 +325,7 @@ f_GenericStoreTransformInfoObjectConfig__new_4: ; jsig IIII>I
 ; jstr bb0c080f92bd06498874 15 84 114 97 110 115 102 111 114 109 73 110 102 111 58 32
 ; jstr 8f267ee64c5212233401 12 78 111 32 79 119 110 101 114 33 63 35 64
 ; jstr 9589b49b5825ffb90d2a 10 103 101 110 101 114 97 116 101 40 41
-f_GenericStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
+f_GenericStoreTransformInfoObjectConfig__m_generate_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -470,7 +470,7 @@ f_GenericStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
     jmp .ret
 .L8:
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -486,7 +486,7 @@ f_GenericStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_createReplaceHashMap_2__hOS ; jsig III>I
+    call f_jm_createReplaceHashMap_2__hOS__xTransformInfoHttp_String ; jsig III>I
     add rsp, 24
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -502,7 +502,7 @@ f_GenericStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_generate_2__hSO ; jsig III>I
+    call f_jm_generate_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -512,7 +512,7 @@ f_GenericStoreTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS: ; jsig III>I
+f_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS__xTransformInfoHttp_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -537,7 +537,7 @@ f_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS: ; jsig I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_createHashMap_2__hOS ; jsig III>I
+    call f_jm_createHashMap_2__hOS__xTransformInfoHttp_String ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -648,7 +648,7 @@ f_GenericStoreTransformInfoObjectConfig__m_createReplaceHashMap_2__pOS: ; jsig I
     ret
 ; jstr a0108f803cec5440fd88 22 84 101 109 112 108 97 116 101 78 97 109 101 79 118 101 114 114 105 100 101 58 32
 ; jstr 9589b49b5825ffb90d2a 10 103 101 110 101 114 97 116 101 40 41
-f_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS: ; jsig III>I
+f_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS__xTransformInfoHttp_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -710,7 +710,7 @@ f_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -950,7 +950,7 @@ f_GenericStoreTransformInfoObjectConfig__m_createHashMap_2__pOS: ; jsig III>I
     ret
 ; jstr 4f4b33a74005914e5846 20 70 105 110 97 108 32 79 98 106 101 99 116 67 111 110 102 105 103 58 32
 ; jstr 9589b49b5825ffb90d2a 10 103 101 110 101 114 97 116 101 40 41
-f_GenericStoreTransformInfoObjectConfig__m_generate_2__pSO: ; jsig III>I
+f_GenericStoreTransformInfoObjectConfig__m_generate_2__pSO__xString_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1014,7 +1014,7 @@ f_GenericStoreTransformInfoObjectConfig__m_generate_2__pSO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I

@@ -177,7 +177,7 @@ f_ImageCompleteUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCompleteUtil__m_waitForImage_2__pOS: ; jsig III>I
+f_ImageCompleteUtil__m_waitForImage_2__pOS__xImage_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -228,7 +228,7 @@ f_ImageCompleteUtil__m_waitForImage_2__pOS: ; jsig III>I
     pop rbp
     ret
 ; jstr 01e42fd499d2d745b5cc 90 105 115 82 101 97 100 121 58 32 84 105 109 101 111 117 116 32 87 97 105 116 105 110 103 32 111 114 32 71 97 109 101 72 116 109 108 72 97 115 76 111 97 100 101 100 82 101 115 111 117 114 99 101 115 80 114 111 99 101 115 115 111 114 32 100 111 101 115 32 110 111 116 32 104 97 118 101 32 116 104 105 115 32 73 109 97 103 101 58 32
-f_ImageCompleteUtil__m_isReady_3__pOSO: ; jsig IIII>I
+f_ImageCompleteUtil__m_isReady_3__pOSO__xImage_String_TimeDelayHelper: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -329,7 +329,7 @@ f_ImageCompleteUtil__m_isReady_3__pOSO: ; jsig IIII>I
     pop rbp
     ret
 ; jstr aa0d66a9c9ecbb820c29 90 119 97 105 116 70 111 114 58 32 84 105 109 101 111 117 116 32 87 97 105 116 105 110 103 32 111 114 32 71 97 109 101 72 116 109 108 72 97 115 76 111 97 100 101 100 82 101 115 111 117 114 99 101 115 80 114 111 99 101 115 115 111 114 32 100 111 101 115 32 110 111 116 32 104 97 118 101 32 116 104 105 115 32 73 109 97 103 101 58 32
-f_ImageCompleteUtil__m_waitForATime_3__pOSO: ; jsig IIII>I
+f_ImageCompleteUtil__m_waitForATime_3__pOSO__xImage_String_TimeDelayHelper: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -476,7 +476,7 @@ f_ImageCompleteUtil__m_waitForAll_0: ; jsig I>I
     call f_HashtableUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getKeysAsArray_1__hO ; jsig II>I
+    call f_jm_getKeysAsArray_1__hO__xHashtable ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]

@@ -107,6 +107,8 @@ f_TouchButtonAndroidResources__m_init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
+    mov qword [rbp-24], 0
+    mov qword [rbp-32], 0
     call f_ResourceUtil__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -199,6 +201,15 @@ f_TouchButtonAndroidResources__m_init_0: ; jsig I>I
     call f_jr_aset ; jsig III>I
     add rsp, 24
     pop rax
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-24]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-24], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -216,6 +227,15 @@ f_TouchButtonAndroidResources__m_init_0: ; jsig I>I
     push rax
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-32]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -460,7 +480,7 @@ f_TouchButtonAndroidResources__m_init_0: ; jsig I>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addResource_2__hSU ; jsig III>I
+    call f_jm_addResource_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -718,7 +738,7 @@ f_TouchButtonAndroidResources__m_init_0: ; jsig I>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addResource_2__hSU ; jsig III>I
+    call f_jm_addResource_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -745,6 +765,14 @@ f_TouchButtonAndroidResources__m_init_0: ; jsig I>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-24]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    push qword [rbp-32]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

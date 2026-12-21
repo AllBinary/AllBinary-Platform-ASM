@@ -174,7 +174,7 @@ f_OpenGLImageSpecificFactory__s_getInstance_0: ; jsig >I
     ret
 ; jstr 3cf6b729d2f169c0714a 24 83 101 108 101 99 116 101 100 32 73 109 97 103 101 32 70 97 99 116 111 114 121 58 32
 ; jstr c37b5579ce46b0fb6bf9 15 115 101 116 73 109 97 103 101 70 97 99 116 111 114 121
-f_OpenGLImageSpecificFactory__m_setImageFactory_1__pO: ; jsig II>I
+f_OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

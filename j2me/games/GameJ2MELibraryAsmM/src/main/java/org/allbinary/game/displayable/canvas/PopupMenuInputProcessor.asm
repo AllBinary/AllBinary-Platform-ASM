@@ -252,7 +252,7 @@ f_PopupMenuInputProcessor__m_processInput_1__pI: ; jsig II>I
 f_PopupMenuInputProcessor__m_processInputList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 80
 .L1:
     push qword [rbp+16]
     call f_jm_processMotionInputs_0 ; jsig I>I
@@ -432,12 +432,34 @@ f_PopupMenuInputProcessor__m_processInputList_0: ; jsig I>I
     test rax, rax
     jz .L16
     mov rax, 1
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    jmp .L0
+.L17:
+    mov rax, [rbp-64]
     jmp .ret
-    jmp .L17
+    jmp .L18
 .L16:
     mov rax, -1
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-72]
     jmp .ret
-.L17:
+.L18:
     jmp .L0
     jmp .L1
 .L0:
@@ -447,15 +469,15 @@ f_PopupMenuInputProcessor__m_processInputList_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L20
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L18:
+.L20:
     test rax, rax
-    jz .L19
+    jz .L21
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_PopupMenuInputProcessor__uget_logUtil ; jsig I>I
@@ -474,7 +496,7 @@ f_PopupMenuInputProcessor__m_processInputList_0: ; jsig I>I
     call f_jgetf_PROCESS_INPUT ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -483,23 +505,23 @@ f_PopupMenuInputProcessor__m_processInputList_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L22
     mov rax, 0
     jmp .ret
-.L20:
+.L22:
     mov rax, -1
     jmp .ret
-.L19:
+.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L23
     mov rax, 0
     jmp .ret
-.L21:
+.L23:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -181,7 +181,7 @@ f_ImageFactory__m_createImage_3__pSII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageFactory__m_createImageFromInputStream_2__pOO: ; jsig III>I
+f_ImageFactory__m_createImageFromInputStream_2__pOO__xAny_InputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -190,7 +190,7 @@ f_ImageFactory__m_createImageFromInputStream_2__pOO: ; jsig III>I
     mov rax, [rbp+16]
     mov [rbp-16], rax
     push qword [rbp-16]
-    call f_Image__s_createImageFromInputStream_1__hO ; jsig I>I
+    call f_Image__s_createImageFromInputStream_1__hO__xInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -212,14 +212,14 @@ f_ImageFactory__m_createImageFromInputStream_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageFactory__m_createImageFromInputStream_1__pO: ; jsig II>I
+f_ImageFactory__m_createImageFromInputStream_1__pO__xInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_Image__s_createImageFromInputStream_1__hO ; jsig I>I
+    call f_Image__s_createImageFromInputStream_1__hO__xInputStream ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

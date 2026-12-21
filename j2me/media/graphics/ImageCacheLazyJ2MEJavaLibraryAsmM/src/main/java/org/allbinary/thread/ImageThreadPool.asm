@@ -182,7 +182,7 @@ f_ImageThreadPool__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageThreadPool__m_runTask_1__pO: ; jsig II>I
+f_ImageThreadPool__m_runTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -190,7 +190,7 @@ f_ImageThreadPool__m_runTask_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ThreadPool__m_runTask_1__hO ; jsig II>I
+    call f_ThreadPool__m_runTask_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -209,7 +209,7 @@ f_ImageThreadPool__m_runTask_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageThreadPool__m_startTask_1__pO: ; jsig II>I
+f_ImageThreadPool__m_startTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -222,7 +222,7 @@ f_ImageThreadPool__m_startTask_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageThreadPool__m_completedTask_1__pO: ; jsig II>I
+f_ImageThreadPool__m_completedTask_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

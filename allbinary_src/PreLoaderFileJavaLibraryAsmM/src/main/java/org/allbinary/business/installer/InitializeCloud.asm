@@ -193,7 +193,7 @@ f_InitializeCloud__new_0: ; jsig >I
 f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 144
+    sub rsp, 152
     mov rax, [rbp+48]
     mov [rbp-8], rax
     mov rax, [rbp+40]
@@ -348,7 +348,7 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     jmp .L0
 .L10:
     push qword [rbp-56]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -364,7 +364,7 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     push rax
     push qword [rbp-72]
     push 1
-    call f_jm_search_2__hOZ ; jsig III>I
+    call f_jm_search_2__hOZ__xAbFile_boolean ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -656,7 +656,7 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_copyToCloud_6__hOOOSZZ ; jsig IIIIIII>I
+    call f_jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -707,6 +707,17 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
 .L34:
 .L2:
     mov rax, 1
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    jmp .L0
+.L35:
+    mov rax, [rbp-144]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -717,15 +728,15 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L35:
+.L36:
     test rax, rax
-    jz .L36
+    jz .L37
     mov rax, [g_jexc]
-    mov [rbp-144], rax
+    mov [rbp-152], rax
     mov qword [g_jexc], 0
     push qword [rbp+56]
     call f_InitializeCloud__uget_logUtil ; jsig I>I
@@ -742,22 +753,9 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-144]
+    push qword [rbp-152]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
-    mov rax, 0
-    jmp .ret
-.L37:
-    mov rax, 0
-    jmp .ret
-.L36:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -768,6 +766,19 @@ f_InitializeCloud__m_initialize_5__pSZZII: ; jsig IIIIII>I
     mov rax, 0
     jmp .ret
 .L38:
+    mov rax, 0
+    jmp .ret
+.L37:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L39
+    mov rax, 0
+    jmp .ret
+.L39:
     mov rax, 0
     jmp .ret
     xor eax, eax

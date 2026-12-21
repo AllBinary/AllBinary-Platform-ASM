@@ -197,7 +197,7 @@ f_ImageJ2SERotationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI: ; jsig III>I
+f_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -226,7 +226,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI: ; jsig III>I
     divsd xmm0, xmm1
     movq rax, xmm0
     push rax
-    call f_jm_getRotatedImageRadians_2__hOD ; jsig III>I
+    call f_jm_getRotatedImageRadians_2__hOD__xImage_double ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -236,7 +236,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImage_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD: ; jsig III>I
+f_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD__xImage_double: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -258,7 +258,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD: ; jsig III>I
     call f_jm_getHeight_1__hN ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_create_2__hUU ; jsig III>I
+    call f_jm_create_2__hII ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -279,7 +279,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_drawRotatedImageRadians_4__hOOUD ; jsig IIIII>I
+    call f_jm_drawRotatedImageRadians_4__hOOUD__xImage_BufferedImage_Graphics2D_double ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -289,7 +289,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImageRadians_2__pOD: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD: ; jsig IIIII>I
+f_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD__xImage_BufferedImage_Graphics2D_double: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -321,7 +321,7 @@ f_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD: ; jsig IIIII>I
     call f_jidiv ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_rotate_3__hDUU ; jsig IIII>I
+    call f_jm_rotate_3__hDII ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -348,7 +348,7 @@ f_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD: ; jsig IIIII>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hOIIUUN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hOIIIIN ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -382,7 +382,7 @@ f_ImageJ2SERotationUtil__m_drawRotatedImageRadians_4__pOOOD: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
+f_ImageJ2SERotationUtil__m_rotateImage_3__pOOI__xImage_BufferedImage_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -472,7 +472,7 @@ f_ImageJ2SERotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     divsd xmm0, xmm1
     movq rax, xmm0
     push rax
-    call f_jm_drawRotatedImageRadians_4__hOOOD ; jsig IIIII>I
+    call f_jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -482,7 +482,7 @@ f_ImageJ2SERotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI: ; jsig IIII>I
+f_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI__xImage_BufferedImage_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -529,7 +529,7 @@ f_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI: ; jsig IIII>I
     divsd xmm0, xmm1
     movq rax, xmm0
     push rax
-    call f_jm_drawRotatedImageRadians_4__hOOOD ; jsig IIIII>I
+    call f_jm_drawRotatedImageRadians_4__hOOOD__xImage_BufferedImage_Graphics2D_double ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0
@@ -539,7 +539,7 @@ f_ImageJ2SERotationUtil__m_createRotatedImage_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII: ; jsig IIII>I
+f_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII__xImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -644,7 +644,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-72]
-    call f_jm_getRotatedImageRadians_2__hOD ; jsig III>I
+    call f_jm_getRotatedImageRadians_2__hOD__xImage_double ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_aset ; jsig III>I
@@ -679,7 +679,7 @@ f_ImageJ2SERotationUtil__m_getRotatedImages_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2SERotationUtil__m_createSpriteImage_1__pA: ; jsig II>I
+f_ImageJ2SERotationUtil__m_createSpriteImage_1__pA__xBufferedImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -771,7 +771,7 @@ f_ImageJ2SERotationUtil__m_createSpriteImage_1__pA: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_create_2__hUU ; jsig III>I
+    call f_jm_create_2__hII ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -921,7 +921,7 @@ f_ImageJ2SERotationUtil__m_createSpriteImage_1__pA: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hOUUUUN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hOIIIIN ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0

@@ -104,7 +104,7 @@ f_MachineAccessControlAddress__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MachineAccessControlAddress__m_compareTo_1__pO: ; jsig II>I
+f_MachineAccessControlAddress__m_compareTo_1__pO__xHardwareComponentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

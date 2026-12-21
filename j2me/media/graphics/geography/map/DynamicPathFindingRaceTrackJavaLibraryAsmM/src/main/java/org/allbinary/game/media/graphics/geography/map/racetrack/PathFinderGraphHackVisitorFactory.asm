@@ -127,7 +127,7 @@ f_PathFinderGraphHackVisitorFactory__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitorFactory__m_getInstance_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitorFactory__m_getInstance_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

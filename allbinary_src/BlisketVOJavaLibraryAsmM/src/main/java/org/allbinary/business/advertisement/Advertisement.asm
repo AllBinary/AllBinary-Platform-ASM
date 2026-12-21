@@ -309,7 +309,7 @@ f_Advertisement__m_getListPrice_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisement__m_setListPrice_1__pO: ; jsig II>I
+f_Advertisement__m_setListPrice_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -340,7 +340,7 @@ f_Advertisement__m_getOurPrice_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisement__m_setOurPrice_1__pO: ; jsig II>I
+f_Advertisement__m_setOurPrice_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -402,7 +402,7 @@ f_Advertisement__m_getImage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisement__m_setImage_1__pO: ; jsig II>I
+f_Advertisement__m_setImage_1__pO__xAdvertisementImageInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -433,7 +433,7 @@ f_Advertisement__m_getProduct_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisement__m_setProduct_1__pO: ; jsig II>I
+f_Advertisement__m_setProduct_1__pO__xAdvertisementProductInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -464,7 +464,7 @@ f_Advertisement__m_getThumbnail_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Advertisement__m_setThumbnail_1__pO: ; jsig II>I
+f_Advertisement__m_setThumbnail_1__pO__xAdvertisementThumbnailInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -187,10 +187,10 @@ f_PaymentGatewayView__m_toHashMap_0: ; jsig I>I
     ret
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
+f_PaymentGatewayView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -279,7 +279,7 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -292,6 +292,17 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L0
 .L6:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -302,15 +313,15 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -325,7 +336,7 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push qword [rbp+24]
     call f_PaymentGatewayView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -343,23 +354,9 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
-    push qword [rbp-32]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -370,7 +367,10 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L11:
-.L8:
+.L10:
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -381,6 +381,17 @@ f_PaymentGatewayView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L12:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    mov rax, 0
+    jmp .ret
+.L13:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -554,7 +554,7 @@ f_AndroidHardware__m_get_1__pS: ; jsig II>I
     call f_UnknownHardware__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xUnknownHardware ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -744,7 +744,7 @@ f_AndroidHardware__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidHardware__m_compareTo_1__pO: ; jsig II>I
+f_AndroidHardware__m_compareTo_1__pO__xHardwareInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -759,7 +759,7 @@ f_AndroidHardware__m_compareTo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidHardware__m_difference_1__pO: ; jsig II>I
+f_AndroidHardware__m_difference_1__pO__xHardwareInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

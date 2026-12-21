@@ -176,7 +176,7 @@ f_TsUtil__m_intBitsToFloat_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_hashCode_1__pO: ; jsig II>I
+f_TsUtil__m_hashCode_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -193,7 +193,7 @@ f_TsUtil__m_hashCode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_waitFor_2__pOL: ; jsig III>I
+f_TsUtil__m_waitFor_2__pOL__xAny_long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

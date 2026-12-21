@@ -162,10 +162,10 @@ f_NewWorkFlowFactory__new_0: ; jsig >I
 ; jstr a9d13ba130eb6e274e23 29 106 97 118 97 120 46 115 101 114 118 108 101 116 46 106 115 112 46 80 97 103 101 67 111 110 116 101 120 116
 ; jstr b3129053d04de2888399 20 103 101 116 73 110 115 116 97 110 99 101 40 72 97 115 104 77 97 112 41
 ; jstr b3129053d04de2888399 20 103 101 116 73 110 115 116 97 110 99 101 40 72 97 115 104 77 97 112 41
-f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_NewWorkFlowFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_HashMap_PageContext: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -217,7 +217,7 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-48]
     push 0
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
@@ -241,7 +241,7 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getClass_2__hOS ; jsig III>I
+    call f_jm_getClass_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_aset ; jsig III>I
@@ -289,7 +289,7 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-32]
     push qword [rbp-48]
     push qword [rbp-40]
-    call f_jm_getInstance_4__hOSAA ; jsig IIIII>I
+    call f_jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA ; jsig IIIII>I
     add rsp, 40
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -304,6 +304,17 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     push qword [rbp-56]
     call f_WorkFlowWrapper__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -314,15 +325,15 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -337,36 +348,9 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp+40]
-    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-72]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+40]
-    call f_jlit_b3129053d04de2888399 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -377,10 +361,23 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L14:
-.L12:
-    push qword [rbp-64]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+40]
+    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-80]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+40]
+    call f_jlit_b3129053d04de2888399 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -391,23 +388,37 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L15:
-    jmp .L16
-.L11:
+.L13:
+    push qword [rbp-72]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
+    jmp .L17
+.L12:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L18:
     test rax, rax
-    jz .L18
+    jz .L19
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -422,36 +433,9 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L20
-    mov rax, 0
-    jmp .ret
-.L20:
-    push qword [rbp+40]
-    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-72]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+40]
-    call f_jlit_b3129053d04de2888399 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -462,10 +446,23 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L21:
-.L19:
-    push qword [rbp-64]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+40]
+    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-80]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+40]
+    call f_jlit_b3129053d04de2888399 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -476,8 +473,10 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L22:
-.L18:
-.L16:
+.L20:
+    push qword [rbp-72]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -488,6 +487,18 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L23:
+.L19:
+.L17:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L24
+    mov rax, 0
+    jmp .ret
+.L24:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -496,10 +507,10 @@ f_NewWorkFlowFactory__m_getInstance_3__pOOO: ; jsig IIII>I
     pop rbp
     ret
 ; jstr c88c4131819340f7fabb 21 78 111 32 87 111 114 107 70 108 111 119 32 67 108 97 115 115 78 97 109 101
-f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
+f_NewWorkFlowFactory__m_getInstance_2__pOS__xAbeClientInformationInterface_String: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -567,8 +578,19 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     push qword [rbp-32]
     call f_WorkFlowWrapper__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
-    jmp .L6
+    jmp .L7
 .L4:
     call f_jlit_c88c4131819340f7fabb ; jsig >I
     push rax
@@ -586,10 +608,10 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     jmp .L0
+.L8:
 .L7:
-.L6:
     jmp .L0
     jmp .L1
 .L0:
@@ -599,15 +621,15 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -622,35 +644,9 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp+32]
-    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    push qword [rbp-48]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -661,10 +657,22 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L12:
-.L10:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+32]
+    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    push qword [rbp-56]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -675,23 +683,37 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L13:
-    jmp .L14
-.L9:
+.L11:
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
+    jmp .L15
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L15:
+.L16:
     test rax, rax
-    jz .L16
+    jz .L17
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -706,35 +728,9 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    push qword [rbp+32]
-    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    push qword [rbp-48]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -745,10 +741,22 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L19:
-.L17:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
+    push qword [rbp+32]
+    call f_NewWorkFlowFactory__uget_logUtil ; jsig I>I
     add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    push qword [rbp-56]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -759,8 +767,10 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L20:
-.L16:
-.L14:
+.L18:
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -771,6 +781,18 @@ f_NewWorkFlowFactory__m_getInstance_2__pOS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L21:
+.L17:
+.L15:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    mov rax, 0
+    jmp .ret
+.L22:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -127,7 +127,7 @@ f_PathFindingNodeCostInfoFactory__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL: ; jsig IIIIII>I
+f_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition_long_long: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -165,7 +165,7 @@ f_PathFindingNodeCostInfoFactory__m_create_5__pOOOLL: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL: ; jsig IIIII>I
+f_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -312,7 +312,7 @@ f_PathFindingNodeCostInfoFactory__m_getInstance_4__pOOLL: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingNodeCostInfoFactory__m_getInstance_2__pOO: ; jsig III>I
+f_PathFindingNodeCostInfoFactory__m_getInstance_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -345,7 +345,7 @@ f_PathFindingNodeCostInfoFactory__m_getInstance_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO: ; jsig IIII>I
+f_PathFindingNodeCostInfoFactory__m_getTotalCost_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_GeographicMapCellPosition: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

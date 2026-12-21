@@ -103,7 +103,7 @@ f_ContextConfigurationView__init_1: ; jsig II>I
     call f_EmailServerConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -138,7 +138,7 @@ f_ContextConfigurationView__init_1: ; jsig II>I
     call f_jm_getEmailConfigurationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setEmailServerConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -266,7 +266,7 @@ f_ContextConfigurationView__m_getContextConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ContextConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+f_ContextConfigurationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -298,7 +298,7 @@ f_ContextConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jm_getEmailServerConfigurationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_EmailServerConfigurationView__new_1 ; jsig I>I
+    call f_EmailServerConfigurationView__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -314,10 +314,10 @@ f_ContextConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -172,21 +172,18 @@ f_InputAutomationModuleBundleActivator__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 1b3f3ee11f1066eb0f3c 48 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110 77 111 100 117 108 101 67 104 97 110 103 101 76 105 115 116 101 110 101 114
 ; jstr 34634decd1a9b62ea302 31 78 111 32 83 101 114 118 105 99 101 32 70 111 114 32 83 101 114 118 105 99 101 82 101 102 101 114 101 110 99 101
 ; jstr ac14788457979a8aced0 21 78 111 32 83 101 114 118 105 99 101 82 101 102 101 114 101 110 99 101 58 32
-; jstr 1b3f3ee11f1066eb0f3c 48 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110 77 111 100 117 108 101 67 104 97 110 103 101 76 105 115 116 101 110 101 114
 ; jstr 50cd1bddc3a704b61812 10 97 100 100 77 111 100 117 108 101 115
-f_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleChangeListener_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_jlit_1b3f3ee11f1066eb0f3c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationConfigurationModuleChangeListener
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -217,7 +214,7 @@ f_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleC
     jz .L1
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getService_1__hO ; jsig II>I
+    call f_jm_getService_1__hO__xServiceReference ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -274,9 +271,8 @@ f_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleC
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_1b3f3ee11f1066eb0f3c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationConfigurationModuleChangeListener
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -315,7 +311,7 @@ f_InputAutomationModuleBundleActivator__m_getInputAutomationConfigurationModuleC
     ret
 ; jstr 50cd1bddc3a704b61812 10 97 100 100 77 111 100 117 108 101 115
 ; jstr 50cd1bddc3a704b61812 10 97 100 100 77 111 100 117 108 101 115
-f_InputAutomationModuleBundleActivator__m_addModules_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_addModules_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -352,7 +348,7 @@ f_InputAutomationModuleBundleActivator__m_addModules_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getInputAutomationConfigurationModuleChangeListener_1__hO ; jsig II>I
+    call f_jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -435,7 +431,7 @@ f_InputAutomationModuleBundleActivator__m_addModules_1__pO: ; jsig II>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_onAdd_1__hO ; jsig II>I
+    call f_jm_onAdd_1__hO__xInputAutomationConfigurationModuleChangeEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -524,8 +520,7 @@ f_InputAutomationModuleBundleActivator__m_addModules_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 19a3e0313bafdc4fca28 37 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 83 101 114 118 105 99 101 73 110 116 101 114 102 97 99 101
-f_InputAutomationModuleBundleActivator__m_registerAsService_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_registerAsService_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -536,9 +531,8 @@ f_InputAutomationModuleBundleActivator__m_registerAsService_1__pO: ; jsig II>I
     call f_InputAutomationModuleBundleActivator__u_getServiceFactory_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_19a3e0313bafdc4fca28 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationModuleServiceInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -565,7 +559,7 @@ f_InputAutomationModuleBundleActivator__m_registerAsService_1__pO: ; jsig II>I
     ret
 ; jstr e05b0ca995c9f522e82c 13 114 101 109 111 118 101 77 111 100 117 108 101 115
 ; jstr e05b0ca995c9f522e82c 13 114 101 109 111 118 101 77 111 100 117 108 101 115
-f_InputAutomationModuleBundleActivator__m_removeModules_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_removeModules_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -602,7 +596,7 @@ f_InputAutomationModuleBundleActivator__m_removeModules_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getInputAutomationConfigurationModuleChangeListener_1__hO ; jsig II>I
+    call f_jm_getInputAutomationConfigurationModuleChangeListener_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -685,7 +679,7 @@ f_InputAutomationModuleBundleActivator__m_removeModules_1__pO: ; jsig II>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_onRemove_1__hO ; jsig II>I
+    call f_jm_onRemove_1__hO__xInputAutomationConfigurationModuleChangeEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -774,7 +768,7 @@ f_InputAutomationModuleBundleActivator__m_removeModules_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleBundleActivator__m_start_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_start_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -813,7 +807,7 @@ f_InputAutomationModuleBundleActivator__m_start_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_addModules_1__hO ; jsig II>I
+    call f_jm_addModules_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -827,7 +821,7 @@ f_InputAutomationModuleBundleActivator__m_start_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_registerAsService_1__hO ; jsig II>I
+    call f_jm_registerAsService_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -847,7 +841,7 @@ f_InputAutomationModuleBundleActivator__m_start_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr b907083bd5ad1fd2061c 4 115 116 111 112
-f_InputAutomationModuleBundleActivator__m_stop_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_stop_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -884,7 +878,7 @@ f_InputAutomationModuleBundleActivator__m_stop_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_removeModules_1__hO ; jsig II>I
+    call f_jm_removeModules_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -917,7 +911,7 @@ f_InputAutomationModuleBundleActivator__m_getInputAutomationModuleInterface_0: ;
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_setInputAutomationModuleInterface_1__pA__xInputAutomationModuleFactoryInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -948,7 +942,7 @@ f_InputAutomationModuleBundleActivator__m_getServiceFactory_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO: ; jsig II>I
+f_InputAutomationModuleBundleActivator__m_setServiceFactory_1__pO__xServiceFactory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

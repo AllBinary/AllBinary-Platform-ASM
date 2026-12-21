@@ -41,9 +41,6 @@ f_ColorCacheFactory__sset_cacheInterface: ; jsig I>I
     pop rbp
     ret
 ; jstr f42c51e765af93c8e3bc 12 83 116 97 116 105 99 32 66 108 111 99 107
-; jstr fab3c2445f7d7ce45583 17 67 111 108 111 114 67 97 99 104 101 70 97 99 116 111 114 121
-; jstr fab3c2445f7d7ce45583 17 67 111 108 111 114 67 97 99 104 101 70 97 99 116 111 114 121
-; jstr fab3c2445f7d7ce45583 17 67 111 108 111 114 67 97 99 104 101 70 97 99 116 111 114 121
 f_ColorCacheFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
@@ -96,13 +93,12 @@ f_ColorCacheFactory__clinit: ; jsig >I
     call f_jgetf_START ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_fab3c2445f7d7ce45583 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_ColorCacheFactory
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_putF_3__hSUS ; jsig IIII>I
+    call f_jm_putF_3__hSUS__xString_Class_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -144,13 +140,12 @@ f_ColorCacheFactory__clinit: ; jsig >I
     call f_jgetf_END ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_fab3c2445f7d7ce45583 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_ColorCacheFactory
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_putF_3__hSUS ; jsig IIII>I
+    call f_jm_putF_3__hSUS__xString_Class_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -185,9 +180,8 @@ f_ColorCacheFactory__clinit: ; jsig >I
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_fab3c2445f7d7ce45583 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_ColorCacheFactory
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]

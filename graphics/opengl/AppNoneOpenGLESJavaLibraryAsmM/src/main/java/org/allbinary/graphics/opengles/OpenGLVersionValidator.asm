@@ -184,7 +184,7 @@ f_OpenGLVersionValidator__m_isAvailable_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLVersionValidator__m_setShaderComposite_2__pOO: ; jsig III>I
+f_OpenGLVersionValidator__m_setShaderComposite_2__pOO__xShaderComposite_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

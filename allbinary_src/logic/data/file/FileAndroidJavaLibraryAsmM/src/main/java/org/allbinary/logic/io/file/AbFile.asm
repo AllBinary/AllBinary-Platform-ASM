@@ -681,7 +681,7 @@ f_AbFile__m_list_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFile__m_listWithFilter_1__pO: ; jsig II>I
+f_AbFile__m_listWithFilter_1__pO__xFilenameFilter: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -692,7 +692,7 @@ f_AbFile__m_listWithFilter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_list_1__hO ; jsig II>I
+    call f_jm_list_1__hO__xFilenameFilter ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -719,7 +719,7 @@ f_AbFile__m_listFiles_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFile__m_listFilesFileNameFilter_1__pO: ; jsig II>I
+f_AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -730,7 +730,7 @@ f_AbFile__m_listFilesFileNameFilter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_listFiles_1__hO ; jsig II>I
+    call f_jm_listFiles_1__hO__xFilenameFilter ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -740,7 +740,7 @@ f_AbFile__m_listFilesFileNameFilter_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFile__m_listFilesFileFilter_1__pO: ; jsig II>I
+f_AbFile__m_listFilesFileFilter_1__pO__xFileFilter: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -751,7 +751,7 @@ f_AbFile__m_listFilesFileFilter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_listFiles_1__hO ; jsig II>I
+    call f_jm_listFiles_1__hO__xFileFilter ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -795,7 +795,7 @@ f_AbFile__m_mkdirs_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFile__m_renameTo_1__pO: ; jsig II>I
+f_AbFile__m_renameTo_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -809,7 +809,7 @@ f_AbFile__m_renameTo_1__pO: ; jsig II>I
     call f_jm_getFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_renameTo_1__hO ; jsig II>I
+    call f_jm_renameTo_1__hO__xFile ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -857,7 +857,7 @@ f_AbFile__m_setReadOnly_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFile__m_compareTo_1__pO: ; jsig II>I
+f_AbFile__m_compareTo_1__pO__xFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -868,7 +868,7 @@ f_AbFile__m_compareTo_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_compareTo_1__hO ; jsig II>I
+    call f_jm_compareTo_1__hO__xFile ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -878,7 +878,7 @@ f_AbFile__m_compareTo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFile__m_equals_1__pO: ; jsig II>I
+f_AbFile__m_equals_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

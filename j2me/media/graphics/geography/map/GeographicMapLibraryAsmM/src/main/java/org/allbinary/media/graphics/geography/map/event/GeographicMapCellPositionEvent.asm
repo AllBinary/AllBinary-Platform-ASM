@@ -135,7 +135,7 @@ f_GeographicMapCellPositionEvent__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionEvent__m_init_1__pO: ; jsig II>I
+f_GeographicMapCellPositionEvent__m_init_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -162,7 +162,7 @@ f_GeographicMapCellPositionEvent__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO: ; jsig II>I
+f_GeographicMapCellPositionEvent__m_setGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

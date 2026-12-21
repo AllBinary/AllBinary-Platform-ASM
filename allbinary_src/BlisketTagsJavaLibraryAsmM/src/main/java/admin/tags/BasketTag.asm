@@ -159,7 +159,7 @@ f_BasketTag__m_setStoreName_1__pS: ; jsig II>I
 f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     call f_BasketHelperFactory__new_0 ; jsig >I
     push rax
@@ -184,7 +184,7 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_e42e3aafde928cb1b1c0 ; jsig >I
@@ -223,6 +223,17 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -233,17 +244,17 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -252,27 +263,27 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
+.L8:
+    jmp .L9
 .L7:
-    jmp .L8
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -287,7 +298,7 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push qword [rbp+16]
     call f_BasketTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -305,24 +316,9 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L11:
-    mov rax, 1
-    jmp .ret
-.L10:
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -333,6 +329,21 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    mov rax, 1
+    jmp .ret
+.L11:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -346,7 +357,7 @@ f_BasketTag__m_isBasketEmpty_0: ; jsig I>I
 f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_BasketRequestHelperFactory__new_0 ; jsig >I
     push rax
@@ -371,7 +382,7 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_5022834ae6584c16efae ; jsig >I
@@ -410,6 +421,17 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -420,17 +442,17 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -439,33 +461,33 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
+.L8:
+    jmp .L9
 .L7:
-    jmp .L8
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_d95f985ee3c70b514c8d ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -479,7 +501,7 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push qword [rbp+16]
     call f_BasketTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -497,24 +519,9 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L11:
-    mov rax, 0
-    jmp .ret
-.L10:
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -525,6 +532,21 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    mov rax, 0
+    jmp .ret
+.L11:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -538,7 +560,7 @@ f_BasketTag__m_addItemToBasket_0: ; jsig I>I
 f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_BasketRequestHelperFactory__new_0 ; jsig >I
     push rax
@@ -563,7 +585,7 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_bc9a64f196274a68cea4 ; jsig >I
@@ -602,6 +624,17 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -612,17 +645,17 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -631,33 +664,33 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
+.L8:
+    jmp .L9
 .L7:
-    jmp .L8
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_1cebd462652cd177102c ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -671,7 +704,7 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push qword [rbp+16]
     call f_BasketTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -689,24 +722,9 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L11:
-    mov rax, 0
-    jmp .ret
-.L10:
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -717,6 +735,21 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    mov rax, 0
+    jmp .ret
+.L11:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -730,7 +763,7 @@ f_BasketTag__m_removeItemFromBasket_0: ; jsig I>I
 f_BasketTag__m_adjustBasket_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_BasketRequestHelperFactory__new_0 ; jsig >I
     push rax
@@ -755,7 +788,7 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_a9a26f9f6fdd6ddb691c ; jsig >I
@@ -794,6 +827,17 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     push qword [rbp-24]
     call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -804,17 +848,17 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -823,33 +867,33 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
+.L8:
+    jmp .L9
 .L7:
-    jmp .L8
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_155e4c707a658d9e6e3b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -863,7 +907,7 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push qword [rbp+16]
     call f_BasketTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -881,24 +925,9 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L11:
-    mov rax, 0
-    jmp .ret
-.L10:
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -909,6 +938,21 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    mov rax, 0
+    jmp .ret
+.L11:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -920,7 +964,7 @@ f_BasketTag__m_adjustBasket_0: ; jsig I>I
 f_BasketTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 32
 .L1:
     push qword [rbp+16]
     call f_BasketTag__uget_command ; jsig I>I
@@ -1119,14 +1163,36 @@ f_BasketTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_BasketTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    jmp .L0
+.L17:
+    mov rax, [rbp-8]
     jmp .ret
-    jmp .L17
+    jmp .L18
 .L16:
     push qword [rbp+16]
     call f_BasketTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-16]
     jmp .ret
-.L17:
+.L18:
 .L15:
 .L14:
 .L11:
@@ -1135,6 +1201,17 @@ f_BasketTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_BasketTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1145,21 +1222,21 @@ f_BasketTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L21
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L18:
+.L21:
     test rax, rax
-    jz .L19
+    jz .L22
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_BasketTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -1168,37 +1245,37 @@ f_BasketTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L23
     mov rax, 0
     jmp .ret
-.L20:
+.L23:
     push qword [rbp+16]
     call f_BasketTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L21
-.L19:
+    jmp .L24
+.L22:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L25
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L22:
+.L25:
     test rax, rax
-    jz .L23
+    jz .L26
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_BasketTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -1207,26 +1284,26 @@ f_BasketTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L27
     mov rax, 0
     jmp .ret
-.L24:
+.L27:
     push qword [rbp+16]
     call f_BasketTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-.L23:
-.L21:
+.L26:
+.L24:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L28
     mov rax, 0
     jmp .ret
-.L25:
+.L28:
     mov rax, 0
     jmp .ret
     xor eax, eax

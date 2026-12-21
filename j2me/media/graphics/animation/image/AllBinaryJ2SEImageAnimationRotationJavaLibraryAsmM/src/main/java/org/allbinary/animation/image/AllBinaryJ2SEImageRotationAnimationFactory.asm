@@ -352,7 +352,7 @@ f_AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     call f_jgetf_scaleHeight ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createImage_5__hOIIII ; jsig IIIIII>I
+    call f_jm_createImage_5__hOIIII__xImage_int_int_int_int ; jsig IIIIII>I
     add rsp, 48
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -379,7 +379,7 @@ f_AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
 .L3:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_addImage_1__hO ; jsig II>I
+    call f_jm_addImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -394,7 +394,7 @@ f_AllBinaryJ2SEImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
 .L4:
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_createImageForRotation_1__hO ; jsig II>I
+    call f_jm_createImageForRotation_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]

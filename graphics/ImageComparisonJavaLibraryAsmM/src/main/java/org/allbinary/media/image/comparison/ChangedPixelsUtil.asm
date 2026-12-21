@@ -355,7 +355,7 @@ f_ChangedPixelsUtil__s_generateBufferedImageChacheables_1__pO: ; jsig I>I
 .L7:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xBufferedImageInfo ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]

@@ -179,7 +179,7 @@ f_AndroidOperatingSystemFactory__new_0: ; jsig >I
 f_AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     mov rax, 0
     mov [rbp-8], rax
@@ -289,6 +289,17 @@ f_AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
 .L9:
 .L6:
     mov rax, [rbp-8]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -299,45 +310,18 @@ f_AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
-    test rax, rax
-    jz .L12
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L12:
     test rax, rax
     jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp+16]
-    call f_AndroidOperatingSystemFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_9a20e9e785fcedb977e1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    push qword [rbp-40]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -348,9 +332,23 @@ f_AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
-    call f_NoOperatingSystem__sget_NO_OPERATING_SYSTEM ; jsig >I
-    jmp .ret
-.L12:
+    push qword [rbp+16]
+    call f_AndroidOperatingSystemFactory__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_9a20e9e785fcedb977e1 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    push qword [rbp-48]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -361,6 +359,19 @@ f_AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
+    call f_NoOperatingSystem__sget_NO_OPERATING_SYSTEM ; jsig >I
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax

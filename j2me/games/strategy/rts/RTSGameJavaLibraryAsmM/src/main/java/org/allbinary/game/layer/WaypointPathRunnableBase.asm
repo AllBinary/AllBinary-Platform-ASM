@@ -195,7 +195,7 @@ f_WaypointPathRunnableBase__m_setRunning_1__pZ: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointPathRunnableBase__m_setThread_1__pO: ; jsig II>I
+f_WaypointPathRunnableBase__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -208,7 +208,7 @@ f_WaypointPathRunnableBase__m_setThread_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointPathRunnableBase__m_setTargetLayer_1__pO: ; jsig II>I
+f_WaypointPathRunnableBase__m_setTargetLayer_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -310,7 +310,7 @@ f_WaypointPathRunnableBase__m_getTargetLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointPathRunnableBase__m_setUnitLayer_1__pO: ; jsig II>I
+f_WaypointPathRunnableBase__m_setUnitLayer_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -238,7 +238,7 @@ f_StoreEmailInfo__m_init_0: ; jsig I>I
 .L1:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setEmailServerConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setEmailServerConfigurationInterface_1__hO__xEmailServerConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -237,7 +237,7 @@ f_NameSpaceRequestParam__init_2: ; jsig III>I
     push qword [rbp-32]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -389,7 +389,7 @@ f_NameSpaceRequestParam__init_2: ; jsig III>I
     push qword [rbp-56]
     push qword [rbp-96]
     push qword [rbp-72]
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -570,7 +570,7 @@ f_NameSpaceRequestParam__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-128]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -982,7 +982,7 @@ f_NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS: ; jsig II>I
     push qword [rbp-8]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1081,7 +1081,7 @@ f_NameSpaceRequestParam__m_generatePackagePropertiesHashMap_1__pS: ; jsig II>I
     push qword [rbp-48]
     push qword [rbp-72]
     push qword [rbp-40]
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]

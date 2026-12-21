@@ -160,14 +160,14 @@ f_CloudStreamUtil__s_getInstance_0: ; jsig >I
     ret
 ; jstr 49d46e07f69e297295b8 18 67 108 111 117 100 32 70 105 108 101 32 66 121 116 101 115 58 32
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
-f_CloudStreamUtil__m_getFile_1__pO: ; jsig II>I
+f_CloudStreamUtil__m_getFile_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -267,7 +267,7 @@ f_CloudStreamUtil__m_getFile_1__pO: ; jsig II>I
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
 ; jstr 49d46e07f69e297295b8 18 67 108 111 117 100 32 70 105 108 101 32 66 121 116 101 115 58 32
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
-f_CloudStreamUtil__m_getFileAnyWhere_1__pO: ; jsig II>I
+f_CloudStreamUtil__m_getFileAnyWhere_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -363,7 +363,7 @@ f_CloudStreamUtil__m_getFileAnyWhere_1__pO: ; jsig II>I
     jmp .L5
 .L2:
     push qword [rbp-8]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -462,7 +462,7 @@ f_CloudStreamUtil__m_getFileAnyWhere_1__pO: ; jsig II>I
     ret
 ; jstr 31f5bf04f3110efcad38 18 76 111 99 97 108 32 70 105 108 101 32 66 121 116 101 115 58 32
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
-f_CloudStreamUtil__m_getFileLocal_1__pO: ; jsig II>I
+f_CloudStreamUtil__m_getFileLocal_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

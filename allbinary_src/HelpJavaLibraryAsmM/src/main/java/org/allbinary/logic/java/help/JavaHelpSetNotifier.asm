@@ -277,7 +277,7 @@ f_JavaHelpSetNotifier__s_isNotified_1__pO: ; jsig I>I
     call f_JavaHelpSetNotifier__sget_vector ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xURL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

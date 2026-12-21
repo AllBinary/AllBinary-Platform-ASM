@@ -192,7 +192,7 @@ f_ImageArrayRotationUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayRotationUtil__m_process_3__pOSO: ; jsig IIII>I
+f_ImageArrayRotationUtil__m_process_3__pOSO__xImageProcessorInput_String_ImageProcessedVisitor: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -401,7 +401,7 @@ f_ImageArrayRotationUtil__m_process_3__pOSO: ; jsig IIII>I
     push qword [rbp-40]
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_visit_3__hOSI ; jsig IIII>I
+    call f_jm_visit_3__hOSI__xBufferedImage_String_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

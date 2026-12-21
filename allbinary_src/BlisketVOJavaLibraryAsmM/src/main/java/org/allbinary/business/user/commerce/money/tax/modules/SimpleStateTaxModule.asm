@@ -193,7 +193,7 @@ f_SimpleStateTaxModule__new_0: ; jsig >I
     ret
 ; jstr b32f0a5dab8f803205df 9 84 97 120 32 68 111 99 58 32
 ; jstr 4e06f772625378419bba 10 103 101 116 84 97 120 82 97 116 101
-f_SimpleStateTaxModule__m_getTaxRate_2__pOO: ; jsig III>I
+f_SimpleStateTaxModule__m_getTaxRate_2__pOO__xStreetAddress_StoreFrontInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -267,7 +267,7 @@ f_SimpleStateTaxModule__m_getTaxRate_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -482,7 +482,7 @@ f_SimpleStateTaxModule__m_getTaxRate_2__pOO: ; jsig III>I
     call f_StreetAddressData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-88]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -618,7 +618,7 @@ f_SimpleStateTaxModule__m_getTaxRate_2__pOO: ; jsig III>I
     call f_TaxData__sget_RATE ; jsig >I
     push rax
     push qword [rbp-88]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -631,7 +631,7 @@ f_SimpleStateTaxModule__m_getTaxRate_2__pOO: ; jsig III>I
     jmp .L9
 .L24:
     push qword [rbp-120]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-128], rax
     mov rax, [g_jexc]
@@ -699,10 +699,10 @@ f_SimpleStateTaxModule__m_getTaxRate_2__pOO: ; jsig III>I
 ; jstr 06241f176de8f9137b95 8 32 86 97 108 117 101 58 32
 ; jstr 892e16946484736dde1f 21 32 78 117 109 98 101 114 32 79 102 32 67 104 105 108 100 114 101 110 58 32
 ; jstr 3d7dc30b9b4abc2ac07e 18 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101
-f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
+f_SimpleStateTaxModule__m_isValid_2__pOO__xStreetAddress_StoreFrontInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 136
+    sub rsp, 160
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -773,7 +773,7 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -979,7 +979,7 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     call f_StreetAddressData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-88]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1107,10 +1107,7 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hU ; jsig II>I
+    call f_jm_appendint_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1228,6 +1225,17 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     test rax, rax
     jz .L30
     mov rax, 1
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L31
+    jmp .L10
+.L31:
+    mov rax, [rbp-128]
     jmp .ret
 .L30:
     push qword [rbp-120]
@@ -1241,7 +1249,7 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L32
     push qword [rbp-120]
     push qword [rbp-112]
     call f_jm_getCountry_0 ; jsig I>I
@@ -1255,12 +1263,12 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     test rax, rax
     setne al
     movzx eax, al
-.L31:
+.L32:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L33
     push qword [rbp-40]
     push qword [rbp-112]
     call f_jm_getCountry_0 ; jsig I>I
@@ -1275,29 +1283,29 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     test rax, rax
     setne al
     movzx eax, al
-.L32:
+.L33:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L34
     push qword [rbp+32]
     call f_SimpleStateTaxModule__uget_streetAddress ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getState_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-128], rax
+    mov [rbp-136], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L35
     jmp .L10
-.L34:
-    mov rax, [rbp-128]
+.L35:
+    mov rax, [rbp-136]
     mov rcx, 0
     cmp rax, rcx
     setne al
@@ -1306,11 +1314,22 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     mov rax, 1
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L37
+    jmp .L10
+.L37:
+    mov rax, [rbp-144]
     jmp .ret
-.L35:
-.L33:
+.L36:
+.L34:
     jmp .L11
 .L10:
     mov rax, [g_jexc]
@@ -1319,10 +1338,21 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L38
     jmp .L0
-.L36:
+.L38:
     mov rax, 0
+    mov [rbp-152], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L39
+    jmp .L0
+.L39:
+    mov rax, [rbp-152]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1333,15 +1363,15 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L40
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L37:
+.L40:
     test rax, rax
-    jz .L38
+    jz .L41
     mov rax, [g_jexc]
-    mov [rbp-136], rax
+    mov [rbp-160], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1356,7 +1386,7 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L39
+    jz .L42
     push qword [rbp+32]
     call f_SimpleStateTaxModule__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1374,7 +1404,7 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     call f_jgetf_IS_VALID ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-160]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1383,24 +1413,24 @@ f_SimpleStateTaxModule__m_isValid_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L43
     mov rax, 0
     jmp .ret
-.L40:
-.L39:
+.L43:
+.L42:
     mov rax, 0
     jmp .ret
-.L38:
+.L41:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L44
     mov rax, 0
     jmp .ret
-.L41:
+.L44:
     mov rax, 0
     jmp .ret
     xor eax, eax

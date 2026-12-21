@@ -162,10 +162,10 @@ f_TransformTemplateFactory__new_0: ; jsig >I
 ; jstr bd12bf20f9f21ceb5ca6 22 70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101
 ; jstr cf9e900e1816773d6555 17 45 62 84 101 109 112 108 97 116 101 70 97 99 116 111 114 121
 ; jstr e0f2c16c6a453e32a8e0 43 103 101 116 73 110 115 116 97 110 99 101 40 118 105 101 119 78 97 109 101 44 32 72 97 115 104 77 97 112 44 32 80 97 103 101 67 111 110 116 101 120 116 41
-f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
+f_TransformTemplateFactory__m_getInstance_4__pOSOO__xAbeClientInformationInterface_String_HashMap_PageContext: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 72
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -190,7 +190,7 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_get_3__hSOO ; jsig IIII>I
+    call f_jm_get_3__hSOO__xString_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -206,8 +206,19 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     push rax
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface ; jsig III>I
     add rsp, 24
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -218,21 +229,21 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_jlit_bd12bf20f9f21ceb5ca6 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -246,12 +257,12 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push qword [rbp+48]
     call f_TransformTemplateFactory__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-72]
     push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
@@ -270,23 +281,9 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
-    push qword [rbp-56]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -297,7 +294,10 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L8:
-.L5:
+.L7:
+    push qword [rbp-64]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -308,6 +308,17 @@ f_TransformTemplateFactory__m_getInstance_4__pOSOO: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L9:
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax

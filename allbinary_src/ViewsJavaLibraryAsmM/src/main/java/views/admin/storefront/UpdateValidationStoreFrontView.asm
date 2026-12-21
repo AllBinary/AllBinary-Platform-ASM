@@ -129,7 +129,7 @@ f_UpdateValidationStoreFrontView__new_1: ; jsig I>I
 f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     mov rax, 1
     mov [rbp-8], rax
@@ -171,6 +171,17 @@ f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
     mov qword [rbp-8], 0
 .L3:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -181,15 +192,15 @@ f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -204,7 +215,7 @@ f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push qword [rbp+16]
     call f_UpdateValidationStoreFrontView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -222,23 +233,9 @@ f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
     call f_jgetf_IS_VALID ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
-    mov rax, 0
-    jmp .ret
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -249,6 +246,20 @@ f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    mov rax, 0
+    jmp .ret
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -263,7 +274,7 @@ f_UpdateValidationStoreFrontView__m_isValid_0: ; jsig I>I
 f_UpdateValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-8], rax
@@ -350,6 +361,17 @@ f_UpdateValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     push qword [rbp-8]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -360,15 +382,15 @@ f_UpdateValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -383,7 +405,7 @@ f_UpdateValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push qword [rbp+16]
     call f_UpdateValidationStoreFrontView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -399,26 +421,9 @@ f_UpdateValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
-    call f_jlit_131cb1af1cee80bec676 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -429,6 +434,23 @@ f_UpdateValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L11:
+.L10:
+    call f_jlit_131cb1af1cee80bec676 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -448,7 +470,7 @@ f_UpdateValidationStoreFrontView__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UpdateValidationStoreFrontView__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_UpdateValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

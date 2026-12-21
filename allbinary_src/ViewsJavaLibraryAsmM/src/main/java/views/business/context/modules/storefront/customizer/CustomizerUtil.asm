@@ -161,7 +161,7 @@ f_CustomizerUtil__new_0: ; jsig >I
     ret
 ; jstr e4f46b16719eda3a78f8 11 86 105 101 119 32 78 97 109 101 58 32
 ; jstr b90be775ae4d5e62bff8 38 103 101 116 84 114 97 110 115 102 111 114 109 73 110 102 111 73 110 116 101 114 102 97 99 101 84 111 67 117 115 116 111 109 105 122 101 40 41
-f_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO: ; jsig III>I
+f_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -256,7 +256,7 @@ f_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO: ; jsig III>I
     call f_jm_getPageContext_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hSUU ; jsig IIII>I
+    call f_jm_get_3__hSUU__xString_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -280,7 +280,7 @@ f_CustomizerUtil__m_getTransformInfoInterfaceToCustomize_2__pOO: ; jsig III>I
     ret
 ; jstr e4f46b16719eda3a78f8 11 86 105 101 119 32 78 97 109 101 58 32
 ; jstr 5ed46dfc894ac2aafe35 55 103 101 116 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 67 111 109 112 111 110 101 110 116 78 111 100 101 115 84 111 67 117 115 116 111 109 105 122 101 40 41
-f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO: ; jsig III>I
+f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO__xTransformInfoInterface_TransformInfoInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -375,7 +375,7 @@ f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO
     call f_jm_getPageContext_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hSUU ; jsig IIII>I
+    call f_jm_get_3__hSUU__xString_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -390,7 +390,7 @@ f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO
 .L4:
     push qword [rbp+32]
     push qword [rbp-48]
-    call f_jm_getTransformInfoObjectConfigComponentNodes_1__hO ; jsig II>I
+    call f_jm_getTransformInfoObjectConfigComponentNodes_1__hO__xTransformInfoInterface ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -402,7 +402,7 @@ f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodesToCustomize_2__pOO
     ret
 ; jstr e4f46b16719eda3a78f8 11 86 105 101 119 32 78 97 109 101 58 32
 ; jstr add02ae32723d2c52e2e 44 103 101 116 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 67 111 109 112 111 110 101 110 116 78 111 100 101 115 40 41
-f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO: ; jsig II>I
+f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -484,7 +484,7 @@ f_CustomizerUtil__m_getTransformInfoObjectConfigComponentNodes_1__pO: ; jsig II>
     ret
 ; jstr e4f46b16719eda3a78f8 11 86 105 101 119 32 78 97 109 101 58 32
 ; jstr add02ae32723d2c52e2e 44 103 101 116 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 67 111 109 112 111 110 101 110 116 78 111 100 101 115 40 41
-f_CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO: ; jsig II>I
+f_CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -579,7 +579,7 @@ f_CustomizerUtil__m_getTransformInfoObjectConfigGroupComponentNodes_1__pO: ; jsi
 ; jstr adba2532284fbab4d1dd 21 32 105 115 32 99 104 97 110 103 105 110 103 32 100 97 116 97 32 105 110 32
 ; jstr 352a197b45809db54528 24 32 116 111 32 116 104 101 32 102 111 108 108 111 119 105 110 103 32 100 97 116 97 58 10
 ; jstr 90f51d2511b08461bf0f 8 105 110 115 101 114 116 40 41
-f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
+f_CustomizerUtil__m_insert_2__pOO__xTransformInfoInterface_DomNodeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -650,7 +650,7 @@ f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
 .L2:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO ; jsig II>I
+    call f_jm_getTransformInfoObjectConfigGroupComponentNodes_1__hO__xTransformInfoInterface ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -678,10 +678,10 @@ f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
     push qword [rbp-40]
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -694,7 +694,7 @@ f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
     jmp .ret
 .L5:
     push qword [rbp-40]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1028,7 +1028,7 @@ f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
     call f_jm_getPageContext_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hSUU ; jsig IIII>I
+    call f_jm_get_3__hSUU__xString_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -1363,7 +1363,7 @@ f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-112]
     push qword [rbp-48]
-    call f_jm_write_2__hOS ; jsig III>I
+    call f_jm_write_2__hOS__xTransformInfoInterface_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1396,7 +1396,7 @@ f_CustomizerUtil__m_insert_2__pOO: ; jsig III>I
     ret
 ; jstr e4f46b16719eda3a78f8 11 86 105 101 119 32 78 97 109 101 58 32
 ; jstr ebd2f01f4a55a3c05196 7 119 114 105 116 101 40 41
-f_CustomizerUtil__m_write_2__pOS: ; jsig III>I
+f_CustomizerUtil__m_write_2__pOS__xTransformInfoInterface_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1506,7 +1506,7 @@ f_CustomizerUtil__m_write_2__pOS: ; jsig III>I
 ; jstr e4f46b16719eda3a78f8 11 86 105 101 119 32 78 97 109 101 58 32
 ; jstr 00cb29b78dfeecfd7c16 40 103 101 116 86 105 101 119 68 97 116 97 70 111 114 67 111 109 112 111 110 101 110 116 115 73 110 79 98 106 101 99 116 67 111 110 102 105 103 40 41
 ; jstr 36d840e6bf815d2e5a60 39 78 111 32 67 111 109 112 111 110 101 110 116 115 32 83 112 101 99 105 102 105 101 100 32 105 110 32 79 98 106 101 99 116 67 111 110 102 105 103
-f_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO: ; jsig II>I
+f_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -1685,7 +1685,7 @@ f_CustomizerUtil__m_getViewDataForComponentsInObjectConfig_1__pO: ; jsig II>I
     call f_jm_getPageContext_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hSUU ; jsig IIII>I
+    call f_jm_get_3__hSUU__xString_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     mov [rbp-88], rax
     mov rax, [g_jexc]

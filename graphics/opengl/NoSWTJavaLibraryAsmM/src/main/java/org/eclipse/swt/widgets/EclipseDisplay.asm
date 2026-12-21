@@ -1,3 +1,4 @@
+; jbinary EclipseDisplay org.eclipse.swt.widgets.Display
 section .text
 ; 
 ;  * 

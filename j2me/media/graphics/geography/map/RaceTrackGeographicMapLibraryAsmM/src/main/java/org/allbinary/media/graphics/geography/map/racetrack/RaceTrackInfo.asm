@@ -176,7 +176,7 @@ f_RaceTrackInfo__m_getId_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackInfo__m_setId_1__pO: ; jsig II>I
+f_RaceTrackInfo__m_setId_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -331,7 +331,7 @@ f_RaceTrackInfo__m_getForegroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackInfo__m_setForegroundBasicColor_1__pO: ; jsig II>I
+f_RaceTrackInfo__m_setForegroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -362,7 +362,7 @@ f_RaceTrackInfo__m_getBackgroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackInfo__m_setBackgroundBasicColor_1__pO: ; jsig II>I
+f_RaceTrackInfo__m_setBackgroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -393,7 +393,7 @@ f_RaceTrackInfo__m_getRaceTrackFrictionProperties_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO: ; jsig II>I
+f_RaceTrackInfo__m_setRaceTrackFrictionProperties_1__pO__xRaceTrackFrictionProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

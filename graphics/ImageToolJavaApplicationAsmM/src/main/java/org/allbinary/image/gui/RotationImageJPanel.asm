@@ -366,7 +366,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -391,7 +391,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -426,7 +426,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -477,7 +477,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -546,7 +546,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -566,7 +566,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -642,7 +642,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -667,7 +667,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -684,7 +684,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -705,7 +705,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -780,7 +780,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -801,7 +801,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel__uget_generateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -848,7 +848,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -863,21 +863,21 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_BASELINE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hI ; jsig II>I
+    call f_jm_createParallelGroup_1__hU ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotationImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotationImageJPanel__uget_generateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -924,14 +924,14 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotationImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -992,7 +992,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1017,7 +1017,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
@@ -1028,7 +1028,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_RotationImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 377
@@ -1065,14 +1065,14 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RotationImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -1103,7 +1103,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
 .L28:
     push qword [rbp+16]
     push qword [rbp-32]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1128,7 +1128,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1170,7 +1170,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_add_5__hUOUUI ; jsig IIIIII>I
+    call f_jm_add_5__hIOUUI ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp-32]
@@ -1273,7 +1273,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-32]
@@ -1441,7 +1441,7 @@ f_RotationImageJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationImageJPanel__m_generateJButtonActionPerformed_1__pO: ; jsig II>I
+f_RotationImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1467,7 +1467,7 @@ f_RotationImageJPanel__m_generateJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO: ; jsig II>I
+f_RotationImageJPanel__m_totalAngleJComboBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1494,7 +1494,7 @@ f_RotationImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationImageJPanel__m_setImageProcessorInput_1__pO: ; jsig II>I
+f_RotationImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1513,7 +1513,7 @@ f_RotationImageJPanel__m_setImageProcessorInput_1__pO: ; jsig II>I
     ret
 ; jstr f7140518dbd0003ebf39 6 70 105 108 101 58 32
 ; jstr 921d6e3407d2d836a289 8 32 87 114 111 116 101 58 32
-f_RotationImageJPanel__m_visit_3__pOSI: ; jsig IIII>I
+f_RotationImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1686,7 +1686,7 @@ f_RotationImageJPanel__m_visit_3__pOSI: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_ImageIO__s_write_3__hOSO ; jsig III>I
+    call f_ImageIO__s_write_3__hOSO__xRenderedImage_String_File ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -2019,7 +2019,7 @@ f_RotationImageJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationImageJPanel_2__m_paint_1__pO: ; jsig II>I
+f_RotationImageJPanel_2__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2061,7 +2061,7 @@ f_RotationImageJPanel_2__m_paint_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hUIIUUN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hUIIIIN ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2150,7 +2150,7 @@ f_RotationImageJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationImageJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
+f_RotationImageJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2158,7 +2158,7 @@ f_RotationImageJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU ; jsig II>I
+    call f_RotationImageJPanel_3__u_generateJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2246,7 +2246,7 @@ f_RotationImageJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RotationImageJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
+f_RotationImageJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2254,7 +2254,7 @@ f_RotationImageJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU ; jsig II>I
+    call f_RotationImageJPanel_4__u_totalAngleJComboBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

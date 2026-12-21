@@ -159,7 +159,7 @@ f_BasicPaymentTypeUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPaymentTypeUtil__m_add_1__pO: ; jsig II>I
+f_BasicPaymentTypeUtil__m_add_1__pO__xBasicPaymentType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -170,7 +170,7 @@ f_BasicPaymentTypeUtil__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicPaymentType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -323,7 +323,7 @@ f_BasicPaymentTypeUtil__m_get_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPaymentTypeUtil__m_isContain_1__pO: ; jsig II>I
+f_BasicPaymentTypeUtil__m_isContain_1__pO__xBasicPaymentType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -334,7 +334,7 @@ f_BasicPaymentTypeUtil__m_isContain_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xBasicPaymentType ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -344,7 +344,7 @@ f_BasicPaymentTypeUtil__m_isContain_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPaymentTypeUtil__m_difference_1__pO: ; jsig II>I
+f_BasicPaymentTypeUtil__m_difference_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -429,7 +429,7 @@ f_BasicPaymentTypeUtil__m_difference_1__pO: ; jsig II>I
 .L6:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xBasicPaymentType ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -441,7 +441,7 @@ f_BasicPaymentTypeUtil__m_difference_1__pO: ; jsig II>I
     jz .L7
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBasicPaymentType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

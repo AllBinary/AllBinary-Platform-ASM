@@ -231,7 +231,7 @@ f_NotificationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NotificationUtil__m_notify_3__pOSS: ; jsig IIII>I
+f_NotificationUtil__m_notify_3__pOSS__xCommand_String_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -259,7 +259,7 @@ f_NotificationUtil__m_notify_3__pOSS: ; jsig IIII>I
     call f_CommandUriAction__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getIntent_1__hO ; jsig II>I
+    call f_jm_getIntent_1__hO__xCommand ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -327,7 +327,7 @@ f_NotificationUtil__m_notify_3__pOSS: ; jsig IIII>I
     mov rax, 0
 .L5:
     push rax
-    call f_PendingIntent__s_getActivity_4__hOIOI ; jsig IIII>I
+    call f_PendingIntent__s_getActivity_4__hOIOI__xContext_int_Intent_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -401,7 +401,7 @@ f_NotificationUtil__m_notify_3__pOSS: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-48]
     push qword [rbp-72]
-    call f_jm_build_5__hOOSOO ; jsig IIIIII>I
+    call f_jm_build_5__hOOSOO__xContext_Command_String_Integer_PendingIntent ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0

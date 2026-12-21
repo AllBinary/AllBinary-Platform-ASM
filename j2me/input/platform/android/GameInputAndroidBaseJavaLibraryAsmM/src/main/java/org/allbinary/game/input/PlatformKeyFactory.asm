@@ -195,7 +195,7 @@ f_PlatformKeyFactory__m_getString_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isSubmission_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -206,7 +206,7 @@ f_PlatformKeyFactory__m_isSubmission_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isSubmission_1__hO ; jsig II>I
+    call f_jm_isSubmission_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -216,7 +216,7 @@ f_PlatformKeyFactory__m_isSubmission_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isDelete_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -227,7 +227,7 @@ f_PlatformKeyFactory__m_isDelete_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isDelete_1__hO ; jsig II>I
+    call f_jm_isDelete_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -237,7 +237,7 @@ f_PlatformKeyFactory__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -248,7 +248,7 @@ f_PlatformKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isBackSpace_1__hO ; jsig II>I
+    call f_jm_isBackSpace_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -258,7 +258,7 @@ f_PlatformKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isLeft_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -269,7 +269,7 @@ f_PlatformKeyFactory__m_isLeft_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isLeft_1__hO ; jsig II>I
+    call f_jm_isLeft_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -279,7 +279,7 @@ f_PlatformKeyFactory__m_isLeft_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isRight_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -290,7 +290,7 @@ f_PlatformKeyFactory__m_isRight_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isRight_1__hO ; jsig II>I
+    call f_jm_isRight_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -300,7 +300,7 @@ f_PlatformKeyFactory__m_isRight_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isUp_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -311,7 +311,7 @@ f_PlatformKeyFactory__m_isUp_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isUp_1__hO ; jsig II>I
+    call f_jm_isUp_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -321,7 +321,7 @@ f_PlatformKeyFactory__m_isUp_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isDown_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -332,7 +332,7 @@ f_PlatformKeyFactory__m_isDown_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isDown_1__hO ; jsig II>I
+    call f_jm_isDown_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -342,7 +342,7 @@ f_PlatformKeyFactory__m_isDown_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isEnter_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -353,7 +353,7 @@ f_PlatformKeyFactory__m_isEnter_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isEnter_1__hO ; jsig II>I
+    call f_jm_isEnter_1__hO__xInput ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

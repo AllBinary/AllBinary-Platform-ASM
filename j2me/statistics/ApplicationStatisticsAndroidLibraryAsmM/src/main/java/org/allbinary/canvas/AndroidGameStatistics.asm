@@ -259,7 +259,7 @@ f_AndroidGameStatistics__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidGameStatistics__m_initView_1__pO: ; jsig II>I
+f_AndroidGameStatistics__m_initView_1__pO__xView: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

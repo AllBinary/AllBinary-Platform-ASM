@@ -385,7 +385,7 @@ f_EditValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_EditValidationView__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_EditValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

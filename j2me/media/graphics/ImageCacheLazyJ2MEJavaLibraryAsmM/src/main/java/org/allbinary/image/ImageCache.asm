@@ -601,7 +601,7 @@ f_ImageCache__m_firstProcess_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_addListener_1__pO: ; jsig II>I
+f_ImageCache__m_addListener_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -861,7 +861,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
 .L10:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_loadImageForLazyAnimation_1__hO ; jsig II>I
+    call f_jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -873,7 +873,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -909,7 +909,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
 .L14:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_loadImageForLazyAnimation_1__hO ; jsig II>I
+    call f_jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -921,7 +921,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -958,7 +958,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
 .L17:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_loadImageForLazyAnimation_1__hO ; jsig II>I
+    call f_jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -970,7 +970,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -996,7 +996,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
     jz .L20
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_getAssociated_1__hO ; jsig II>I
+    call f_jm_getAssociated_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1038,7 +1038,7 @@ f_ImageCache__m_loadImageForAnimation_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_addAllList_1__hO ; jsig II>I
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1419,7 +1419,7 @@ f_ImageCache__m_loadRemainingAnimations_0: ; jsig I>I
     jz .L9
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_loadImageForLazyAnimation_1__hO ; jsig II>I
+    call f_jm_loadImageForLazyAnimation_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1450,7 +1450,7 @@ f_ImageCache__m_loadRemainingAnimations_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_loadImageForLazyAnimation_1__pO: ; jsig II>I
+f_ImageCache__m_loadImageForLazyAnimation_1__pO__xLazyImageRotationAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1475,7 +1475,7 @@ f_ImageCache__m_loadImageForLazyAnimation_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_loadImage_1__hO ; jsig II>I
+    call f_jm_loadImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1551,7 +1551,7 @@ f_ImageCache__m_loadNextImage_0: ; jsig I>I
 .L1:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_loadImage_1__hO ; jsig II>I
+    call f_jm_loadImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1570,7 +1570,7 @@ f_ImageCache__m_loadNextImage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_loadImage_1__pO: ; jsig II>I
+f_ImageCache__m_loadImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1674,7 +1674,7 @@ f_ImageCache__m_loadImage_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_init_2__hOO ; jsig III>I
+    call f_jm_init_2__hOO__xImage_Image ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1695,7 +1695,7 @@ f_ImageCache__m_loadImage_1__pO: ; jsig II>I
     call f_jm_getImage_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setImage_1__hU ; jsig II>I
+    call f_jm_setImage_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1719,7 +1719,7 @@ f_ImageCache__m_loadImage_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_init_2__pOO: ; jsig III>I
+f_ImageCache__m_init_2__pOO__xImage_Image: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1732,7 +1732,7 @@ f_ImageCache__m_init_2__pOO: ; jsig III>I
     call f_jm_getImage_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_init_1__hU ; jsig II>I
+    call f_jm_init_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1778,7 +1778,7 @@ f_ImageCache__m_creatImage_1__pS: ; jsig II>I
     call f_ImageFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_createImageFromInputStream_1__hO ; jsig II>I
+    call f_jm_createImageFromInputStream_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -2040,7 +2040,7 @@ f_ImageCache__m_get_3__pSII: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2065,7 +2065,7 @@ f_ImageCache__m_get_3__pSII: ; jsig IIII>I
     ret
 ; jstr 76750ffbe532dd4685d0 32 69 120 99 101 112 116 105 111 110 58 32 84 114 121 105 110 103 32 65 103 97 105 110 32 65 102 116 101 114 32 71 67
 ; jstr 4ee0cde53ce6d175344e 13 73 110 112 117 116 83 116 114 101 97 109 58 32
-f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
+f_ImageCache__m_getWithKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2073,7 +2073,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getImage_1__hO ; jsig II>I
+    call f_jm_getImage_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -2105,7 +2105,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_createImageFromInputStream_2__hOO ; jsig III>I
+    call f_jm_createImageFromInputStream_2__hOO__xAny_InputStream ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -2183,7 +2183,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -2286,7 +2286,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_createImageFromInputStream_2__hOO ; jsig III>I
+    call f_jm_createImageFromInputStream_2__hOO__xAny_InputStream ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -2316,7 +2316,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xAny_Image ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2339,7 +2339,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 1d069fa4ad1336941d4f 20 117 110 97 98 108 101 32 116 111 32 102 105 110 100 32 107 101 121 58 32
-f_ImageCache__m_getIndex_1__pO: ; jsig II>I
+f_ImageCache__m_getIndex_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -2441,7 +2441,7 @@ f_ImageCache__m_getIndex_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -2491,7 +2491,7 @@ f_ImageCache__m_getIndex_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
+f_ImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -2568,7 +2568,7 @@ f_ImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
     jz .L5
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_creatImage_1__hO ; jsig II>I
+    call f_jm_creatImage_1__hO__xString ; jsig II>I
     add rsp, 16
     jmp .ret
 .L5:
@@ -2599,7 +2599,7 @@ f_ImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
 .L7:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getIndex_1__hO ; jsig II>I
+    call f_jm_getIndex_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2652,7 +2652,7 @@ f_ImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_createImageLater_3__hOII ; jsig IIII>I
+    call f_jm_createImageLater_3__hOII__xString_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -2670,7 +2670,7 @@ f_ImageCache__m_createImageFromInputStream_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2714,7 +2714,7 @@ f_ImageCache__m_createImageLater_3__pSII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_getAssociated_1__pO: ; jsig II>I
+f_ImageCache__m_getAssociated_1__pO__xLazyImageRotationAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -2818,7 +2818,7 @@ f_ImageCache__m_getAssociated_1__pO: ; jsig II>I
     jz .L7
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2896,7 +2896,7 @@ f_ImageCache__m_getAssociated_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_remove_1__hU ; jsig II>I
+    call f_jm_remove_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2928,7 +2928,7 @@ f_ImageCache__m_getAssociated_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_add_1__pO: ; jsig II>I
+f_ImageCache__m_add_1__pO__xLazyImageRotationAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2939,7 +2939,7 @@ f_ImageCache__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2958,7 +2958,7 @@ f_ImageCache__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_insertFirst_1__pO: ; jsig II>I
+f_ImageCache__m_insertFirst_1__pO__xLazyImageRotationAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2969,7 +2969,7 @@ f_ImageCache__m_insertFirst_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2983,7 +2983,7 @@ f_ImageCache__m_insertFirst_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3000,7 +3000,7 @@ f_ImageCache__m_insertFirst_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xLazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3108,7 +3108,7 @@ f_ImageCache__m_isLazy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass NotHTMLProcessor extends ImageCacheBase
+; jclass NotHTMLProcessor extends Processor
 ; jfield NotHTMLProcessor jouter
 ; jouter NotHTMLProcessor ImageCache
 f_NotHTMLProcessor__clinit: ; jsig >I
@@ -3125,7 +3125,7 @@ f_NotHTMLProcessor__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_NotHTMLProcessor__sinit], 1
-    call f_ImageCacheBase__clinit ; jsig >I
+    call f_Processor__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3151,7 +3151,7 @@ f_NotHTMLProcessor__init_1: ; jsig II>I
     call f_NotHTMLProcessor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    call f_ImageCacheBase__init_0 ; jsig I>I
+    call f_Processor__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3203,11 +3203,11 @@ f_NotHTMLProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_process_0: ; jsig I>I
+f_NotHTMLProcessor__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_ImageCache__uget_concurrentImageLoadingProcessor ; jsig I>I
+    call f_NotHTMLProcessor__uget_concurrentImageLoadingProcessor ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_runTask_0 ; jsig I>I
@@ -3229,7 +3229,7 @@ f_ImageCache__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass NotHTMLEndProcessor extends ImageCacheBase
+; jclass NotHTMLEndProcessor extends Processor
 ; jfield NotHTMLEndProcessor jouter
 ; jouter NotHTMLEndProcessor ImageCache
 f_NotHTMLEndProcessor__clinit: ; jsig >I
@@ -3246,7 +3246,7 @@ f_NotHTMLEndProcessor__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_NotHTMLEndProcessor__sinit], 1
-    call f_ImageCacheBase__clinit ; jsig >I
+    call f_Processor__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3272,7 +3272,7 @@ f_NotHTMLEndProcessor__init_1: ; jsig II>I
     call f_NotHTMLEndProcessor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    call f_ImageCacheBase__init_0 ; jsig I>I
+    call f_Processor__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3324,7 +3324,7 @@ f_NotHTMLEndProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_process_0: ; jsig I>I
+f_NotHTMLEndProcessor__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3360,7 +3360,7 @@ f_ImageCache__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass HTMLEndProcessor extends ImageCacheBase
+; jclass HTMLEndProcessor extends Processor
 ; jfield HTMLEndProcessor jouter
 ; jouter HTMLEndProcessor ImageCache
 f_HTMLEndProcessor__clinit: ; jsig >I
@@ -3377,7 +3377,7 @@ f_HTMLEndProcessor__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_HTMLEndProcessor__sinit], 1
-    call f_ImageCacheBase__clinit ; jsig >I
+    call f_Processor__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3403,7 +3403,7 @@ f_HTMLEndProcessor__init_1: ; jsig II>I
     call f_HTMLEndProcessor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    call f_ImageCacheBase__init_0 ; jsig I>I
+    call f_Processor__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3455,12 +3455,12 @@ f_HTMLEndProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_process_0: ; jsig I>I
+f_HTMLEndProcessor__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
     push qword [rbp+16]
-    call f_ImageCache__uget_gdResources ; jsig I>I
+    call f_HTMLEndProcessor__uget_gdResources ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_currentLayoutRequiredTotal ; jsig I>I
@@ -3504,7 +3504,7 @@ f_ImageCache__m_process_0: ; jsig I>I
     jmp .L3
 .L0:
     push qword [rbp+16]
-    call f_ImageCache__uget_totalLoaded ; jsig I>I
+    call f_HTMLEndProcessor__uget_totalLoaded ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
@@ -3551,7 +3551,7 @@ f_ImageCache__m_process_0: ; jsig I>I
     call f_NotHTMLEndProcessor__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ImageCache__uset_endProcessor ; jsig II>I
+    call f_HTMLEndProcessor__uset_endProcessor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3572,7 +3572,7 @@ f_ImageCache__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass FirstProcessor extends ImageCacheBase
+; jclass FirstProcessor extends Processor
 ; jfield FirstProcessor jouter
 ; jouter FirstProcessor ImageCache
 f_FirstProcessor__clinit: ; jsig >I
@@ -3589,7 +3589,7 @@ f_FirstProcessor__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_FirstProcessor__sinit], 1
-    call f_ImageCacheBase__clinit ; jsig >I
+    call f_Processor__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3615,7 +3615,7 @@ f_FirstProcessor__init_1: ; jsig II>I
     call f_FirstProcessor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    call f_ImageCacheBase__init_0 ; jsig I>I
+    call f_Processor__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3667,10 +3667,13 @@ f_FirstProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_process_0: ; jsig I>I
+f_FirstProcessor__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
+    call f_FirstProcessor__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_firstProcess_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]

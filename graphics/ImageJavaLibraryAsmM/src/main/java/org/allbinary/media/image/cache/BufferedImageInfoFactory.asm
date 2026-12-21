@@ -258,7 +258,7 @@ f_BufferedImageInfoFactory__s_getInstance_3__pIII: ; jsig III>I
     push rax
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_BufferedImageInfo ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

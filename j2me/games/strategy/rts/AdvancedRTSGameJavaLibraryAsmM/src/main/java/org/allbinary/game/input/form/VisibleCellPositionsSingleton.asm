@@ -282,7 +282,7 @@ f_VisibleCellPositionsSingleton__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_init_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_init_1__pO__xSimpleTiledLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -402,7 +402,7 @@ f_VisibleCellPositionsSingleton__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_onEvent_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -433,7 +433,7 @@ f_VisibleCellPositionsSingleton__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO__xRTSLayerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -453,7 +453,7 @@ f_VisibleCellPositionsSingleton__m_onBuildingEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO__xScrollMapEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -487,7 +487,7 @@ f_VisibleCellPositionsSingleton__m_onMoveEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -613,7 +613,7 @@ f_VisibleCellPositionsSingleton__m_addStationaryCellPositions_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_removeStationaryCellPositions_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -977,7 +977,7 @@ f_VisibleCellPositionsSingleton__m_shouldProcess_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_addCellPositions_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_addCellPositions_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1103,7 +1103,7 @@ f_VisibleCellPositionsSingleton__m_addCellPositions_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_isVisible_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_isVisible_1__pO__xCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1182,7 +1182,7 @@ f_VisibleCellPositionsSingleton__m_move_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_paint_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1216,7 +1216,7 @@ f_VisibleCellPositionsSingleton__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO: ; jsig II>I
+f_VisibleCellPositionsSingleton__m_setSimpleTiledLayer_1__pO__xSimpleTiledLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -213,7 +213,7 @@ f_WorkAreaJTreeJPanel__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_add_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -224,7 +224,7 @@ f_WorkAreaJTreeJPanel__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -274,7 +274,7 @@ f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
     call f_WorkAreaJTreeJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -329,7 +329,7 @@ f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_getNode_1__pA: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -436,7 +436,7 @@ f_WorkAreaJTreeJPanel__m_getNode_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_getNode_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -626,7 +626,7 @@ f_WorkAreaJTreeJPanel__m_deselectAll_0: ; jsig I>I
     call f_MyGraphicItemEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyGraphicItemEventService__s_fire_1__hO ; jsig I>I
+    call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -672,7 +672,7 @@ f_WorkAreaJTreeJPanel__m_deselectAll_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -683,7 +683,7 @@ f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -704,7 +704,7 @@ f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO: ; jsig II>I
     call f_MyGraphicItemEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyGraphicItemEventService__s_fire_1__hO ; jsig I>I
+    call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -723,7 +723,7 @@ f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -738,7 +738,7 @@ f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO: ; jsig II>I
     call f_MyGraphicItemEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyGraphicItemEventService__s_fire_1__hO ; jsig I>I
+    call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -757,7 +757,7 @@ f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -772,7 +772,7 @@ f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO: ; jsig II>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -791,7 +791,7 @@ f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_remove_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -799,7 +799,7 @@ f_WorkAreaJTreeJPanel__m_remove_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getNode_1__hO ; jsig II>I
+    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -839,7 +839,7 @@ f_WorkAreaJTreeJPanel__m_remove_1__pO: ; jsig II>I
     jz .L2
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_removeCanvas_1__hO ; jsig II>I
+    call f_jm_removeCanvas_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -855,7 +855,7 @@ f_WorkAreaJTreeJPanel__m_remove_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_removeGraphicItem_1__hO ; jsig II>I
+    call f_jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -885,7 +885,7 @@ f_WorkAreaJTreeJPanel__m_remove_1__pO: ; jsig II>I
 .L6:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -927,7 +927,7 @@ f_WorkAreaJTreeJPanel__m_copy_0: ; jsig I>I
 .L0:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_copy_1__hO ; jsig II>I
+    call f_jm_copy_1__hO__xTreePath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -985,7 +985,7 @@ f_WorkAreaJTreeJPanel__m_copy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_copy_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -993,7 +993,7 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getNode_1__hO ; jsig II>I
+    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1040,7 +1040,7 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO: ; jsig II>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1063,7 +1063,7 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO: ; jsig II>I
     call f_MyGraphicItemEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyGraphicItemEventService__s_fire_1__hO ; jsig I>I
+    call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1084,7 +1084,7 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_rotate_2__pOD: ; jsig III>I
+f_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1094,7 +1094,7 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_getNode_1__hO ; jsig II>I
+    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1142,7 +1142,7 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD: ; jsig III>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1166,7 +1166,7 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD: ; jsig III>I
     call f_MyGraphicItemEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyGraphicItemEventService__s_fire_1__hO ; jsig I>I
+    call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1245,7 +1245,7 @@ f_WorkAreaJTreeJPanel__m_expand_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_expand_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1256,7 +1256,7 @@ f_WorkAreaJTreeJPanel__m_expand_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_expandPath_1__hO ; jsig II>I
+    call f_jm_expandPath_1__hO__xTreePath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1379,7 +1379,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_WorkAreaJTreeJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addPopupMenuListener_1__hO ; jsig II>I
+    call f_jm_addPopupMenuListener_1__hO__xPopupMenuListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1420,7 +1420,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_WorkAreaJTreeJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1481,7 +1481,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_WorkAreaJTreeJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1542,7 +1542,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_WorkAreaJTreeJPanel_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1580,7 +1580,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_WorkAreaJTreeJPanel__u_setLayout_1__hO ; jsig II>I
+    call f_WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1600,7 +1600,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_WorkAreaJTreeJPanel_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1621,7 +1621,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1678,7 +1678,7 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     pop rbp
     ret
 ; jstr d21f32edd7cc2b72a9ed 27 114 111 116 97 116 101 74 77 101 110 117 73 116 101 109 77 111 117 115 101 80 114 101 115 115 101 100
-f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1704,7 +1704,7 @@ f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-16]
     push 45
-    call f_jm_rotate_2__hOI ; jsig III>I
+    call f_jm_rotate_2__hOI__xTreePath_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1819,7 +1819,7 @@ f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr f6371a9fad3929fddce1 25 119 111 114 107 65 114 101 97 74 84 114 101 101 77 111 117 115 101 80 114 101 115 115 101 100
-f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -1844,7 +1844,7 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_getNode_1__hA ; jsig II>I
+    call f_jm_getNode_1__hA__xTreePathA ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1970,7 +1970,7 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
     call f_jm_getY_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_show_3__hOUU ; jsig IIII>I
+    call f_jm_show_3__hOII ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1996,7 +1996,7 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
     call f_jm_getY_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_show_3__hOUU ; jsig IIII>I
+    call f_jm_show_3__hOII ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2130,7 +2130,7 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
     call f_MyCanvasEvent__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_MyCanvasEventService__s_fire_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2145,7 +2145,7 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
 .L23:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_jm_selectGraphicItem_1__hO ; jsig II>I
+    call f_jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2237,7 +2237,7 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2250,7 +2250,7 @@ f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO: ; jsi
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2264,7 +2264,7 @@ f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO: ; jsig 
     pop rbp
     ret
 ; jstr 65043e2f20db1a557f5e 25 99 111 112 121 74 77 101 110 117 73 116 101 109 77 111 117 115 101 80 114 101 115 115 101 100
-f_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2351,7 +2351,7 @@ f_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 5bc92084566b86f7cdd0 27 100 101 108 101 116 101 74 77 101 110 117 73 116 101 109 77 111 117 115 101 80 114 101 115 115 101 100
-f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -2426,7 +2426,7 @@ f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xTreePath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2551,7 +2551,7 @@ f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2633,7 +2633,7 @@ f_WorkAreaJTreeJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_1__m_mousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2641,7 +2641,7 @@ f_WorkAreaJTreeJPanel_1__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2729,7 +2729,7 @@ f_WorkAreaJTreeJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2742,7 +2742,7 @@ f_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2750,7 +2750,7 @@ f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2769,7 +2769,7 @@ f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2777,7 +2777,7 @@ f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2865,7 +2865,7 @@ f_WorkAreaJTreeJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_3__m_mousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2873,7 +2873,7 @@ f_WorkAreaJTreeJPanel_3__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2961,7 +2961,7 @@ f_WorkAreaJTreeJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_4__m_mousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2969,7 +2969,7 @@ f_WorkAreaJTreeJPanel_4__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3057,7 +3057,7 @@ f_WorkAreaJTreeJPanel_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_5__m_mousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3065,7 +3065,7 @@ f_WorkAreaJTreeJPanel_5__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3153,7 +3153,7 @@ f_WorkAreaJTreeJPanel_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJTreeJPanel_6__m_mousePressed_1__pO: ; jsig II>I
+f_WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3161,7 +3161,7 @@ f_WorkAreaJTreeJPanel_6__m_mousePressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU ; jsig II>I
+    call f_WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

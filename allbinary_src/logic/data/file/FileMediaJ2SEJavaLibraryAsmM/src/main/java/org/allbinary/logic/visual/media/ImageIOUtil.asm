@@ -97,10 +97,10 @@ f_ImageIOUtil__s_read_1__pO: ; jsig I>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
-    call f_ImageIO__s_read_1__hU ; jsig I>I
+    call f_ImageIO__s_read_1__hU__xFile ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -124,10 +124,10 @@ f_ImageIOUtil__s_write_3__pOSO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
-    call f_ImageIO__s_write_3__hOSU ; jsig III>I
+    call f_ImageIO__s_write_3__hOSU__xRenderedImage_String_File ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

@@ -165,7 +165,7 @@ f_AdvertisementAreaConstraints__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO: ; jsig II>I
+f_AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO__xDisplayInBrowserContraintsInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -182,7 +182,7 @@ f_AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO: ; jsig II
     mov rsp, rbp
     pop rbp
     ret
-f_AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO: ; jsig II>I
+f_AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO__xTwoDimensionalConstraintInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

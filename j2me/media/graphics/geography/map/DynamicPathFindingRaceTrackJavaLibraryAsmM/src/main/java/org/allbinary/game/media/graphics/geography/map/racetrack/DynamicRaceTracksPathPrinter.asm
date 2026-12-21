@@ -120,7 +120,7 @@ f_DynamicRaceTracksPathPrinter__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 616355c730ec79db56f2 6 84 114 97 99 107 32
-f_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI: ; jsig IIII>I
+f_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI__xRaceTrackGeographicMapInterfaceFactoryInterface_PathFindingInfo_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -169,7 +169,7 @@ f_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI: ; jsig IIII>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getTrackInstance_1__hU ; jsig II>I
+    call f_jm_getTrackInstance_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -188,7 +188,7 @@ f_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI: ; jsig IIII>I
     push rax
     push qword [rbp-16]
     push 10
-    call f_jm_createList_4__hOUOI ; jsig IIIII>I
+    call f_jm_createList_4__hOUOI__xBasicGeographicMap_GeographicMapCellHistory_PathFindingInfo_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -225,7 +225,7 @@ f_DynamicRaceTracksPathPrinter__m_printAllPaths_3__pOOI: ; jsig IIII>I
 .L8:
     push qword [rbp+40]
     push qword [rbp-56]
-    call f_jm_printPaths_1__hO ; jsig II>I
+    call f_jm_printPaths_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

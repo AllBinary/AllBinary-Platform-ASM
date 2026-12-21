@@ -117,7 +117,7 @@ f_NoCacheWaypoint__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -154,7 +154,7 @@ f_NoCacheWaypoint__m_releaseCachedPaths_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -172,7 +172,7 @@ f_NoCacheWaypoint__m_getPathsListFromCacheOnly_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_getPathsListRunnable_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_getPathsListRunnable_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -190,7 +190,7 @@ f_NoCacheWaypoint__m_getPathsListRunnable_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -327,7 +327,7 @@ f_NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO: ; jsig II>I
     ret
 ; jstr f63c0ef27ae7530d2a2d 25 83 116 97 114 116 32 115 104 111 117 108 100 32 110 111 116 32 98 101 32 69 110 100 58 32
 ; jstr 68f9016931c132b13cdc 46 80 97 116 104 32 109 97 121 32 104 97 118 101 32 98 101 101 110 32 99 108 101 97 114 101 100 32 98 121 32 99 108 101 97 114 105 110 103 32 99 97 99 104 105 110 103
-f_NoCacheWaypoint__m_createPaths_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_createPaths_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -560,7 +560,7 @@ f_NoCacheWaypoint__m_createPaths_1__pO: ; jsig II>I
     push rax
     push qword [rbp-40]
     push qword [rbp-64]
-    call f_jm_getInstancePathFindingInfo_2__hOA ; jsig III>I
+    call f_jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA ; jsig III>I
     add rsp, 24
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -633,7 +633,7 @@ f_NoCacheWaypoint__m_createPaths_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_onEvent_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -664,7 +664,7 @@ f_NoCacheWaypoint__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_onBuildingEvent_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -703,7 +703,7 @@ f_NoCacheWaypoint__m_reset_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NoCacheWaypoint__m_visit_1__pO: ; jsig II>I
+f_NoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

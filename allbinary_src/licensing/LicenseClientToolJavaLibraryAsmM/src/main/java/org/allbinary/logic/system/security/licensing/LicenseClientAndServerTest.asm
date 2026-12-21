@@ -274,7 +274,7 @@ f_LicenseClientAndServerTest__init_1: ; jsig II>I
     call f_jm_readLine_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -501,7 +501,7 @@ f_LicenseClientAndServerTest__m_test_0: ; jsig I>I
     call f_LicenseInitInfoUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-88]
-    call f_jm_write_1__hO ; jsig II>I
+    call f_jm_write_1__hO__xLicenseInitInfo ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

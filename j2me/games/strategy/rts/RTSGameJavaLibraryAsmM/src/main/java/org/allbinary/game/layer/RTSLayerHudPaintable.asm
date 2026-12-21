@@ -177,7 +177,7 @@ f_RTSLayerHudPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_RTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -403,7 +403,7 @@ f_RTSLayerHudPaintable__m_updateSelectionInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
+f_RTSLayerHudPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -532,7 +532,7 @@ f_RTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerHudPaintable__m_setRtsLayer_1__pO: ; jsig II>I
+f_RTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -464,7 +464,7 @@ f_HumanRTSPlayerGameInput__new_8: ; jsig IIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -498,7 +498,7 @@ f_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -517,7 +517,7 @@ f_HumanRTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -837,7 +837,7 @@ f_HumanRTSPlayerGameInput__m_processDraggingMotionInput_1__pO: ; jsig II>I
     push qword [rbp-32]
     call f_ABCustomItem__s_getNullInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedStickyItem_1__hU ; jsig II>I
+    call f_jm_setSelectedStickyItem_1__hU__xABCustomItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1608,7 +1608,7 @@ f_HumanRTSPlayerGameInput__m_makeSelection_0: ; jsig I>I
     call f_jm_getRTSFormInput_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_updateForm_2__hUU ; jsig III>I
+    call f_jm_updateForm_2__hUU__xScrollSelectionForm_RTSFormInput ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1656,7 +1656,7 @@ f_HumanRTSPlayerGameInput__m_makeSelection_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1869,7 +1869,7 @@ f_HumanRTSPlayerGameInput__m_processSelectionBoxMotionInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_processMotionInput_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1967,7 +1967,7 @@ f_HumanRTSPlayerGameInput__m_processMotionInput_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 998441f6eff93c428ddd 23 115 101 116 83 101 108 101 99 116 101 100 82 116 115 70 111 114 109 73 110 112 117 116
-f_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2046,7 +2046,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
     push qword [rbp+24]
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedRtsLayer_1__hU ; jsig II>I
+    call f_jm_setSelectedRtsLayer_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2065,7 +2065,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2136,7 +2136,7 @@ f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO: ; jsig II>I
     call f_jm_getRTSFormInput_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_updateForm_2__hOU ; jsig III>I
+    call f_jm_updateForm_2__hOU__xScrollSelectionForm_RTSFormInput ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2154,7 +2154,7 @@ f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO: ; jsig II>I
     push rax
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedRTSLayer_1__hU ; jsig II>I
+    call f_jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2231,7 +2231,7 @@ f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO: ; jsig II>I
     push rax
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedRTSLayer_1__hU ; jsig II>I
+    call f_jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2251,7 +2251,7 @@ f_HumanRTSPlayerGameInput__m_updateFormForLayer_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_updateForm_2__pOO: ; jsig III>I
+f_HumanRTSPlayerGameInput__m_updateForm_2__pOO__xScrollSelectionForm_RTSFormInput: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2299,7 +2299,7 @@ f_HumanRTSPlayerGameInput__m_updateForm_2__pOO: ; jsig III>I
     ret
 ; jstr 742911e7cceeeb094e36 23 83 101 116 32 80 108 97 121 101 114 32 68 101 102 97 117 108 116 32 70 111 114 109
 ; jstr b70a916c95ca6fba5486 19 115 101 116 83 101 108 101 99 116 101 100 82 84 83 76 97 121 101 114
-f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
+f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -2358,7 +2358,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     push rax
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2424,7 +2424,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     push rax
     call f_SelectBuildingSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2560,7 +2560,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     call f_jm_getInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xBaseTouchInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2666,7 +2666,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     push rax
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     push rax
-    call f_jm_setSelectedRTSLayer_1__hU ; jsig II>I
+    call f_jm_setSelectedRTSLayer_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2747,7 +2747,7 @@ f_HumanRTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     call f_jm_getInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xBaseTouchInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2903,7 +2903,7 @@ f_HumanRTSPlayerGameInput__m_updatePaintable_0: ; jsig I>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2989,7 +2989,7 @@ f_HumanRTSPlayerGameInput__m_updatePaintable_0: ; jsig I>I
     call f_jm_createHudPaintable_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_updateRTSLayerInfoSelection_1__hU ; jsig II>I
+    call f_jm_updateRTSLayerInfoSelection_1__hU__xSelectionHudPaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3009,7 +3009,7 @@ f_HumanRTSPlayerGameInput__m_updatePaintable_0: ; jsig I>I
     push rax
     call f_NullInitUpdatePaintable__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_updateRTSLayerInfoInit_1__hU ; jsig II>I
+    call f_jm_updateRTSLayerInfoInit_1__hU__xInitUpdatePaintable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3030,7 +3030,7 @@ f_HumanRTSPlayerGameInput__m_updatePaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_paint_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -3276,7 +3276,7 @@ f_HumanRTSPlayerGameInput__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3306,7 +3306,7 @@ f_HumanRTSPlayerGameInput__m_onMotionGestureEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_onScrolledMotionGestureEvent_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3333,7 +3333,7 @@ f_HumanRTSPlayerGameInput__m_getSelectedRtsLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO: ; jsig II>I
+f_HumanRTSPlayerGameInput__m_setSelectedRtsLayer_1__pO__xCollidableDestroyableDamageableLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

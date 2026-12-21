@@ -268,7 +268,7 @@ f_SelectionHudPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_SelectionHudPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -315,7 +315,7 @@ f_SelectionHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setHeight_1__hU ; jsig II>I
+    call f_jm_setHeight_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -550,7 +550,7 @@ f_SelectionHudPaintable__m_getPrimitiveLongUtil_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionHudPaintable__m_setAnimationInterface_1__pO: ; jsig II>I
+f_SelectionHudPaintable__m_setAnimationInterface_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -612,7 +612,7 @@ f_SelectionHudPaintable__m_getName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionHudPaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_SelectionHudPaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -750,7 +750,7 @@ f_SelectionHudPaintable__m_getX_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionHudPaintable__m_paint_1__pO: ; jsig II>I
+f_SelectionHudPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

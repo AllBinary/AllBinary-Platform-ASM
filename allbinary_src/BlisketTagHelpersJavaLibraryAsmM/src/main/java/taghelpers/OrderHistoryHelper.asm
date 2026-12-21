@@ -341,7 +341,7 @@ f_OrderHistoryHelper__m_getFormData_0: ; jsig I>I
 f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 96
 .L1:
     call f_jlit_cb8d7eedf181fc16e408 ; jsig >I
     push rax
@@ -417,8 +417,19 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
-    jmp .L5
+    jmp .L6
 .L4:
     push qword [rbp-24]
     call f_OrderHistoryData__sget_SHIPPED ; jsig >I
@@ -433,7 +444,7 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     call f_jlit_fa91f47b739a66f71b94 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -453,47 +464,22 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    jmp .ret
-    jmp .L7
-.L6:
-    push qword [rbp-24]
-    call f_OrderHistoryData__sget_PREPROCESSING ; jsig >I
-    push rax
-    call f_jm_compareTo_1__hS ; jsig II>I
-    add rsp, 16
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
     setne al
     movzx eax, al
     test rax, rax
     jz .L8
-    call f_jlit_fa91f47b739a66f71b94 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_OrderHistoryHelper__uget_id ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jlit_3b096fc0d1bc4ef128d7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
+    jmp .L0
+.L8:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L9
-.L8:
+.L7:
     push qword [rbp-24]
-    call f_OrderHistoryData__sget_PARTIALLYSHIPPED ; jsig >I
+    call f_OrderHistoryData__sget_PREPROCESSING ; jsig >I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
@@ -518,6 +504,53 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
+    call f_jlit_3b096fc0d1bc4ef128d7 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-48]
+    jmp .ret
+    jmp .L12
+.L10:
+    push qword [rbp-24]
+    call f_OrderHistoryData__sget_PARTIALLYSHIPPED ; jsig >I
+    push rax
+    call f_jm_compareTo_1__hS ; jsig II>I
+    add rsp, 16
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    call f_jlit_fa91f47b739a66f71b94 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_OrderHistoryHelper__uget_id ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
     call f_jlit_c62e87f809d34d54edb4 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -525,9 +558,20 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    jmp .L0
+.L14:
+    mov rax, [rbp-56]
     jmp .ret
-    jmp .L11
-.L10:
+    jmp .L15
+.L13:
     push qword [rbp-24]
     call f_OrderHistoryData__sget_PROCESSING ; jsig >I
     push rax
@@ -541,19 +585,19 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L16
     call f_OrderHistoryEntityFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-32], rax
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L17
     jmp .L0
-.L13:
-    push qword [rbp-32]
+.L17:
+    push qword [rbp-64]
     push qword [rbp+16]
     call f_OrderHistoryHelper__uget_id ; jsig I>I
     add rsp, 8
@@ -570,9 +614,9 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L18
     jmp .L0
-.L14:
+.L18:
     call f_jlit_fa91f47b739a66f71b94 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -592,12 +636,23 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-72]
     jmp .ret
+.L16:
+.L15:
 .L12:
-.L11:
 .L9:
-.L7:
-.L5:
+.L6:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -611,7 +666,7 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L20
     push qword [rbp+16]
     call f_OrderHistoryHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -631,14 +686,25 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L21
     jmp .L0
-.L16:
-.L15:
+.L21:
+.L20:
     call f_jlit_d7a0e0aa54511698a017 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    jmp .L0
+.L22:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -649,21 +715,21 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L23
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L23:
     test rax, rax
-    jz .L18
+    jz .L24
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_jlit_5ca548b63034aa72cd6e ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-96], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -677,7 +743,7 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L25
     push qword [rbp+16]
     call f_OrderHistoryHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -695,7 +761,7 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -704,12 +770,12 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L26
     mov rax, 0
     jmp .ret
-.L20:
-.L19:
-    push qword [rbp-48]
+.L26:
+.L25:
+    push qword [rbp-96]
     call f_jlit_34f63e976147f4ae763f ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -726,7 +792,7 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-40]
+    push qword [rbp-88]
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
@@ -741,17 +807,17 @@ f_OrderHistoryHelper__m_setOrderStatus_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L18:
+.L24:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L27
     mov rax, 0
     jmp .ret
-.L21:
+.L27:
     mov rax, 0
     jmp .ret
     xor eax, eax

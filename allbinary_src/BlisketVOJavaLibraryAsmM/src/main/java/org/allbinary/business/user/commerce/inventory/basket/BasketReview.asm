@@ -132,7 +132,7 @@ f_BasketReview__m_isValid_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasketReview__m_addItem_1__pO: ; jsig II>I
+f_BasketReview__m_addItem_1__pO__xItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -143,7 +143,7 @@ f_BasketReview__m_addItem_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -269,7 +269,7 @@ f_BasketReview__m_removeItem_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -809,7 +809,7 @@ f_BasketReview__m_getNumberOf_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasketReview__m_toXmlNode_1__pO: ; jsig II>I
+f_BasketReview__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -905,10 +905,10 @@ f_BasketReview__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

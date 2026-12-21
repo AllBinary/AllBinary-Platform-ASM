@@ -163,7 +163,7 @@ f_GameSkill__init_3: ; jsig IIII>I
     add rsp, 8
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_setGameSkillType_1__hO ; jsig II>I
+    call f_jm_setGameSkillType_1__hO__xGameSkillType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -314,7 +314,7 @@ f_GameSkill__m_getGameSkillType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameSkill__m_setGameSkillType_1__pO: ; jsig II>I
+f_GameSkill__m_setGameSkillType_1__pO__xGameSkillType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -393,7 +393,7 @@ f_GameSkill__m_setTime_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameSkill__m_addProperty_1__pO: ; jsig II>I
+f_GameSkill__m_addProperty_1__pO__xGameSkillPropertyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -404,7 +404,7 @@ f_GameSkill__m_addProperty_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGameSkillPropertyInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -586,10 +586,7 @@ f_GameSkill__m_toString_0: ; jsig I>I
     call f_jm_getExtra_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -658,7 +658,7 @@ f_HealthBarThreedAnimation__m_onHealthChange_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_HealthBarThreedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

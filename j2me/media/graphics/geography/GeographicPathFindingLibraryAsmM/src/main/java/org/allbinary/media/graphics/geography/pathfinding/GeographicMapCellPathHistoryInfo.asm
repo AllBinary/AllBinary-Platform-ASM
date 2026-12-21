@@ -193,7 +193,7 @@ f_GeographicMapCellPathHistoryInfo__m_getPreviousGeographicMapCellPosition_0: ; 
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO: ; jsig II>I
+f_GeographicMapCellPathHistoryInfo__m_setPreviousGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -224,7 +224,7 @@ f_GeographicMapCellPathHistoryInfo__m_getPreviousOnPathGeographicMapCellPosition
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO: ; jsig II>I
+f_GeographicMapCellPathHistoryInfo__m_setPreviousOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -255,7 +255,7 @@ f_GeographicMapCellPathHistoryInfo__m_getNextUnvisitedOnPathGeographicMapCellPos
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO: ; jsig II>I
+f_GeographicMapCellPathHistoryInfo__m_setNextUnvisitedOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -286,7 +286,7 @@ f_GeographicMapCellPathHistoryInfo__m_getNextOnPathGeographicMapCellPosition_0: 
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO: ; jsig II>I
+f_GeographicMapCellPathHistoryInfo__m_setNextOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -317,7 +317,7 @@ f_GeographicMapCellPathHistoryInfo__m_getNextChosenOnPathGeographicMapCellPositi
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO: ; jsig II>I
+f_GeographicMapCellPathHistoryInfo__m_setNextChosenOnPathGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

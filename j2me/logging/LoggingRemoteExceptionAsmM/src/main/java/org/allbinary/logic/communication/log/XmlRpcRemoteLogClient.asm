@@ -134,10 +134,10 @@ f_XmlRpcRemoteLogClient__new_1: ; jsig I>I
 ; jstr 885bf69dc0168f362443 1 47
 ; jstr ae3821ee5cdd6b8b7205 14 108 111 103 115 101 114 118 115 115 108 46 112 104 112
 ; jstr 1790bec8785152471496 32 73 79 69 120 99 101 112 116 105 111 110 32 84 114 121 105 110 103 32 79 116 104 101 114 32 83 101 114 118 101 114 115
-f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
+f_XmlRpcRemoteLogClient__m_get_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 72
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -234,7 +234,7 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_jm_setClient_1__hO ; jsig II>I
+    call f_jm_setClient_1__hO__xXmlRpcClient ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -271,7 +271,7 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
     mov [rbp-48], rax
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -336,6 +336,17 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
     jmp .L0
 .L11:
     mov rax, [rbp-56]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -346,15 +357,15 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push jcid_IOException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L12:
+.L13:
     test rax, rax
-    jz .L13
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_jlit_1790bec8785152471496 ; jsig >I
     push rax
@@ -369,11 +380,11 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     mov rax, 0
     jmp .ret
-.L14:
-    push qword [rbp-64]
+.L15:
+    push qword [rbp-72]
     call f_jm_getMessage_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -390,14 +401,14 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L16
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L16
-.L15:
+    jmp .L17
+.L16:
     push qword [rbp+24]
     call f_XmlRpcRemoteLogClient__uget_HOST_NOT_RESOLVED_MSG ; jsig I>I
     add rsp, 8
@@ -413,70 +424,70 @@ f_XmlRpcRemoteLogClient__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     mov rax, 0
     jmp .ret
+.L18:
 .L17:
-.L16:
-    jmp .L18
-.L13:
+    jmp .L19
+.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     push jcid_XmlRpcException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L19:
+.L20:
     test rax, rax
-    jz .L20
+    jz .L21
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L21
-.L20:
+    jmp .L22
+.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L23
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L22:
+.L23:
     test rax, rax
-    jz .L23
+    jz .L24
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-.L23:
-.L21:
-.L18:
+.L24:
+.L22:
+.L19:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     mov rax, 0
     jmp .ret
-.L24:
+.L25:
     mov rax, 0
     jmp .ret
     xor eax, eax

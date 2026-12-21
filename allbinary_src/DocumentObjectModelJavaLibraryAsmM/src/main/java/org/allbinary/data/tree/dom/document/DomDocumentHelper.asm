@@ -241,7 +241,7 @@ f_DomDocumentHelper__s_init_0: ; jsig >I
 f_DomDocumentHelper__s_create_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     call f_DomDocumentHelper__clinit ; jsig >I
 .L1:
     call f_DocumentBuilderFactory__s_newInstance_0 ; jsig >I
@@ -282,6 +282,17 @@ f_DomDocumentHelper__s_create_0: ; jsig >I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -292,29 +303,29 @@ f_DomDocumentHelper__s_create_0: ; jsig >I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -325,7 +336,7 @@ f_DomDocumentHelper__s_create_0: ; jsig >I
 f_DomDocumentHelper__s_create_1__pO: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     call f_DomDocumentHelper__clinit ; jsig >I
     mov rax, [rbp+16]
     mov [rbp-8], rax
@@ -356,7 +367,7 @@ f_DomDocumentHelper__s_create_1__pO: ; jsig I>I
 .L3:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_parse_1__hO ; jsig II>I
+    call f_jm_parse_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -369,6 +380,17 @@ f_DomDocumentHelper__s_create_1__pO: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -379,30 +401,19 @@ f_DomDocumentHelper__s_create_1__pO: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
-    test rax, rax
-    jz .L6
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L6:
     test rax, rax
     jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
+    mov rax, [g_jexc]
+    mov [rbp-48], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -413,6 +424,17 @@ f_DomDocumentHelper__s_create_1__pO: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -423,7 +445,7 @@ f_DomDocumentHelper__s_create_1__pO: ; jsig I>I
 f_DomDocumentHelper__s_create_1__pS: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     call f_DomDocumentHelper__clinit ; jsig >I
     mov rax, [rbp+16]
     mov [rbp-8], rax
@@ -457,7 +479,7 @@ f_DomDocumentHelper__s_create_1__pS: ; jsig I>I
     call f_StringBufferInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_parse_1__hO ; jsig II>I
+    call f_jm_parse_1__hO__xStringBufferInputStream ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -470,6 +492,17 @@ f_DomDocumentHelper__s_create_1__pS: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -480,30 +513,19 @@ f_DomDocumentHelper__s_create_1__pS: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
-    test rax, rax
-    jz .L6
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L6:
     test rax, rax
     jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
+    mov rax, [g_jexc]
+    mov [rbp-48], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -514,6 +536,17 @@ f_DomDocumentHelper__s_create_1__pS: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

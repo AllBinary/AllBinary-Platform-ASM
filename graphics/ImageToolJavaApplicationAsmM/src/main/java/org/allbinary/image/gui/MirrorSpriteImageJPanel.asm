@@ -411,7 +411,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -436,7 +436,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -471,7 +471,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -556,7 +556,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -711,7 +711,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -745,7 +745,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -770,7 +770,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -797,7 +797,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_verticleJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -818,7 +818,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_horizontalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -839,7 +839,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_imageHeightIsFrameSizeJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -860,7 +860,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -881,7 +881,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_generateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -912,7 +912,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -931,7 +931,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_BASELINE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hI ; jsig II>I
+    call f_jm_createParallelGroup_1__hU ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -969,21 +969,21 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_horizontalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MirrorSpriteImageJPanel__uget_verticleJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MirrorSpriteImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1080,7 +1080,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1105,7 +1105,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
@@ -1116,7 +1116,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_MirrorSpriteImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 448
@@ -1153,14 +1153,14 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_MirrorSpriteImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setVerticalGroup_1__hU ; jsig II>I
@@ -1191,7 +1191,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
 .L35:
     push qword [rbp+16]
     push qword [rbp-32]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1216,7 +1216,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1271,7 +1271,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -1393,7 +1393,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-32]
@@ -1551,7 +1551,7 @@ f_MirrorSpriteImageJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO: ; jsig II>I
+f_MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1577,7 +1577,7 @@ f_MirrorSpriteImageJPanel__m_generateJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO: ; jsig II>I
+f_MirrorSpriteImageJPanel__m_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1604,7 +1604,7 @@ f_MirrorSpriteImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO: ; jsig II>I
+f_MirrorSpriteImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1799,7 +1799,7 @@ f_MirrorSpriteImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_isSelected_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getImages_3__hOUU ; jsig IIII>I
+    call f_jm_getImages_3__hOZZ ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1815,7 +1815,7 @@ f_MirrorSpriteImageJPanel_1__m_run_0: ; jsig I>I
     call f_BufferedImageUtil2__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_createSpriteImage_1__hA ; jsig II>I
+    call f_jm_createSpriteImage_1__hA__xBufferedImageA ; jsig II>I
     add rsp, 16
     push rax
     call f_MirrorSpriteImageJPanel_1__uset_result ; jsig II>I
@@ -1999,7 +1999,7 @@ f_MirrorSpriteImageJPanel_1__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_ImageIO__s_write_3__hOSO ; jsig III>I
+    call f_ImageIO__s_write_3__hOSO__xRenderedImage_String_File ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -2204,7 +2204,7 @@ f_MirrorSpriteImageJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorSpriteImageJPanel_2__m_paint_1__pO: ; jsig II>I
+f_MirrorSpriteImageJPanel_2__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2246,7 +2246,7 @@ f_MirrorSpriteImageJPanel_2__m_paint_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hUIIUUN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hUIIIIN ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2335,7 +2335,7 @@ f_MirrorSpriteImageJPanel_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
+f_MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2343,7 +2343,7 @@ f_MirrorSpriteImageJPanel_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU ; jsig II>I
+    call f_MirrorSpriteImageJPanel_3__u_imageHeightIsFrameSizeJCheckBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2431,7 +2431,7 @@ f_MirrorSpriteImageJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
+f_MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2439,7 +2439,7 @@ f_MirrorSpriteImageJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU ; jsig II>I
+    call f_MirrorSpriteImageJPanel_4__u_generateJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -174,7 +174,7 @@ f_BasicProfileActionScriptProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO: ; jsig II>I
+f_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -182,7 +182,7 @@ f_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ProfileActionScriptItem__m_actionPerformed_1__hO ; jsig II>I
+    call f_ProfileActionScriptItem__m_actionPerformed_1__hO__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -244,7 +244,7 @@ f_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO: ; jsig II>I
 .L3:
     push qword [rbp-16]
     push qword [rbp+24]
-    call f_jm_removeProcessor_1__hO ; jsig II>I
+    call f_jm_removeProcessor_1__hO__xProfileActionScriptProcessorInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -282,7 +282,7 @@ f_BasicProfileActionScriptProcessor__m_actionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicProfileActionScriptProcessor__m_toXmlNode_1__pO: ; jsig II>I
+f_BasicProfileActionScriptProcessor__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

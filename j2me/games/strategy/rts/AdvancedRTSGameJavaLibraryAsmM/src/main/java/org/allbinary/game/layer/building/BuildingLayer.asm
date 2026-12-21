@@ -469,7 +469,7 @@ f_BuildingLayer__new_17: ; jsig IIIIIIIIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingLayer__m_initVisibility_1__pO: ; jsig II>I
+f_BuildingLayer__m_initVisibility_1__pO__xRTSPlayerLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -530,7 +530,7 @@ f_BuildingLayer__m_initVisibility_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingLayer__m_construct_1__pO: ; jsig II>I
+f_BuildingLayer__m_construct_1__pO__xRTSPlayerLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -573,7 +573,7 @@ f_BuildingLayer__m_construct_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 0bccdced015d3a0a192f 10 111 110 77 111 118 101 109 101 110 116
-f_BuildingLayer__m_onMovement_1__pO: ; jsig II>I
+f_BuildingLayer__m_onMovement_1__pO__xTrackingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -702,7 +702,7 @@ f_BuildingLayer__m_onMovement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingLayer__m_processBuiltTick_1__pO: ; jsig II>I
+f_BuildingLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -897,7 +897,7 @@ f_BuildingLayer__m_processBuiltTick_1__pO: ; jsig II>I
     push rax
     call f_ExplosionBasicSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1826,7 +1826,7 @@ f_BuildingLayer__m_generateMoveOutOfBuildAreaPaths_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO: ; jsig II>I
+f_BuildingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1888,7 +1888,7 @@ f_BuildingLayer__m_shouldHandleStartSameAsEnd_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingLayer__m_paint_1__pO: ; jsig II>I
+f_BuildingLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2321,7 +2321,7 @@ f_BuildingLayer__m_setDestroyed_1__pZ: ; jsig II>I
     push rax
     call f_ExplosionBasicSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

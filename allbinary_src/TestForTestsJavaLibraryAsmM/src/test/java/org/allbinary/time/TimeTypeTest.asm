@@ -756,7 +756,7 @@ f_TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_Assertions__s_assertEquals_3__hIUS ; jsig III>I
+    call f_Assertions__s_assertEquals_3__hIIS ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1406,7 +1406,7 @@ f_TimeTypeTest__m_getInstance_returns_same_singleton_0: ; jsig I>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Assertions__s_assertSame_2__hOO ; jsig II>I
+    call f_Assertions__s_assertSame_2__hOO__xTimeTypeUtil_TimeTypeUtil ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1425,7 +1425,7 @@ f_TimeTypeTest__m_getInstance_returns_same_singleton_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass TestableTimeTypeUtil extends Object
+; jclass TestableTimeTypeUtil extends TimeTypeUtil
 ; jfield TestableTimeTypeUtil hour
 ; jouter TestableTimeTypeUtil TimeTypeTest
 f_TestableTimeTypeUtil__clinit: ; jsig >I
@@ -1442,7 +1442,7 @@ f_TestableTimeTypeUtil__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_TestableTimeTypeUtil__sinit], 1
-    call f_Object__clinit ; jsig >I
+    call f_TimeTypeUtil__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1460,14 +1460,14 @@ f_TestableTimeTypeUtil__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeTypeTest__init_1: ; jsig II>I
+f_TestableTimeTypeUtil__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp+24]
-    call f_Object__init_0 ; jsig I>I
+    call f_TimeTypeUtil__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1480,11 +1480,11 @@ f_TimeTypeTest__init_1: ; jsig II>I
     jmp .ret
 .L0:
     push qword [rbp+24]
-    call f_TimeTypeTest__initFields ; jsig I>I
+    call f_TestableTimeTypeUtil__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_TimeTypeTest__uset_hour ; jsig II>I
+    call f_TestableTimeTypeUtil__uset_hour ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1493,19 +1493,19 @@ f_TimeTypeTest__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeTypeTest__new_1: ; jsig I>I
+f_TestableTimeTypeUtil__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_TimeTypeTest__clinit ; jsig >I
-    push jcid_TimeTypeTest
-    push jsize_TimeTypeTest
+    call f_TestableTimeTypeUtil__clinit ; jsig >I
+    push jcid_TestableTimeTypeUtil
+    push jsize_TestableTimeTypeUtil
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_TimeTypeTest__init_1 ; jsig II>I
+    call f_TestableTimeTypeUtil__init_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1524,11 +1524,11 @@ f_TimeTypeTest__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeTypeTest__m_getHourOfDay_0: ; jsig I>I
+f_TestableTimeTypeUtil__m_getHourOfDay_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_TimeTypeTest__uget_hour ; jsig I>I
+    call f_TestableTimeTypeUtil__uget_hour ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

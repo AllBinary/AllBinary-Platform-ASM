@@ -79,7 +79,7 @@ f_CategoryHierarchy__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setRoot_1__hO ; jsig II>I
+    call f_jm_setRoot_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -93,7 +93,7 @@ f_CategoryHierarchy__init_2: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setParent_1__hO ; jsig II>I
+    call f_jm_setParent_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -176,7 +176,7 @@ f_CategoryHierarchy__init_3: ; jsig IIII>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_setRoot_1__hO ; jsig II>I
+    call f_jm_setRoot_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -190,7 +190,7 @@ f_CategoryHierarchy__init_3: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setParent_1__hO ; jsig II>I
+    call f_jm_setParent_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -279,7 +279,7 @@ f_CategoryHierarchy__init_b_3: ; jsig IIII>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -314,7 +314,7 @@ f_CategoryHierarchy__init_b_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_setRoot_1__hO ; jsig II>I
+    call f_jm_setRoot_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -328,7 +328,7 @@ f_CategoryHierarchy__init_b_3: ; jsig IIII>I
 .L3:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setParent_1__hO ; jsig II>I
+    call f_jm_setParent_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -428,7 +428,7 @@ f_CategoryHierarchy__m_setLevel_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CategoryHierarchy__m_setParent_1__pO: ; jsig II>I
+f_CategoryHierarchy__m_setParent_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -445,7 +445,7 @@ f_CategoryHierarchy__m_setParent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CategoryHierarchy__m_setRoot_1__pO: ; jsig II>I
+f_CategoryHierarchy__m_setRoot_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

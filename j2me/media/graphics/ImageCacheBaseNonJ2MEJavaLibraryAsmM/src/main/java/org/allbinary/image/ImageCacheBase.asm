@@ -418,7 +418,7 @@ f_ImageCacheBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCacheBase__m_getImage_1__pO: ; jsig II>I
+f_ImageCacheBase__m_getImage_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -429,7 +429,7 @@ f_ImageCacheBase__m_getImage_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -840,7 +840,7 @@ f_ImageCacheBase__m_get_3__pSII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCacheBase__m_getWithKey_1__pO: ; jsig II>I
+f_ImageCacheBase__m_getWithKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -894,7 +894,7 @@ f_ImageCacheBase__m_createImage_3__pSII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCacheBase__m_createImageFromInputStream_2__pOO: ; jsig III>I
+f_ImageCacheBase__m_createImageFromInputStream_2__pOO__xAny_InputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -908,7 +908,7 @@ f_ImageCacheBase__m_createImageFromInputStream_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_createImageFromInputStream_2__hOO ; jsig III>I
+    call f_jm_createImageFromInputStream_2__hOO__xAny_InputStream ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -1223,7 +1223,7 @@ f_ImageCacheBase__m_getHashtableP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCacheBase__m_init_1__pO: ; jsig II>I
+f_ImageCacheBase__m_init_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

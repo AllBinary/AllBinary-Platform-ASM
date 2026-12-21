@@ -229,7 +229,7 @@ f_VectorCenterGenerator__new_0: ; jsig >I
 ; jstr d7ae5590014b73d5b61b 7 32 109 97 120 89 58 32
 ; jstr 0bdccf6298f7116bbcbc 6 32 109 97 120 58 32
 ; jstr 9c79580441916e8150a3 9 32 109 105 100 100 108 101 58 32
-f_VectorCenterGenerator__m_calculate_1__pO: ; jsig II>I
+f_VectorCenterGenerator__m_calculate_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -734,7 +734,7 @@ f_VectorCenterGenerator__m_calculate_1__pO: ; jsig II>I
     ret
 ; jstr b1ceb91f4bd138a489a9 5 32 100 120 58 32
 ; jstr 5aa435bbf6c903f63850 5 32 100 121 58 32
-f_VectorCenterGenerator__m_transform_1__pO: ; jsig II>I
+f_VectorCenterGenerator__m_transform_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -742,7 +742,7 @@ f_VectorCenterGenerator__m_transform_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_calculate_1__hO ; jsig II>I
+    call f_jm_calculate_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -923,7 +923,7 @@ f_VectorCenterGenerator__m_transform_1__pO: ; jsig II>I
 .L9:
     push qword [rbp-64]
     push qword [rbp-56]
-    call f_jm_addPoints_1__hO ; jsig II>I
+    call f_jm_addPoints_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -936,7 +936,7 @@ f_VectorCenterGenerator__m_transform_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_setPointsInterface_1__hO ; jsig II>I
+    call f_jm_setPointsInterface_1__hO__xPoints ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -966,7 +966,7 @@ f_VectorCenterGenerator__m_transform_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorCenterGenerator__m_getInstance_1__pO: ; jsig II>I
+f_VectorCenterGenerator__m_getInstance_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

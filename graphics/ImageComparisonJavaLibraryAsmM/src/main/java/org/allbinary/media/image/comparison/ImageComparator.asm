@@ -113,7 +113,7 @@ f_ImageComparator__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparator__m_process_2__pOO: ; jsig III>I
+f_ImageComparator__m_process_2__pOO__xImageComparisonResult_GPoint: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -126,7 +126,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_isCollisionWithAvoidRectangles_1__hO ; jsig II>I
+    call f_jm_isCollisionWithAvoidRectangles_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -233,7 +233,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
 .L5:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -276,7 +276,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
 .L8:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -310,7 +310,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
     push 0
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_jm_isColorAllowed_3__hIOO ; jsig IIII>I
+    call f_jm_isColorAllowed_3__hIOO__xint_GPoint_Color ; jsig IIII>I
     add rsp, 32
     test rax, rax
     setne al
@@ -324,7 +324,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
     push 1
     push qword [rbp-16]
     push qword [rbp-96]
-    call f_jm_isColorAllowed_3__hIOO ; jsig IIII>I
+    call f_jm_isColorAllowed_3__hIOO__xint_GPoint_Color ; jsig IIII>I
     add rsp, 32
     test rax, rax
     setne al
@@ -386,7 +386,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
     call f_PixelDeltaFactory__s_getInstance_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xPixelDelta ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -422,7 +422,7 @@ f_ImageComparator__m_process_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparator__m_compare_5__pOOOOI: ; jsig IIIIII>I
+f_ImageComparator__m_compare_5__pOOOOI__xBufferedImage_BufferedImage_Long_Long_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -447,7 +447,7 @@ f_ImageComparator__m_compare_5__pOOOOI: ; jsig IIIIII>I
     call f_jgetf_EMPTY_STRING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_compare_6__hOOOOIS ; jsig IIIIIII>I
+    call f_jm_compare_6__hOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String ; jsig IIIIIII>I
     add rsp, 56
     jmp .ret
     mov rax, 0
@@ -458,7 +458,7 @@ f_ImageComparator__m_compare_5__pOOOOI: ; jsig IIIIII>I
     pop rbp
     ret
 ; jstr 53529ebb86d6a37d4435 30 73 110 112 117 116 32 105 109 97 103 101 115 32 109 117 115 116 32 110 111 116 32 98 101 32 110 117 108 108 46
-f_ImageComparator__m_compare_6__pOOOOIS: ; jsig IIIIIII>I
+f_ImageComparator__m_compare_6__pOOOOIS__xBufferedImage_BufferedImage_Long_Long_int_String: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -619,7 +619,7 @@ f_ImageComparator__m_compare_6__pOOOOIS: ; jsig IIIIIII>I
     call f_jm_createXY_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_process_2__hOU ; jsig III>I
+    call f_jm_process_2__hOU__xImageComparisonResult_GPoint ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

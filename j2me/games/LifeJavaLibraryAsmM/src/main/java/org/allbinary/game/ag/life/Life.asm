@@ -78,7 +78,7 @@ f_Life__initFields: ; jsig I>I
 f_Life__s_createLife_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_Life__clinit ; jsig >I
 .L1:
     push 0
@@ -91,6 +91,17 @@ f_Life__s_createLife_0: ; jsig >I
     push rax
     call f_Life__new_2 ; jsig II>I
     add rsp, 16
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -101,15 +112,15 @@ f_Life__s_createLife_0: ; jsig >I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_RuntimeException__new_0 ; jsig >I
     push rax
@@ -121,21 +132,21 @@ f_Life__s_createLife_0: ; jsig >I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, 0
     jmp .ret
+.L5:
 .L4:
-.L3:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, 0
     jmp .ret
-.L5:
+.L6:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -155,7 +155,7 @@ f_TransformInfoBasic__m_log_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoBasic__m_override_1__pO: ; jsig II>I
+f_TransformInfoBasic__m_override_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -216,7 +216,7 @@ f_TransformInfoBasic__m_getObjectConfigInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoBasic__m_setObjectConfigInterface_1__pO: ; jsig II>I
+f_TransformInfoBasic__m_setObjectConfigInterface_1__pO__xTransformInfoObjectConfigInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -360,7 +360,7 @@ f_TransformInfoBasic__m_setObjectFile_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoBasic__m_setObject_1__pO: ; jsig II>I
+f_TransformInfoBasic__m_setObject_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

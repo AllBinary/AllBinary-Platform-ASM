@@ -234,7 +234,7 @@ f_GuiLog__m_showDialog_1__pS: ; jsig II>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -284,7 +284,7 @@ f_GuiLog__m_showDialog_1__pS: ; jsig II>I
     call f_JScrollPane__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJScrollPane ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -336,7 +336,7 @@ f_GuiLog__m_showDialog_1__pS: ; jsig II>I
     call f_JScrollPane__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJScrollPane ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -370,7 +370,7 @@ f_GuiLog__m_showDialog_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GuiLog__m_put_3__pSOS: ; jsig IIII>I
+f_GuiLog__m_put_3__pSOS__xString_Any_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -397,10 +397,10 @@ f_GuiLog__m_put_3__pSOS: ; jsig IIII>I
     ret
 ; jstr 21e73cf32f5197dfc1d8 3 112 117 116
 ; jstr f4e0a506baeead91a127 13 76 111 103 103 105 110 103 32 69 114 114 111 114
-f_GuiLog__m_put_4__pSOSO: ; jsig IIIII>I
+f_GuiLog__m_put_4__pSOSO__xString_Any_String_Exception: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -416,12 +416,15 @@ f_GuiLog__m_put_4__pSOSO: ; jsig IIIII>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_get_4__hSSSO ; jsig IIIII>I
+    call f_jm_get_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -459,6 +462,17 @@ f_GuiLog__m_put_4__pSOSO: ; jsig IIIII>I
     jmp .L0
 .L4:
     mov rax, [rbp-40]
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -469,15 +483,15 @@ f_GuiLog__m_put_4__pSOSO: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+48]
     call f_GuiLog__uget_commonStrings ; jsig I>I
@@ -492,25 +506,9 @@ f_GuiLog__m_put_4__pSOSO: ; jsig IIIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-    call f_jlit_f4e0a506baeead91a127 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -521,6 +519,22 @@ f_GuiLog__m_put_4__pSOSO: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L8:
+    call f_jlit_f4e0a506baeead91a127 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -555,10 +569,10 @@ f_GuiLog__m_put_3__pSSS: ; jsig IIII>I
     ret
 ; jstr 21e73cf32f5197dfc1d8 3 112 117 116
 ; jstr f4e0a506baeead91a127 13 76 111 103 103 105 110 103 32 69 114 114 111 114
-f_GuiLog__m_put_4__pSSSO: ; jsig IIIII>I
+f_GuiLog__m_put_4__pSSSO__xString_String_String_Exception: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -576,7 +590,7 @@ f_GuiLog__m_put_4__pSSSO: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_get_4__hSSSO ; jsig IIIII>I
+    call f_jm_get_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -614,6 +628,17 @@ f_GuiLog__m_put_4__pSSSO: ; jsig IIIII>I
     jmp .L0
 .L4:
     mov rax, [rbp-40]
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-48]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -624,15 +649,15 @@ f_GuiLog__m_put_4__pSSSO: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+48]
     call f_GuiLog__uget_commonStrings ; jsig I>I
@@ -647,25 +672,9 @@ f_GuiLog__m_put_4__pSSSO: ; jsig IIIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-    call f_jlit_f4e0a506baeead91a127 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -676,6 +685,22 @@ f_GuiLog__m_put_4__pSSSO: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L8:
+    call f_jlit_f4e0a506baeead91a127 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

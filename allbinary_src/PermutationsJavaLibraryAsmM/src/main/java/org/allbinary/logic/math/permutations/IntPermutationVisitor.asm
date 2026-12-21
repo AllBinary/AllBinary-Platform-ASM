@@ -114,7 +114,7 @@ f_IntPermutationVisitor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_IntPermutationVisitor__m_visit_1__pO: ; jsig II>I
+f_IntPermutationVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -177,7 +177,7 @@ f_IntPermutationVisitor__m_visit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_IntPermutationVisitor__m_print_1__pA: ; jsig II>I
+f_IntPermutationVisitor__m_print_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -198,7 +198,7 @@ f_IntPermutationVisitor__m_print_1__pA: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_print_2__hAO ; jsig III>I
+    call f_jm_print_2__hAO__xintA_StringMaker ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -217,7 +217,7 @@ f_IntPermutationVisitor__m_print_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_IntPermutationVisitor__m_print_2__pAO: ; jsig III>I
+f_IntPermutationVisitor__m_print_2__pAO__xintA_StringMaker: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

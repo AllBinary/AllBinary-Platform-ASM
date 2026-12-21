@@ -158,7 +158,7 @@ f_StoreFrontsEntity__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFrontsEntity__m_insert_1__pO: ; jsig II>I
+f_StoreFrontsEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -167,7 +167,7 @@ f_StoreFrontsEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -497,7 +497,7 @@ f_StoreFrontsEntity__m_getStoreFrontInterface_1__pS: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRow_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -521,7 +521,7 @@ f_StoreFrontsEntity__m_getStoreFrontInterface_1__pS: ; jsig II>I
     test rax, rax
     jz .L3
     push qword [rbp-24]
-    call f_StoreFront__new_1 ; jsig I>I
+    call f_StoreFront__new_b_1 ; jsig I>I
     add rsp, 8
     jmp .ret
     jmp .L4
@@ -568,7 +568,7 @@ f_StoreFrontsEntity__m_getStoreFrontNames_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFrontsEntity__m_update_1__pO: ; jsig II>I
+f_StoreFrontsEntity__m_update_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -590,7 +590,7 @@ f_StoreFrontsEntity__m_update_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_AbSqlBean__m_updateWhere_3__hSOO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

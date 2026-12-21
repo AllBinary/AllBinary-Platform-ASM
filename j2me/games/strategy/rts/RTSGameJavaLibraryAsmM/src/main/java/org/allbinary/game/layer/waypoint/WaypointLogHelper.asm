@@ -142,7 +142,7 @@ f_WaypointLogHelper__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_onWaypointEvent_2__pOO: ; jsig III>I
+f_WaypointLogHelper__m_onWaypointEvent_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -157,7 +157,7 @@ f_WaypointLogHelper__m_onWaypointEvent_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_addWaypointFromBuilding_2__pOO: ; jsig III>I
+f_WaypointLogHelper__m_addWaypointFromBuilding_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -172,7 +172,7 @@ f_WaypointLogHelper__m_addWaypointFromBuilding_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO: ; jsig IIII>I
+f_WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO__xPathFindingLayerInterface_PathFindingLayerInterface_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -189,7 +189,7 @@ f_WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_insertWaypoint_4__pOIOS: ; jsig IIIII>I
+f_WaypointLogHelper__m_insertWaypoint_4__pOIOS__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -208,7 +208,7 @@ f_WaypointLogHelper__m_insertWaypoint_4__pOIOS: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_insertWaypointList_5__pOIOSO: ; jsig IIIIII>I
+f_WaypointLogHelper__m_insertWaypointList_5__pOIOSO__xPathFindingLayerInterface_int_CollidableDestroyableDamageableLayer_String_BasicArrayList: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -229,7 +229,7 @@ f_WaypointLogHelper__m_insertWaypointList_5__pOIOSO: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO: ; jsig III>I
+f_WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO__xPathFindingLayerInterface_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -244,7 +244,7 @@ f_WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO: ; jsig III>
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_moveAwayFromBuilding_1__pO: ; jsig II>I
+f_WaypointLogHelper__m_moveAwayFromBuilding_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -257,7 +257,7 @@ f_WaypointLogHelper__m_moveAwayFromBuilding_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_needToMove_2__pOO: ; jsig III>I
+f_WaypointLogHelper__m_needToMove_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -272,7 +272,7 @@ f_WaypointLogHelper__m_needToMove_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO: ; jsig II>I
+f_WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -285,7 +285,7 @@ f_WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO: ; jsig IIII>I
+f_WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -302,7 +302,7 @@ f_WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO: ; jsig IIII>I
+f_WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO__xPathFindingLayerInterface_GeographicMapCellPosition_GeographicMapCellPosition: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

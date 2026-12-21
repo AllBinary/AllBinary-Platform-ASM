@@ -108,7 +108,7 @@ f_BasicErrorNodeUtil__new_0: ; jsig >I
 f_BasicErrorNodeUtil__s_get_2__pOS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     call f_BasicErrorNodeUtil__clinit ; jsig >I
     mov rax, [rbp+24]
     mov [rbp-8], rax
@@ -141,10 +141,10 @@ f_BasicErrorNodeUtil__s_get_2__pOS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -156,6 +156,17 @@ f_BasicErrorNodeUtil__s_get_2__pOS: ; jsig II>I
     jmp .L0
 .L3:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -166,15 +177,15 @@ f_BasicErrorNodeUtil__s_get_2__pOS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_jlit_5ddb5ccaef4141ed6e32 ; jsig >I
     push rax
@@ -192,21 +203,21 @@ f_BasicErrorNodeUtil__s_get_2__pOS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, 0
     jmp .ret
+.L7:
 .L6:
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax

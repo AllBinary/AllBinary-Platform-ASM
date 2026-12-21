@@ -121,7 +121,7 @@ f_PathFinderGraphHackVisitor__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
+f_PathFinderGraphHackVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -182,7 +182,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixStart_2__pOO: ; jsig III>I
+f_PathFinderGraphHackVisitor__m_fixStart_2__pOO__xAny_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -197,7 +197,7 @@ f_PathFinderGraphHackVisitor__m_fixStart_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO: ; jsig III>I
+f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xAny_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -212,7 +212,7 @@ f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -225,7 +225,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
+f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -242,7 +242,7 @@ f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -255,7 +255,7 @@ f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_isValid_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitor__m_isValid_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

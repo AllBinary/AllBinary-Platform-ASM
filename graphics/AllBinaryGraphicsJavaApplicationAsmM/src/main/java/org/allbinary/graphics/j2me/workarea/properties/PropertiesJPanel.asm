@@ -118,7 +118,7 @@ f_PropertiesJPanel__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PropertiesJPanel__m_set_1__pO: ; jsig II>I
+f_PropertiesJPanel__m_set_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -129,7 +129,7 @@ f_PropertiesJPanel__m_set_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -380,7 +380,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_PropertiesJPanel__u_setLayout_1__hO ; jsig II>I
+    call f_PropertiesJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -398,7 +398,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GridLayout__new_0 ; jsig >I
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -436,7 +436,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -462,7 +462,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -529,7 +529,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -591,7 +591,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -617,7 +617,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -740,7 +740,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -766,7 +766,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -833,7 +833,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -915,7 +915,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -941,7 +941,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1008,7 +1008,7 @@ f_PropertiesJPanel__m_initComponents_0: ; jsig I>I
     call f_Font__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setFont_1__hO ; jsig II>I
+    call f_jm_setFont_1__hO__xFont ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

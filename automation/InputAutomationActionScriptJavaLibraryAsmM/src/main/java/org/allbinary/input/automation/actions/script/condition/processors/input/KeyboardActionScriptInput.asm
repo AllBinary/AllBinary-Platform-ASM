@@ -302,7 +302,7 @@ f_KeyboardActionScriptInput__init_1: ; jsig II>I
     test rax, rax
     jz .L11
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -319,7 +319,7 @@ f_KeyboardActionScriptInput__init_1: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -350,7 +350,7 @@ f_KeyboardActionScriptInput__init_1: ; jsig II>I
     test rax, rax
     jz .L15
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -401,7 +401,7 @@ f_KeyboardActionScriptInput__init_1: ; jsig II>I
     test rax, rax
     jz .L19
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -449,7 +449,7 @@ f_KeyboardActionScriptInput__init_1: ; jsig II>I
     test rax, rax
     jz .L23
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -523,7 +523,7 @@ f_KeyboardActionScriptInput__init_1: ; jsig II>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toArrayType_1__hA ; jsig II>I
+    call f_jm_toArrayType_1__hA__xIntegerA ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setKeyArray_1__hA ; jsig II>I
@@ -987,7 +987,7 @@ f_KeyboardActionScriptInput__m_getKeyArray_0: ; jsig I>I
     pop rbp
     ret
 ; jstr cf686d87749b04e81e05 11 115 101 116 75 101 121 65 114 114 97 121
-f_KeyboardActionScriptInput__m_setKeyArray_1__pA: ; jsig II>I
+f_KeyboardActionScriptInput__m_setKeyArray_1__pA__xIntegerA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1155,7 +1155,7 @@ f_KeyboardActionScriptInput__m_setText_1__pS: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_setKeyArray_1__hA ; jsig II>I
+    call f_jm_setKeyArray_1__hA__xIntegerA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1228,7 +1228,7 @@ f_KeyboardActionScriptInput__s_getText_1__pA: ; jsig I>I
     jmp .L1
 .L3:
     push qword [rbp-32]
-    call f_KeyUtil__s_isNormallyDisplayed_1__hO ; jsig I>I
+    call f_KeyUtil__s_isNormallyDisplayed_1__hO__xInteger ; jsig I>I
     add rsp, 8
     test rax, rax
     setne al
@@ -1237,7 +1237,7 @@ f_KeyboardActionScriptInput__s_getText_1__pA: ; jsig I>I
     jz .L4
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_AwtKeyEvent__s_getKeyText_1__hO ; jsig I>I
+    call f_AwtKeyEvent__s_getKeyText_1__hO__xInteger ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hU ; jsig II>I
@@ -1532,7 +1532,7 @@ f_KeyboardActionScriptInput__m_integerArrayValue_1__pS: ; jsig II>I
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1621,7 +1621,7 @@ f_KeyboardActionScriptInput__m_integerArrayValue_1__pS: ; jsig II>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toArrayType_1__hA ; jsig II>I
+    call f_jm_toArrayType_1__hA__xIntegerA ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1856,7 +1856,7 @@ f_KeyboardActionScriptInput__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInput__m_toXmlNode_1__pO: ; jsig II>I
+f_KeyboardActionScriptInput__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1864,7 +1864,7 @@ f_KeyboardActionScriptInput__m_toXmlNode_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicProfileActionScriptInput__m_toXmlNode_1__hO ; jsig II>I
+    call f_BasicProfileActionScriptInput__m_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1888,7 +1888,7 @@ f_KeyboardActionScriptInput__m_toXmlNode_1__pO: ; jsig II>I
     call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1909,7 +1909,7 @@ f_KeyboardActionScriptInput__m_toXmlNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_KeyboardActionScriptInput__m_process_1__pO: ; jsig II>I
+f_KeyboardActionScriptInput__m_process_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2032,10 +2032,7 @@ f_KeyboardActionScriptInput__m_toString_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -203,7 +203,7 @@ f_BasicStoreFrontsEntity__m_getStoreFrontInterface_1__pS: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_InitSql__m_getRow_1__hO ; jsig II>I
+    call f_InitSql__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

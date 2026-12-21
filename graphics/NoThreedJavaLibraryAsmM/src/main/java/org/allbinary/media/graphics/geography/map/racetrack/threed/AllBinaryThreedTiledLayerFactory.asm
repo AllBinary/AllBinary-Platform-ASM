@@ -143,7 +143,7 @@ f_AllBinaryThreedTiledLayerFactory__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr f5557e83150e26c92e11 9 78 111 32 84 104 114 101 101 100
-f_AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO: ; jsig III>I
+f_AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

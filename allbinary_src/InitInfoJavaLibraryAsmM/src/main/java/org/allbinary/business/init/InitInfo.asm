@@ -533,7 +533,7 @@ f_InitInfo__m_set_0: ; jsig I>I
 ; jstr 81dda427909d1792d7e5 5 101 114 114 111 114
 ; jstr 1e89ab9d09916f4794d1 8 73 110 105 116 73 110 102 111
 ; jstr dd973e016f0a80674e1f 5 115 101 116 40 41
-f_InitInfo__m_set_1__pO: ; jsig II>I
+f_InitInfo__m_set_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -962,7 +962,7 @@ f_InitInfo__m_updateIfNeeded_0: ; jsig I>I
 f_InitInfo__m_isTesting_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_updateIfNeeded_0 ; jsig I>I
@@ -984,6 +984,17 @@ f_InitInfo__m_isTesting_0: ; jsig I>I
     push rax
     call f_jm_getFromString_1__hS ; jsig II>I
     add rsp, 16
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -994,15 +1005,15 @@ f_InitInfo__m_isTesting_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1017,7 +1028,7 @@ f_InitInfo__m_isTesting_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     call f_jlit_81dda427909d1792d7e5 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -1033,23 +1044,9 @@ f_InitInfo__m_isTesting_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1060,6 +1057,20 @@ f_InitInfo__m_isTesting_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
+.L6:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1205,7 +1216,7 @@ f_InitInfo__m_setTesting_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitInfo__m_setTestHtmlPath_1__pO: ; jsig II>I
+f_InitInfo__m_setTestHtmlPath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1222,7 +1233,7 @@ f_InitInfo__m_setTestHtmlPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitInfo__m_setMainPath_1__pO: ; jsig II>I
+f_InitInfo__m_setMainPath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1239,7 +1250,7 @@ f_InitInfo__m_setMainPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitInfo__m_isMainPathValid_1__pO: ; jsig II>I
+f_InitInfo__m_isMainPathValid_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1254,7 +1265,7 @@ f_InitInfo__m_isMainPathValid_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitInfo__m_isTestHtmlPathValid_1__pO: ; jsig II>I
+f_InitInfo__m_isTestHtmlPathValid_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

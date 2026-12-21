@@ -208,6 +208,7 @@ f_VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExpl
     push rbp
     mov rbp, rsp
     sub rsp, 64
+    mov qword [rbp-48], 0
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -234,6 +235,15 @@ f_VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExpl
     push 2
     call f_jr_newArray2 ; jsig II>I
     add rsp, 16
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-48]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -359,6 +369,11 @@ f_VectorExplosionGenerator__m_createList_3__pOIO__xBasicArrayList_int_VectorExpl
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-48]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret
@@ -442,7 +457,7 @@ f_VectorExplosionGenerator__m_getInstance_3__pAIO__xintAA_int_VectorExplosionTyp
 f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorExplosionType_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -587,6 +602,17 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorE
 .L11:
 .L10:
     mov rax, [rbp-40]
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -597,30 +623,19 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorE
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L12:
-    test rax, rax
-    jz .L13
-    mov rax, [g_jexc]
-    mov [rbp-72], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-72]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L13:
     test rax, rax
     jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L13:
+    mov rax, [g_jexc]
+    mov [rbp-80], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-80]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -631,6 +646,17 @@ f_VectorExplosionGenerator__m_getInstanceStartFrame_4__pAIOZ__xintAA_int_VectorE
     mov rax, 0
     jmp .ret
 .L15:
+.L14:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax

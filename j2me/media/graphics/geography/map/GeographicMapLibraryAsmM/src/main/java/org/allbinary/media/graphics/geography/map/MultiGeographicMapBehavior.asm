@@ -103,7 +103,7 @@ f_MultiGeographicMapBehavior__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO: ; jsig IIII>I
+f_MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

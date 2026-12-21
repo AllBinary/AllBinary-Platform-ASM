@@ -134,7 +134,7 @@ f_BasePathFinderGraphVisitor__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_visit_3__pOOO: ; jsig IIII>I
+f_BasePathFinderGraphVisitor__m_visit_3__pOOO__xAny_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -151,7 +151,7 @@ f_BasePathFinderGraphVisitor__m_visit_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
+f_BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -267,7 +267,7 @@ f_BasePathFinderGraphVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_isValid_1__pO: ; jsig II>I
+f_BasePathFinderGraphVisitor__m_isValid_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -282,7 +282,7 @@ f_BasePathFinderGraphVisitor__m_isValid_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO: ; jsig II>I
+f_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

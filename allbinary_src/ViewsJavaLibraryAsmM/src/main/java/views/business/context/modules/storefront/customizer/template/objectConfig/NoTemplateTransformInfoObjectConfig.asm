@@ -305,14 +305,14 @@ f_NoTemplateTransformInfoObjectConfig__new_3: ; jsig III>I
 ; jstr 9589b49b5825ffb90d2a 10 103 101 110 101 114 97 116 101 40 41
 ; jstr 4f4b33a74005914e5846 20 70 105 110 97 108 32 79 98 106 101 99 116 67 111 110 102 105 103 58 32
 ; jstr 9589b49b5825ffb90d2a 10 103 101 110 101 114 97 116 101 40 41
-f_NoTemplateTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
+f_NoTemplateTransformInfoObjectConfig__m_generate_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -589,7 +589,7 @@ f_NoTemplateTransformInfoObjectConfig__m_generate_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-72]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I

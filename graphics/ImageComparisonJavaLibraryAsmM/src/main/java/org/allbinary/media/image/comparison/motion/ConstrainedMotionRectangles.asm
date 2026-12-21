@@ -128,7 +128,7 @@ f_ConstrainedMotionRectangles__init_2: ; jsig III>I
     add rsp, 8
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setMotionRectangleConstraintsInterface_1__hO ; jsig II>I
+    call f_jm_setMotionRectangleConstraintsInterface_1__hO__xMotionRectangleConstraintsInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -181,7 +181,7 @@ f_ConstrainedMotionRectangles__new_2: ; jsig II>I
     ret
 ; jstr 6c82d879c9d1cd6025b7 21 83 116 97 114 116 32 45 32 83 105 122 101 32 66 101 102 111 114 101 58 32
 ; jstr 3a546bcfe0f5d360dadc 31 97 112 112 108 121 77 111 116 105 111 110 82 101 99 116 97 110 103 108 101 67 111 110 115 116 114 97 105 110 116 115
-f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO: ; jsig II>I
+f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO__xMotionRectangles: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -362,7 +362,7 @@ f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO: ; jsig I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_isTooSmall_1__hO ; jsig II>I
+    call f_jm_isTooSmall_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -387,7 +387,7 @@ f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO: ; jsig I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_isAreaTooSmall_1__hO ; jsig II>I
+    call f_jm_isAreaTooSmall_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -412,7 +412,7 @@ f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO: ; jsig I
     add rsp, 8
     push rax
     push qword [rbp-80]
-    call f_jm_isTooBig_1__hO ; jsig II>I
+    call f_jm_isTooBig_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -514,7 +514,7 @@ f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO: ; jsig I
     jz .L23
     push qword [rbp-32]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMotionRectangle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -540,7 +540,7 @@ f_ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO: ; jsig I
 .L25:
     push qword [rbp+24]
     push qword [rbp-32]
-    call f_jm_setVector_1__hO ; jsig II>I
+    call f_jm_setVector_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -573,7 +573,7 @@ f_ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0: ; jsi
     mov rsp, rbp
     pop rbp
     ret
-f_ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO: ; jsig II>I
+f_ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO__xMotionRectangleConstraintsInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

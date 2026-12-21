@@ -154,7 +154,7 @@ f_GenericProfileActions__init_2: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xGenericProfileActionsJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -260,7 +260,7 @@ f_GenericProfileActions__init_3: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xGenericProfileActionsJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -367,7 +367,7 @@ f_GenericProfileActions__init_b_3: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xGenericProfileActionsJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -381,7 +381,7 @@ f_GenericProfileActions__init_b_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_fileInit_1__hO ; jsig II>I
+    call f_jm_fileInit_1__hO__xFileInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -433,7 +433,7 @@ f_GenericProfileActions__new_b_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActions__m_init_1__pO: ; jsig II>I
+f_GenericProfileActions__m_init_1__pO__xGenericProfileActionsJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -441,7 +441,7 @@ f_GenericProfileActions__m_init_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setGenericProfileActionsJPanel_1__hO ; jsig II>I
+    call f_jm_setGenericProfileActionsJPanel_1__hO__xGenericProfileActionsJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -471,7 +471,7 @@ f_GenericProfileActions__m_init_1__pO: ; jsig II>I
     push qword [rbp+24]
     call f_HashMap__new_0 ; jsig >I
     push rax
-    call f_jm_setHashMap_1__hO ; jsig II>I
+    call f_jm_setHashMap_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -650,7 +650,7 @@ f_GenericProfileActions__m_load_0: ; jsig I>I
 .L2:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_fileInit_1__hO ; jsig II>I
+    call f_jm_fileInit_1__hO__xFileInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -675,9 +675,6 @@ f_GenericProfileActions__m_load_0: ; jsig I>I
     push rax
     push qword [rbp-8]
     call f_jm_getAbsolutePath_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -715,7 +712,7 @@ f_GenericProfileActions__m_load_0: ; jsig I>I
 ; jstr ee807fff3fb46ebd8124 8 76 111 97 100 101 100 58 32
 ; jstr 250bb38fd397e7d0d16d 32 32 67 111 110 102 105 103 117 114 97 116 105 111 110 32 80 114 111 102 105 108 101 32 65 99 116 105 111 110 40 115 41
 ; jstr 2df6bd72b229b6d4561b 10 67 111 110 116 114 117 99 116 111 114
-f_GenericProfileActions__m_fileInit_1__pO: ; jsig II>I
+f_GenericProfileActions__m_fileInit_1__pO__xFileInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -737,7 +734,7 @@ f_GenericProfileActions__m_fileInit_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_read_1__hA ; jsig II>I
+    call f_jm_read_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -833,7 +830,7 @@ f_GenericProfileActions__m_fileInit_1__pO: ; jsig II>I
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -932,7 +929,7 @@ f_GenericProfileActions__m_fileInit_1__pO: ; jsig II>I
     jz .L13
     push qword [rbp+24]
     push qword [rbp-88]
-    call f_jm_initActions_1__hO ; jsig II>I
+    call f_jm_initActions_1__hO__xNodeList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1054,7 +1051,7 @@ f_GenericProfileActions__m_fileInit_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 8d878072454a9e573f94 10 32 78 111 100 101 32 78 117 108 108
-f_GenericProfileActions__m_initActions_1__pO: ; jsig II>I
+f_GenericProfileActions__m_initActions_1__pO__xNodeList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1149,7 +1146,7 @@ f_GenericProfileActions__m_initActions_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_GenericProfileAction ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1289,7 +1286,7 @@ f_GenericProfileActions__m_add_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_GenericProfileAction ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1497,7 +1494,7 @@ f_GenericProfileActions__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActions__m_toXmlNode_1__pO: ; jsig II>I
+f_GenericProfileActions__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1616,10 +1613,10 @@ f_GenericProfileActions__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-72]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1669,7 +1666,7 @@ f_GenericProfileActions__m_toXmlDoc_0: ; jsig I>I
 .L0:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1684,7 +1681,7 @@ f_GenericProfileActions__m_toXmlDoc_0: ; jsig I>I
 .L1:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1719,7 +1716,7 @@ f_GenericProfileActions__m_getGenericProfileActionsJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO: ; jsig II>I
+f_GenericProfileActions__m_setGenericProfileActionsJPanel_1__pO__xGenericProfileActionsJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1750,7 +1747,7 @@ f_GenericProfileActions__m_getHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActions__m_setHashMap_1__pO: ; jsig II>I
+f_GenericProfileActions__m_setHashMap_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

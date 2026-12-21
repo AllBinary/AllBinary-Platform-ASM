@@ -176,7 +176,7 @@ f_TsUtil__m_intBitsToFloat_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_hashCode_1__pO: ; jsig II>I
+f_TsUtil__m_hashCode_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -193,7 +193,7 @@ f_TsUtil__m_hashCode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_waitFor_2__pOL: ; jsig III>I
+f_TsUtil__m_waitFor_2__pOL__xAny_long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -222,7 +222,7 @@ f_TsUtil__m_waitFor_2__pOL: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_getRecord_2__pOI: ; jsig III>I
+f_TsUtil__m_getRecord_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -256,7 +256,7 @@ f_TsUtil__m_getRecord_2__pOI: ; jsig III>I
     push qword [rbp-16]
     push qword [rbp-32]
     push 0
-    call f_jm_getRecord_3__hIAI ; jsig IIII>I
+    call f_jm_getRecord_3__hIAI__xint_byteA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -336,7 +336,7 @@ f_TsUtil__m_equalIgnoreCase_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_equalsNotstring_2__pOO: ; jsig III>I
+f_TsUtil__m_equalsNotstring_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -346,7 +346,7 @@ f_TsUtil__m_equalsNotstring_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_equals_1__hO ; jsig II>I
+    call f_jm_equals_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -403,7 +403,7 @@ f_TsUtil__m_getByteArray_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_isItemListener_1__pO: ; jsig II>I
+f_TsUtil__m_isItemListener_1__pO__xDisplayable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

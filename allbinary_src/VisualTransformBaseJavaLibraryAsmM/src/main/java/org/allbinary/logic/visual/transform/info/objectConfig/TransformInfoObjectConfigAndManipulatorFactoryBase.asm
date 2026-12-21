@@ -119,7 +119,7 @@ f_TransformInfoObjectConfigAndManipulatorFactoryBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO: ; jsig IIII>I
+f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -150,7 +150,7 @@ f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO: ; j
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO: ; jsig III>I
+f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -179,7 +179,7 @@ f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO: ; jsig IIII>I
+f_TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

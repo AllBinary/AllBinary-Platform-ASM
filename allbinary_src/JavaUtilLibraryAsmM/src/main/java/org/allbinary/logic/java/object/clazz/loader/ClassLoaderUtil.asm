@@ -114,7 +114,7 @@ f_ClassLoaderUtil__s_getName_1__pO: ; jsig I>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getClassLoader_0 ; jsig I>I
@@ -146,7 +146,10 @@ f_ClassLoaderUtil__s_getName_1__pO: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I

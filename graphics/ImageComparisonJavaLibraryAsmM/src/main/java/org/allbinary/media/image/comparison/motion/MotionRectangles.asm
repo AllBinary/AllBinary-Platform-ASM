@@ -93,7 +93,7 @@ f_MotionRectangles__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setImageComparisonResult_1__hO ; jsig II>I
+    call f_jm_setImageComparisonResult_1__hO__xImageComparisonResult ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -108,7 +108,7 @@ f_MotionRectangles__init_2: ; jsig III>I
     push qword [rbp+32]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_setVector_1__hO ; jsig II>I
+    call f_jm_setVector_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -173,7 +173,7 @@ f_MotionRectangles__m_getVector_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangles__m_setVector_1__pO: ; jsig II>I
+f_MotionRectangles__m_setVector_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_MotionRectangles__m_getImageComparisonResult_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectangles__m_setImageComparisonResult_1__pO: ; jsig II>I
+f_MotionRectangles__m_setImageComparisonResult_1__pO__xImageComparisonResult: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -474,7 +474,7 @@ f_Money__m_isValid_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Money__m_add_1__pO: ; jsig II>I
+f_Money__m_add_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -592,7 +592,7 @@ f_Money__m_subtract_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Money__m_multiply_1__pO: ; jsig II>I
+f_Money__m_multiply_1__pO__xFloat: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

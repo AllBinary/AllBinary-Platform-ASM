@@ -131,7 +131,7 @@ f_ImageTool__s_main_1__pA: ; jsig I>I
     call f_ImageTool_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_EventQueue__s_invokeLater_1__hO ; jsig I>I
+    call f_EventQueue__s_invokeLater_1__hO__xARunnable ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

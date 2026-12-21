@@ -143,7 +143,7 @@ f_ImageRotationUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
+f_ImageRotationUtil__m_rotateImage_3__pOOI__xImage_Image_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -179,7 +179,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
 .L1:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_getCanvasSurface_1__hO ; jsig II>I
+    call f_jm_getCanvasSurface_1__hO__xCanvasImage ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -226,7 +226,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-48]
     push qword [rbp-24]
-    call f_jm_rotateImageCanvasSurface_4__hOOOI ; jsig IIIII>I
+    call f_jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -243,7 +243,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_drawImage_3__hOOO ; jsig IIII>I
+    call f_jm_drawImage_3__hOOO__xImage_Image_CanvasSurface ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -269,7 +269,7 @@ f_ImageRotationUtil__m_rotateImage_3__pOOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI: ; jsig IIIII>I
+f_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI__xImage_Image_CanvasSurface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -381,7 +381,7 @@ f_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_rotateImageCanvasSurface_4__hOOOI ; jsig IIIII>I
+    call f_jm_rotateImageCanvasSurface_4__hOOOI__xImage_Image_CanvasSurface_int ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     jmp .L4
@@ -396,7 +396,7 @@ f_ImageRotationUtil__m_rotateImageCanvasSurfaceClear_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI: ; jsig IIIII>I
+f_ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI__xImage_Image_CanvasSurface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -453,7 +453,7 @@ f_ImageRotationUtil__m_rotateImageCanvasSurface_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageRotationUtil__m_drawImage_3__pOOO: ; jsig IIII>I
+f_ImageRotationUtil__m_drawImage_3__pOOO__xImage_Image_CanvasSurface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -542,7 +542,7 @@ f_ImageRotationUtil__m_drawImage_3__pOOO: ; jsig IIII>I
     call f_jidiv ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_drawImage_3__hOII ; jsig IIII>I
+    call f_jm_drawImage_3__hOII__xImage_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -562,7 +562,7 @@ f_ImageRotationUtil__m_drawImage_3__pOOO: ; jsig IIII>I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
+f_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -597,7 +597,7 @@ f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_rotateImage_3__hOOI ; jsig IIII>I
+    call f_jm_rotateImage_3__hOOI__xImage_Image_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]

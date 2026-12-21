@@ -129,7 +129,7 @@ f_BasicAIProcessor__init_6: ; jsig IIIIIII>I
     push qword [rbp+64]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_setNewPath_2__hOO ; jsig III>I
+    call f_jm_setNewPath_2__hOO__xGeographicMapCellHistory_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -205,7 +205,7 @@ f_BasicAIProcessor__new_6: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicAIProcessor__m_setNewPath_2__pOO: ; jsig III>I
+f_BasicAIProcessor__m_setNewPath_2__pOO__xGeographicMapCellHistory_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -215,7 +215,7 @@ f_BasicAIProcessor__m_setNewPath_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setGeographicMapCellHistory_1__hO ; jsig II>I
+    call f_jm_setGeographicMapCellHistory_1__hO__xGeographicMapCellHistory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -292,7 +292,7 @@ f_BasicAIProcessor__m_init_0: ; jsig I>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPreviousOnPathGeographicMapCellPosition_1__hO ; jsig II>I
+    call f_jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -327,7 +327,7 @@ f_BasicAIProcessor__m_init_0: ; jsig I>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setNextOnPathGeographicMapCellPosition_1__hO ; jsig II>I
+    call f_jm_setNextOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -359,7 +359,7 @@ f_BasicAIProcessor__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO: ; jsig II>I
+f_BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -390,7 +390,7 @@ f_BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO ; jsig III>I
+    call f_jm_getDirectionFromCellPositionToAdjacentCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -425,7 +425,7 @@ f_BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_getDirectionFromCellPositionToCellPosition_2__hOO ; jsig III>I
+    call f_jm_getDirectionFromCellPositionToCellPosition_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -444,7 +444,7 @@ f_BasicAIProcessor__m_goTowardNextChosenOnPathPosition_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_getAIKeyPressedFromDirection_1__hO ; jsig II>I
+    call f_jm_getAIKeyPressedFromDirection_1__hO__xDirection ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -480,7 +480,7 @@ f_BasicAIProcessor__m_update_0: ; jsig I>I
     call f_jm_getFirstUnvisited_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hU ; jsig II>I
+    call f_jm_setNextUnvisitedOnPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -503,7 +503,7 @@ f_BasicAIProcessor__m_update_0: ; jsig I>I
     call f_jm_getNextUnvisitedOnPathGeographicMapCellPosition_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setNextChosenOnPathGeographicMapCellPosition_1__hU ; jsig II>I
+    call f_jm_setNextChosenOnPathGeographicMapCellPosition_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -522,7 +522,7 @@ f_BasicAIProcessor__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicAIProcessor__m_processAI_2__pOO: ; jsig III>I
+f_BasicAIProcessor__m_processAI_2__pOO__xAllBinaryLayerManager_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -537,7 +537,7 @@ f_BasicAIProcessor__m_processAI_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -559,7 +559,7 @@ f_BasicAIProcessor__m_processAI_2__pOO: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_goTowardNextChosenOnPathPosition_1__hO ; jsig II>I
+    call f_jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -577,7 +577,7 @@ f_BasicAIProcessor__m_processAI_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setPreviousOnPathGeographicMapCellPosition_1__hO ; jsig II>I
+    call f_jm_setPreviousOnPathGeographicMapCellPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -593,7 +593,7 @@ f_BasicAIProcessor__m_processAI_2__pOO: ; jsig III>I
 .L0:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_goTowardNextChosenOnPathPosition_1__hO ; jsig II>I
+    call f_jm_goTowardNextChosenOnPathPosition_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -661,7 +661,7 @@ f_BasicAIProcessor__m_getGeographicMapCellPathHistoryInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO: ; jsig II>I
+f_BasicAIProcessor__m_setGeographicMapCellPathHistoryInfo_1__pO__xGeographicMapCellPathHistoryInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -692,7 +692,7 @@ f_BasicAIProcessor__m_getGeographicMapCellHistory_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicAIProcessor__m_setGeographicMapCellHistory_1__pO: ; jsig II>I
+f_BasicAIProcessor__m_setGeographicMapCellHistory_1__pO__xGeographicMapCellHistory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

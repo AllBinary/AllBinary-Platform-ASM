@@ -103,7 +103,7 @@ f_AllBinaryTiledLayerFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryTiledLayerFactory__m_getInstance_2__pOO: ; jsig III>I
+f_AllBinaryTiledLayerFactory__m_getInstance_2__pOO__xRaceTrackInfo_RaceTrackData: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -164,7 +164,7 @@ f_AllBinaryTiledLayerFactory__m_getInstance_2__pOO: ; jsig III>I
     call f_jm_getMapArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCells_1__hU ; jsig II>I
+    call f_jm_setCells_1__hU__xintAA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -185,7 +185,7 @@ f_AllBinaryTiledLayerFactory__m_getInstance_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO: ; jsig II>I
+f_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -271,7 +271,7 @@ f_AllBinaryTiledLayerFactory__m_getMiniInstance_1__pO: ; jsig II>I
     call f_jm_getMapArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCells_1__hU ; jsig II>I
+    call f_jm_setCells_1__hU__xintAA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

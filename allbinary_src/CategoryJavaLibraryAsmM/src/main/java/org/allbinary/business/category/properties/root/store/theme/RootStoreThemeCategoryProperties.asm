@@ -185,7 +185,7 @@ f_RootStoreThemeCategoryProperties__init_b_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_RootStoreCategoryProperties__init_2 ; jsig III>I
+    call f_RootStoreCategoryProperties__init_b_2 ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -250,7 +250,7 @@ f_RootStoreThemeCategoryProperties__init_c_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_RootStoreCategoryProperties__init_2 ; jsig III>I
+    call f_RootStoreCategoryProperties__init_c_2 ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -522,7 +522,7 @@ f_RootStoreThemeCategoryProperties__m_initPath_0: ; jsig I>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setRootFilePath_1__hO ; jsig II>I
+    call f_jm_setRootFilePath_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

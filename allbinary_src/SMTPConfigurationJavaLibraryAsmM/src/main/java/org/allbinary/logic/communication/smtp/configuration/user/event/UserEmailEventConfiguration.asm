@@ -231,7 +231,7 @@ f_UserEmailEventConfiguration__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setName_1__hO ; jsig II>I
+    call f_jm_setName_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -250,7 +250,7 @@ f_UserEmailEventConfiguration__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setEventListenerClassPath_1__hO ; jsig II>I
+    call f_jm_setEventListenerClassPath_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -242,7 +242,7 @@ f_AllBinaryTiledLayer__new_5: ; jsig IIIII>I
 ; jstr d4442b5167763a74d28d 7 32 114 111 119 115 58 32
 ; jstr 76880d2783baef5cdbf3 10 32 99 111 108 117 109 110 115 58 32
 ; jstr ac3a2ae8f915a2c04318 8 115 101 116 67 101 108 108 115
-f_AllBinaryTiledLayer__m_setCells_1__pA: ; jsig II>I
+f_AllBinaryTiledLayer__m_setCells_1__pA__xintAA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -573,7 +573,7 @@ f_AllBinaryTiledLayer__m_setCells_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryTiledLayer__m_updateCells_3__pAII: ; jsig IIII>I
+f_AllBinaryTiledLayer__m_updateCells_3__pAII__xintAA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -769,7 +769,10 @@ f_AllBinaryTiledLayer__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -779,7 +782,7 @@ f_AllBinaryTiledLayer__m_getName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryTiledLayer__m_paint_1__pO: ; jsig II>I
+f_AllBinaryTiledLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -792,7 +795,7 @@ f_AllBinaryTiledLayer__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryTiledLayer__m_paintThreed_1__pO: ; jsig II>I
+f_AllBinaryTiledLayer__m_paintThreed_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

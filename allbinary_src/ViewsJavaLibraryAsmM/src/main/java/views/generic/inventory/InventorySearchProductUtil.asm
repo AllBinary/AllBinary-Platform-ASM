@@ -194,10 +194,10 @@ f_InventorySearchProductUtil__s_getInstance_0: ; jsig >I
     ret
 ; jstr 9e6ed33f3a67eb812f45 10 103 101 116 80 114 111 100 117 99 116
 ; jstr e601684089de8ba7c4f4 20 70 97 105 108 101 100 32 116 111 32 103 101 116 80 114 111 100 117 99 116
-f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
+f_InventorySearchProductUtil__m_getProduct_3__pOOS__xAbeClientInformationInterface_SearchRequest_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 88
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -244,7 +244,7 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     test rax, rax
     jz .L4
     push qword [rbp-16]
-    call f_TransformStoreDocumentFactory__s_getInstance_1__hO ; jsig I>I
+    call f_TransformStoreDocumentFactory__s_getInstance_1__hO__xSearchRequest ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -270,10 +270,10 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     call f_jm_getDoc_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toXmlNode_1__hU ; jsig II>I
+    call f_jm_toXmlNode_1__hU__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -288,7 +288,7 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     call f_jm_getDoc_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_XmlDocumentHelper__s_toString_1__hU ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hU__xDocument ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -322,14 +322,36 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     jmp .L0
 .L8:
     mov rax, [rbp-64]
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    mov rax, [rbp-72]
     jmp .ret
-    jmp .L9
+    jmp .L10
 .L4:
     push qword [rbp+40]
     call f_InventorySearchProductUtil__uget_ITEM_NOT_FOUND ; jsig I>I
     add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-80]
     jmp .ret
-.L9:
+.L10:
     jmp .L0
     jmp .L1
 .L0:
@@ -339,15 +361,15 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L12:
     test rax, rax
-    jz .L11
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-72], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -362,7 +384,7 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L14
     push qword [rbp+40]
     call f_InventorySearchProductUtil__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -380,7 +402,7 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -389,11 +411,11 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     mov rax, 0
     jmp .ret
-.L13:
-.L12:
+.L15:
+.L14:
     call f_jlit_e601684089de8ba7c4f4 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -410,21 +432,21 @@ f_InventorySearchProductUtil__m_getProduct_3__pOOS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L16
     mov rax, 0
     jmp .ret
-.L14:
-.L11:
+.L16:
+.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     mov rax, 0
     jmp .ret
-.L15:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

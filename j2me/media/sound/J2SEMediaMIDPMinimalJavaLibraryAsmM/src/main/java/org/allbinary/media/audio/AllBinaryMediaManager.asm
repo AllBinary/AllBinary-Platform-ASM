@@ -365,10 +365,34 @@ f_AllBinaryMediaManager__s_shutdown_1__pO: ; jsig I>I
 f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     call f_AllBinaryMediaManager__clinit ; jsig >I
     mov rax, [rbp+16]
     mov [rbp-8], rax
+    mov rax, [rbp-8]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    call f_Manager__sget_TONE_DEVICE_LOCATOR ; jsig >I
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L0:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L1
     push qword [rbp-8]
     call f_Manager__sget_TONE_DEVICE_LOCATOR ; jsig >I
     push rax
@@ -377,8 +401,12 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
+.L1:
     test rax, rax
-    jz .L0
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_NULL_BYTE_ARRAY ; jsig I>I
@@ -398,8 +426,8 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     call f_AllBinaryMediaManager__s_createPlayerFromInputStream_2__hOS__xByteArrayInputStream_String ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
+    jmp .L3
+.L2:
     call f_Features__s_getInstance_0 ; jsig >I
     push rax
     call f_GameFeatureFactory__s_getInstance_0 ; jsig >I
@@ -413,8 +441,8 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
-.L4:
+    jz .L4
+.L6:
     call f_ResourceUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
@@ -427,9 +455,9 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
-    jmp .L3
-.L5:
+    jz .L7
+    jmp .L5
+.L7:
     push qword [rbp-16]
     call f_BufferedInputStream__new_1 ; jsig I>I
     add rsp, 8
@@ -440,34 +468,13 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
-    jmp .L3
-.L6:
+    jz .L8
+    jmp .L5
+.L8:
     push qword [rbp-24]
     call f_PCClipWavPlayer__new_1 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    jmp .L3
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L7:
-    test rax, rax
-    jz .L8
-    mov rax, [g_jexc]
     mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -475,11 +482,13 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     movzx eax, al
     test rax, rax
     jz .L9
-    mov rax, 0
-    jmp .ret
+    jmp .L5
 .L9:
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-48], rax
+    mov rax, [rbp-32]
+    jmp .ret
+    jmp .L5
+    jmp .L6
+.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -487,36 +496,17 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     movzx eax, al
     test rax, rax
     jz .L10
-    mov rax, 0
-    jmp .ret
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
 .L10:
-    push qword [rbp-40]
-    push qword [rbp-48]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AllBinaryMediaManager__sget_THIS ; jsig >I
-    push rax
-    push 0
-    call f_AllBinaryMediaManager__uget_CREATE_PLAYER ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSSSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    call f_NoPlayer__sget_NO_PLAYER ; jsig >I
-    jmp .ret
-.L8:
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
+    mov qword [g_jexc], 0
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -527,12 +517,61 @@ f_AllBinaryMediaManager__s_createPlayer_1__pS: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L12:
-    jmp .L13
-.L2:
-    call f_NoPlayer__sget_NO_PLAYER ; jsig >I
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    mov rax, 0
     jmp .ret
 .L13:
-.L1:
+    push qword [rbp-48]
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AllBinaryMediaManager__sget_THIS ; jsig >I
+    push rax
+    push 0
+    call f_AllBinaryMediaManager__uget_CREATE_PLAYER ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_put_4__hSSSU ; jsig IIIII>I
+    add rsp, 40
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
+    call f_NoPlayer__sget_NO_PLAYER ; jsig >I
+    jmp .ret
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
+    jmp .L16
+.L4:
+    call f_NoPlayer__sget_NO_PLAYER ; jsig >I
+    jmp .ret
+.L16:
+.L3:
     mov rax, 0
     jmp .ret
     xor eax, eax

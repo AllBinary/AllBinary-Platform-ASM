@@ -277,7 +277,7 @@ f_ImageActionScriptOutputProcessor__s_process_2__pOO: ; jsig II>I
     jmp .L6
 .L10:
     push qword [rbp-80]
-    call f_InputImageIOInterfaceFactory__s_getInstance_1__hO ; jsig I>I
+    call f_InputImageIOInterfaceFactory__s_getInstance_1__hO__xInputImageType ; jsig I>I
     add rsp, 8
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -291,7 +291,7 @@ f_ImageActionScriptOutputProcessor__s_process_2__pOO: ; jsig II>I
 .L11:
     push qword [rbp-88]
     push qword [rbp-16]
-    call f_jm_save_1__hO ; jsig II>I
+    call f_jm_save_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

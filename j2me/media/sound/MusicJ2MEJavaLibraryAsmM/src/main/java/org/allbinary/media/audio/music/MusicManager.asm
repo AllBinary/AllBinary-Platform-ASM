@@ -460,7 +460,7 @@ f_MusicManager__m_startNewSong_0: ; jsig I>I
     push qword [rbp-8]
     push 0
     push 0
-    call f_jm_nextSong_3__hOII ; jsig IIII>I
+    call f_jm_nextSong_3__hOII__xSound_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -493,7 +493,7 @@ f_MusicManager__m_startNewSong_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicManager__m_nextSong_3__pOII: ; jsig IIII>I
+f_MusicManager__m_nextSong_3__pOII__xSound_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -829,7 +829,7 @@ f_MusicManager__m_process_0: ; jsig I>I
     call f_MusicManager__uget_playerListener ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addPlayerListener_1__hO ; jsig II>I
+    call f_jm_addPlayerListener_1__hO__xPlayerListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -995,7 +995,7 @@ f_MusicManager__m_process_0: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_waitForStateChange_2__hOO ; jsig III>I
+    call f_jm_waitForStateChange_2__hOO__xSound_Sound ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1093,7 +1093,7 @@ f_MusicManager__m_process_0: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_waitForStateChange_2__hOO ; jsig III>I
+    call f_jm_waitForStateChange_2__hOO__xSound_Sound ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1396,7 +1396,7 @@ f_MusicManager__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicManager__m_waitForStateChange_2__pOO: ; jsig III>I
+f_MusicManager__m_waitForStateChange_2__pOO__xSound_Sound: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1670,7 +1670,7 @@ f_MusicManager__m_stop_0: ; jsig I>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xSound ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1732,7 +1732,9 @@ f_MusicManager__m_stop_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
-    mov rax, [g_l_currentSongSound]
+    push qword [rbp+16]
+    call f_MusicManager__uget_currentSongSound ; jsig I>I
+    add rsp, 8
     push rax
     call f_NoSound__s_getInstance_0 ; jsig >I
     mov rcx, rax
@@ -1745,7 +1747,10 @@ f_MusicManager__m_stop_0: ; jsig I>I
     movzx eax, al
     test rax, rax
     jz .L10
-    push qword [g_l_currentSongSound]
+    push qword [rbp+16]
+    call f_MusicManager__uget_currentSongSound ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_getResource_0 ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
@@ -1845,13 +1850,17 @@ f_MusicManagerPlayerListener__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicManager__init_1: ; jsig II>I
+f_MusicManagerPlayerListener__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_MusicManagerPlayerListener__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
+    push qword [rbp+32]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -1864,12 +1873,12 @@ f_MusicManager__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_MusicManager__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_MusicManagerPlayerListener__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_MusicManager__uset_musicManager ; jsig II>I
+    call f_MusicManagerPlayerListener__uset_musicManager ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1878,20 +1887,21 @@ f_MusicManager__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicManager__new_1: ; jsig I>I
+f_MusicManagerPlayerListener__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_MusicManager__clinit ; jsig >I
-    push jcid_MusicManager
-    push jsize_MusicManager
+    call f_MusicManagerPlayerListener__clinit ; jsig >I
+    push jcid_MusicManagerPlayerListener
+    push jsize_MusicManagerPlayerListener
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_MusicManager__init_1 ; jsig II>I
-    add rsp, 16
+    call f_MusicManagerPlayerListener__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1909,7 +1919,7 @@ f_MusicManager__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicManager__m_playerUpdate_3__pOSO: ; jsig IIII>I
+f_MusicManagerPlayerListener__m_playerUpdate_3__pOSO__xPlayer_String_Any: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1922,7 +1932,7 @@ f_MusicManager__m_playerUpdate_3__pOSO: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp+40]
     push qword [rbp+40]
-    call f_MusicManager__uget_musicManager ; jsig I>I
+    call f_MusicManagerPlayerListener__uget_musicManager ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_commonStrings ; jsig I>I
@@ -1991,7 +2001,7 @@ f_MusicManager__m_playerUpdate_3__pOSO: ; jsig IIII>I
     test rax, rax
     jz .L3
     push qword [rbp+40]
-    call f_MusicManager__uget_musicManager ; jsig I>I
+    call f_MusicManagerPlayerListener__uget_musicManager ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_reset_0 ; jsig I>I

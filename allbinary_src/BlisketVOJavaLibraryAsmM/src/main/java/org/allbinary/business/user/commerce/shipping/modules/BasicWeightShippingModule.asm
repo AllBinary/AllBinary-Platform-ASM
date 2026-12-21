@@ -159,7 +159,7 @@ f_BasicWeightShippingModule__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr b676888a2b8329cd1415 4 51 46 53 48
-f_BasicWeightShippingModule__m_getCost_1__pO: ; jsig II>I
+f_BasicWeightShippingModule__m_getCost_1__pO__xOrderInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

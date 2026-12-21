@@ -199,7 +199,7 @@ f_TransformInfoHttpStore__init_3: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_TransformInfoHttp__init_3 ; jsig IIII>I
+    call f_TransformInfoHttp__init_c_3 ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -347,7 +347,7 @@ f_TransformInfoHttpStore__init_3: ; jsig IIII>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setStoreName_1__hO ; jsig II>I
+    call f_jm_setStoreName_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -590,10 +590,7 @@ f_TransformInfoHttpStore__m_getPath_0: ; jsig I>I
     call f_jm_getStoreName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

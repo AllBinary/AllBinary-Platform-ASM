@@ -279,7 +279,7 @@ f_BasicGeographicMapExtractedPathsCacheFactory__m_getPaths_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO: ; jsig II>I
+f_BasicGeographicMapExtractedPathsCacheFactory__m_release_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

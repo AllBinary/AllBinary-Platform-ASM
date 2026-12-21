@@ -162,7 +162,7 @@ f_EmailEventHandlerUtil__new_0: ; jsig >I
 ; jstr cd5fb0ca0628f38c329d 36 82 101 116 117 114 110 105 110 103 32 85 115 101 114 69 109 97 105 108 69 118 101 110 116 72 97 110 100 108 101 114 32 102 111 114 32
 ; jstr 8180dec573466846f789 7 32 117 115 101 114 115 46
 ; jstr 51daa258c8b4539e8fde 15 103 101 116 69 118 101 110 116 72 97 110 100 108 101 114
-f_EmailEventHandlerUtil__m_getEventHandler_3__pOOO: ; jsig IIII>I
+f_EmailEventHandlerUtil__m_getEventHandler_3__pOOO__xAbeClientInformationInterface_UserEmailEventNameData_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -293,7 +293,7 @@ f_EmailEventHandlerUtil__m_getEventHandler_3__pOOO: ; jsig IIII>I
     push qword [rbp-40]
     call f_LogUserEmailEventListenerModule__new_0 ; jsig >I
     push rax
-    call f_jm_addListener_1__hO ; jsig II>I
+    call f_jm_addListener_1__hO__xLogUserEmailEventListenerModule ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -367,7 +367,7 @@ f_EmailEventHandlerUtil__m_getEventHandler_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO ; jsig III>I
+    call f_EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -381,7 +381,7 @@ f_EmailEventHandlerUtil__m_getEventHandler_3__pOOO: ; jsig IIII>I
 .L14:
     push qword [rbp-40]
     push qword [rbp-80]
-    call f_jm_addListener_1__hO ; jsig II>I
+    call f_jm_addListener_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -470,7 +470,7 @@ f_EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getEventListener_3__hOOO ; jsig IIII>I
+    call f_jm_getEventListener_3__hOOO__xAbeClientInformationInterface_UserEmailEventNameData_UserInterface ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -497,7 +497,7 @@ f_EmailEventHandlerUtil__s_getUserEmailEventListenerVector_3__pOOO: ; jsig III>I
 .L4:
     push qword [rbp-64]
     push qword [rbp-56]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xUserEmailEventListenerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

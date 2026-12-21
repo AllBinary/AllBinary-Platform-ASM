@@ -309,7 +309,7 @@ f_ColorDeltaFactory__s_getInstance_2__pII: ; jsig II>I
     call f_ColorDelta__s_getKey_2__hII ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

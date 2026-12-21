@@ -181,7 +181,7 @@ f_BuildingAdvancedRTSFormInput__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -229,7 +229,7 @@ f_BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -296,7 +296,7 @@ f_BuildingAdvancedRTSFormInput__m_isPositionBlocked_0: ; jsig I>I
     pop rbp
     ret
 ; jstr a98903ce33b8975e81ca 6 32 72 111 117 115 101
-f_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
+f_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -374,7 +374,7 @@ f_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -432,7 +432,7 @@ f_BuildingAdvancedRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingAdvancedRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
+f_BuildingAdvancedRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

@@ -164,7 +164,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_getMotionRectanglesVector_0: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO: ; jsig II>I
+f_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparisonResultsEvent_1__pO__xMotionRectanglesResultsEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -178,7 +178,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparison
     call f_jm_getMotionRectangles_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMotionRectangles ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -210,7 +210,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_onMotionRectanglesImageComparison
     mov rsp, rbp
     pop rbp
     ret
-f_TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO: ; jsig II>I
+f_TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_onEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onMotionRectanglesImageComparisonResultsEvent_1__hO ; jsig II>I
+    call f_jm_onMotionRectanglesImageComparisonResultsEvent_1__hO__xMotionRectanglesResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -492,7 +492,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
 .L17:
     push qword [rbp-88]
     push qword [rbp-32]
-    call f_jm_mouseMoveToTarget_1__hO ; jsig II>I
+    call f_jm_mouseMoveToTarget_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -523,7 +523,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     push qword [rbp-88]
     call f_InputEvent__sget_BUTTON1_MASK ; jsig >I
     push rax
-    call f_jm_mousePress_1__hU ; jsig II>I
+    call f_jm_mousePress_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -549,7 +549,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     push qword [rbp-88]
     call f_InputEvent__sget_BUTTON1_MASK ; jsig >I
     push rax
-    call f_jm_mouseRelease_1__hU ; jsig II>I
+    call f_jm_mouseRelease_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -563,7 +563,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     push qword [rbp-88]
     call f_InputEvent__sget_BUTTON2_MASK ; jsig >I
     push rax
-    call f_jm_mousePress_1__hU ; jsig II>I
+    call f_jm_mousePress_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -589,7 +589,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     push qword [rbp-88]
     call f_InputEvent__sget_BUTTON2_MASK ; jsig >I
     push rax
-    call f_jm_mouseRelease_1__hU ; jsig II>I
+    call f_jm_mouseRelease_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -603,7 +603,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     push qword [rbp-88]
     call f_InputEvent__sget_BUTTON3_MASK ; jsig >I
     push rax
-    call f_jm_mousePress_1__hU ; jsig II>I
+    call f_jm_mousePress_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -629,7 +629,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     push qword [rbp-88]
     call f_InputEvent__sget_BUTTON3_MASK ; jsig >I
     push rax
-    call f_jm_mouseRelease_1__hU ; jsig II>I
+    call f_jm_mouseRelease_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -869,7 +869,7 @@ f_TestInputForMotionRectanglesResultsWorker__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xMotionRectangles ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

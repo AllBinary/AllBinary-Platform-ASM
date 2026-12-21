@@ -281,7 +281,7 @@ f_FrameLog__m_addInfo_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FrameLog__m_addActions_1__pO: ; jsig II>I
+f_FrameLog__m_addActions_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -338,7 +338,7 @@ f_FrameLog__m_addActions_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addAction_1__hO ; jsig II>I
+    call f_jm_addAction_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -549,7 +549,7 @@ f_FrameLog__m_write_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_1__hU ; jsig II>I
+    call f_jm_write_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -601,7 +601,7 @@ f_FrameLog__m_write_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_1__hU ; jsig II>I
+    call f_jm_write_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -653,7 +653,7 @@ f_FrameLog__m_write_0: ; jsig I>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_1__hU ; jsig II>I
+    call f_jm_write_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

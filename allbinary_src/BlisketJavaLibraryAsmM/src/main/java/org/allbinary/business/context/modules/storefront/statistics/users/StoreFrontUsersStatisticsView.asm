@@ -113,7 +113,7 @@ f_StoreFrontUsersStatisticsView__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFrontUsersStatisticsView__m_toXmlNode_1__pO: ; jsig II>I
+f_StoreFrontUsersStatisticsView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -143,7 +143,7 @@ f_StoreFrontUsersStatisticsView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]

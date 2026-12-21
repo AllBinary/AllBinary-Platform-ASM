@@ -258,7 +258,7 @@ f_UnitRTSFormInput__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -306,7 +306,7 @@ f_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -326,7 +326,7 @@ f_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -345,7 +345,7 @@ f_UnitRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -682,7 +682,7 @@ f_UnitRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
 ; jstr 5ca9c623eb577b39e3e6 7 32 102 111 114 58 32 36
 ; jstr 21989ec32a29c9d088c6 6 32 119 105 116 104 32
 ; jstr 57b3670aff2d22f1695a 12 97 116 116 101 109 112 116 66 117 105 108 100
-f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
+f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI__xRTSLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -915,7 +915,7 @@ f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-16]
     call f_BuildingSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1038,7 +1038,7 @@ f_UnitRTSFormInput__m_attemptBuild_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-16]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

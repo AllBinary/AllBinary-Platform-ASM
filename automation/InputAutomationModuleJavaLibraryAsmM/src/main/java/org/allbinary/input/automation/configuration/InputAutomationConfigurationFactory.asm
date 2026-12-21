@@ -175,13 +175,11 @@ f_InputAutomationConfigurationFactory__new_0: ; jsig >I
     ret
 ; jstr 3974a5d0c2d02b7357f6 28 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110
 ; jstr 90db73969626f88e032b 20 76 111 97 100 105 110 103 67 111 110 102 105 103 117 114 97 116 105 111 110
-; jstr 3974a5d0c2d02b7357f6 28 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110
-; jstr 3974a5d0c2d02b7357f6 28 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110
 ; jstr 7582b7cd784b829ebbb9 13 105 115 73 110 115 116 97 108 108 101 100 58 32
 ; jstr 5baa8312c3906bc5c970 41 32 105 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 67 111 110 102 105 103 117 114 97 116 105 111 110 76 105 115 116 58 32
 ; jstr 786cb4b5f0e653df464a 19 76 111 97 100 101 100 67 111 110 102 105 103 117 114 97 116 105 111 110
 ; jstr 9e6be77a21f5eaf28b79 17 78 101 119 32 67 111 110 102 105 103 117 114 97 116 105 111 110
-f_InputAutomationConfigurationFactory__m_init_1__pO: ; jsig II>I
+f_InputAutomationConfigurationFactory__m_init_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -259,12 +257,11 @@ f_InputAutomationConfigurationFactory__m_init_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L4:
-    call f_jlit_3974a5d0c2d02b7357f6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationConfiguration
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
-    call f_JAXBContext__s_newInstance_1__hU ; jsig I>I
+    call f_JAXBContext__s_newInstance_1__hU__xClass ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -299,12 +296,11 @@ f_InputAutomationConfigurationFactory__m_init_1__pO: ; jsig II>I
     call f_StreamSource__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_3974a5d0c2d02b7357f6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationConfiguration
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_unmarshal_2__hOU ; jsig III>I
+    call f_jm_unmarshal_2__hOU__xStreamSource_Class ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -475,7 +471,7 @@ f_InputAutomationConfigurationFactory__m_init_1__pO: ; jsig II>I
 .L17:
     push qword [rbp-88]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

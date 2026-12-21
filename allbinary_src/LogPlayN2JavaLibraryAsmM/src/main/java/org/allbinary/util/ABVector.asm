@@ -172,7 +172,7 @@ f_ABVector__m_isEmpty_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_contains_1__pO: ; jsig II>I
+f_ABVector__m_contains_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -180,7 +180,7 @@ f_ABVector__m_contains_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_contains_1__hO ; jsig II>I
+    call f_Vector__m_contains_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -190,7 +190,7 @@ f_ABVector__m_contains_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_indexOf_1__pO: ; jsig II>I
+f_ABVector__m_indexOf_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -198,7 +198,7 @@ f_ABVector__m_indexOf_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_indexOf_1__hO ; jsig II>I
+    call f_Vector__m_indexOf_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -208,7 +208,7 @@ f_ABVector__m_indexOf_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_lastIndexOf_1__pO: ; jsig II>I
+f_ABVector__m_lastIndexOf_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -216,7 +216,7 @@ f_ABVector__m_lastIndexOf_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_lastIndexOf_1__hO ; jsig II>I
+    call f_Vector__m_lastIndexOf_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -272,7 +272,7 @@ f_ABVector__m_lastElement_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_setElementAt_2__pOI: ; jsig III>I
+f_ABVector__m_setElementAt_2__pOI__xE_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -283,7 +283,7 @@ f_ABVector__m_setElementAt_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Vector__m_setElementAt_2__hOI ; jsig III>I
+    call f_Vector__m_setElementAt_2__hOI__xE_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -329,7 +329,7 @@ f_ABVector__m_removeElementAt_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_addElement_1__pO: ; jsig II>I
+f_ABVector__m_addElement_1__pO__xE: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -337,7 +337,7 @@ f_ABVector__m_addElement_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_addElement_1__hO ; jsig II>I
+    call f_Vector__m_addElement_1__hO__xE ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -356,7 +356,7 @@ f_ABVector__m_addElement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_insertElementAt_2__pOI: ; jsig III>I
+f_ABVector__m_insertElementAt_2__pOI__xE_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -367,7 +367,7 @@ f_ABVector__m_insertElementAt_2__pOI: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Vector__m_insertElementAt_2__hOI ; jsig III>I
+    call f_Vector__m_insertElementAt_2__hOI__xE_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -386,7 +386,7 @@ f_ABVector__m_insertElementAt_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_removeElement_1__pO: ; jsig II>I
+f_ABVector__m_removeElement_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -394,7 +394,7 @@ f_ABVector__m_removeElement_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_removeElement_1__hO ; jsig II>I
+    call f_Vector__m_removeElement_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -455,7 +455,7 @@ f_ABVector__m_toArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_set_2__pIO: ; jsig III>I
+f_ABVector__m_set_2__pIO__xint_E: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -466,7 +466,7 @@ f_ABVector__m_set_2__pIO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Vector__m_set_2__hIO ; jsig III>I
+    call f_Vector__m_set_2__hIO__xint_E ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -476,7 +476,7 @@ f_ABVector__m_set_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_add_1__pO: ; jsig II>I
+f_ABVector__m_add_1__pO__xE: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -484,7 +484,7 @@ f_ABVector__m_add_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_add_1__hO ; jsig II>I
+    call f_Vector__m_add_1__hO__xE ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -494,7 +494,7 @@ f_ABVector__m_add_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_remove_1__pO: ; jsig II>I
+f_ABVector__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -502,7 +502,7 @@ f_ABVector__m_remove_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_remove_1__hO ; jsig II>I
+    call f_Vector__m_remove_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -512,7 +512,7 @@ f_ABVector__m_remove_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_add_2__pIO: ; jsig III>I
+f_ABVector__m_add_2__pIO__xint_E: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -523,7 +523,7 @@ f_ABVector__m_add_2__pIO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_Vector__m_add_2__hIO ; jsig III>I
+    call f_Vector__m_add_2__hIO__xint_E ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -583,7 +583,7 @@ f_ABVector__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABVector__m_equals_1__pO: ; jsig II>I
+f_ABVector__m_equals_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -591,7 +591,7 @@ f_ABVector__m_equals_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Vector__m_equals_1__hO ; jsig II>I
+    call f_Vector__m_equals_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

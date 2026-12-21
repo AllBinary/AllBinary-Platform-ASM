@@ -282,7 +282,7 @@ f_RTSPlayerGameInput__init_7: ; jsig IIIIIIII>I
     call f_jm_getRTSFormInput_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setSelectedRtsFormInput_1__hU ; jsig II>I
+    call f_jm_setSelectedRtsFormInput_1__hU__xRTSFormInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -400,7 +400,7 @@ f_RTSPlayerGameInput__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -465,7 +465,7 @@ f_RTSPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     ret
 ; jstr ed36ff20917a0e9f69a9 20 111 110 68 105 115 112 108 97 121 67 104 97 110 103 101 69 118 101 110 116
 ; jstr ed36ff20917a0e9f69a9 20 111 110 68 105 115 112 108 97 121 67 104 97 110 103 101 69 118 101 110 116
-f_RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -968,7 +968,7 @@ f_RTSPlayerGameInput__m_initInputProcessors_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSPlayerGameInput__m_processInput_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1256,7 +1256,7 @@ f_RTSPlayerGameInput__m_processInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSPlayerGameInput__m_processMotionInput_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_processMotionInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1271,7 +1271,7 @@ f_RTSPlayerGameInput__m_processMotionInput_1__pO: ; jsig II>I
     ret
 ; jstr bef9c04dd8c3d03f51c3 12 79 102 102 32 79 102 32 77 97 112 32 45
 ; jstr d59fbeeb9d604eca8a46 6 115 101 108 101 99 116
-f_RTSPlayerGameInput__m_select_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_select_1__pO__xMotionGestureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -1421,7 +1421,7 @@ f_RTSPlayerGameInput__m_select_1__pO: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1603,7 +1603,7 @@ f_RTSPlayerGameInput__m_select_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
+f_RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO__xCollidableDestroyableDamageableLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1635,7 +1635,7 @@ f_RTSPlayerGameInput__m_setSelectedRTSLayer_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSPlayerGameInput__m_paint_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -2042,7 +2042,7 @@ f_RTSPlayerGameInput__m_getSelectedRtsFormInput_0: ; jsig I>I
     ret
 ; jstr 01cdbd1fef4b358f6ebe 14 82 84 83 70 111 114 109 73 110 112 117 116 58 32
 ; jstr 998441f6eff93c428ddd 23 115 101 116 83 101 108 101 99 116 101 100 82 116 115 70 111 114 109 73 110 112 117 116
-f_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO: ; jsig II>I
+f_RTSPlayerGameInput__m_setSelectedRtsFormInput_1__pO__xRTSFormInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

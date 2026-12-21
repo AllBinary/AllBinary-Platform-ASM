@@ -104,7 +104,7 @@ f_ItemFactoryUnused__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ItemFactoryUnused__s_getInstance_1__pO: ; jsig I>I
+f_ItemFactoryUnused__s_getInstance_1__pO__xHashMap: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -122,7 +122,7 @@ f_ItemFactoryUnused__s_getInstance_1__pO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ItemFactoryUnused__s_getInstance_1__pO: ; jsig I>I
+f_ItemFactoryUnused__s_getInstance_1__pO__xHttpServletRequest: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

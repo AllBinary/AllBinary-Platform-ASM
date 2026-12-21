@@ -70,7 +70,7 @@ f_PaymentTransactionTag__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_PaymentTransactionHelperFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setTagHelperFactory_1__hO ; jsig II>I
+    call f_jm_setTagHelperFactory_1__hO__xPaymentTransactionHelperFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -85,7 +85,7 @@ f_PaymentTransactionTag__init_0: ; jsig I>I
     push qword [rbp+16]
     call f_PaymentTransactionHelperFactory__new_0 ; jsig >I
     push rax
-    call f_jm_setTagRequestHelperFactory_1__hO ; jsig II>I
+    call f_jm_setTagRequestHelperFactory_1__hO__xPaymentTransactionHelperFactory ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -194,7 +194,7 @@ f_InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0: ; jsig >I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addElement_1__hO ; jsig II>I
+    call f_jm_addElement_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

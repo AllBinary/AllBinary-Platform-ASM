@@ -573,7 +573,7 @@ f_BasicTouchInputFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
+f_BasicTouchInputFactory__m_init_1__pO__xInputToGameKeyMapping: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -820,7 +820,7 @@ f_BasicTouchInputFactory__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicTouchInputFactory__m_updateAll_1__pO: ; jsig II>I
+f_BasicTouchInputFactory__m_updateAll_1__pO__xInputToGameKeyMapping: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -852,7 +852,7 @@ f_BasicTouchInputFactory__m_updateAll_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 98f37eb3e7d8f3f13726 9 117 112 100 97 116 101 65 108 108
-f_BasicTouchInputFactory__m_updateAllList_2__pOO: ; jsig III>I
+f_BasicTouchInputFactory__m_updateAllList_2__pOO__xBasicArrayList_InputToGameKeyMapping: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

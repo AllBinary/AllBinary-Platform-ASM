@@ -142,7 +142,7 @@ f_SWTRunnableProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SWTRunnableProcessor__m_process_1__pO: ; jsig II>I
+f_SWTRunnableProcessor__m_process_1__pO__xEclipseDisplay: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -159,7 +159,7 @@ f_SubDirectory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SubDirectory__m_search_2__pOO: ; jsig III>I
+f_SubDirectory__m_search_2__pOO__xFileFilter_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -174,7 +174,7 @@ f_SubDirectory__m_search_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push 1
-    call f_jm_search_3__hOOZ ; jsig IIII>I
+    call f_jm_search_3__hOOZ__xFileFilter_AbFile_boolean ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0
@@ -184,7 +184,7 @@ f_SubDirectory__m_search_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SubDirectory__m_search_1__pO: ; jsig II>I
+f_SubDirectory__m_search_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -196,7 +196,7 @@ f_SubDirectory__m_search_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push 1
-    call f_jm_search_2__hOZ ; jsig III>I
+    call f_jm_search_2__hOZ__xAbFile_boolean ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -206,7 +206,7 @@ f_SubDirectory__m_search_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SubDirectory__m_search_2__pSO: ; jsig III>I
+f_SubDirectory__m_search_2__pSO__xString_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -221,7 +221,7 @@ f_SubDirectory__m_search_2__pSO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push 1
-    call f_jm_search_3__hSOZ ; jsig IIII>I
+    call f_jm_search_3__hSOZ__xString_AbFile_boolean ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0
@@ -231,7 +231,7 @@ f_SubDirectory__m_search_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SubDirectory__m_search_2__pIO: ; jsig III>I
+f_SubDirectory__m_search_2__pIO__xint_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -246,7 +246,7 @@ f_SubDirectory__m_search_2__pIO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-16]
     push 1
-    call f_jm_search_3__hIOZ ; jsig IIII>I
+    call f_jm_search_3__hIOZ__xint_AbFile_boolean ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

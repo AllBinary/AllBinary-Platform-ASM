@@ -148,7 +148,7 @@ f_CategoryView__m_getCategoryInterface_0: ; jsig I>I
 ; jstr a34438917ad78ab2f207 17 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101
 ; jstr 5b9ff54eb60e040618d8 35 67 97 116 101 103 111 114 121 86 105 101 119 32 102 111 117 110 100 32 117 110 107 110 111 119 110 32 111 98 106 101 99 116 46 10
 ; jstr 881e83468ab59591263d 13 83 104 111 119 32 84 101 115 116 105 110 103 58
-f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
+f_CategoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -309,7 +309,7 @@ f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_InterfaceUtil__s_isImplemented_2__hSO ; jsig II>I
+    call f_InterfaceUtil__s_isImplemented_2__hSO__xString_Any ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -326,7 +326,7 @@ f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_InterfaceUtil__s_isImplemented_2__hSO ; jsig II>I
+    call f_InterfaceUtil__s_isImplemented_2__hSO__xString_Any ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -351,7 +351,7 @@ f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L14
 .L12:
     push qword [rbp-56]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_CommonSeps__s_getInstance_0 ; jsig >I
@@ -359,7 +359,7 @@ f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jgetf_NEW_LINE ; jsig I>I
     add rsp, 8
     push rax
-    call f_InterfaceUtil__s_viewAll_2__hUS ; jsig II>I
+    call f_InterfaceUtil__s_viewAll_2__hUS__xClass_String ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -409,7 +409,7 @@ f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -423,7 +423,7 @@ f_CategoryView__m_toXmlNode_1__pO: ; jsig II>I
 .L17:
     push qword [rbp-16]
     push qword [rbp-88]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

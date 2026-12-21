@@ -1004,7 +1004,7 @@ f_ApplicationConfiguration__m_write_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ApplicationConfiguration__m_update_1__pO: ; jsig II>I
+f_ApplicationConfiguration__m_update_1__pO__xFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

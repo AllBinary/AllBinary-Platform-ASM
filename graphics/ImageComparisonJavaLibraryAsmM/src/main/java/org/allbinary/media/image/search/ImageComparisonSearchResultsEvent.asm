@@ -76,7 +76,7 @@ f_ImageComparisonSearchResultsEvent__init_2: ; jsig III>I
     add rsp, 8
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setImageComparisonSearch_1__hO ; jsig II>I
+    call f_jm_setImageComparisonSearch_1__hO__xImageComparisonSearch ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -141,7 +141,7 @@ f_ImageComparisonSearchResultsEvent__m_getImageComparisonSearch_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO: ; jsig II>I
+f_ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO__xImageComparisonSearch: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

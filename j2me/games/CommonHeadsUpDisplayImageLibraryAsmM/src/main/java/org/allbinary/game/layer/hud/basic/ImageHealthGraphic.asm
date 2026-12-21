@@ -366,7 +366,7 @@ f_ImageHealthGraphic__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageHealthGraphic__m_paint_1__pO: ; jsig II>I
+f_ImageHealthGraphic__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

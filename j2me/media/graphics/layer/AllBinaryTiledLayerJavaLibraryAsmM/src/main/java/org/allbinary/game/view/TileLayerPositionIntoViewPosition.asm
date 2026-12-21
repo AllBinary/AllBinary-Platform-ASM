@@ -204,7 +204,7 @@ f_TileLayerPositionIntoViewPosition__m_getZ_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO: ; jsig II>I
+f_TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO__xAllBinaryTiledLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -249,7 +249,7 @@ f_NullPathFindingLayer__m_getHudPaintable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_handleCost_1__pO: ; jsig II>I
+f_NullPathFindingLayer__m_handleCost_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -324,7 +324,7 @@ f_NullPathFindingLayer__m_getRTSLayer2LogHelper_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_setTarget_1__pO: ; jsig II>I
+f_NullPathFindingLayer__m_setTarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -351,7 +351,7 @@ f_NullPathFindingLayer__m_setTarget_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_init_2__pOO: ; jsig III>I
+f_NullPathFindingLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -380,7 +380,7 @@ f_NullPathFindingLayer__m_init_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO: ; jsig II>I
+f_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -407,7 +407,7 @@ f_NullPathFindingLayer__m_getMoveOutOfBuildAreaPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO: ; jsig II>I
+f_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -434,7 +434,7 @@ f_NullPathFindingLayer__m_setClosestGeographicMapCellHistory_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_teleportTo_1__pO: ; jsig II>I
+f_NullPathFindingLayer__m_teleportTo_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -640,7 +640,7 @@ f_NullPathFindingLayer__m_trackToDXY_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullPathFindingLayer__m_buildingChase_2__pOO: ; jsig III>I
+f_NullPathFindingLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

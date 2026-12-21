@@ -229,7 +229,7 @@ f_GenericProfileActionScriptJPanel__m_updateJTree_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultTreeModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -302,7 +302,7 @@ f_GenericProfileActionScriptJPanel__m_getGenericProfileActionScript_0: ; jsig I>
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO: ; jsig II>I
+f_GenericProfileActionScriptJPanel__m_setGenericProfileActionScript_1__pO__xGenericProfileActionScript: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -333,7 +333,7 @@ f_GenericProfileActionScriptJPanel__m_getActionScriptJTree_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO: ; jsig II>I
+f_GenericProfileActionScriptJPanel__m_setActionScriptJTree_1__pO__xJTree: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -389,7 +389,7 @@ f_GenericProfileActionScriptJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_GenericProfileActionScriptJPanel__u_setLayout_1__hO ; jsig II>I
+    call f_GenericProfileActionScriptJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -410,7 +410,7 @@ f_GenericProfileActionScriptJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPreferredSize_1__hO ; jsig II>I
+    call f_jm_setPreferredSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -430,7 +430,7 @@ f_GenericProfileActionScriptJPanel__m_initComponents_0: ; jsig I>I
     call f_GenericProfileActionScriptJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addMouseListener_1__hO ; jsig II>I
+    call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -486,7 +486,7 @@ f_GenericProfileActionScriptJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO: ; jsig II>I
+f_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -601,7 +601,7 @@ f_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO: ; js
     call f_jm_getY_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_show_3__hOUU ; jsig IIII>I
+    call f_jm_show_3__hOII__xJComponent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -623,7 +623,7 @@ f_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseReleased_1__pO: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO: ; jsig II>I
+f_GenericProfileActionScriptJPanel__m_actionScriptJTreeMouseClicked_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -705,7 +705,7 @@ f_GenericProfileActionScriptJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO: ; jsig II>I
+f_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -713,7 +713,7 @@ f_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU ; jsig II>I
+    call f_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseClicked_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -732,7 +732,7 @@ f_GenericProfileActionScriptJPanel_1__m_mouseClicked_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO: ; jsig II>I
+f_GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -740,7 +740,7 @@ f_GenericProfileActionScriptJPanel_1__m_mouseReleased_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU ; jsig II>I
+    call f_GenericProfileActionScriptJPanel_1__u_actionScriptJTreeMouseReleased_1__hU__xMouseEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

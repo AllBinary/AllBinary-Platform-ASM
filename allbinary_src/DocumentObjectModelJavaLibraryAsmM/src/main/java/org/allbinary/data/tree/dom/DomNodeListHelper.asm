@@ -173,7 +173,7 @@ f_DomNodeListHelper__s_getVector_1__pO: ; jsig I>I
     call f_jm_item_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_DomNodeHelper__s_getTextNodeValue_1__hU ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hU__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hS ; jsig II>I

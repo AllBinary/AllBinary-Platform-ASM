@@ -222,7 +222,7 @@ f_StoreFileGenerator__init_1: ; jsig II>I
     call f_jgetf_FILE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]

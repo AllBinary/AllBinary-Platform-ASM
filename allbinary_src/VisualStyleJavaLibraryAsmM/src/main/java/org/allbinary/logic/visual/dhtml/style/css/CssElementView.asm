@@ -274,7 +274,7 @@ f_CssElementView__init_1: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_CssElementView__uset_value ; jsig II>I
@@ -320,7 +320,7 @@ f_CssElementView__init_1: ; jsig II>I
     jz .L6
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_CssElementView__uset_title ; jsig II>I
@@ -387,7 +387,7 @@ f_CssElementView__init_1: ; jsig II>I
     jz .L11
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_CssElementView__uset_description ; jsig II>I
@@ -583,7 +583,7 @@ f_CssElementView__init_1: ; jsig II>I
 .L18:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_CssElementsValidationFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
     call f_CssElementView__uset_cssElementVector ; jsig II>I
@@ -612,7 +612,7 @@ f_CssElementView__init_1: ; jsig II>I
 .L21:
     push qword [rbp+24]
     push qword [rbp-56]
-    call f_CssPropertiesValidationFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CssPropertiesValidationFactory__s_getInstance_1__hO__xNodeList ; jsig I>I
     add rsp, 8
     push rax
     call f_CssElementView__uset_cssPropertyVector ; jsig II>I
@@ -909,7 +909,7 @@ f_CssElementView__m_toHashMap_0: ; jsig I>I
     ret
 ; jstr 5a540bc383fb9a485ae5 17 67 115 115 86 105 101 119 32 72 97 115 104 77 97 112 58 32
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_CssElementView__m_toXmlNode_1__pO: ; jsig II>I
+f_CssElementView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -985,7 +985,7 @@ f_CssElementView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1066,10 +1066,10 @@ f_CssElementView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1160,10 +1160,10 @@ f_CssElementView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-80]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -119,7 +119,7 @@ f_TagHelperFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TagHelperFactory__m_getInstance_2__pOO: ; jsig III>I
+f_TagHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

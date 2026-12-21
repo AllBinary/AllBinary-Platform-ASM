@@ -295,7 +295,7 @@ f_AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     call f_ImageCopyUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]

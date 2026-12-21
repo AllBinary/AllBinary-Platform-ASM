@@ -154,7 +154,7 @@ f_SimpleTransform__m_transform_0: ; jsig I>I
     call f_AbFileLocalInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DomDocumentHelper__s_create_1__hO ; jsig I>I
+    call f_DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -174,7 +174,7 @@ f_SimpleTransform__m_transform_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_StringBufferInputStream__new_1 ; jsig I>I
@@ -183,7 +183,7 @@ f_SimpleTransform__m_transform_0: ; jsig I>I
     call f_StreamSource__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_translate_2__hOO ; jsig III>I
+    call f_jm_translate_2__hOO__xStreamSource_StreamSource ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]

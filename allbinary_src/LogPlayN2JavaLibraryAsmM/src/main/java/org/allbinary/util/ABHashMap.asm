@@ -131,7 +131,7 @@ f_ABHashMap__m_isEmpty_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_get_1__pO: ; jsig II>I
+f_ABHashMap__m_get_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -139,7 +139,7 @@ f_ABHashMap__m_get_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HashMap__m_get_1__hO ; jsig II>I
+    call f_HashMap__m_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -149,7 +149,7 @@ f_ABHashMap__m_get_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_containsKey_1__pO: ; jsig II>I
+f_ABHashMap__m_containsKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -157,7 +157,7 @@ f_ABHashMap__m_containsKey_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HashMap__m_containsKey_1__hO ; jsig II>I
+    call f_HashMap__m_containsKey_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -167,7 +167,7 @@ f_ABHashMap__m_containsKey_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_put_2__pOO: ; jsig III>I
+f_ABHashMap__m_put_2__pOO__xK_V: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -178,7 +178,7 @@ f_ABHashMap__m_put_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_HashMap__m_put_2__hOO ; jsig III>I
+    call f_HashMap__m_put_2__hOO__xK_V ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -188,7 +188,7 @@ f_ABHashMap__m_put_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_putAll_1__pO: ; jsig II>I
+f_ABHashMap__m_putAll_1__pO__xMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -196,7 +196,7 @@ f_ABHashMap__m_putAll_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HashMap__m_putAll_1__hO ; jsig II>I
+    call f_HashMap__m_putAll_1__hO__xMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -215,7 +215,7 @@ f_ABHashMap__m_putAll_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_remove_1__pO: ; jsig II>I
+f_ABHashMap__m_remove_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -223,7 +223,7 @@ f_ABHashMap__m_remove_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HashMap__m_remove_1__hO ; jsig II>I
+    call f_HashMap__m_remove_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -256,7 +256,7 @@ f_ABHashMap__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_containsValue_1__pO: ; jsig II>I
+f_ABHashMap__m_containsValue_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -264,7 +264,7 @@ f_ABHashMap__m_containsValue_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HashMap__m_containsValue_1__hO ; jsig II>I
+    call f_HashMap__m_containsValue_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -302,7 +302,7 @@ f_ABHashMap__m_entrySet_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_getOrDefault_2__pOO: ; jsig III>I
+f_ABHashMap__m_getOrDefault_2__pOO__xAny_V: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -313,7 +313,7 @@ f_ABHashMap__m_getOrDefault_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_HashMap__m_getOrDefault_2__hOO ; jsig III>I
+    call f_HashMap__m_getOrDefault_2__hOO__xAny_V ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -323,7 +323,7 @@ f_ABHashMap__m_getOrDefault_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashMap__m_putIfAbsent_2__pOO: ; jsig III>I
+f_ABHashMap__m_putIfAbsent_2__pOO__xK_V: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -334,7 +334,7 @@ f_ABHashMap__m_putIfAbsent_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_HashMap__m_putIfAbsent_2__hOO ; jsig III>I
+    call f_HashMap__m_putIfAbsent_2__hOO__xK_V ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

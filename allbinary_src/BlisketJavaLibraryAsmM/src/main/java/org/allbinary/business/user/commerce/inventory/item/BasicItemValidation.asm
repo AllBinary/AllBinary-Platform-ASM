@@ -160,7 +160,7 @@ f_BasicItemValidation__new_1: ; jsig I>I
 f_BasicItemValidation__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 200
 .L1:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
@@ -225,9 +225,6 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L4
     mov rax, 0
-    jmp .ret
-.L4:
-    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -238,6 +235,20 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     jz .L5
     jmp .L0
 .L5:
+    mov rax, [rbp-8]
+    jmp .ret
+.L4:
+    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -252,8 +263,8 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
-    push qword [rbp-8]
+    jz .L7
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -269,15 +280,26 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L6:
+.L7:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+    mov rax, [rbp-24]
     jmp .ret
-.L7:
+.L8:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -292,7 +314,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L8
+    jnz .L10
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -309,12 +331,12 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L8:
+.L10:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L9
+    jnz .L11
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -331,46 +353,6 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     cmp rax, rcx
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L9:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getNumber_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp-8]
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getNumber_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_isNumber_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
     setne al
     movzx eax, al
@@ -381,8 +363,70 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L12
     mov rax, 0
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    jmp .L0
+.L13:
+    mov rax, [rbp-32]
     jmp .ret
 .L12:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getNumber_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    push qword [rbp-16]
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getNumber_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_isNumber_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jnot ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+.L14:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    mov rax, [rbp-40]
+    jmp .ret
+.L15:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -397,7 +441,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L13
+    jnz .L17
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -414,12 +458,12 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L13:
+.L17:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L14
+    jnz .L18
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -439,15 +483,26 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L14:
+.L18:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L19
     mov rax, 0
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    mov rax, [rbp-48]
     jmp .ret
-.L15:
+.L19:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -462,8 +517,8 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
-    push qword [rbp-8]
+    jz .L21
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -479,15 +534,26 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L16:
+.L21:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L22
     mov rax, 0
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
+    jmp .L0
+.L23:
+    mov rax, [rbp-56]
     jmp .ret
-.L17:
+.L22:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -502,7 +568,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L18
+    jnz .L24
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -519,12 +585,12 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L18:
+.L24:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L19
+    jnz .L25
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -546,15 +612,26 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L19:
+.L25:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L26
     mov rax, 0
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    mov rax, [rbp-64]
     jmp .ret
-.L20:
+.L26:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -569,8 +646,8 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
-    push qword [rbp-8]
+    jz .L28
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -586,150 +663,31 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L21:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    mov rax, 0
-    jmp .ret
-.L22:
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getEnabled_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L23
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getEnabled_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L23:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L24
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getEnabled_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXSTRING ; jsig >I
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L24:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    mov rax, 0
-    jmp .ret
-.L25:
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getNewOrUsed_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L26
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getNewOrUsed_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L26:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L27
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getNewOrUsed_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXSTRING ; jsig >I
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L27:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    mov rax, 0
-    jmp .ret
 .L28:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L29
+    mov rax, 0
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L30
+    jmp .L0
+.L30:
+    mov rax, [rbp-72]
+    jmp .ret
+.L29:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getSummary_0 ; jsig I>I
+    call f_jm_getEnabled_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -739,12 +697,12 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L29
+    jnz .L31
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getSummary_0 ; jsig I>I
+    call f_jm_getEnabled_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -756,50 +714,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L29:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L30
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getSummary_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXSTRING ; jsig >I
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L30:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L31
-    mov rax, 0
-    jmp .ret
 .L31:
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getDescription_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
@@ -809,14 +724,17 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getDescription_0 ; jsig I>I
+    call f_jm_getEnabled_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
+    push rax
+    call f_AbSqlData__sget_MAXSTRING ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
-    setl al
+    setg al
     movzx eax, al
     test rax, rax
     setne al
@@ -826,40 +744,26 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L33
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getDescription_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXBLOB ; jsig >I
-    mov rcx, rax
-    pop rax
+    jz .L33
+    mov rax, 0
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
     cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L33:
-    test rax, rax
     setne al
     movzx eax, al
     test rax, rax
     jz .L34
-    mov rax, 0
-    jmp .ret
+    jmp .L0
 .L34:
+    mov rax, [rbp-80]
+    jmp .ret
+.L33:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getKeywords_0 ; jsig I>I
+    call f_jm_getNewOrUsed_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -874,7 +778,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getKeywords_0 ; jsig I>I
+    call f_jm_getNewOrUsed_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -896,7 +800,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getKeywords_0 ; jsig I>I
+    call f_jm_getNewOrUsed_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -918,40 +822,29 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L37
     mov rax, 0
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L38
+    jmp .L0
+.L38:
+    mov rax, [rbp-88]
     jmp .ret
 .L37:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getCategory_0 ; jsig I>I
+    call f_jm_getSummary_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L38
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getCategory_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L38:
     test rax, rax
     setne al
     movzx eax, al
@@ -961,50 +854,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getCategory_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXSTRING ; jsig >I
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L39:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L40
-    mov rax, 0
-    jmp .ret
-.L40:
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getType_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L41
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getType_0 ; jsig I>I
+    call f_jm_getSummary_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -1016,17 +866,17 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L41:
+.L39:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L42
+    jnz .L40
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getType_0 ; jsig I>I
+    call f_jm_getSummary_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -1041,20 +891,31 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L42:
+.L40:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L43
+    jz .L41
     mov rax, 0
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L42
+    jmp .L0
+.L42:
+    mov rax, [rbp-96]
     jmp .ret
-.L43:
+.L41:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPrice_0 ; jsig I>I
+    call f_jm_getDescription_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -1064,19 +925,45 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
+    jnz .L43
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getDescription_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L43:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
     jnz .L44
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPrice_0 ; jsig I>I
+    call f_jm_getDescription_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isValid_0 ; jsig I>I
+    call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
+    call f_AbSqlData__sget_MAXBLOB ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
@@ -1087,40 +974,29 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L45
     mov rax, 0
+    mov [rbp-104], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L46
+    jmp .L0
+.L46:
+    mov rax, [rbp-104]
     jmp .ret
 .L45:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getCustoms_0 ; jsig I>I
+    call f_jm_getKeywords_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L46
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getCustoms_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L46:
     test rax, rax
     setne al
     movzx eax, al
@@ -1130,17 +1006,14 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getCustoms_0 ; jsig I>I
+    call f_jm_getKeywords_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXNUM ; jsig >I
-    mov rcx, rax
-    pop rax
+    mov rcx, 1
     cmp rax, rcx
-    setg al
+    setl al
     movzx eax, al
     test rax, rax
     setne al
@@ -1150,15 +1023,51 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L48
-    mov rax, 0
-    jmp .ret
-.L48:
+    jnz .L48
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getDownloads_0 ; jsig I>I
+    call f_jm_getKeywords_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbSqlData__sget_MAXSTRING ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L48:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L49
+    mov rax, 0
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L50
+    jmp .L0
+.L50:
+    mov rax, [rbp-112]
+    jmp .ret
+.L49:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getCategory_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -1168,12 +1077,12 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L49
+    jnz .L51
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getDownloads_0 ; jsig I>I
+    call f_jm_getCategory_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -1185,50 +1094,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L49:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L50
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getDownloads_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXNUM ; jsig >I
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L50:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L51
-    mov rax, 0
-    jmp .ret
 .L51:
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getGroups_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
@@ -1238,14 +1104,17 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getGroups_0 ; jsig I>I
+    call f_jm_getCategory_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
+    push rax
+    call f_AbSqlData__sget_MAXSTRING ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
-    setl al
+    setg al
     movzx eax, al
     test rax, rax
     setne al
@@ -1255,40 +1124,26 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L53
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getGroups_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_AbSqlData__sget_MAXNUM ; jsig >I
-    mov rcx, rax
-    pop rax
+    jz .L53
+    mov rax, 0
+    mov [rbp-120], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
     cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L53:
-    test rax, rax
     setne al
     movzx eax, al
     test rax, rax
     jz .L54
-    mov rax, 0
-    jmp .ret
+    jmp .L0
 .L54:
+    mov rax, [rbp-120]
+    jmp .ret
+.L53:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOptions_0 ; jsig I>I
+    call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -1303,7 +1158,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOptions_0 ; jsig I>I
+    call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
@@ -1325,13 +1180,13 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOptions_0 ; jsig I>I
+    call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbSqlData__sget_MAXNUM ; jsig >I
+    call f_AbSqlData__sget_MAXSTRING ; jsig >I
     mov rcx, rax
     pop rax
     cmp rax, rcx
@@ -1347,13 +1202,24 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L57
     mov rax, 0
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L58
+    jmp .L0
+.L58:
+    mov rax, [rbp-128]
     jmp .ret
 .L57:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPermissions_0 ; jsig I>I
+    call f_jm_getPrice_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -1363,45 +1229,19 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L58
-    push qword [rbp+16]
-    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getPermissions_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L58:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
     jnz .L59
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getPermissions_0 ; jsig I>I
+    call f_jm_getPrice_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_length_0 ; jsig I>I
+    call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbSqlData__sget_MAXNUM ; jsig >I
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
+    call f_jnot ; jsig I>I
+    add rsp, 8
     test rax, rax
     setne al
     movzx eax, al
@@ -1412,8 +1252,399 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     jz .L60
     mov rax, 0
+    mov [rbp-136], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L61
+    jmp .L0
+.L61:
+    mov rax, [rbp-136]
     jmp .ret
 .L60:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getCustoms_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L62
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getCustoms_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L62:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L63
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getCustoms_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbSqlData__sget_MAXNUM ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L63:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L64
+    mov rax, 0
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L65
+    jmp .L0
+.L65:
+    mov rax, [rbp-144]
+    jmp .ret
+.L64:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getDownloads_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L66
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getDownloads_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L66:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L67
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getDownloads_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbSqlData__sget_MAXNUM ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L67:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L68
+    mov rax, 0
+    mov [rbp-152], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L69
+    jmp .L0
+.L69:
+    mov rax, [rbp-152]
+    jmp .ret
+.L68:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getGroups_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L70
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getGroups_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L70:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L71
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getGroups_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbSqlData__sget_MAXNUM ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L71:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L72
+    mov rax, 0
+    mov [rbp-160], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L73
+    jmp .L0
+.L73:
+    mov rax, [rbp-160]
+    jmp .ret
+.L72:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getOptions_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L74
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getOptions_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L74:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L75
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getOptions_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbSqlData__sget_MAXNUM ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L75:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L76
+    mov rax, 0
+    mov [rbp-168], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L77
+    jmp .L0
+.L77:
+    mov rax, [rbp-168]
+    jmp .ret
+.L76:
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPermissions_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L78
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPermissions_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, 1
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L78:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jnz .L79
+    push qword [rbp+16]
+    call f_BasicItemValidation__uget_itemInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPermissions_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AbSqlData__sget_MAXNUM ; jsig >I
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setg al
+    movzx eax, al
+    test rax, rax
+    setne al
+    movzx eax, al
+.L79:
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L80
+    mov rax, 0
+    mov [rbp-176], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L81
+    jmp .L0
+.L81:
+    mov rax, [rbp-176]
+    jmp .ret
+.L80:
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -1428,7 +1659,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L61
+    jnz .L82
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -1445,12 +1676,12 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L61:
+.L82:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jnz .L62
+    jnz .L83
     push qword [rbp+16]
     call f_BasicItemValidation__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -1470,16 +1701,38 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     test rax, rax
     setne al
     movzx eax, al
-.L62:
+.L83:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L63
+    jz .L84
     mov rax, 0
+    mov [rbp-184], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L85
+    jmp .L0
+.L85:
+    mov rax, [rbp-184]
     jmp .ret
-.L63:
+.L84:
     mov rax, 1
+    mov [rbp-192], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L86
+    jmp .L0
+.L86:
+    mov rax, [rbp-192]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1490,15 +1743,15 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L64
+    jz .L87
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L64:
+.L87:
     test rax, rax
-    jz .L65
+    jz .L88
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-200], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1513,7 +1766,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L66
+    jz .L89
     push qword [rbp+16]
     call f_BasicItemValidation__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1531,7 +1784,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     call f_jgetf_IS_VALID ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-200]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1540,24 +1793,24 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L67
+    jz .L90
     mov rax, 0
     jmp .ret
-.L67:
-.L66:
+.L90:
+.L89:
     mov rax, 0
     jmp .ret
-.L65:
+.L88:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L68
+    jz .L91
     mov rax, 0
     jmp .ret
-.L68:
+.L91:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1611,7 +1864,7 @@ f_BasicItemValidation__m_isValid_0: ; jsig I>I
 f_BasicItemValidation__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-8], rax
@@ -3566,6 +3819,17 @@ f_BasicItemValidation__m_validationInfo_0: ; jsig I>I
     push qword [rbp-8]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L87
+    jmp .L0
+.L87:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -3576,15 +3840,15 @@ f_BasicItemValidation__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L87
+    jz .L88
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L87:
+.L88:
     test rax, rax
-    jz .L88
+    jz .L89
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -3599,7 +3863,7 @@ f_BasicItemValidation__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L89
+    jz .L90
     push qword [rbp+16]
     call f_BasicItemValidation__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3615,26 +3879,9 @@ f_BasicItemValidation__m_validationInfo_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L90
-    mov rax, 0
-    jmp .ret
-.L90:
-.L89:
-    call f_jlit_131cb1af1cee80bec676 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L88:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -3645,6 +3892,23 @@ f_BasicItemValidation__m_validationInfo_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L91:
+.L90:
+    call f_jlit_131cb1af1cee80bec676 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L89:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L92
+    mov rax, 0
+    jmp .ret
+.L92:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3664,7 +3928,7 @@ f_BasicItemValidation__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicItemValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_BasicItemValidation__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

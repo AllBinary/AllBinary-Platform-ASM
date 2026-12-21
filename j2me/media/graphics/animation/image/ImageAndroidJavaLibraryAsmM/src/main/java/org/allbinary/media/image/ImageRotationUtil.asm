@@ -175,7 +175,7 @@ f_ImageRotationUtil__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
+f_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -343,7 +343,7 @@ f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
     call f_ImageRotationUtil__uget_anchor ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_4__hOIII ; jsig IIIII>I
+    call f_jm_drawImage_4__hOIII__xImage_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

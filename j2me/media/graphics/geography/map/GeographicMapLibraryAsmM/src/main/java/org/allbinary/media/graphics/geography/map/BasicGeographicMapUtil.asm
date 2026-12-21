@@ -159,7 +159,7 @@ f_BasicGeographicMapUtil__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr c08d11e4adc70592e15a 20 79 110 108 121 32 70 111 117 114 32 68 105 114 101 99 116 105 111 110 115
-f_BasicGeographicMapUtil__m_getBorderingRow_2__pIO: ; jsig III>I
+f_BasicGeographicMapUtil__m_getBorderingRow_2__pIO__xint_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -280,7 +280,7 @@ f_BasicGeographicMapUtil__m_getBorderingRow_2__pIO: ; jsig III>I
     pop rbp
     ret
 ; jstr c08d11e4adc70592e15a 20 79 110 108 121 32 70 111 117 114 32 68 105 114 101 99 116 105 111 110 115
-f_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO: ; jsig III>I
+f_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO__xint_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -400,7 +400,7 @@ f_BasicGeographicMapUtil__m_getBorderingColumn_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO: ; jsig III>I
+f_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO__xGeographicMapCellPosition_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -502,7 +502,7 @@ f_BasicGeographicMapUtil__m_isSameCellPosition_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA: ; jsig II>I
+f_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA__xBasicGeographicMapA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -529,7 +529,7 @@ f_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-16]
     push 0
-    call f_jm_getAllBinaryTiledLayerArray_3__hAAI ; jsig IIII>I
+    call f_jm_getAllBinaryTiledLayerArray_3__hAAI__xBasicGeographicMapA_LayerA_int ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0
@@ -539,7 +539,7 @@ f_BasicGeographicMapUtil__m_createAllBinaryTiledLayerArray_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI: ; jsig IIII>I
+f_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI__xBasicGeographicMapA_LayerA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -643,7 +643,7 @@ f_BasicGeographicMapUtil__m_getAllBinaryTiledLayerArray_3__pAAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapUtil__m_move_3__pAII: ; jsig IIII>I
+f_BasicGeographicMapUtil__m_move_3__pAII__xBasicGeographicMapA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -733,7 +733,7 @@ f_BasicGeographicMapUtil__m_move_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapUtil__m_setPosition_3__pAII: ; jsig IIII>I
+f_BasicGeographicMapUtil__m_setPosition_3__pAII__xBasicGeographicMapA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

@@ -332,7 +332,7 @@ f_HtmlForm__m_setGet_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_HtmlForm__m_addInput_1__pO: ; jsig II>I
+f_HtmlForm__m_addInput_1__pO__xHtmlInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -343,7 +343,7 @@ f_HtmlForm__m_addInput_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHtmlInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -362,7 +362,7 @@ f_HtmlForm__m_addInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HtmlForm__m_addTable_1__pO: ; jsig II>I
+f_HtmlForm__m_addTable_1__pO__xHtmlTable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -373,7 +373,7 @@ f_HtmlForm__m_addTable_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHtmlTable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

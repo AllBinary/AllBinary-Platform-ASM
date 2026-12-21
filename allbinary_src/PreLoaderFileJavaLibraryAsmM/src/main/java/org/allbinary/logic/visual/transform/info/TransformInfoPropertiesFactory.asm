@@ -161,7 +161,7 @@ f_TransformInfoPropertiesFactory__new_0: ; jsig >I
     ret
 ; jstr 5cd0caa2c876cc37a574 12 32 86 105 101 119 32 78 97 109 101 58 32
 ; jstr 9a5b38768899aafef61c 34 116 111 84 114 97 110 115 102 111 114 109 73 110 102 111 80 114 111 112 101 114 116 105 101 115 72 97 115 104 77 97 112 40 41
-f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
+f_TransformInfoPropertiesFactory__m_getInstance_1__pO__xNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -298,7 +298,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNodeNoThrow_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNodeNoThrow_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -312,7 +312,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     jmp .ret
 .L7:
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodesValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodesValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -343,7 +343,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -357,7 +357,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     jmp .ret
 .L10:
     push qword [rbp-72]
-    call f_DomNodeHelper__s_getTextNodesValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodesValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -375,7 +375,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -389,7 +389,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     jmp .ret
 .L12:
     push qword [rbp-88]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -407,7 +407,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -421,7 +421,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     jmp .ret
 .L14:
     push qword [rbp-104]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-112], rax
     mov rax, [g_jexc]
@@ -439,7 +439,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -453,7 +453,7 @@ f_TransformInfoPropertiesFactory__m_getInstance_1__pO: ; jsig II>I
     jmp .ret
 .L16:
     push qword [rbp-120]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-128], rax
     mov rax, [g_jexc]

@@ -175,7 +175,7 @@ f_BlankModuleConfigurationJPanel__m_initComponents_0: ; jsig I>I
 .L2:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -194,7 +194,7 @@ f_BlankModuleConfigurationJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -216,7 +216,7 @@ f_BlankModuleConfigurationJPanel__m_initComponents_0: ; jsig I>I
     call f_BlankModuleConfigurationJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 225
@@ -225,7 +225,7 @@ f_BlankModuleConfigurationJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -247,7 +247,7 @@ f_BlankModuleConfigurationJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -261,7 +261,7 @@ f_BlankModuleConfigurationJPanel__m_initComponents_0: ; jsig I>I
     call f_BlankModuleConfigurationJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 362

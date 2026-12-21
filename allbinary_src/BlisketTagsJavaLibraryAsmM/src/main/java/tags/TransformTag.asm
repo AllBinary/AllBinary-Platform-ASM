@@ -280,13 +280,13 @@ f_TransformTag__new_1: ; jsig I>I
 f_TransformTag__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     push qword [rbp+16]
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_ff60c592e56c33390bf3 ; jsig >I
@@ -316,6 +316,17 @@ f_TransformTag__m_view_0: ; jsig I>I
     jmp .L0
 .L2:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -326,15 +337,15 @@ f_TransformTag__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -349,7 +360,7 @@ f_TransformTag__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_TransformTag__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -367,23 +378,9 @@ f_TransformTag__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-16]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -394,7 +391,10 @@ f_TransformTag__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
-.L4:
+.L6:
+    push qword [rbp-24]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -405,6 +405,17 @@ f_TransformTag__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -419,7 +430,7 @@ f_TransformTag__m_view_0: ; jsig I>I
 f_TransformTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -616,10 +627,7 @@ f_TransformTag__m_doStartTag_0: ; jsig I>I
     call f_jm_view_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_print_1 ; jsig II>I
+    call f_jm_print_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -676,6 +684,17 @@ f_TransformTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_TransformTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    jmp .L0
+.L15:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -686,21 +705,21 @@ f_TransformTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L16
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L15:
+.L16:
     test rax, rax
-    jz .L16
+    jz .L17
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_TransformTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -709,55 +728,39 @@ f_TransformTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     mov rax, 0
     jmp .ret
-.L17:
+.L18:
     push qword [rbp+16]
     call f_TransformTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L18
-.L16:
+    jmp .L19
+.L17:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L19:
+.L20:
     test rax, rax
-    jz .L20
+    jz .L21
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_TransformTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    mov rax, 0
-    jmp .ret
-.L21:
-    push qword [rbp+16]
-    call f_TransformTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L20:
-.L18:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -768,6 +771,22 @@ f_TransformTag__m_doStartTag_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L22:
+    push qword [rbp+16]
+    call f_TransformTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L21:
+.L19:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
+    mov rax, 0
+    jmp .ret
+.L23:
     mov rax, 0
     jmp .ret
     xor eax, eax

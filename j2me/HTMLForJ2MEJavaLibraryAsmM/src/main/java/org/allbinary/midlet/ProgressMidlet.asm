@@ -202,7 +202,7 @@ f_ProgressMidlet__m_exitProgress_1__pZ: ; jsig II>I
 .L4:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_runTask_1__hO ; jsig II>I
+    call f_jm_runTask_1__hO__xRunnable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

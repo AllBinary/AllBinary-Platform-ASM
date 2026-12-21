@@ -109,7 +109,7 @@ f_StoreThemeCategoryView__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreThemeCategoryView__m_toXmlNode_1__pO: ; jsig II>I
+f_StoreThemeCategoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -117,7 +117,7 @@ f_StoreThemeCategoryView__m_toXmlNode_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CategoryView__m_toXmlNode_1__hO ; jsig II>I
+    call f_CategoryView__m_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -164,7 +164,7 @@ f_StoreThemeCategoryView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-32]
     call f_ThemeComparator__new_0 ; jsig >I
     push rax
-    call f_Arrays__s_sort_2__hAO ; jsig II>I
+    call f_Arrays__s_sort_2__hAO__xThemeValidationA_ThemeComparator ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -228,10 +228,10 @@ f_StoreThemeCategoryView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-64]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

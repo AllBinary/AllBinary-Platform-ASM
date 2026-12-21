@@ -330,7 +330,19 @@ f_DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     jz .L12
     jmp .L4
 .L12:
-    jmp .L13
+    push qword [rbp-56]
+    call f_jm_release_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    jmp .L4
+.L13:
+    jmp .L14
 .L9:
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     mov [rbp-88], rax
@@ -340,25 +352,12 @@ f_DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     jmp .L4
+.L15:
 .L14:
-.L13:
     jmp .L5
 .L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-    push qword [rbp-16]
-    call f_jm_clear_0 ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -369,6 +368,19 @@ f_DestroyedLayerProcessor__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L16:
+    push qword [rbp-16]
+    call f_jm_clear_0 ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -143,7 +143,7 @@ f_ImageJ2MEScaleUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
+f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -241,7 +241,7 @@ f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
+f_ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -323,7 +323,7 @@ f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getRGB_7__hAIIIIII ; jsig IIIIIIII>I
+    call f_jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int ; jsig IIIIIIII>I
     add rsp, 64
     mov rax, [g_jexc]
     mov rcx, 0
@@ -521,7 +521,7 @@ f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push 1
-    call f_Image__s_createRGBImage_4__hAIIZ ; jsig IIII>I
+    call f_Image__s_createRGBImage_4__hAIIZ__xintA_int_int_boolean ; jsig IIII>I
     add rsp, 32
     mov [rbp-136], rax
     mov rax, [g_jexc]

@@ -418,7 +418,7 @@ f_BasicGeographicMapCellPositionFactory__m_init_0: ; jsig I>I
     pop rbp
     ret
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_BasicGeographicMapCellPositionFactory__m_visit_1__pO: ; jsig II>I
+f_BasicGeographicMapCellPositionFactory__m_visit_1__pO__xGeographicMapCellPositionFactoryInitVisitorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -725,7 +725,7 @@ f_BasicGeographicMapCellPositionFactory__m_getAt_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicGeographicMapCellPositionFactory__m_getInstance_1__pO: ; jsig II>I
+f_BasicGeographicMapCellPositionFactory__m_getInstance_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

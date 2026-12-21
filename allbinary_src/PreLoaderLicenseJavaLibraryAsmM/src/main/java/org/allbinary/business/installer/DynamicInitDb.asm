@@ -72,10 +72,10 @@ f_DynamicInitDb__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_InitDbHelperFactory__s_getInstance_1__hO ; jsig I>I
+    call f_InitDbHelperFactory__s_getInstance_1__hO__xAbeClientInformationInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setHelper_1__hU ; jsig II>I
+    call f_jm_setHelper_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -152,10 +152,10 @@ f_DynamicInitDb__init_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_InitDbHelperFactory__s_getInstance_2__hOO ; jsig II>I
+    call f_InitDbHelperFactory__s_getInstance_2__hOO__xAbeClientInformationInterface_DatabaseConnectionInfoInterface ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setHelper_1__hU ; jsig II>I
+    call f_jm_setHelper_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

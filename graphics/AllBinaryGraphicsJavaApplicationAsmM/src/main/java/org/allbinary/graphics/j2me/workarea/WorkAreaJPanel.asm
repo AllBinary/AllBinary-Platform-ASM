@@ -149,7 +149,7 @@ f_WorkAreaJPanel__init_4: ; jsig IIIII>I
     add rsp, 16
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_initMyComponents_1__hO ; jsig II>I
+    call f_jm_initMyComponents_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -206,7 +206,7 @@ f_WorkAreaJPanel__init_4: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -245,7 +245,7 @@ f_WorkAreaJPanel__init_4: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xComponent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -397,7 +397,7 @@ f_WorkAreaJPanel__init_2: ; jsig III>I
 .L4:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_initMyComponents_1__hO ; jsig II>I
+    call f_jm_initMyComponents_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -508,7 +508,7 @@ f_WorkAreaJPanel__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -542,7 +542,7 @@ f_WorkAreaJPanel__init_2: ; jsig III>I
     call f_jm_getCurrentFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xComponent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -692,7 +692,7 @@ f_WorkAreaJPanel__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_initMyComponents_1__pO__xDimension: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -738,7 +738,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -759,7 +759,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -773,7 +773,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -829,7 +829,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridBagLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -883,7 +883,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_setConstraints_2__hOO ; jsig III>I
+    call f_jm_setConstraints_2__hOO__xToolJPanel_GridBagConstraints ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -900,7 +900,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xToolJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -942,11 +942,13 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     call f_jsetf_fill ; jsig II>I
     add rsp, 16
     push qword [rbp-24]
-    push 1
+    mov rax, __?float64?__(1.0)
+    push rax
     call f_jsetf_weightx ; jsig II>I
     add rsp, 16
     push qword [rbp-24]
-    push 1
+    mov rax, __?float64?__(1.0)
+    push rax
     call f_jsetf_weighty ; jsig II>I
     add rsp, 16
     push qword [rbp-16]
@@ -1081,7 +1083,7 @@ f_WorkAreaJPanel__m_initMyComponents_1__pO: ; jsig II>I
     jmp .ret
 .L18:
     push qword [rbp+24]
-    call f_MyCanvasEventService__s_addListener_1__hO ; jsig I>I
+    call f_MyCanvasEventService__s_addListener_1__hO__xMyCanvasEventListener ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1193,7 +1195,7 @@ f_WorkAreaJPanel__m_getCanvasHashMap_0: ; jsig I>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hUO ; jsig III>I
+    call f_jm_put_2__hUO__xMutableTreeNode_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1335,7 +1337,7 @@ f_WorkAreaJPanel__m_enableCanvas_0: ; jsig I>I
     call f_jm_getCurrentFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xComponent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1599,7 +1601,7 @@ f_WorkAreaJPanel__m_getCurrentFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_initDuplicate_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_initDuplicate_1__pO__xCanvasJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1620,7 +1622,7 @@ f_WorkAreaJPanel__m_initDuplicate_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1665,7 +1667,7 @@ f_WorkAreaJPanel__m_initDuplicate_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_duplicate_1__pO__xMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1687,7 +1689,7 @@ f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_containsKey_1__hO ; jsig II>I
+    call f_jm_containsKey_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1696,7 +1698,7 @@ f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
     jz .L1
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1735,7 +1737,7 @@ f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
     call f_jm_duplicate_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_initDuplicate_1__hU ; jsig II>I
+    call f_jm_initDuplicate_1__hU__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1846,7 +1848,7 @@ f_WorkAreaJPanel__m_autoRotate_2__pII: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_jm_initDuplicate_1__hO ; jsig II>I
+    call f_jm_initDuplicate_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2001,7 +2003,7 @@ f_WorkAreaJPanel__m_autoExplode_2__pII: ; jsig III>I
 .L6:
     push qword [rbp+32]
     push qword [rbp-48]
-    call f_jm_initDuplicate_1__hO ; jsig II>I
+    call f_jm_initDuplicate_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2078,7 +2080,7 @@ f_WorkAreaJPanel__m_autoMirror_0: ; jsig I>I
 .L2:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_initDuplicate_1__hO ; jsig II>I
+    call f_jm_initDuplicate_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2170,7 +2172,7 @@ f_WorkAreaJPanel__m_select_1__pI: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCanvasJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2237,7 +2239,7 @@ f_WorkAreaJPanel__m_select_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_select_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_select_1__pO__xMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2259,7 +2261,7 @@ f_WorkAreaJPanel__m_select_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -2396,7 +2398,7 @@ f_WorkAreaJPanel__m_toDocument_0: ; jsig I>I
 .L3:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2495,7 +2497,7 @@ f_WorkAreaJPanel__m_toDocument_0: ; jsig I>I
     call f_jm_toDom_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2520,7 +2522,7 @@ f_WorkAreaJPanel__m_toDocument_0: ; jsig I>I
 .L13:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2534,7 +2536,7 @@ f_WorkAreaJPanel__m_toDocument_0: ; jsig I>I
 .L14:
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2549,7 +2551,7 @@ f_WorkAreaJPanel__m_toDocument_0: ; jsig I>I
     call f_WorkAreaJPanel__sget_document ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2596,7 +2598,7 @@ f_WorkAreaJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_WorkAreaJPanel__u_setLayout_1__hO ; jsig II>I
+    call f_WorkAreaJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2616,7 +2618,7 @@ f_WorkAreaJPanel__m_initComponents_0: ; jsig I>I
     call f_WorkAreaJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addKeyListener_1__hO ; jsig II>I
+    call f_jm_addKeyListener_1__hO__xKeyAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2653,7 +2655,7 @@ f_WorkAreaJPanel__m_initComponents_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 41174646588cd756eb74 12 75 101 121 32 80 114 101 115 115 101 100 49
-f_WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2686,7 +2688,7 @@ f_WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 6c7d9b16ff179c31e448 12 75 101 121 32 80 114 101 115 115 101 100 50
-f_WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2719,7 +2721,7 @@ f_WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 3c54ef8d735411bd4d8e 12 75 101 121 32 80 114 101 115 115 101 100 51
-f_WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2751,7 +2753,7 @@ f_WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_keyPressed_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2762,7 +2764,7 @@ f_WorkAreaJPanel__m_keyPressed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_keyPressed_1__hO ; jsig II>I
+    call f_jm_keyPressed_1__hO__xAwtKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2781,7 +2783,7 @@ f_WorkAreaJPanel__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_keyReleased_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_keyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2794,7 +2796,7 @@ f_WorkAreaJPanel__m_keyReleased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_keyTyped_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2807,7 +2809,7 @@ f_WorkAreaJPanel__m_keyTyped_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_delete_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_delete_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2832,7 +2834,7 @@ f_WorkAreaJPanel__m_delete_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_containsKey_1__hU ; jsig II>I
+    call f_jm_containsKey_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2860,7 +2862,7 @@ f_WorkAreaJPanel__m_delete_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -2881,7 +2883,7 @@ f_WorkAreaJPanel__m_delete_1__pO: ; jsig II>I
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2918,7 +2920,7 @@ f_WorkAreaJPanel__m_delete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_duplicate_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2929,7 +2931,7 @@ f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_duplicate_1__hU ; jsig II>I
+    call f_jm_duplicate_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2949,7 +2951,7 @@ f_WorkAreaJPanel__m_duplicate_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 67727d7926c89b89a796 14 70 114 97 109 101 32 83 101 108 101 99 116 101 100
-f_WorkAreaJPanel__m_select_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_select_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2960,7 +2962,7 @@ f_WorkAreaJPanel__m_select_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_select_1__hU ; jsig II>I
+    call f_jm_select_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2999,7 +3001,7 @@ f_WorkAreaJPanel__m_select_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 03e47a420ecf34ad2047 14 67 97 110 118 97 115 32 82 111 116 97 116 101 100
-f_WorkAreaJPanel__m_rotate_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_rotate_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -3038,7 +3040,7 @@ f_WorkAreaJPanel__m_rotate_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -3143,7 +3145,7 @@ f_WorkAreaJPanel__m_rotate_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_explode_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_explode_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3169,7 +3171,7 @@ f_WorkAreaJPanel__m_explode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_autoExplode_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_autoExplode_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3235,7 +3237,7 @@ f_WorkAreaJPanel__m_center_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel__m_center_1__pO: ; jsig II>I
+f_WorkAreaJPanel__m_center_1__pO__xMyCanvasEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3518,7 +3520,7 @@ f_WorkAreaJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel_1__m_keyTyped_1__pO: ; jsig II>I
+f_WorkAreaJPanel_1__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3526,7 +3528,7 @@ f_WorkAreaJPanel_1__m_keyTyped_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU ; jsig II>I
+    call f_WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU__xAwtKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3545,7 +3547,7 @@ f_WorkAreaJPanel_1__m_keyTyped_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel_1__m_keyPressed_1__pO: ; jsig II>I
+f_WorkAreaJPanel_1__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3553,7 +3555,7 @@ f_WorkAreaJPanel_1__m_keyPressed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU ; jsig II>I
+    call f_WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU__xAwtKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3572,7 +3574,7 @@ f_WorkAreaJPanel_1__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WorkAreaJPanel_1__m_keyReleased_1__pO: ; jsig II>I
+f_WorkAreaJPanel_1__m_keyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3580,7 +3582,7 @@ f_WorkAreaJPanel_1__m_keyReleased_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU ; jsig II>I
+    call f_WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU__xAwtKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

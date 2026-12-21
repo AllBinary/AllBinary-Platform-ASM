@@ -169,10 +169,10 @@ f_AbKeys__new_0: ; jsig >I
 ; jstr ee605c086e144a60427b 17 76 105 99 101 110 115 105 110 103 32 70 97 105 108 117 114 101
 ; jstr b97f07d0f90c6f0b6a72 8 103 101 116 75 101 121 40 41
 ; jstr 342c0dbc84443f940a7e 23 85 110 107 110 111 119 110 32 76 105 99 101 110 115 101 32 70 97 105 108 117 114 101
-f_AbKeys__m_getKey_2__pOS: ; jsig III>I
+f_AbKeys__m_getKey_2__pOS__xAbeClientInformationInterface_String: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 40
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -292,17 +292,39 @@ f_AbKeys__m_getKey_2__pOS: ; jsig III>I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-24]
     jmp .ret
 .L6:
     call f_AbeLicenseInterfaceFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getLicenseInstance_1__hO ; jsig II>I
+    call f_jm_getLicenseInstance_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
     call f_jm_getKey_1__hS ; jsig II>I
     add rsp, 16
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -313,17 +335,17 @@ f_AbKeys__m_getKey_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L9
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L9:
     test rax, rax
-    jz .L8
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -332,27 +354,27 @@ f_AbKeys__m_getKey_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L11
     mov rax, 0
     jmp .ret
-.L9:
-    jmp .L10
-.L8:
+.L11:
+    jmp .L12
+.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L13:
     test rax, rax
-    jz .L12
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_AbKeys__uget_logUtil ; jsig I>I
@@ -369,7 +391,7 @@ f_AbKeys__m_getKey_2__pOS: ; jsig III>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -378,10 +400,10 @@ f_AbKeys__m_getKey_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     mov rax, 0
     jmp .ret
-.L13:
+.L15:
     call f_jlit_342c0dbc84443f940a7e ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -398,22 +420,22 @@ f_AbKeys__m_getKey_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L16
     mov rax, 0
     jmp .ret
+.L16:
 .L14:
 .L12:
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     mov rax, 0
     jmp .ret
-.L15:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -117,7 +117,7 @@ f_TaxAddressTag__new_0: ; jsig >I
 f_TaxAddressTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -389,6 +389,17 @@ f_TaxAddressTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_StoreValidationTransformTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    mov rax, [rbp-8]
     jmp .ret
 .L2:
     call f_jlit_f4a326b5ac1faccd1827 ; jsig >I
@@ -407,9 +418,9 @@ f_TaxAddressTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L21
     jmp .L0
-.L20:
+.L21:
     jmp .L0
     jmp .L1
 .L0:
@@ -419,21 +430,21 @@ f_TaxAddressTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L21:
+.L22:
     test rax, rax
-    jz .L22
+    jz .L23
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_TaxAddressTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -442,55 +453,39 @@ f_TaxAddressTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L24
     mov rax, 0
     jmp .ret
-.L23:
+.L24:
     push qword [rbp+16]
     call f_TaxAddressTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L24
-.L22:
+    jmp .L25
+.L23:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L25:
+.L26:
     test rax, rax
-    jz .L26
+    jz .L27
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_TaxAddressTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    mov rax, 0
-    jmp .ret
-.L27:
-    push qword [rbp+16]
-    call f_TaxAddressTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L26:
-.L24:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -501,6 +496,22 @@ f_TaxAddressTag__m_doStartTag_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L28:
+    push qword [rbp+16]
+    call f_TaxAddressTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L27:
+.L25:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L29
+    mov rax, 0
+    jmp .ret
+.L29:
     mov rax, 0
     jmp .ret
     xor eax, eax

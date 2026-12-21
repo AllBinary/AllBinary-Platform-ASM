@@ -426,7 +426,7 @@ f_AbSqlRow__m_getValue_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_updateWhere_3__pSSO: ; jsig IIII>I
+f_AbSqlRow__m_updateWhere_3__pSSO__xString_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -689,10 +689,7 @@ f_AbSqlRow__m_updateWhere_3__pSSO: ; jsig IIII>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -828,10 +825,7 @@ f_AbSqlRow__m_updateWhere_3__pSSO: ; jsig IIII>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1015,7 +1009,7 @@ f_AbSqlRow__m_updateWhere_3__pSSO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_updateWhere_2__pOO: ; jsig III>I
+f_AbSqlRow__m_updateWhere_2__pOO__xHashMap_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 136
@@ -1319,10 +1313,7 @@ f_AbSqlRow__m_updateWhere_2__pOO: ; jsig III>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1547,10 +1538,7 @@ f_AbSqlRow__m_updateWhere_2__pOO: ; jsig III>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2122,7 +2110,7 @@ f_AbSqlRow__m_deleteWhere_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_deleteWhere_1__pO: ; jsig II>I
+f_AbSqlRow__m_deleteWhere_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -2348,10 +2336,7 @@ f_AbSqlRow__m_deleteWhere_1__pO: ; jsig II>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2590,7 +2575,7 @@ f_AbSqlRow__m_deleteWhere_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_insert_1__pO: ; jsig II>I
+f_AbSqlRow__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -2713,7 +2698,7 @@ f_AbSqlRow__m_insert_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getValue_1__hO ; jsig II>I
+    call f_jm_getValue_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -2812,7 +2797,7 @@ f_AbSqlRow__m_insert_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getValue_1__hO ; jsig II>I
+    call f_jm_getValue_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -3043,10 +3028,10 @@ f_AbSqlRow__m_insert_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
+f_AbSqlRow__m_getRow_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 144
+    sub rsp, 160
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_StringMaker__new_0 ; jsig >I
@@ -3251,10 +3236,7 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3588,6 +3570,17 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
 .L39:
 .L38:
     mov rax, [rbp-24]
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L40
+    jmp .L26
+.L40:
+    mov rax, [rbp-144]
     jmp .ret
     jmp .L27
 .L26:
@@ -3597,9 +3590,9 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L41
     jmp .L4
-.L40:
+.L41:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -3613,7 +3606,7 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L42
     push qword [rbp+24]
     call f_AbSqlRow__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3635,11 +3628,22 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L42
+    jz .L43
     jmp .L4
+.L43:
 .L42:
-.L41:
     mov rax, 0
+    mov [rbp-152], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L44
+    jmp .L4
+.L44:
+    mov rax, [rbp-152]
     jmp .ret
     jmp .L4
     jmp .L5
@@ -3650,15 +3654,15 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L43
+    jz .L45
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L43:
+.L45:
     test rax, rax
-    jz .L44
+    jz .L46
     mov rax, [g_jexc]
-    mov [rbp-144], rax
+    mov [rbp-160], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -3673,7 +3677,7 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L45
+    jz .L47
     push qword [rbp+24]
     call f_AbSqlRow__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -3691,7 +3695,7 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     call f_AbSqlRow__uget_METHOD_GET_ROW ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-144]
+    push qword [rbp-160]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -3700,24 +3704,24 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L46
+    jz .L48
+    mov rax, 0
+    jmp .ret
+.L48:
+.L47:
     mov rax, 0
     jmp .ret
 .L46:
-.L45:
-    mov rax, 0
-    jmp .ret
-.L44:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L47
+    jz .L49
     mov rax, 0
     jmp .ret
-.L47:
+.L49:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3725,7 +3729,7 @@ f_AbSqlRow__m_getRow_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_getRows_1__pO: ; jsig II>I
+f_AbSqlRow__m_getRows_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3738,7 +3742,7 @@ f_AbSqlRow__m_getRows_1__pO: ; jsig II>I
     call f_jgetf_EMPTY_STRING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getRows_2__hOS ; jsig III>I
+    call f_jm_getRows_2__hOS__xHashMap_String ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -3748,10 +3752,10 @@ f_AbSqlRow__m_getRows_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
+f_AbSqlRow__m_getRows_2__pOS__xHashMap_String: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 168
+    sub rsp, 176
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -3967,10 +3971,7 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4331,7 +4332,7 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
 .L41:
     push qword [rbp-32]
     push qword [rbp-120]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4354,6 +4355,17 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
     jmp .L4
 .L44:
     mov rax, [rbp-32]
+    mov [rbp-168], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L45
+    jmp .L4
+.L45:
+    mov rax, [rbp-168]
     jmp .ret
     jmp .L4
     jmp .L5
@@ -4364,15 +4376,15 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L45
+    jz .L46
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L45:
+.L46:
     test rax, rax
-    jz .L46
+    jz .L47
     mov rax, [g_jexc]
-    mov [rbp-168], rax
+    mov [rbp-176], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -4387,7 +4399,7 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L47
+    jz .L48
     push qword [rbp+32]
     call f_AbSqlRow__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -4405,23 +4417,9 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
     call f_AbSqlRow__uget_METHOD_GET_ROWS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-168]
+    push qword [rbp-176]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L48
-    mov rax, 0
-    jmp .ret
-.L48:
-.L47:
-    mov rax, 0
-    jmp .ret
-.L46:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -4432,6 +4430,20 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L49:
+.L48:
+    mov rax, 0
+    jmp .ret
+.L47:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L50
+    mov rax, 0
+    jmp .ret
+.L50:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -4442,7 +4454,7 @@ f_AbSqlRow__m_getRows_2__pOS: ; jsig III>I
 f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 96
+    sub rsp, 104
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -4763,7 +4775,7 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
 .L23:
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4786,6 +4798,17 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     jmp .L3
 .L26:
     mov rax, [rbp-16]
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L3
+.L27:
+    mov rax, [rbp-96]
     jmp .ret
     jmp .L3
     jmp .L4
@@ -4796,15 +4819,15 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L27:
+.L28:
     test rax, rax
-    jz .L28
+    jz .L29
     mov rax, [g_jexc]
-    mov [rbp-96], rax
+    mov [rbp-104], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -4819,7 +4842,7 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L30
     push qword [rbp+16]
     call f_AbSqlRow__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -4837,23 +4860,9 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     call f_AbSqlRow__uget_METHOD_GET_ALL_ROWS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-96]
+    push qword [rbp-104]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-.L29:
-    mov rax, 0
-    jmp .ret
-.L28:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -4864,6 +4873,20 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L31:
+.L30:
+    mov rax, 0
+    jmp .ret
+.L29:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    mov rax, 0
+    jmp .ret
+.L32:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -4871,10 +4894,11 @@ f_AbSqlRow__m_getAllRows_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
+f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS__xHashMap_String_String_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 184
+    sub rsp, 192
+    mov qword [rbp-144], 0
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -5094,10 +5118,7 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5393,6 +5414,15 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     mov rax, 0
     mov [rbp-136], rax
     mov rax, 0
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-144]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-144], rax
     mov rax, 0
     mov [rbp-152], rax
@@ -5426,6 +5456,15 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     jmp .L35
 .L37:
     call f_BasicArrayListD__new_0 ; jsig >I
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-144]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-144], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5581,7 +5620,7 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
 .L48:
     push qword [rbp-48]
     push qword [rbp-136]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5604,6 +5643,17 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     jmp .L3
 .L51:
     mov rax, [rbp-48]
+    mov [rbp-184], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L52
+    jmp .L3
+.L52:
+    mov rax, [rbp-184]
     jmp .ret
     jmp .L3
     jmp .L4
@@ -5614,15 +5664,15 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L52
+    jz .L53
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L52:
+.L53:
     test rax, rax
-    jz .L53
+    jz .L54
     mov rax, [g_jexc]
-    mov [rbp-184], rax
+    mov [rbp-192], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -5637,7 +5687,7 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L54
+    jz .L55
     push qword [rbp+48]
     call f_AbSqlRow__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -5655,23 +5705,9 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     call f_AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-184]
+    push qword [rbp-192]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L55
-    mov rax, 0
-    jmp .ret
-.L55:
-.L54:
-    mov rax, 0
-    jmp .ret
-.L53:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -5682,17 +5718,37 @@ f_AbSqlRow__m_getRowsWhereBetween_4__pOSSS: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L56:
+.L55:
+    mov rax, 0
+    jmp .ret
+.L54:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L57
+    mov rax, 0
+    jmp .ret
+.L57:
     mov rax, 0
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-144]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret
 f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
+    sub rsp, 136
+    mov qword [rbp-96], 0
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -6019,6 +6075,15 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     mov rax, 0
     mov [rbp-88], rax
     mov rax, 0
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-96]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-96], rax
     mov rax, 0
     mov [rbp-104], rax
@@ -6048,6 +6113,15 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     jmp .L21
 .L23:
     call f_BasicArrayListD__new_0 ; jsig >I
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-96]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6203,7 +6277,7 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
 .L34:
     push qword [rbp-40]
     push qword [rbp-88]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6226,6 +6300,17 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     jmp .L3
 .L37:
     mov rax, [rbp-40]
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L38
+    jmp .L3
+.L38:
+    mov rax, [rbp-128]
     jmp .ret
     jmp .L3
     jmp .L4
@@ -6236,15 +6321,15 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L38
+    jz .L39
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L38:
+.L39:
     test rax, rax
-    jz .L39
+    jz .L40
     mov rax, [g_jexc]
-    mov [rbp-128], rax
+    mov [rbp-136], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -6259,7 +6344,7 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L41
     push qword [rbp+40]
     call f_AbSqlRow__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -6277,23 +6362,9 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     call f_AbSqlRow__uget_METHOD_GET_ROWS_WHERE_BETWEEN ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-128]
+    push qword [rbp-136]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L41
-    mov rax, 0
-    jmp .ret
-.L41:
-.L40:
-    mov rax, 0
-    jmp .ret
-.L39:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -6304,10 +6375,29 @@ f_AbSqlRow__m_getRowsWhereBetween_3__pSSS: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L42:
+.L41:
+    mov rax, 0
+    jmp .ret
+.L40:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L43
+    mov rax, 0
+    jmp .ret
+.L43:
     mov rax, 0
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-96]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

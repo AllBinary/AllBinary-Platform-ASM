@@ -193,7 +193,7 @@ f_PlatformKeyFactory__m_getString_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isSubmission_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -212,7 +212,7 @@ f_PlatformKeyFactory__m_isSubmission_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isDelete_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -231,7 +231,7 @@ f_PlatformKeyFactory__m_isDelete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -250,7 +250,7 @@ f_PlatformKeyFactory__m_isBackSpace_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isUp_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -269,7 +269,7 @@ f_PlatformKeyFactory__m_isUp_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isDown_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -288,7 +288,7 @@ f_PlatformKeyFactory__m_isDown_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isEnter_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -307,7 +307,7 @@ f_PlatformKeyFactory__m_isEnter_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isLeft_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -326,7 +326,7 @@ f_PlatformKeyFactory__m_isLeft_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformKeyFactory__m_isRight_1__pO: ; jsig II>I
+f_PlatformKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

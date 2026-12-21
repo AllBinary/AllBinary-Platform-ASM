@@ -154,10 +154,10 @@ f_EmailsNotUsed__new_0: ; jsig >I
 ; jstr dd783253a05324a0d09e 11 116 111 88 109 108 78 111 100 101 40 41
 ; jstr dd783253a05324a0d09e 11 116 111 88 109 108 78 111 100 101 40 41
 ; jstr 35e801f25e335d1dde4c 65 69 114 114 111 114 32 80 114 111 99 101 115 115 105 110 103 32 79 114 100 101 114 46 32 32 80 108 101 97 115 101 32 99 111 110 116 97 99 116 32 117 115 32 105 102 32 101 114 114 111 114 32 112 101 114 115 105 115 116 115 46 60 112 47 62
-f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
+f_EmailsNotUsed__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -285,7 +285,7 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -309,7 +309,7 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
     jz .L12
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -376,6 +376,17 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
 .L16:
 .L15:
     mov rax, [rbp-16]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    jmp .L0
+.L17:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -386,15 +397,15 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L18:
     test rax, rax
-    jz .L18
+    jz .L19
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -409,7 +420,7 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     push qword [rbp+24]
     call f_EmailsNotUsed__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -427,31 +438,9 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    mov rax, 0
-    jmp .ret
-.L20:
-.L19:
-    call f_jlit_35e801f25e335d1dde4c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-72], rax
-    push qword [rbp-8]
-    push qword [rbp-72]
-    call f_BasicErrorNodeUtil__s_get_2__hOS ; jsig II>I
-    add rsp, 16
-    jmp .ret
-.L18:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -462,6 +451,28 @@ f_EmailsNotUsed__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L21:
+.L20:
+    call f_jlit_35e801f25e335d1dde4c ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    push qword [rbp-80]
+    call f_BasicErrorNodeUtil__s_get_2__hOS__xDocument_String ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    mov rax, 0
+    jmp .ret
+.L22:
     mov rax, 0
     jmp .ret
     xor eax, eax

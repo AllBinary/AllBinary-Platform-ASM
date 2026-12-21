@@ -243,7 +243,7 @@ f_OpenGLESImage__init_3: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_createBitmap_1__hO ; jsig II>I
+    call f_jm_createBitmap_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_OpenGLESImage__uset_openGLBitmap ; jsig II>I
@@ -342,6 +342,12 @@ f_OpenGLESImage__m_getHeight_0: ; jsig I>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
+    call f_jl2d ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jd2f ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp+16]
     call f_OpenGLESImage__uget_openGLESImageProperties ; jsig I>I
     add rsp, 8
@@ -358,7 +364,7 @@ f_OpenGLESImage__m_getHeight_0: ; jsig I>I
     call f_jd2f ; jsig I>I
     add rsp, 8
     push rax
-    call f_ji ; jsig I>I
+    call f_jr_d2i ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -378,6 +384,12 @@ f_OpenGLESImage__m_getWidth_0: ; jsig I>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
+    call f_jl2d ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jd2f ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp+16]
     call f_OpenGLESImage__uget_openGLESImageProperties ; jsig I>I
     add rsp, 8
@@ -394,7 +406,7 @@ f_OpenGLESImage__m_getWidth_0: ; jsig I>I
     call f_jd2f ; jsig I>I
     add rsp, 8
     push rax
-    call f_ji ; jsig I>I
+    call f_jr_d2i ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -404,7 +416,7 @@ f_OpenGLESImage__m_getWidth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImage__m_set_1__pO: ; jsig II>I
+f_OpenGLESImage__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -439,7 +451,7 @@ f_OpenGLESImage__m_set_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImage__m_initTexture_1__pO: ; jsig II>I
+f_OpenGLESImage__m_initTexture_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -542,7 +554,7 @@ f_OpenGLESImage__m_initTexture_1__pO: ; jsig II>I
     push 1
     push qword [rbp-16]
     push 0
-    call f_jm_glDeleteTextures_3__hIAI ; jsig IIII>I
+    call f_jm_glDeleteTextures_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -559,7 +571,7 @@ f_OpenGLESImage__m_initTexture_1__pO: ; jsig II>I
     push 1
     push qword [rbp-16]
     push 0
-    call f_jm_glGenTextures_3__hIAI ; jsig IIII>I
+    call f_jm_glGenTextures_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -683,7 +695,7 @@ f_OpenGLESImage__m_initTexture_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImage__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
+f_OpenGLESImage__m_drawRegion_9__pOIDDDDIII__xGL10_int_float_float_float_float_int_int_int: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -712,7 +724,7 @@ f_OpenGLESImage__m_drawRegion_9__pOIDDDDIII: ; jsig IIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLESImage__m_draw_4__pOIII: ; jsig IIIII>I
+f_OpenGLESImage__m_draw_4__pOIII__xGL10_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

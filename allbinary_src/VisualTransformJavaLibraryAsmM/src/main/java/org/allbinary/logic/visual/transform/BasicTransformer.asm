@@ -165,7 +165,7 @@ f_BasicTransformer__new_2: ; jsig II>I
 ; jstr e23ba008fcd59543175e 30 70 97 105 108 101 100 32 116 111 32 103 101 116 32 69 110 99 114 121 112 116 101 100 32 70 105 108 101 58 32
 ; jstr 93938e04ae792b99aac9 7 32 10 78 97 109 101 58
 ; jstr 3834e01ae76122e2203f 39 115 101 116 69 110 99 114 121 112 116 101 100 84 101 109 112 108 97 116 101 70 105 108 101 65 115 73 110 112 117 116 83 116 114 101 97 109 40 41
-f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
+f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -188,7 +188,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     jmp .L0
 .L2:
     push qword [rbp-8]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -210,7 +210,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -254,7 +254,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     call f_jm_toByteArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_decrypt_1__hU ; jsig II>I
+    call f_jm_decrypt_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -322,7 +322,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     call f_ByteArrayInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setInputStream_1__hO ; jsig II>I
+    call f_jm_setInputStream_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -342,7 +342,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     call f_BasicUriResolver__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setURIResolver_1__hO ; jsig II>I
+    call f_jm_setURIResolver_1__hO__xURIResolver ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -518,7 +518,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xByteArrayOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -535,7 +535,7 @@ f_BasicTransformer__m_setEncryptedTemplateFileAsInputStream_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbFileInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -630,7 +630,7 @@ f_BasicTransformer__m_setEncryptedTemplateAsInputStream_0: ; jsig I>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xByteArrayInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -677,7 +677,7 @@ f_BasicTransformer__m_setEncryptedTemplateAsInputStream_0: ; jsig I>I
     call f_jm_toByteArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_decrypt_1__hU ; jsig II>I
+    call f_jm_decrypt_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -742,7 +742,7 @@ f_BasicTransformer__m_setEncryptedTemplateAsInputStream_0: ; jsig I>I
     call f_ByteArrayInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setInputStream_1__hO ; jsig II>I
+    call f_jm_setInputStream_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -762,7 +762,7 @@ f_BasicTransformer__m_setEncryptedTemplateAsInputStream_0: ; jsig I>I
     call f_BasicUriResolver__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setURIResolver_1__hO ; jsig II>I
+    call f_jm_setURIResolver_1__hO__xURIResolver ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -870,7 +870,7 @@ f_BasicTransformer__m_setEncryptedTemplateAsInputStream_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xByteArrayOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -887,7 +887,7 @@ f_BasicTransformer__m_setEncryptedTemplateAsInputStream_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xByteArrayInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1372,7 +1372,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     jz .L26
     push qword [rbp+16]
     push qword [rbp-64]
-    call f_jm_setEncryptedTemplateFileAsInputStream_1__hO ; jsig II>I
+    call f_jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1509,7 +1509,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     test rax, rax
     jz .L34
     push qword [rbp-72]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -1542,7 +1542,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xAbFileInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1610,7 +1610,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     call f_ByteArrayInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setInputStream_1__hO ; jsig II>I
+    call f_jm_setInputStream_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1629,7 +1629,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     call f_BasicUriResolver__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setURIResolver_1__hO ; jsig II>I
+    call f_jm_setURIResolver_1__hO__xURIResolver ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1745,7 +1745,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     jz .L49
     push qword [rbp+16]
     push qword [rbp-72]
-    call f_jm_setEncryptedTemplateFileAsInputStream_1__hO ; jsig II>I
+    call f_jm_setEncryptedTemplateFileAsInputStream_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1892,7 +1892,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xByteArrayOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1909,7 +1909,7 @@ f_BasicTransformer__m_setTemplateAsInputStream_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbFileInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

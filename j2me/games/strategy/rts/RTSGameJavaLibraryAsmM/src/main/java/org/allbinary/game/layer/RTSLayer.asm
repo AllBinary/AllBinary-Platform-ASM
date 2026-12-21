@@ -837,7 +837,7 @@ f_RTSLayer__new_16: ; jsig IIIIIIIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_RTSLayer__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -942,7 +942,7 @@ f_RTSLayer__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
+f_RTSLayer__m_updateWaypointBehavior_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -972,7 +972,7 @@ f_RTSLayer__m_updateWaypointBehavior_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_construct_1__pO: ; jsig II>I
+f_RTSLayer__m_construct_1__pO__xRTSPlayerLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1181,7 +1181,7 @@ f_RTSLayer__m_initInputProcessors_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_processBuiltTick_1__pO: ; jsig II>I
+f_RTSLayer__m_processBuiltTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1202,7 +1202,7 @@ f_RTSLayer__m_processBuiltTick_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 7aa250d1cde0b946518f 11 112 114 111 99 101 115 115 84 105 99 107
-f_RTSLayer__m_processTick_1__pO: ; jsig II>I
+f_RTSLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1312,7 +1312,7 @@ f_RTSLayer__m_processTick_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_processInput_1__pO: ; jsig II>I
+f_RTSLayer__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1335,7 +1335,7 @@ f_RTSLayer__m_reload_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_onMovement_1__pO: ; jsig II>I
+f_RTSLayer__m_onMovement_1__pO__xTrackingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1348,7 +1348,7 @@ f_RTSLayer__m_onMovement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_onMovementFound_1__pO: ; jsig II>I
+f_RTSLayer__m_onMovementFound_1__pO__xTrackingEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1361,7 +1361,7 @@ f_RTSLayer__m_onMovementFound_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_paint_1__pO: ; jsig II>I
+f_RTSLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1847,7 +1847,7 @@ f_RTSLayer__m_getAnimationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_setAnimationInterface_1__pO: ; jsig II>I
+f_RTSLayer__m_setAnimationInterface_1__pO__xAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1864,7 +1864,7 @@ f_RTSLayer__m_setAnimationInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_setTarget_1__pO: ; jsig II>I
+f_RTSLayer__m_setTarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2018,7 +2018,7 @@ f_RTSLayer__m_getHealthInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_setHealthInterface_1__pO: ; jsig II>I
+f_RTSLayer__m_setHealthInterface_1__pO__xHealth: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2162,7 +2162,7 @@ f_RTSLayer__m_shouldHandleStartSameAsEnd_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_handleCost_1__pO: ; jsig II>I
+f_RTSLayer__m_handleCost_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2329,7 +2329,7 @@ f_RTSLayer__m_isShowMoreCaptionStates_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_init_2__pOO: ; jsig III>I
+f_RTSLayer__m_init_2__pOO__xGeographicMapCellHistory_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2392,7 +2392,7 @@ f_RTSLayer__m_getTopLeftGeographicMapCellPosition_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO: ; jsig II>I
+f_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2419,7 +2419,7 @@ f_RTSLayer__m_getMoveOutOfBuildAreaPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO: ; jsig II>I
+f_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2432,7 +2432,7 @@ f_RTSLayer__m_setClosestGeographicMapCellHistory_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_teleportTo_1__pO: ; jsig II>I
+f_RTSLayer__m_teleportTo_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2546,7 +2546,7 @@ f_RTSLayer__m_getTrackingEvent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_buildingChase_2__pOO: ; jsig III>I
+f_RTSLayer__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2734,7 +2734,7 @@ f_RTSLayer__m_setFrame_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayer__m_setRotationAnimationInterface_1__pO: ; jsig II>I
+f_RTSLayer__m_setRotationAnimationInterface_1__pO__xRotationAnimation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

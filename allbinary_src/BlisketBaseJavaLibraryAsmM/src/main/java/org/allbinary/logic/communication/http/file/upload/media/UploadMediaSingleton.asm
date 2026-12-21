@@ -856,7 +856,7 @@ f_UploadMediaSingleton__m_isWriterMedia_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UploadMediaSingleton__m_isMedia_3__pSSO: ; jsig IIII>I
+f_UploadMediaSingleton__m_isMedia_3__pSSO__xString_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

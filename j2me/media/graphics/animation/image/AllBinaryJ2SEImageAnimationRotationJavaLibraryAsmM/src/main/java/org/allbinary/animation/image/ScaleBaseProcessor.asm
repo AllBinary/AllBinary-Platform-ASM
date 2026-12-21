@@ -142,7 +142,7 @@ f_ScaleBaseProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ScaleBaseProcessor__m_update_8__pOAAIDDDD: ; jsig IIIIIIIII>I
+f_ScaleBaseProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

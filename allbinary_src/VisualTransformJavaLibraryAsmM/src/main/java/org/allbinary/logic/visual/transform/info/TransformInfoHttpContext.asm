@@ -80,7 +80,7 @@ f_TransformInfoHttpContext__init_3: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_TransformInfoHttp__init_3 ; jsig IIII>I
+    call f_TransformInfoHttp__init_c_3 ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

@@ -134,7 +134,6 @@ f_InitDbHelperFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 26bf60d32a95ad30de22 31 68 97 116 97 98 97 115 101 67 111 110 110 101 99 116 105 111 110 73 110 102 111 73 110 116 101 114 102 97 99 101
 f_InitDbHelperFactory__s_getInstance_2__pOO: ; jsig II>I
     push rbp
     mov rbp, rsp
@@ -174,9 +173,8 @@ f_InitDbHelperFactory__s_getInstance_2__pOO: ; jsig II>I
 .L1:
     push qword [rbp-32]
     push 0
-    call f_jlit_26bf60d32a95ad30de22 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_DatabaseConnectionInfoInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
@@ -215,7 +213,7 @@ f_InitDbHelperFactory__s_getInstance_2__pOO: ; jsig II>I
     push rax
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_getInstance_4__hOSAA ; jsig IIIII>I
+    call f_jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA ; jsig IIIII>I
     add rsp, 40
     mov [rbp-40], rax
     mov rax, [g_jexc]

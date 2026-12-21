@@ -103,7 +103,7 @@ f_ActivityFractureUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtil__m_process_1__pO: ; jsig II>I
+f_ActivityFractureUtil__m_process_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -116,7 +116,7 @@ f_ActivityFractureUtil__m_process_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtil__m_setFullScreen_1__pO: ; jsig II>I
+f_ActivityFractureUtil__m_setFullScreen_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

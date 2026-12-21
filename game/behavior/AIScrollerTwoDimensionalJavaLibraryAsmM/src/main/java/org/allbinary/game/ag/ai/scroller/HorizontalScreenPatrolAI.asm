@@ -310,7 +310,7 @@ f_HorizontalScreenPatrolAI__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_HorizontalScreenPatrolAI__m_processAI_1__pO: ; jsig II>I
+f_HorizontalScreenPatrolAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

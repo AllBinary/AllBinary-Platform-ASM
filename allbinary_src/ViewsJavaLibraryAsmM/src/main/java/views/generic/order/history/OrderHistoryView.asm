@@ -258,10 +258,10 @@ f_OrderHistoryView__new_1: ; jsig I>I
 ; jstr cd2eb5d160aa33b53ca6 37 65 116 116 101 109 112 116 32 116 111 32 86 105 101 119 32 97 32 117 115 101 114 115 32 111 114 100 101 114 32 104 105 115 116 111 114 121
 ; jstr ff60c592e56c33390bf3 4 118 105 101 119
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
+f_OrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 96
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -371,7 +371,7 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
 .L10:
     push qword [rbp-64]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -403,10 +403,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-64]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -475,10 +475,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     push rax
     call f_OrderHistoryData__sget_PREPROCESSING ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -495,10 +495,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     push rax
     call f_OrderHistoryData__sget_PROCESSING ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -515,10 +515,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     push rax
     call f_OrderHistoryData__sget_CANCELLED ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -535,10 +535,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     push rax
     call f_OrderHistoryData__sget_PARTIALLYSHIPPED ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -555,10 +555,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     push rax
     call f_OrderHistoryData__sget_SHIPPED ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -578,7 +578,7 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     call f_ModDomHelper__s_createNameValueNodes_3__hOSU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -590,6 +590,17 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L0
 .L22:
     mov rax, [rbp-16]
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
+    jmp .L0
+.L23:
+    mov rax, [rbp-88]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -600,15 +611,15 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L24
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L23:
+.L24:
     test rax, rax
-    jz .L24
+    jz .L25
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-96], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -623,7 +634,7 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     push qword [rbp+24]
     call f_OrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -641,23 +652,9 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-96]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    mov rax, 0
-    jmp .ret
-.L26:
-.L25:
-    push qword [rbp-88]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -668,7 +665,10 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L27:
-.L24:
+.L26:
+    push qword [rbp-96]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -679,6 +679,17 @@ f_OrderHistoryView__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L28:
+.L25:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L29
+    mov rax, 0
+    jmp .ret
+.L29:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -691,7 +702,7 @@ f_OrderHistoryView__m_addDomNodeInterfaces_0: ; jsig I>I
     mov rbp, rsp
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_jm_addDomNodeInterface_1__hO ; jsig II>I
+    call f_jm_addDomNodeInterface_1__hO__xDomNodeInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -714,7 +725,7 @@ f_OrderHistoryView__m_addDomNodeInterfaces_0: ; jsig I>I
 f_OrderHistoryView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_addDomNodeInterfaces_0 ; jsig I>I
@@ -731,6 +742,17 @@ f_OrderHistoryView__m_view_0: ; jsig I>I
     push qword [rbp+16]
     call f_HttpStoreComponentView__m_view_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -741,15 +763,15 @@ f_OrderHistoryView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -764,7 +786,7 @@ f_OrderHistoryView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_OrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -782,23 +804,9 @@ f_OrderHistoryView__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-8]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -809,7 +817,10 @@ f_OrderHistoryView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
-.L4:
+.L6:
+    push qword [rbp-16]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -820,6 +831,17 @@ f_OrderHistoryView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -255,7 +255,7 @@ f_ScreenScavangerRobot__m_getScreenAsBufferedImages_0: ; jsig I>I
     push qword [rbp-40]
     push qword [rbp-48]
     push qword [rbp-16]
-    call f_jm_createScreenCapture_1__hO ; jsig II>I
+    call f_jm_createScreenCapture_1__hO__xRectangle ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_aset ; jsig III>I

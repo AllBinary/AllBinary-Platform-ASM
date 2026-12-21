@@ -136,7 +136,7 @@ f_CloudImageServlet__new_0: ; jsig >I
     ret
 ; jstr 8e56bb046200aa7f8a3c 24 105 109 97 103 101 47 106 112 101 103 59 99 104 97 114 115 101 116 61 117 116 102 45 56
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
-f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
+f_CloudImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -150,7 +150,7 @@ f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_BlisketServletUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -195,7 +195,7 @@ f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_CloudStreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_getFile_1__hO ; jsig II>I
+    call f_jm_getFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -228,7 +228,7 @@ f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getByteArray_3__hOOA ; jsig IIII>I
+    call f_jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -262,7 +262,7 @@ f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_write_1__hA ; jsig II>I
+    call f_jm_write_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -362,7 +362,7 @@ f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -415,7 +415,7 @@ f_CloudImageServlet__m_processRequest_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CloudImageServlet__m_doGet_2__pOO: ; jsig III>I
+f_CloudImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -426,7 +426,7 @@ f_CloudImageServlet__m_doGet_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processRequest_2__hOO ; jsig III>I
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -445,7 +445,7 @@ f_CloudImageServlet__m_doGet_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CloudImageServlet__m_doPost_2__pOO: ; jsig III>I
+f_CloudImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -456,7 +456,7 @@ f_CloudImageServlet__m_doPost_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processRequest_2__hOO ; jsig III>I
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

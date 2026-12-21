@@ -279,7 +279,7 @@ f_PlayerQueue__m_add_1__pO__xSound: ; jsig II>I
 f_PlayerQueue__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     call f_NoSound__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -404,6 +404,17 @@ f_PlayerQueue__m_process_0: ; jsig I>I
     mov qword [rbp-16], 1
 .L3:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L1
+.L11:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -414,31 +425,31 @@ f_PlayerQueue__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_EMPTY_STRING ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     mov rax, 0
     jmp .ret
-.L13:
+.L14:
     mov rax, [rbp-8]
     mov rcx, 0
     cmp rax, rcx
@@ -448,22 +459,22 @@ f_PlayerQueue__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     push qword [rbp-8]
     call f_jm_getResource_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L16
     mov rax, 0
     jmp .ret
+.L16:
 .L15:
-.L14:
     call f_StringMaker__new_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -476,7 +487,7 @@ f_PlayerQueue__m_process_0: ; jsig I>I
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     push rax
@@ -499,23 +510,23 @@ f_PlayerQueue__m_process_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     mov rax, 0
     jmp .ret
-.L16:
+.L17:
     mov rax, 0
     jmp .ret
-.L12:
+.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     mov rax, 0
     jmp .ret
-.L17:
+.L18:
     mov rax, 0
     jmp .ret
     xor eax, eax

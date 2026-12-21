@@ -142,7 +142,7 @@ f_AlphaBaseProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AlphaBaseProcessor__m_setAlpha_4__pOOOI: ; jsig IIIII>I
+f_AlphaBaseProcessor__m_setAlpha_4__pOOOI__xImageModifierUtil_Image_Image_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

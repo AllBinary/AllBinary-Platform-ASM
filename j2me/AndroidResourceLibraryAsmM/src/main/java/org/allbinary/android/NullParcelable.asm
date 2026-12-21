@@ -153,7 +153,7 @@ f_NullParcelable__m_describeContents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullParcelable__m_writeToParcel_2__pOI: ; jsig III>I
+f_NullParcelable__m_writeToParcel_2__pOI__xParcel_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

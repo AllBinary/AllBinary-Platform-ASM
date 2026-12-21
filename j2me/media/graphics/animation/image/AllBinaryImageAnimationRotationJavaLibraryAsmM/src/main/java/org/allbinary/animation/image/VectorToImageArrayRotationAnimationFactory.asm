@@ -94,10 +94,10 @@ f_VectorToImageArrayRotationAnimationFactory__init_3: ; jsig IIII>I
     call f_jm_getOrCreateInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_VectorAnimation__s_createVectorAnimation_3__hUOU ; jsig III>I
+    call f_VectorAnimation__s_createVectorAnimation_3__hUOU__xintAA_BasicColor_AnimationBehavior ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_getInstanceTranslate_3__hIIU ; jsig IIII>I
+    call f_jm_getInstanceTranslate_3__hIIU__xint_int_VectorAnimation ; jsig IIII>I
     add rsp, 32
     push rax
     call f_PrimitiveIntUtil__s_getArrayInstance_0 ; jsig >I
@@ -389,7 +389,7 @@ f_VectorToImageArrayRotationAnimationFactory__m_getAngleIncrement_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO: ; jsig II>I
+f_VectorToImageArrayRotationAnimationFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

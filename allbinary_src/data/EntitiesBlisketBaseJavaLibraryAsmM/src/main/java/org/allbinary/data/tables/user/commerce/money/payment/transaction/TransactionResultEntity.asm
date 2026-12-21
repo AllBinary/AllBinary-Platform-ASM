@@ -187,7 +187,7 @@ f_TransactionResultEntity__m_remove_2__pSS: ; jsig III>I
     call f_OrderData__sget_ID ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -215,7 +215,7 @@ f_TransactionResultEntity__m_remove_2__pSS: ; jsig III>I
 .L4:
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_AbSqlBean__m_deleteWhere_1__hO ; jsig II>I
+    call f_AbSqlBean__m_deleteWhere_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -353,7 +353,7 @@ f_TransactionResultEntity__m_remove_2__pSS: ; jsig III>I
     ret
 ; jstr ca677246a9cde1b0c205 3 97 100 100
 ; jstr ca677246a9cde1b0c205 3 97 100 100
-f_TransactionResultEntity__m_add_3__pSSO: ; jsig IIII>I
+f_TransactionResultEntity__m_add_3__pSSO__xString_String_TransactionResultInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -406,7 +406,7 @@ f_TransactionResultEntity__m_add_3__pSSO: ; jsig IIII>I
     call f_jm_getValues_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addAllList_1__hU ; jsig II>I
+    call f_jm_addAllList_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -475,7 +475,7 @@ f_TransactionResultEntity__m_add_3__pSSO: ; jsig IIII>I
 .L9:
     push qword [rbp+40]
     push qword [rbp-32]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -616,7 +616,7 @@ f_TransactionResultEntity__m_add_3__pSSO: ; jsig IIII>I
 f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 56
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -665,7 +665,7 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
 .L4:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_AbSqlBean__m_getRow_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -688,7 +688,7 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
     test rax, rax
     jz .L6
     push qword [rbp-16]
-    call f_TransactionResult__new_1 ; jsig I>I
+    call f_TransactionResult__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -744,12 +744,34 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
 .L9:
 .L8:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-40]
     jmp .ret
-    jmp .L10
+    jmp .L11
 .L6:
     mov rax, 0
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-48]
     jmp .ret
-.L10:
+.L11:
     jmp .L0
     jmp .L1
 .L0:
@@ -759,15 +781,15 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L13:
     test rax, rax
-    jz .L12
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -782,7 +804,7 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     push qword [rbp+24]
     call f_TransactionResultEntity__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -800,7 +822,7 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-56]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -809,24 +831,24 @@ f_TransactionResultEntity__m_getTransactionResultInterface_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
+.L15:
     mov rax, 0
     jmp .ret
 .L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     mov rax, 0
     jmp .ret
-.L15:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

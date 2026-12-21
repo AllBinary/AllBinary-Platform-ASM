@@ -1716,10 +1716,10 @@ f_TrueTypeFontUtil__new_0: ; jsig >I
 ; jstr 59da47a54a9a4479375c 14 47 102 111 110 116 95 49 48 50 52 46 112 110 103
 ; jstr d12bda80f506ad82ce2f 13 47 102 111 110 116 95 53 49 50 46 112 110 103
 ; jstr d12bda80f506ad82ce2f 13 47 102 111 110 116 95 53 49 50 46 112 110 103
-f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
+f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 104
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -1802,7 +1802,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     call f_jm_getResourceAsStream_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Image__s_createImageFromInputStream_1__hU ; jsig I>I
+    call f_Image__s_createImageFromInputStream_1__hU__xInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1872,7 +1872,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     call f_jm_getResourceAsStream_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Image__s_createImageFromInputStream_1__hU ; jsig I>I
+    call f_Image__s_createImageFromInputStream_1__hU__xInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1933,7 +1933,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     call f_jm_getResourceAsStream_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Image__s_createImageFromInputStream_1__hU ; jsig I>I
+    call f_Image__s_createImageFromInputStream_1__hU__xInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1986,14 +1986,36 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     push qword [rbp+48]
     call f_TrueTypeFontUtil__uget_fontImage ; jsig I>I
     add rsp, 8
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-80]
     jmp .ret
-    jmp .L19
+    jmp .L20
 .L2:
     push qword [rbp+48]
     call f_TrueTypeFontUtil__uget_fontImage ; jsig I>I
     add rsp, 8
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    mov rax, [rbp-88]
     jmp .ret
-.L19:
+.L20:
     jmp .L0
     jmp .L1
 .L0:
@@ -2003,54 +2025,18 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L22
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L20:
-    test rax, rax
-    jz .L21
-    mov rax, [g_jexc]
-    mov [rbp-80], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    mov rax, 0
-    jmp .ret
 .L22:
-    push qword [rbp-88]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+48]
-    push qword [rbp-88]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-80]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L23
-    mov rax, 0
-    jmp .ret
-.L23:
-    call f_RuntimeException__new_0 ; jsig >I
-    push rax
-    call f_jthrow ; jsig I>I
-    add rsp, 8
+    mov rax, [g_jexc]
+    mov [rbp-96], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-104], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2061,7 +2047,18 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L24:
-.L21:
+    push qword [rbp-104]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+48]
+    push qword [rbp-104]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-96]
+    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2072,6 +2069,31 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     mov rax, 0
     jmp .ret
 .L25:
+    call f_RuntimeException__new_0 ; jsig >I
+    push rax
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    mov rax, 0
+    jmp .ret
+.L26:
+.L23:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    mov rax, 0
+    jmp .ret
+.L27:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2175,7 +2197,7 @@ f_TrueTypeFontUtil__m_saveFontAtlasAsFile_0: ; jsig I>I
     push 0
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_getRGB_7__hAIIIIII ; jsig IIIIIIII>I
+    call f_jm_getRGB_7__hAIIIIII__xintA_int_int_int_int_int_int ; jsig IIIIIIII>I
     add rsp, 64
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2320,7 +2342,7 @@ f_TrueTypeFontUtil__m_saveFontAtlasAsFile_0: ; jsig I>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setPixels_5__hIIIAI ; jsig IIIIII>I
+    call f_jm_setPixels_5__hIIIAI__xint_int_int_intA_int ; jsig IIIIII>I
     add rsp, 48
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2423,7 +2445,7 @@ f_TrueTypeFontUtil__m_saveFontAtlasAsFile_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrueTypeFontUtil__m_getFontBitmap_3__pSIO: ; jsig IIII>I
+f_TrueTypeFontUtil__m_getFontBitmap_3__pSIO__xString_int_BasicColor: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 136

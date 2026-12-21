@@ -413,7 +413,7 @@ f_BaseRaceTrackGeographicMap__m_getRaceTrackInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO: ; jsig II>I
+f_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -430,7 +430,7 @@ f_BaseRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO: ; jsig II>I
+f_BaseRaceTrackGeographicMap__m_setMiniBasicGeographicMap_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -475,7 +475,7 @@ f_BaseRaceTrackGeographicMap__m_getRaceTrackData_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO: ; jsig II>I
+f_BaseRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -575,7 +575,7 @@ f_BaseRaceTrackGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO: ; jsig II>I
+f_BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

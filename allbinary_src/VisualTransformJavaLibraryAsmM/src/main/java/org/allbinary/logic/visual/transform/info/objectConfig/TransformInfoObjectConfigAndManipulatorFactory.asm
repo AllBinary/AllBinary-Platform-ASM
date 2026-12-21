@@ -160,10 +160,10 @@ f_TransformInfoObjectConfigAndManipulatorFactory__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr c7c4f18e2a2be1a70255 28 67 111 117 108 100 32 78 111 116 32 76 111 97 100 32 79 98 106 101 99 116 32 67 111 110 102 105 103
-f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_AbPath: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -185,7 +185,7 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -204,8 +204,19 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     call f_DomDocumentHelper__s_create_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstance_3__hOOU ; jsig IIII>I
+    call f_jm_getInstance_3__hOOU__xAbeClientInformationInterface_TransformInfoInterface_Document ; jsig IIII>I
     add rsp, 32
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -216,15 +227,15 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -239,7 +250,7 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+40]
     call f_TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -258,23 +269,9 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     call f_jgetf_GET_INSTANCE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -285,7 +282,10 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     mov rax, 0
     jmp .ret
 .L7:
-.L4:
+.L6:
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -296,6 +296,17 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     mov rax, 0
     jmp .ret
 .L8:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -304,10 +315,10 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     pop rbp
     ret
 ; jstr 7f2f4d2e94904c14ee7b 24 70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101 58 32
-f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig III>I
+f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO__xAbeClientInformationInterface_TransformInfoInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 56
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -357,14 +368,36 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     push qword [rbp-16]
     call f_GenericStoreTransformInfoObjectConfig__new_2 ; jsig II>I
     add rsp, 16
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
-    jmp .L5
+    jmp .L6
 .L4:
     push qword [rbp-16]
     call f_TransformInfoObjectConfig__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-40]
     jmp .ret
-.L5:
+.L6:
     jmp .L0
     jmp .L1
 .L0:
@@ -374,21 +407,21 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L8:
     test rax, rax
-    jz .L7
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_7f2f4d2e94904c14ee7b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
+    mov [rbp-56], rax
     mov rax, [rbp-16]
     mov rcx, 0
     cmp rax, rcx
@@ -398,26 +431,26 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
-    push qword [rbp-40]
+    jz .L10
+    push qword [rbp-56]
     push qword [rbp-16]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L11
     mov rax, 0
     jmp .ret
-.L9:
-.L8:
+.L11:
+.L10:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -431,7 +464,7 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L12
     push qword [rbp+32]
     call f_TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -452,34 +485,9 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     call f_jgetf_GET_INSTANCE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-.L10:
-    push qword [rbp-32]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -490,6 +498,31 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -499,10 +532,10 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_2__pOO: ; jsig I
     ret
 ; jstr 7f2f4d2e94904c14ee7b 24 70 97 105 108 101 100 32 84 111 32 71 101 116 32 73 110 115 116 97 110 99 101 58 32
 ; jstr 3fdd6f496e07a619c434 21 103 101 116 73 110 115 116 97 110 99 101 40 100 111 99 117 109 101 110 116 41
-f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO__xAbeClientInformationInterface_TransformInfoInterface_Document: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 64
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -555,15 +588,37 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     push qword [rbp-24]
     call f_GenericStoreTransformInfoObjectConfig__new_3 ; jsig III>I
     add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
-    jmp .L5
+    jmp .L6
 .L4:
     push qword [rbp-16]
     push qword [rbp-24]
     call f_TransformInfoObjectConfig__new_2 ; jsig II>I
     add rsp, 16
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-48]
     jmp .ret
-.L5:
+.L6:
     jmp .L0
     jmp .L1
 .L0:
@@ -573,21 +628,21 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L8:
     test rax, rax
-    jz .L7
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_jlit_7f2f4d2e94904c14ee7b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-64], rax
     mov rax, [rbp-16]
     mov rcx, 0
     cmp rax, rcx
@@ -597,26 +652,26 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
-    push qword [rbp-48]
+    jz .L10
+    push qword [rbp-64]
     push qword [rbp-16]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L11
     mov rax, 0
     jmp .ret
-.L9:
-.L8:
+.L11:
+.L10:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -630,7 +685,7 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L12
     push qword [rbp+40]
     call f_TransformInfoObjectConfigAndManipulatorFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -649,34 +704,9 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-56]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-.L10:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -687,6 +717,31 @@ f_TransformInfoObjectConfigAndManipulatorFactory__m_getInstance_3__pOOO: ; jsig 
     mov rax, 0
     jmp .ret
 .L13:
+.L12:
+    push qword [rbp-56]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

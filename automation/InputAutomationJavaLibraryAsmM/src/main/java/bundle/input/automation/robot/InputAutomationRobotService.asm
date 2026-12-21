@@ -73,7 +73,7 @@ f_InputAutomationRobotService__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setInputRobotInterfaceArray_1__hA ; jsig II>I
+    call f_jm_setInputRobotInterfaceArray_1__hA__xInputRobotInterfaceA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -137,7 +137,7 @@ f_InputAutomationRobotService__m_getInputRobotInterfaceArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA: ; jsig II>I
+f_InputAutomationRobotService__m_setInputRobotInterfaceArray_1__pA__xInputRobotInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

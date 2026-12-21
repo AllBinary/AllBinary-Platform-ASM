@@ -133,7 +133,7 @@ f_GatewayValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GatewayValidationView__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_GatewayValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -191,7 +191,7 @@ f_GatewayValidationView__m_toXmlDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GatewayValidationView__m_toXmlNode_1__pO: ; jsig II>I
+f_GatewayValidationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

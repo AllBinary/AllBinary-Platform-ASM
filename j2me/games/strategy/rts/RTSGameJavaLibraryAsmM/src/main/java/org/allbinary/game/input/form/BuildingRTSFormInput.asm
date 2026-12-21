@@ -480,7 +480,7 @@ f_BuildingRTSFormInput__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -528,7 +528,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -548,7 +548,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -568,7 +568,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -588,7 +588,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -608,7 +608,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -628,7 +628,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -648,7 +648,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -668,7 +668,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -688,7 +688,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -707,7 +707,7 @@ f_BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_BuildingRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -780,7 +780,7 @@ f_BuildingRTSFormInput__m_isPositionBlocked_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingRTSFormInput__m_isDemoLocked_1__pO: ; jsig II>I
+f_BuildingRTSFormInput__m_isDemoLocked_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -838,7 +838,7 @@ f_BuildingRTSFormInput__m_isDemoLocked_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 95c9be66752b71ecf420 20 98 117 105 108 100 70 114 111 109 77 111 116 105 111 110 73 110 112 117 116
-f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
+f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -945,7 +945,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -963,7 +963,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_fireWithColor_1__hU ; jsig II>I
+    call f_jm_fireWithColor_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1217,7 +1217,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1265,7 +1265,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1313,7 +1313,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1369,7 +1369,7 @@ f_BuildingRTSFormInput__m_buildFromMotionInput_4__pOOOI: ; jsig IIIII>I
 ; jstr 5ca9c623eb577b39e3e6 7 32 102 111 114 58 32 36
 ; jstr 21989ec32a29c9d088c6 6 32 119 105 116 104 32
 ; jstr 57b3670aff2d22f1695a 12 97 116 116 101 109 112 116 66 117 105 108 100
-f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
+f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 120
@@ -1561,7 +1561,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1869,7 +1869,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1921,7 +1921,7 @@ f_BuildingRTSFormInput__m_attemptBuild_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
+f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO__xRTSPlayerLayerInterface_RTSLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1962,7 +1962,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2023,7 +2023,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     call f_jm_getSurroundingGeographicMapCellPositionList_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_anyCellPositionWithDrop_1__hU ; jsig II>I
+    call f_jm_anyCellPositionWithDrop_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -2037,7 +2037,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2095,7 +2095,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     push qword [rbp-8]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2150,7 +2150,7 @@ f_BuildingRTSFormInput__m_isBuildAttemptValid_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BuildingRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
+f_BuildingRTSFormInput__m_add_3__pOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -2230,10 +2230,7 @@ f_BuildingRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
 .L3:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2248,7 +2245,7 @@ f_BuildingRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     call f_BuildingSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2301,7 +2298,7 @@ f_BuildingRTSFormInput__m_add_3__pOOO: ; jsig IIII>I
 ; jstr a2e9330df6514bf7f1e5 15 32 115 117 114 114 111 117 110 100 83 105 122 101 58 32
 ; jstr 71086a1afe512fa89a5c 15 32 115 117 114 114 111 117 110 100 76 105 115 116 58 32
 ; jstr 7e1444f3c477e6871abf 24 105 115 83 117 114 114 111 117 110 100 105 110 103 67 101 108 108 115 79 102 102 77 97 112
-f_BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO: ; jsig II>I
+f_BuildingRTSFormInput__m_isSurroundingCellsOffMap_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64

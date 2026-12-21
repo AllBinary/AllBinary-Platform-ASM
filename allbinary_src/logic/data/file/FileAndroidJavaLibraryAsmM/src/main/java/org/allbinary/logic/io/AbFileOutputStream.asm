@@ -57,7 +57,7 @@ f_AbFileOutputStream__s_createFromAbFile_1__pO: ; jsig I>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_FileOutputStream__new_1 ; jsig I>I
@@ -250,7 +250,7 @@ f_AbFileOutputStream__m_getChannel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFileOutputStream__m_write_1__pA: ; jsig II>I
+f_AbFileOutputStream__m_write_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -261,7 +261,7 @@ f_AbFileOutputStream__m_write_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_write_1__hA ; jsig II>I
+    call f_jm_write_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -280,7 +280,7 @@ f_AbFileOutputStream__m_write_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFileOutputStream__m_write_3__pAII: ; jsig IIII>I
+f_AbFileOutputStream__m_write_3__pAII__xbyteA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -297,7 +297,7 @@ f_AbFileOutputStream__m_write_3__pAII: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_write_3__hAII ; jsig IIII>I
+    call f_jm_write_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

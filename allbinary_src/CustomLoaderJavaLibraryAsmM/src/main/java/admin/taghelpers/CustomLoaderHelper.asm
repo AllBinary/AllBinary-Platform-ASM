@@ -201,9 +201,20 @@ f_CustomLoaderHelper__new_0: ; jsig >I
 f_CustomLoaderHelper__m_getWebappPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -214,29 +225,29 @@ f_CustomLoaderHelper__m_getWebappPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L3:
+.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, 0
     jmp .ret
-.L4:
+.L5:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -277,7 +288,7 @@ f_CustomLoaderHelper__m_setWebappPath_1__pS: ; jsig II>I
     jmp .L0
 .L3:
     push qword [rbp-16]
-    call f_URLGLOBALS__s_init_1__hO ; jsig I>I
+    call f_URLGLOBALS__s_init_1__hO__xAppUrlGlobals ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

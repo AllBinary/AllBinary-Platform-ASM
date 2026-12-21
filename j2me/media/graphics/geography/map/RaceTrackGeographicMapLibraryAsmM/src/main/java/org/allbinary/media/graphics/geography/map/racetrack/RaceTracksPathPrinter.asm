@@ -106,7 +106,7 @@ f_RaceTracksPathPrinter__new_0: ; jsig >I
 ; jstr 5d05dcd03e4c3565a916 44 112 97 116 104 76 105 115 116 46 97 100 100 40 99 101 108 108 80 111 115 105 116 105 111 110 70 97 99 116 111 114 121 46 103 101 116 73 110 115 116 97 110 99 101
 ; jstr f1e38229d4a6ebbbdfc0 2 41 59
 ; jstr 8f0f04e6cb3ba745c8b6 9 112 114 105 110 116 80 97 116 104
-f_RaceTracksPathPrinter__m_printPath_1__pO: ; jsig II>I
+f_RaceTracksPathPrinter__m_printPath_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -236,7 +236,7 @@ f_RaceTracksPathPrinter__m_printPath_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 5284c16307c9767520cd 6 32 80 97 116 104 32
-f_RaceTracksPathPrinter__m_printPaths_1__pO: ; jsig II>I
+f_RaceTracksPathPrinter__m_printPaths_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

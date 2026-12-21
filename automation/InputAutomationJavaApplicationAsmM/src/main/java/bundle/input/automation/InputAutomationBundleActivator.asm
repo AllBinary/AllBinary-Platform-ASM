@@ -195,7 +195,7 @@ f_InputAutomationBundleActivator__s_getBundleContext_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationBundleActivator__m_start_1__pO: ; jsig II>I
+f_InputAutomationBundleActivator__m_start_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -361,8 +361,6 @@ f_InputAutomationBundleActivator__m_start_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 1b3f3ee11f1066eb0f3c 48 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110 77 111 100 117 108 101 67 104 97 110 103 101 76 105 115 116 101 110 101 114
-; jstr 9c1e1a6562b80b7cd08c 34 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 67 104 97 110 103 101 76 105 115 116 101 110 101 114
 f_InputAutomationBundleActivator__m_registerAsService_0: ; jsig I>I
     push rbp
     mov rbp, rsp
@@ -372,9 +370,8 @@ f_InputAutomationBundleActivator__m_registerAsService_0: ; jsig I>I
     push rax
     call f_InputAutomationServiceFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jlit_1b3f3ee11f1066eb0f3c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationConfigurationModuleChangeListener
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -398,9 +395,8 @@ f_InputAutomationBundleActivator__m_registerAsService_0: ; jsig I>I
     push rax
     call f_InputAutomationServiceFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jlit_9c1e1a6562b80b7cd08c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationRobotChangeListener
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -476,7 +472,7 @@ f_InputAutomationBundleActivator__m_useServices_0: ; jsig I>I
 ; jstr b907083bd5ad1fd2061c 4 115 116 111 112
 ; jstr 73b85e73de91fba5423e 15 78 111 116 104 105 110 103 32 116 111 32 115 116 111 112
 ; jstr b907083bd5ad1fd2061c 4 115 116 111 112
-f_InputAutomationBundleActivator__m_stop_1__pO: ; jsig II>I
+f_InputAutomationBundleActivator__m_stop_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

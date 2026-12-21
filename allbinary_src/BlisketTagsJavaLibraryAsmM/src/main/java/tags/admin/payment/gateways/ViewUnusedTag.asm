@@ -111,7 +111,7 @@ f_ViewUnusedTag__new_0: ; jsig >I
 f_ViewUnusedTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -211,6 +211,17 @@ f_ViewUnusedTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_StoreValidationTransformTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-8]
     jmp .ret
 .L2:
     call f_jlit_f4a326b5ac1faccd1827 ; jsig >I
@@ -229,9 +240,9 @@ f_ViewUnusedTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     jmp .L0
-.L8:
+.L9:
     jmp .L0
     jmp .L1
 .L0:
@@ -241,38 +252,23 @@ f_ViewUnusedTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_ViewUnusedTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp+16]
-    call f_ViewUnusedTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -283,6 +279,21 @@ f_ViewUnusedTag__m_doStartTag_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L12:
+    push qword [rbp+16]
+    call f_ViewUnusedTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    mov rax, 0
+    jmp .ret
+.L13:
     mov rax, 0
     jmp .ret
     xor eax, eax

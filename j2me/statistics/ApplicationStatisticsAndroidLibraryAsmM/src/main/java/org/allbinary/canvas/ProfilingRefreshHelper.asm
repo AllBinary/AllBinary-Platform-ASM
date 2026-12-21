@@ -158,7 +158,7 @@ f_ProfilingRefreshHelper__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ProfilingRefreshHelper__m_initView_1__pO: ; jsig II>I
+f_ProfilingRefreshHelper__m_initView_1__pO__xView: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -166,7 +166,7 @@ f_ProfilingRefreshHelper__m_initView_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AndroidGameStatistics__m_initView_1__hO ; jsig II>I
+    call f_AndroidGameStatistics__m_initView_1__hO__xView ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

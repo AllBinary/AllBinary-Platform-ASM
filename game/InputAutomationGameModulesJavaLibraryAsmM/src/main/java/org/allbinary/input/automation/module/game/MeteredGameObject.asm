@@ -170,7 +170,7 @@ f_MeteredGameObject__init_4: ; jsig IIIII>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setRatios_1__hA ; jsig II>I
+    call f_jm_setRatios_1__hA__xDoubleA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -184,7 +184,7 @@ f_MeteredGameObject__init_4: ; jsig IIIII>I
 .L1:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_setMinX_1__hO ; jsig II>I
+    call f_jm_setMinX_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -198,7 +198,7 @@ f_MeteredGameObject__init_4: ; jsig IIIII>I
 .L2:
     push qword [rbp+48]
     push qword [rbp-24]
-    call f_jm_setMaxX_1__hO ; jsig II>I
+    call f_jm_setMaxX_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -212,7 +212,7 @@ f_MeteredGameObject__init_4: ; jsig IIIII>I
 .L3:
     push qword [rbp+48]
     push qword [rbp-32]
-    call f_jm_setY_1__hO ; jsig II>I
+    call f_jm_setY_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -888,7 +888,7 @@ f_MeteredGameObject__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MeteredGameObject__m_setRatios_1__pA: ; jsig II>I
+f_MeteredGameObject__m_setRatios_1__pA__xDoubleA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -919,7 +919,7 @@ f_MeteredGameObject__m_getMinX_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MeteredGameObject__m_setMinX_1__pO: ; jsig II>I
+f_MeteredGameObject__m_setMinX_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -950,7 +950,7 @@ f_MeteredGameObject__m_getMaxX_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MeteredGameObject__m_setMaxX_1__pO: ; jsig II>I
+f_MeteredGameObject__m_setMaxX_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -981,7 +981,7 @@ f_MeteredGameObject__m_getY_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MeteredGameObject__m_setY_1__pO: ; jsig II>I
+f_MeteredGameObject__m_setY_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1012,7 +1012,7 @@ f_MeteredGameObject__m_getSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MeteredGameObject__m_setSize_1__pO: ; jsig II>I
+f_MeteredGameObject__m_setSize_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

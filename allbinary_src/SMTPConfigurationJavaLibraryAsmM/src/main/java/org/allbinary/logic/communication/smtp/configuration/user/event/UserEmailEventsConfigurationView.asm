@@ -133,7 +133,7 @@ f_UserEmailEventsConfigurationView__init_1: ; jsig II>I
     call f_UserEmailEventConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomSearchHelper__s_getAllNodesNoThrow_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getAllNodesNoThrow_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -226,7 +226,7 @@ f_UserEmailEventsConfigurationView__init_1: ; jsig II>I
     call f_jm_getUserEmailEventConfigurationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addUserEmailEventConfiguration_1__hU ; jsig II>I
+    call f_jm_addUserEmailEventConfiguration_1__hU__xUserEmailEventConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -366,10 +366,11 @@ f_UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0
     pop rbp
     ret
 ; jstr 00e456c9fb1ba54dccc8 42 78 117 109 98 101 114 32 79 102 32 69 109 97 105 108 32 69 118 101 110 116 115 32 83 112 101 99 105 102 105 101 100 32 105 110 32 102 105 108 101 58 32
-f_UserEmailEventsConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+f_UserEmailEventsConfigurationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
+    mov qword [rbp-16], 0
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp+24]
@@ -378,6 +379,15 @@ f_UserEmailEventsConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     push rax
     call f_UserEmailEventsConfigurationMapping__new_1 ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-16]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-16], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -568,7 +578,7 @@ f_UserEmailEventsConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L7
 .L12:
     push qword [rbp-88]
-    call f_UserEmailEventConfigurationView__new_1 ; jsig I>I
+    call f_UserEmailEventConfigurationView__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -583,10 +593,10 @@ f_UserEmailEventsConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-96]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -615,6 +625,11 @@ f_UserEmailEventsConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-16]
+    call f_jr_free ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

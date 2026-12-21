@@ -117,7 +117,7 @@ f_SecuredNativeLibraryHelperWrapper__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SecuredNativeLibraryHelperWrapper__m_unlock_1__pO: ; jsig II>I
+f_SecuredNativeLibraryHelperWrapper__m_unlock_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -137,7 +137,7 @@ f_SecuredNativeLibraryHelperWrapper__m_unlock_1__pO: ; jsig II>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getKey_2__hOS ; jsig III>I
+    call f_jm_getKey_2__hOS__xAbeClientInformationInterface_String ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_unlock_1__hS ; jsig II>I

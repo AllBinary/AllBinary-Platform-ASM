@@ -214,7 +214,7 @@ f_AdvertisementCampaign__m_setName_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AdvertisementCampaign__m_search_1__pO: ; jsig II>I
+f_AdvertisementCampaign__m_search_1__pO__xAdvertisementSearchInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

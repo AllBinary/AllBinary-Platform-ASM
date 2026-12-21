@@ -179,7 +179,7 @@ f_AbResponseHandler__s_sendJspTagRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -197,7 +197,7 @@ f_AbResponseHandler__s_sendJspTagRedirect_2__pOO: ; jsig II>I
     call f_jgetf_ERRORPAGE ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbResponseHandler__s_sendRedirect_2__hOS ; jsig II>I
+    call f_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -258,7 +258,7 @@ f_AbResponseHandler__s_sendJspTagRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -362,7 +362,7 @@ f_AbResponseHandler__s_sendServletRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -380,7 +380,7 @@ f_AbResponseHandler__s_sendServletRedirect_2__pOO: ; jsig II>I
     call f_jgetf_ERRORPAGE ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbResponseHandler__s_sendRedirect_2__hOS ; jsig II>I
+    call f_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -441,7 +441,7 @@ f_AbResponseHandler__s_sendServletRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -545,7 +545,7 @@ f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -563,7 +563,7 @@ f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO: ; jsig II>I
     call f_jgetf_LICENSEERRORPAGE ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbResponseHandler__s_sendRedirect_2__hOS ; jsig II>I
+    call f_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -624,7 +624,7 @@ f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -728,7 +728,7 @@ f_AbResponseHandler__s_sendServletLicensingRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -746,7 +746,7 @@ f_AbResponseHandler__s_sendServletLicensingRedirect_2__pOO: ; jsig II>I
     call f_jgetf_LICENSEERRORPAGE ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbResponseHandler__s_sendRedirect_2__hOS ; jsig II>I
+    call f_AbResponseHandler__s_sendRedirect_2__hOS__xPageContext_String ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -807,7 +807,7 @@ f_AbResponseHandler__s_sendServletLicensingRedirect_2__pOO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -933,7 +933,7 @@ f_AbResponseHandler__s_sendRedirect_2__pOS: ; jsig II>I
     push qword [rbp-40]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_forward_2__hOO ; jsig III>I
+    call f_jm_forward_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

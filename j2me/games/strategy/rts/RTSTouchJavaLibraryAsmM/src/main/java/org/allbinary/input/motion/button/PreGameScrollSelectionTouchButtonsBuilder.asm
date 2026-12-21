@@ -122,7 +122,7 @@ f_PreGameScrollSelectionTouchButtonsBuilder__new_0: ; jsig >I
 f_PreGameScrollSelectionTouchButtonsBuilder__m_getList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 72
 .L1:
     push qword [rbp+16]
     call f_PreGameScrollSelectionTouchButtonsBuilder__uget_logUtil ; jsig I>I
@@ -343,6 +343,17 @@ f_PreGameScrollSelectionTouchButtonsBuilder__m_getList_0: ; jsig I>I
     jmp .L0
 .L12:
     mov rax, [rbp-8]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    jmp .L0
+.L13:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -353,15 +364,15 @@ f_PreGameScrollSelectionTouchButtonsBuilder__m_getList_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L13:
+.L14:
     test rax, rax
-    jz .L14
+    jz .L15
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_PreGameScrollSelectionTouchButtonsBuilder__uget_logUtil ; jsig I>I
@@ -382,25 +393,9 @@ f_PreGameScrollSelectionTouchButtonsBuilder__m_getList_0: ; jsig I>I
     call f_jgetf_GET_LIST ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jm_getImmutableInstance_0 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -411,6 +406,22 @@ f_PreGameScrollSelectionTouchButtonsBuilder__m_getList_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L16:
+    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_getImmutableInstance_0 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L15:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

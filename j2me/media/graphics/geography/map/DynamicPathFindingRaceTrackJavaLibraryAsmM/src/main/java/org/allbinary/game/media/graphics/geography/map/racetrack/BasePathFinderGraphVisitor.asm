@@ -134,7 +134,7 @@ f_BasePathFinderGraphVisitor__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_visit_3__pOOO: ; jsig IIII>I
+f_BasePathFinderGraphVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -151,7 +151,7 @@ f_BasePathFinderGraphVisitor__m_visit_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
+f_BasePathFinderGraphVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -265,7 +265,7 @@ f_BasePathFinderGraphVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFinderGraphVisitor__m_isValid_1__pO: ; jsig II>I
+f_BasePathFinderGraphVisitor__m_isValid_1__pO__xGraphPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -350,7 +350,7 @@ f_BasePathFinderGraphVisitor__m_isValid_1__pO: ; jsig II>I
 ; jstr fc6f49738319b48b3f68 16 73 103 110 111 114 105 110 103 32 83 109 97 108 108 58 32
 ; jstr 6efc13e1bf6f2f021103 20 32 76 111 119 32 87 101 105 103 104 116 101 100 32 80 97 116 104 58 32
 ; jstr 9501c9647bb5268f2590 24 32 84 111 32 72 105 103 104 32 87 101 105 103 104 116 101 100 32 80 97 116 104 58 32
-f_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO: ; jsig II>I
+f_BasePathFinderGraphVisitor__m_getInvalidReason_1__pO__xGraphPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -189,7 +189,7 @@ f_GraphicsAnalysisUtil__s_getNominator_4__pOOOO: ; jsig IIII>I
     call f_jm_getRGB_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -214,7 +214,7 @@ f_GraphicsAnalysisUtil__s_getNominator_4__pOOOO: ; jsig IIII>I
 .L5:
     push qword [rbp-64]
     push qword [rbp-56]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]

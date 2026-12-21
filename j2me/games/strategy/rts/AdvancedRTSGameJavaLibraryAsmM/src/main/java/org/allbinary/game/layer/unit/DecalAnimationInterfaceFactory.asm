@@ -142,7 +142,7 @@ f_DecalAnimationInterfaceFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO: ; jsig III>I
+f_DecalAnimationInterfaceFactory__m_getAnimationFactory_2__pOO__xBasicGameResources_BasicColor: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

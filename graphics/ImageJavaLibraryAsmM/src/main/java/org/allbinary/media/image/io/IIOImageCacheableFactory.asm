@@ -104,7 +104,7 @@ f_IIOImageCacheableFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_IIOImageCacheableFactory__m_getInstance_1__pO: ; jsig II>I
+f_IIOImageCacheableFactory__m_getInstance_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

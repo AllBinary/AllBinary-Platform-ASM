@@ -132,7 +132,7 @@ f_MultipassNoCacheWaypoint__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_MultipassNoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -170,7 +170,7 @@ f_MultipassNoCacheWaypoint__m_releaseCachedPaths_0: ; jsig I>I
     pop rbp
     ret
 ; jstr f63c0ef27ae7530d2a2d 25 83 116 97 114 116 32 115 104 111 117 108 100 32 110 111 116 32 98 101 32 69 110 100 58 32
-f_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO: ; jsig II>I
+f_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -399,7 +399,7 @@ f_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO: ; jsig II>I
     push rax
     push qword [rbp-48]
     push qword [rbp-72]
-    call f_jm_getInstancePathFindingInfo_2__hOA ; jsig III>I
+    call f_jm_getInstancePathFindingInfo_2__hOA__xRaceTrackGeographicMap_intAA ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -425,10 +425,10 @@ f_MultipassNoCacheWaypoint__m_getPathFindingInfo_1__pO: ; jsig II>I
 ; jstr 00662f2faca10bf824b0 12 103 101 116 80 97 116 104 115 76 105 115 116
 ; jstr 68f9016931c132b13cdc 46 80 97 116 104 32 109 97 121 32 104 97 118 101 32 98 101 101 110 32 99 108 101 97 114 101 100 32 98 121 32 99 108 101 97 114 105 110 103 32 99 97 99 104 105 110 103
 ; jstr 00662f2faca10bf824b0 12 103 101 116 80 97 116 104 115 76 105 115 116
-f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
+f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO__xGeographicMapCellPosition_PathFindingInfo_MultipassState: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 88
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -483,20 +483,7 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     push rax
     call f_jm_getImmutableInstance_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L2:
-    push qword [rbp+40]
-    call f_MultipassNoCacheWaypoint__uget_allBinaryGameLayerManagerP ; jsig I>I
-    add rsp, 8
     mov [rbp-32], rax
-    push qword [rbp-32]
-    call f_jm_getGeographicMapInterface_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push 0
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -506,14 +493,20 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     jz .L4
     jmp .L0
 .L4:
-    call f_PathGenerator__s_getInstance_0 ; jsig >I
-    push rax
+    mov rax, [rbp-32]
+    jmp .ret
+.L2:
+    push qword [rbp+40]
+    call f_MultipassNoCacheWaypoint__uget_allBinaryGameLayerManagerP ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
     push qword [rbp-40]
-    push qword [rbp-16]
-    push 2
-    push qword [rbp-24]
-    call f_jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState ; jsig IIIII>I
-    add rsp, 40
+    call f_jm_getGeographicMapInterface_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -524,7 +517,25 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     jz .L5
     jmp .L0
 .L5:
-    mov rax, [rbp-48]
+    call f_PathGenerator__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-48]
+    push qword [rbp-16]
+    push 2
+    push qword [rbp-24]
+    call f_jm_createN_4__hOOIO__xBasicGeographicMap_PathFindingInfo_int_MultipassState ; jsig IIIII>I
+    add rsp, 40
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L0
+.L6:
+    mov rax, [rbp-56]
     mov rcx, 0
     cmp rax, rcx
     setne al
@@ -533,8 +544,8 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
-    mov rax, [rbp-48]
+    jz .L7
+    mov rax, [rbp-56]
     push rax
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -548,13 +559,13 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     test rax, rax
     setne al
     movzx eax, al
-.L6:
+.L7:
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
-    push qword [rbp-48]
+    jz .L8
+    push qword [rbp-56]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
     mov rcx, 1
@@ -565,7 +576,7 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     call f_jlit_68f9016931c132b13cdc ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -582,17 +593,39 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     jmp .L0
+.L10:
 .L9:
-.L8:
-    mov rax, [rbp-48]
+    mov rax, [rbp-56]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-64]
     jmp .ret
-.L7:
+.L8:
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getImmutableInstance_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -603,33 +636,33 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L13:
     test rax, rax
-    jz .L11
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-64], rax
+    mov [rbp-88], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L15
     mov rax, 0
     jmp .ret
-.L12:
+.L15:
     push qword [rbp+40]
     call f_MultipassNoCacheWaypoint__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-88]
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
@@ -639,7 +672,7 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -648,26 +681,26 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L16
     mov rax, 0
     jmp .ret
-.L13:
+.L16:
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getImmutableInstance_0 ; jsig I>I
     add rsp, 8
     jmp .ret
-.L11:
+.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L17
     mov rax, 0
     jmp .ret
-.L14:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -675,7 +708,7 @@ f_MultipassNoCacheWaypoint__m_getPathsList_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO: ; jsig II>I
+f_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -810,7 +843,7 @@ f_MultipassNoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassNoCacheWaypoint__m_onEvent_1__pO: ; jsig II>I
+f_MultipassNoCacheWaypoint__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -841,7 +874,7 @@ f_MultipassNoCacheWaypoint__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO: ; jsig II>I
+f_MultipassNoCacheWaypoint__m_onBuildingEvent_1__pO__xRTSLayerEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -880,7 +913,7 @@ f_MultipassNoCacheWaypoint__m_reset_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MultipassNoCacheWaypoint__m_visit_1__pO: ; jsig II>I
+f_MultipassNoCacheWaypoint__m_visit_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

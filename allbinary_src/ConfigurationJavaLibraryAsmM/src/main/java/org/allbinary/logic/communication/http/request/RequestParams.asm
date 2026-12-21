@@ -452,7 +452,7 @@ f_RequestParams__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RequestParams__m_setMap_1__pO: ; jsig II>I
+f_RequestParams__m_setMap_1__pO__xMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -485,10 +485,10 @@ f_RequestParams__m_getMap_0: ; jsig I>I
     ret
 ; jstr 030501350e24ae1bad4a 19 116 111 88 109 108 78 111 100 101 40 100 111 99 117 109 101 110 116 41
 ; jstr 030501350e24ae1bad4a 19 116 111 88 109 108 78 111 100 101 40 100 111 99 117 109 101 110 116 41
-f_RequestParams__m_toXmlNode_1__pO: ; jsig II>I
+f_RequestParams__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 96
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -733,10 +733,10 @@ f_RequestParams__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_4__hOSOO ; jsig IIII>I
+    call f_ModDomHelper__s_createNameValueNodes_4__hOSOO__xDocument_String_String_String ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -759,6 +759,17 @@ f_RequestParams__m_toXmlNode_1__pO: ; jsig II>I
     jmp .L0
 .L19:
     mov rax, [rbp-16]
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    mov rax, [rbp-88]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -769,15 +780,15 @@ f_RequestParams__m_toXmlNode_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L21
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L20:
+.L21:
     test rax, rax
-    jz .L21
+    jz .L22
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-96], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_RequestParams__uget_logUtil ; jsig I>I
@@ -796,22 +807,9 @@ f_RequestParams__m_toXmlNode_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-96]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    mov rax, 0
-    jmp .ret
-.L22:
-    mov rax, 0
-    jmp .ret
-.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -822,6 +820,19 @@ f_RequestParams__m_toXmlNode_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L23:
+    mov rax, 0
+    jmp .ret
+.L22:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L24
+    mov rax, 0
+    jmp .ret
+.L24:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -973,7 +984,7 @@ f_RequestParams__m_toHashMap_0: ; jsig I>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

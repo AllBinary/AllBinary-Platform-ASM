@@ -75,7 +75,7 @@ f_ImageUnifierCell__init_2: ; jsig III>I
     add rsp, 8
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setWidth_1__hO ; jsig II>I
+    call f_jm_setWidth_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -89,7 +89,7 @@ f_ImageUnifierCell__init_2: ; jsig III>I
 .L1:
     push qword [rbp+32]
     push qword [rbp-16]
-    call f_jm_setHeight_1__hO ; jsig II>I
+    call f_jm_setHeight_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -154,7 +154,7 @@ f_ImageUnifierCell__m_getWidth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierCell__m_setWidth_1__pO: ; jsig II>I
+f_ImageUnifierCell__m_setWidth_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -185,7 +185,7 @@ f_ImageUnifierCell__m_getHeight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageUnifierCell__m_setHeight_1__pO: ; jsig II>I
+f_ImageUnifierCell__m_setHeight_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

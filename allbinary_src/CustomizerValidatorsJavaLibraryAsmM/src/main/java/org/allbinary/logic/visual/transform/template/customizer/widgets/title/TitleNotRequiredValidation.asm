@@ -189,7 +189,7 @@ f_TitleNotRequiredValidation__init_b_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_TitleView__init_1 ; jsig II>I
+    call f_TitleView__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -248,7 +248,7 @@ f_TitleNotRequiredValidation__new_b_1: ; jsig I>I
 f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -398,7 +398,7 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_appendboolean_1__hO ; jsig II>I
+    call f_jm_appendboolean_1__hO__xBoolean ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -438,6 +438,17 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
 .L11:
 .L5:
     mov rax, [rbp-8]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -448,15 +459,15 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L12:
+.L13:
     test rax, rax
-    jz .L13
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -471,7 +482,7 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     push qword [rbp+16]
     call f_TitleNotRequiredValidation__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -489,23 +500,9 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
     call f_jgetf_IS_VALID ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-.L14:
-    mov rax, 0
-    jmp .ret
-.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -516,6 +513,20 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L16:
+.L15:
+    mov rax, 0
+    jmp .ret
+.L14:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    mov rax, 0
+    jmp .ret
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -530,7 +541,7 @@ f_TitleNotRequiredValidation__m_isValid_0: ; jsig I>I
 f_TitleNotRequiredValidation__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
 .L1:
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-8], rax
@@ -563,6 +574,17 @@ f_TitleNotRequiredValidation__m_validationInfo_0: ; jsig I>I
     push qword [rbp-8]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -573,15 +595,15 @@ f_TitleNotRequiredValidation__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -596,7 +618,7 @@ f_TitleNotRequiredValidation__m_validationInfo_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push qword [rbp+16]
     call f_TitleNotRequiredValidation__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -612,26 +634,9 @@ f_TitleNotRequiredValidation__m_validationInfo_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
-    call f_jlit_131cb1af1cee80bec676 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -642,6 +647,23 @@ f_TitleNotRequiredValidation__m_validationInfo_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    call f_jlit_131cb1af1cee80bec676 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -661,7 +683,7 @@ f_TitleNotRequiredValidation__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TitleNotRequiredValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_TitleNotRequiredValidation__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

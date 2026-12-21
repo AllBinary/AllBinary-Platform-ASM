@@ -289,7 +289,7 @@ f_VelocityWidget__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_VelocityWidget__m_updateMeasurement_1__pO: ; jsig II>I
+f_VelocityWidget__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -688,7 +688,7 @@ f_VelocityWidget__m_reduce_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VelocityWidget__m_paint_1__pO: ; jsig II>I
+f_VelocityWidget__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

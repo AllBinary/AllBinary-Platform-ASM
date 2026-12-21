@@ -147,7 +147,7 @@ f_HardwareFactory__new_0: ; jsig >I
 f_HardwareFactory__s_getInstance_1__pO: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 40
     call f_HardwareFactory__clinit ; jsig >I
     mov rax, [rbp+16]
     mov [rbp-8], rax
@@ -183,8 +183,19 @@ f_HardwareFactory__s_getInstance_1__pO: ; jsig I>I
     test rax, rax
     jz .L3
     call f_LinuxHardware__new_0 ; jsig >I
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-24]
     jmp .ret
-    jmp .L4
+    jmp .L5
 .L3:
     push qword [rbp-8]
     call f_jm_getName_0 ; jsig I>I
@@ -204,11 +215,22 @@ f_HardwareFactory__s_getInstance_1__pO: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     call f_WindowsHardware__new_0 ; jsig >I
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-32]
     jmp .ret
+.L6:
 .L5:
-.L4:
     call f_jlit_fb05a5cd331385041b3d ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -232,9 +254,9 @@ f_HardwareFactory__s_getInstance_1__pO: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L8
     jmp .L0
-.L6:
+.L8:
     jmp .L0
     jmp .L1
 .L0:
@@ -244,17 +266,17 @@ f_HardwareFactory__s_getInstance_1__pO: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L9:
     test rax, rax
-    jz .L8
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -263,21 +285,21 @@ f_HardwareFactory__s_getInstance_1__pO: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L11
     mov rax, 0
     jmp .ret
-.L9:
-.L8:
+.L11:
+.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L12
     mov rax, 0
     jmp .ret
-.L10:
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax

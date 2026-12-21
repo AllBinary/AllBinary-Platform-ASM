@@ -104,7 +104,7 @@ f_RectangleCollisionUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
+f_RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_GPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -117,8 +117,14 @@ f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
     call f_jm_getX_0 ; jsig I>I
     add rsp, 8
     push rax
+    call f_jl2d ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-8]
     call f_jgetf_x ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jl2d ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
@@ -126,14 +132,16 @@ f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
     add rsp, 8
     mov rcx, rax
     pop rax
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movq xmm0, rax
+    movq xmm1, rcx
+    addsd xmm0, xmm1
+    movq rax, xmm0
     mov rcx, rax
     pop rax
-    cmp rax, rcx
-    setg al
+    movq xmm0, rax
+    movq xmm1, rcx
+    ucomisd xmm0, xmm1
+    seta al
     movzx eax, al
     test rax, rax
     setne al
@@ -144,8 +152,14 @@ f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
     call f_jm_getY_0 ; jsig I>I
     add rsp, 8
     push rax
+    call f_jl2d ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-8]
     call f_jgetf_y ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jl2d ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
@@ -153,14 +167,16 @@ f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
     add rsp, 8
     mov rcx, rax
     pop rax
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movq xmm0, rax
+    movq xmm1, rcx
+    addsd xmm0, xmm1
+    movq rax, xmm0
     mov rcx, rax
     pop rax
-    cmp rax, rcx
-    setg al
+    movq xmm0, rax
+    movq xmm1, rcx
+    ucomisd xmm0, xmm1
+    seta al
     movzx eax, al
     test rax, rax
     setne al
@@ -227,7 +243,7 @@ f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RectangleCollisionUtil__s_isCollision_2__pOO: ; jsig II>I
+f_RectangleCollisionUtil__s_isCollision_2__pOO__xRectangle_Rectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

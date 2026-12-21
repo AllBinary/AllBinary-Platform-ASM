@@ -250,7 +250,6 @@ f_InputAutomationConfiguration__m_getInputAutomationModuleConfigurationList_0: ;
     pop rbp
     ret
 ; jstr 8c68e144684df0b35b96 8 46 98 97 107 46 120 109 108
-; jstr 3974a5d0c2d02b7357f6 28 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 67 111 110 102 105 103 117 114 97 116 105 111 110
 f_InputAutomationConfiguration__m_save_0: ; jsig I>I
     push rbp
     mov rbp, rsp
@@ -318,7 +317,7 @@ f_InputAutomationConfiguration__m_save_0: ; jsig I>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_copy_2__hOO ; jsig III>I
+    call f_jm_copy_2__hOO__xAbPath_AbPath ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -330,12 +329,11 @@ f_InputAutomationConfiguration__m_save_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L2:
-    call f_jlit_3974a5d0c2d02b7357f6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationConfiguration
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
-    call f_JAXBContext__s_newInstance_1__hU ; jsig I>I
+    call f_JAXBContext__s_newInstance_1__hU__xClass ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -394,11 +392,11 @@ f_InputAutomationConfiguration__m_save_0: ; jsig I>I
     jmp .ret
 .L6:
     push qword [rbp-16]
-    call f_FileWrapperUtil__s_wrapFile_1__hO ; jsig I>I
+    call f_FileWrapperUtil__s_wrapFile_1__hO__xFile ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_DomDocumentFileHelper__s_save_2__hUO ; jsig II>I
+    call f_DomDocumentFileHelper__s_save_2__hUO__xAbFile_Document ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

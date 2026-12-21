@@ -143,7 +143,7 @@ f_CustomMapGeneratorBaseFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CustomMapGeneratorBaseFactory__m_create_1__pO: ; jsig II>I
+f_CustomMapGeneratorBaseFactory__m_create_1__pO__xRaceTrackGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

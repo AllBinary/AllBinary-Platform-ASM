@@ -201,7 +201,7 @@ f_GeographicMapCellPositionAreaBase__m_getSurroundingGeographicMapCellPositionLi
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionAreaBase__m_update_1__pO: ; jsig II>I
+f_GeographicMapCellPositionAreaBase__m_update_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

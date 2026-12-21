@@ -223,7 +223,7 @@ f_AbSqlTableUtil__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr dfba89ccfda13af7edd8 14 32 66 97 99 107 117 112 32 70 97 105 108 101 100
-f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
+f_AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -267,7 +267,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 856c6e0e9512b5b536ff 19 32 82 101 115 116 111 114 97 116 105 111 110 32 70 97 105 108 101 100
-f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
+f_AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -381,7 +381,7 @@ f_OrderHistory__init_2: ; jsig III>I
     call f_jm_getUserComments_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Order__m_setUserComments_1__hO ; jsig II>I
+    call f_Order__m_setUserComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -398,7 +398,7 @@ f_OrderHistory__init_2: ; jsig III>I
     call f_jm_getUserCancelComments_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Order__m_setUserCancelComments_1__hO ; jsig II>I
+    call f_Order__m_setUserCancelComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -415,7 +415,7 @@ f_OrderHistory__init_2: ; jsig III>I
     call f_jm_getStoreComments_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Order__m_setStoreComments_1__hO ; jsig II>I
+    call f_Order__m_setStoreComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -432,7 +432,7 @@ f_OrderHistory__init_2: ; jsig III>I
     call f_jm_getStoreCancelComments_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Order__m_setStoreCancelComments_1__hO ; jsig II>I
+    call f_Order__m_setStoreCancelComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -786,7 +786,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Money__new_1 ; jsig I>I
+    call f_Money__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_OrderHistory__uset_subTotal ; jsig II>I
@@ -808,7 +808,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Money__new_1 ; jsig I>I
+    call f_Money__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_OrderHistory__uset_total ; jsig II>I
@@ -830,7 +830,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Money__new_1 ; jsig I>I
+    call f_Money__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_OrderHistory__uset_shippingCost ; jsig II>I
@@ -852,7 +852,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Money__new_1 ; jsig I>I
+    call f_Money__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_OrderHistory__uset_taxes ; jsig II>I
@@ -874,7 +874,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Order__m_setUserComments_1__hO ; jsig II>I
+    call f_Order__m_setUserComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -893,7 +893,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Order__m_setUserCancelComments_1__hO ; jsig II>I
+    call f_Order__m_setUserCancelComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -912,7 +912,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Order__m_setStoreComments_1__hO ; jsig II>I
+    call f_Order__m_setStoreComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -931,7 +931,7 @@ f_OrderHistory__init_b_2: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Order__m_setStoreCancelComments_1__hO ; jsig II>I
+    call f_Order__m_setStoreCancelComments_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -999,7 +999,7 @@ f_OrderHistory__m_setUserName_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setDefaultShippingAddress_1__pO: ; jsig II>I
+f_OrderHistory__m_setDefaultShippingAddress_1__pO__xStreetAddress: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1016,7 +1016,7 @@ f_OrderHistory__m_setDefaultShippingAddress_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setBillingAddress_1__pO: ; jsig II>I
+f_OrderHistory__m_setBillingAddress_1__pO__xStreetAddress: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1033,7 +1033,7 @@ f_OrderHistory__m_setBillingAddress_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setPaymentInfo_1__pO: ; jsig II>I
+f_OrderHistory__m_setPaymentInfo_1__pO__xPayment: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1135,7 +1135,7 @@ f_OrderHistory__m_setStatus_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setSubTotal_1__pO: ; jsig II>I
+f_OrderHistory__m_setSubTotal_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1152,7 +1152,7 @@ f_OrderHistory__m_setSubTotal_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setShippingCost_1__pO: ; jsig II>I
+f_OrderHistory__m_setShippingCost_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1169,7 +1169,7 @@ f_OrderHistory__m_setShippingCost_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setTaxes_1__pO: ; jsig II>I
+f_OrderHistory__m_setTaxes_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1186,7 +1186,7 @@ f_OrderHistory__m_setTaxes_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_setTotal_1__pO: ; jsig II>I
+f_OrderHistory__m_setTotal_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1739,7 +1739,7 @@ f_OrderHistory__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
+f_OrderHistory__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -1810,7 +1810,7 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-48]
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Order__m_toXmlNode_1__hO ; jsig II>I
+    call f_Order__m_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_appendChild_1__hU ; jsig II>I
@@ -1847,10 +1847,10 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1884,10 +1884,10 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1901,7 +1901,7 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
 .L8:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1915,7 +1915,7 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
 .L9:
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1933,10 +1933,10 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2026,10 +2026,10 @@ f_OrderHistory__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -132,7 +132,7 @@ f_ActionScriptItemJPanel__m_getNewActionScriptInputJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO: ; jsig II>I
+f_ActionScriptItemJPanel__m_setNewActionScriptInputJPanel_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -163,7 +163,7 @@ f_ActionScriptItemJPanel__m_getRemoveJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActionScriptItemJPanel__m_setRemoveJPanel_1__pO: ; jsig II>I
+f_ActionScriptItemJPanel__m_setRemoveJPanel_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -194,7 +194,7 @@ f_ActionScriptItemJPanel__m_getScriptItemJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO: ; jsig II>I
+f_ActionScriptItemJPanel__m_setScriptItemJPanel_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -225,7 +225,7 @@ f_ActionScriptItemJPanel__m_getNewActionScriptConditionJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO: ; jsig II>I
+f_ActionScriptItemJPanel__m_setNewActionScriptConditionJPanel_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -256,7 +256,7 @@ f_ActionScriptItemJPanel__m_getChildActionScriptConditionJPanel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO: ; jsig II>I
+f_ActionScriptItemJPanel__m_setChildActionScriptConditionJPanel_1__pO__xJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -361,7 +361,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -395,7 +395,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -474,7 +474,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -495,7 +495,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -516,7 +516,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -537,7 +537,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -565,7 +565,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
 .L14:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -600,7 +600,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 167
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -620,7 +620,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 56
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -635,7 +635,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 229
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -647,7 +647,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 229
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -660,7 +660,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUI ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_setHorizontalGroup_1__hU ; jsig II>I
@@ -707,7 +707,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 31
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -724,7 +724,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 31
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOUIII ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -748,7 +748,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -768,7 +768,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 28
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -788,7 +788,7 @@ f_ActionScriptItemJPanel__m_initComponents_0: ; jsig I>I
     push 30
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUIU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJPanel_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I

@@ -421,7 +421,7 @@ f_BasicEventHandler__m_removeAllListeners_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
+f_BasicEventHandler__m_addListenerSingleThreaded_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -467,7 +467,7 @@ f_BasicEventHandler__m_addListenerSingleThreaded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEventHandler__m_addListenerInterface_1__pO: ; jsig II>I
+f_BasicEventHandler__m_addListenerInterface_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -513,7 +513,7 @@ f_BasicEventHandler__m_addListenerInterface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
+f_BasicEventHandler__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -543,7 +543,7 @@ f_BasicEventHandler__m_removeListenerSingleThreaded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEventHandler__m_removeListener_1__pO: ; jsig II>I
+f_BasicEventHandler__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -573,7 +573,7 @@ f_BasicEventHandler__m_removeListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEventHandler__m_fireEvent_1__pO: ; jsig II>I
+f_BasicEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -729,7 +729,7 @@ f_BasicEventHandler__m_fireEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEventHandler__m_process_2__pOO: ; jsig III>I
+f_BasicEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

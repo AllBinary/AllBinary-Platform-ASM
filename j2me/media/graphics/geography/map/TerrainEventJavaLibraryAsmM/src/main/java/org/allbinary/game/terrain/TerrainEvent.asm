@@ -241,7 +241,7 @@ f_TerrainEvent__m_getBasicTerrainInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEvent__m_setBasicTerrainInfo_1__pO: ; jsig II>I
+f_TerrainEvent__m_setBasicTerrainInfo_1__pO__xBasicTerrainInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -258,7 +258,7 @@ f_TerrainEvent__m_setBasicTerrainInfo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO: ; jsig II>I
+f_TerrainEvent__m_setBasicTerrainInfoForCircularStaticPool_1__pO__xBasicTerrainInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

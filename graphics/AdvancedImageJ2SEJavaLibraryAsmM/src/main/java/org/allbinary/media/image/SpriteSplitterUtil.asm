@@ -419,10 +419,11 @@ f_SpriteSplitterUtil__s_getInstance_0: ; jsig >I
 ; jstr 23e038f39876c56263f2 26 80 114 111 99 101 115 115 105 110 103 32 82 111 119 115 32 102 114 111 109 32 67 101 108 108 115
 ; jstr 5d7bcc60cde0adbeee49 46 80 114 111 99 101 115 115 105 110 103 32 73 110 100 105 118 105 100 117 97 108 32 67 101 108 108 115 32 102 111 114 32 101 97 99 104 32 68 105 114 101 99 116 105 111 110
 ; jstr 4c1e84d884797b8cb3c1 45 80 114 111 99 101 115 115 105 110 103 32 82 111 119 115 32 102 114 111 109 32 67 101 108 108 115 32 102 111 114 32 101 97 99 104 32 68 105 114 101 99 116 105 111 110
-f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
+f_SpriteSplitterUtil__m_process_9__pOIIIIIISO__xImageProcessorInput_int_int_int_int_int_int_String_ImageProcessedVisitor: ; jsig IIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 296
+    mov qword [rbp-88], 0
     mov rax, [rbp+80]
     mov [rbp-8], rax
     mov rax, [rbp+72]
@@ -444,6 +445,15 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     mov rax, 0
     mov [rbp-80], rax
     mov rax, 0
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-88]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-88], rax
     push qword [rbp-8]
     call f_jm_getBufferedImageArray_0 ; jsig I>I
@@ -590,6 +600,15 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     push qword [rbp-136]
     call f_jr_newArray2 ; jsig II>I
     add rsp, 16
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-88]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-88], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1050,7 +1069,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setRows_1__hU ; jsig II>I
+    call f_jm_setRows_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1066,7 +1085,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setColumns_1__hU ; jsig II>I
+    call f_jm_setColumns_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1127,7 +1146,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
 .L34:
     push qword [rbp-216]
     push qword [rbp-224]
-    call f_jm_setImageUnifierCell_1__hO ; jsig II>I
+    call f_jm_setImageUnifierCell_1__hO__xImageUnifierCell ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1296,7 +1315,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     push rax
     push qword [rbp-240]
     push qword [rbp-216]
-    call f_jm_getImage_2__hAO ; jsig III>I
+    call f_jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties ; jsig III>I
     add rsp, 24
     mov [rbp-256], rax
     mov rax, [g_jexc]
@@ -1312,7 +1331,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     push qword [rbp-256]
     push qword [rbp-160]
     push qword [rbp-104]
-    call f_jm_visit_3__hOSI ; jsig IIII>I
+    call f_jm_visit_3__hOSI__xBufferedImage_String_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1412,6 +1431,15 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     push qword [rbp-136]
     call f_jr_newArray2 ; jsig II>I
     add rsp, 16
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-88]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-88], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1772,7 +1800,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setRows_1__hU ; jsig II>I
+    call f_jm_setRows_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1788,7 +1816,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setColumns_1__hU ; jsig II>I
+    call f_jm_setColumns_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1859,7 +1887,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
 .L78:
     push qword [rbp-216]
     push qword [rbp-224]
-    call f_jm_setImageUnifierCell_1__hO ; jsig II>I
+    call f_jm_setImageUnifierCell_1__hO__xImageUnifierCell ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2066,7 +2094,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     push rax
     push qword [rbp-240]
     push qword [rbp-216]
-    call f_jm_getImage_2__hAO ; jsig III>I
+    call f_jm_getImage_2__hAO__xBufferedImageA_ImageUnifierProperties ; jsig III>I
     add rsp, 24
     mov [rbp-256], rax
     mov rax, [g_jexc]
@@ -2082,7 +2110,7 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     push qword [rbp-256]
     push qword [rbp-160]
     push qword [rbp-104]
-    call f_jm_visit_3__hOSI ; jsig IIII>I
+    call f_jm_visit_3__hOSI__xBufferedImage_String_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2123,6 +2151,11 @@ f_SpriteSplitterUtil__m_process_9__pOIIIIIISO: ; jsig IIIIIIIIII>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-88]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

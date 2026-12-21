@@ -146,7 +146,7 @@ f_ABHashtable__m_elements_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashtable__m_contains_1__pO: ; jsig II>I
+f_ABHashtable__m_contains_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -154,7 +154,7 @@ f_ABHashtable__m_contains_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Hashtable__m_contains_1__hO ; jsig II>I
+    call f_Hashtable__m_contains_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -164,7 +164,7 @@ f_ABHashtable__m_contains_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashtable__m_containsValue_1__pO: ; jsig II>I
+f_ABHashtable__m_containsValue_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -172,7 +172,7 @@ f_ABHashtable__m_containsValue_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Hashtable__m_containsValue_1__hO ; jsig II>I
+    call f_Hashtable__m_containsValue_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -182,7 +182,7 @@ f_ABHashtable__m_containsValue_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashtable__m_containsKey_1__pO: ; jsig II>I
+f_ABHashtable__m_containsKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -190,7 +190,7 @@ f_ABHashtable__m_containsKey_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Hashtable__m_containsKey_1__hO ; jsig II>I
+    call f_Hashtable__m_containsKey_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -200,7 +200,7 @@ f_ABHashtable__m_containsKey_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashtable__m_get_1__pO: ; jsig II>I
+f_ABHashtable__m_get_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -208,7 +208,7 @@ f_ABHashtable__m_get_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Hashtable__m_get_1__hO ; jsig II>I
+    call f_Hashtable__m_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -269,7 +269,7 @@ f_ABHashtable__m_toString_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABHashtable__m_equals_1__pO: ; jsig II>I
+f_ABHashtable__m_equals_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -277,7 +277,7 @@ f_ABHashtable__m_equals_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Hashtable__m_equals_1__hO ; jsig II>I
+    call f_Hashtable__m_equals_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

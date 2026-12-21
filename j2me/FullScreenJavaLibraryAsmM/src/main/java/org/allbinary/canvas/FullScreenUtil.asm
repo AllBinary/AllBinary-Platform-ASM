@@ -345,7 +345,7 @@ f_FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas: ; jsig II>I
     call f_jm_isFullScreenMode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isScreenChange_1__hU ; jsig II>I
+    call f_jm_isScreenChange_1__hZ ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

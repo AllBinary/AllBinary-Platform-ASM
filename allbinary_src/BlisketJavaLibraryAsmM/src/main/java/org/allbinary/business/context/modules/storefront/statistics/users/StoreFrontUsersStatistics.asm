@@ -209,7 +209,7 @@ f_StoreFrontUsersStatistics__init_1: ; jsig II>I
 .L11:
     push qword [rbp+24]
     push qword [rbp-64]
-    call f_jm_getNewTotal_1__hO ; jsig II>I
+    call f_jm_getNewTotal_1__hO__xUserRole ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -227,7 +227,7 @@ f_StoreFrontUsersStatistics__init_1: ; jsig II>I
     push rax
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xUserRole_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -288,7 +288,7 @@ f_StoreFrontUsersStatistics__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreFrontUsersStatistics__m_getNewTotal_1__pO: ; jsig II>I
+f_StoreFrontUsersStatistics__m_getNewTotal_1__pO__xUserRole: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -299,7 +299,7 @@ f_StoreFrontUsersStatistics__m_getNewTotal_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xUserRole ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -533,7 +533,7 @@ f_StoreFrontUsersStatistics__m_toHashMap_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xUserRole ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]

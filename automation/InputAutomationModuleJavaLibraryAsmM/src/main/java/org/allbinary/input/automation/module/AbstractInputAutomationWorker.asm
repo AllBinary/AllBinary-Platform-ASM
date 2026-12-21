@@ -139,7 +139,7 @@ f_AbstractInputAutomationWorker__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputAutomationWorker__m_setThread_1__pO: ; jsig II>I
+f_AbstractInputAutomationWorker__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -803,7 +803,7 @@ f_AbstractInputAutomationWorker__m_getInputAutomationActionInterface_0: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO: ; jsig II>I
+f_AbstractInputAutomationWorker__m_setInputAutomationActionInterface_1__pO__xInputAutomationActionInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -834,7 +834,7 @@ f_AbstractInputAutomationWorker__m_getCaptureWorker_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputAutomationWorker__m_setCaptureWorker_1__pO: ; jsig II>I
+f_AbstractInputAutomationWorker__m_setCaptureWorker_1__pO__xCaptureWorkerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -865,7 +865,7 @@ f_AbstractInputAutomationWorker__m_getImageComparisonWorker_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO: ; jsig II>I
+f_AbstractInputAutomationWorker__m_setImageComparisonWorker_1__pO__xImageComparisonWorker: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -896,7 +896,7 @@ f_AbstractInputAutomationWorker__m_getMotionRectanglesWorker_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO: ; jsig II>I
+f_AbstractInputAutomationWorker__m_setMotionRectanglesWorker_1__pO__xMotionRectanglesWorker: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

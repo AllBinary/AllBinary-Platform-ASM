@@ -181,7 +181,7 @@ f_ColorFromEventUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorFromEventUtil__m_getForegroundColor_1__pO: ; jsig II>I
+f_ColorFromEventUtil__m_getForegroundColor_1__pO__xAllBinaryGameCanvas: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

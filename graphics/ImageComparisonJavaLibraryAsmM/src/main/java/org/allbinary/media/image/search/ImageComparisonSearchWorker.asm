@@ -158,7 +158,7 @@ f_ImageComparisonSearchWorker__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO: ; jsig II>I
+f_ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO__xImageComparisonResultsEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -172,7 +172,7 @@ f_ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO: ; jsig II>
     call f_jm_getImageComparisonResult_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xImageComparisonResult ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -204,7 +204,7 @@ f_ImageComparisonSearchWorker__m_onImageComparisonResultsEvent_1__pO: ; jsig II>
     mov rsp, rbp
     pop rbp
     ret
-f_ImageComparisonSearchWorker__m_onEvent_1__pO: ; jsig II>I
+f_ImageComparisonSearchWorker__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -212,7 +212,7 @@ f_ImageComparisonSearchWorker__m_onEvent_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_onImageComparisonResultsEvent_1__hO ; jsig II>I
+    call f_jm_onImageComparisonResultsEvent_1__hO__xImageComparisonResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -401,7 +401,7 @@ f_ImageComparisonSearchWorker__m_run_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_remove_1__hO ; jsig II>I
+    call f_jm_remove_1__hO__xImageComparisonResult ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

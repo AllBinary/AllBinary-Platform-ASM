@@ -128,7 +128,7 @@ f_PreGameScrollSelectionForm__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PreGameScrollSelectionForm__m_init_1__pO: ; jsig II>I
+f_PreGameScrollSelectionForm__m_init_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

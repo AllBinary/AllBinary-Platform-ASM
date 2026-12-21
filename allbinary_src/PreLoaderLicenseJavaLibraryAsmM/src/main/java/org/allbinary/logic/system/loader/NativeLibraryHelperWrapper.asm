@@ -180,7 +180,7 @@ f_NativeLibraryHelperWrapper__m_load_0: ; jsig I>I
     call f_jm_getLibraryName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
@@ -197,7 +197,7 @@ f_NativeLibraryHelperWrapper__m_load_0: ; jsig I>I
 .L3:
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getClassLoader_0 ; jsig I>I
@@ -242,7 +242,7 @@ f_NativeLibraryHelperWrapper__m_load_0: ; jsig I>I
 .L5:
     push qword [rbp-24]
     push qword [rbp-16]
-    call f_jm_getConstructor_1__hA ; jsig II>I
+    call f_jm_getConstructor_1__hA__xClassA ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -258,7 +258,7 @@ f_NativeLibraryHelperWrapper__m_load_0: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp-32]
     push qword [rbp-8]
-    call f_jm_newInstance_1__hA ; jsig II>I
+    call f_jm_newInstance_1__hA__xAnyA ; jsig II>I
     add rsp, 16
     push rax
     call f_NativeLibraryHelperWrapper__uset_anyType ; jsig II>I
@@ -289,7 +289,7 @@ f_NativeLibraryHelperWrapper__m_load_0: ; jsig I>I
     call f_NativeLibraryHelperWrapper__uget_anyType ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]

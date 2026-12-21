@@ -164,7 +164,7 @@ f_PermissionItemsRequestHelperFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PermissionItemsRequestHelperFactory__m_getInstance_2__pOO: ; jsig III>I
+f_PermissionItemsRequestHelperFactory__m_getInstance_2__pOO__xHashMap_PageContext: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -182,7 +182,7 @@ f_PermissionItemsRequestHelperFactory__m_getInstance_2__pOO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_HelperFactory__s_getInstance_4__hSSOO ; jsig IIII>I
+    call f_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

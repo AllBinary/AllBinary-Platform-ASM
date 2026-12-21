@@ -274,7 +274,7 @@ f_EmailServerConfiguration__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAccountName_1__hO ; jsig II>I
+    call f_jm_setAccountName_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -293,7 +293,7 @@ f_EmailServerConfiguration__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPassword_1__hO ; jsig II>I
+    call f_jm_setPassword_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -312,7 +312,7 @@ f_EmailServerConfiguration__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setSmtpServer_1__hO ; jsig II>I
+    call f_jm_setSmtpServer_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

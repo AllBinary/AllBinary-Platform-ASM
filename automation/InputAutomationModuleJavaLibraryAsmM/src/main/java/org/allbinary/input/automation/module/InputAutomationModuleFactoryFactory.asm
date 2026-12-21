@@ -186,7 +186,7 @@ f_InputAutomationModuleFactoryFactory__init_2: ; jsig III>I
 .L7:
     push qword [rbp+32]
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xInputAutomationModuleConfiguration ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -265,7 +265,7 @@ f_InputAutomationModuleFactoryFactory__init_2: ; jsig III>I
     call f_jm_getSize_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -336,7 +336,7 @@ f_InputAutomationModuleFactoryFactory__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleFactoryFactory__m_add_1__pO: ; jsig II>I
+f_InputAutomationModuleFactoryFactory__m_add_1__pO__xInputAutomationModuleConfiguration: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -365,7 +365,7 @@ f_InputAutomationModuleFactoryFactory__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_InputAutomationModuleFactoryInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -412,7 +412,7 @@ f_InputAutomationModuleFactoryFactory__m_add_1__pO: ; jsig II>I
     jmp .ret
 .L3:
     push qword [rbp-24]
-    call f_JavaHelpSetNotifier__s_isNotified_1__hO ; jsig I>I
+    call f_JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet ; jsig I>I
     add rsp, 8
     push rax
     call f_jnot ; jsig I>I
@@ -444,7 +444,7 @@ f_InputAutomationModuleFactoryFactory__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_helpSetAdded_1__hO ; jsig II>I
+    call f_jm_helpSetAdded_1__hO__xHelpSetEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

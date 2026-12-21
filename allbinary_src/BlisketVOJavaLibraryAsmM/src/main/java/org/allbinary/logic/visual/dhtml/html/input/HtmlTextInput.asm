@@ -90,7 +90,7 @@ f_HtmlTextInput__init_4: ; jsig IIIII>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_HtmlTextInput__u_setSize_1__hO ; jsig II>I
+    call f_HtmlTextInput__u_setSize_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -107,7 +107,7 @@ f_HtmlTextInput__init_4: ; jsig IIIII>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_HtmlTextInput__u_setMaxLength_1__hO ; jsig II>I
+    call f_HtmlTextInput__u_setMaxLength_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -392,7 +392,7 @@ f_RootStoreCategoryProperties__init_b_2: ; jsig III>I
     call f_RootStoreCategoryProperties__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
     push qword [rbp-16]
-    call f_CategoryUtil__s_getNameFromNode_1__hO ; jsig I>I
+    call f_CategoryUtil__s_getNameFromNode_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -853,7 +853,7 @@ f_RootStoreCategoryProperties__m_initPath_0: ; jsig I>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setRootFilePath_1__hO ; jsig II>I
+    call f_jm_setRootFilePath_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -912,7 +912,7 @@ f_RootStoreCategoryProperties__m_getKey_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootStoreCategoryProperties__m_setPath_1__pO: ; jsig II>I
+f_RootStoreCategoryProperties__m_setPath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -929,7 +929,7 @@ f_RootStoreCategoryProperties__m_setPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootStoreCategoryProperties__m_setRootFilePath_1__pO: ; jsig II>I
+f_RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -988,7 +988,7 @@ f_RootStoreCategoryProperties__m_getWebAppPath_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootStoreCategoryProperties__m_getPath_1__pO: ; jsig II>I
+f_RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1171,7 +1171,7 @@ f_RootStoreCategoryProperties__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RootStoreCategoryProperties__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

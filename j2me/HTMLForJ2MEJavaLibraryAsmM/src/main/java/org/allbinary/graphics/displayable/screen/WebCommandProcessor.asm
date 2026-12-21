@@ -188,7 +188,7 @@ f_WebCommandProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -207,7 +207,7 @@ f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
     call f_jm_removeAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_PlayN__s_openURL_1__hO ; jsig I>I
+    call f_PlayN__s_openURL_1__hO__xString ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

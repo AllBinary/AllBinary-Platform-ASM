@@ -162,7 +162,7 @@ f_DomHelper__new_0: ; jsig >I
 f_DomHelper__m_createDocument_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     call f_DocumentBuilderFactory__s_newInstance_0 ; jsig >I
     mov [rbp-8], rax
@@ -202,6 +202,17 @@ f_DomHelper__m_createDocument_0: ; jsig I>I
     jmp .L0
 .L4:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -212,29 +223,29 @@ f_DomHelper__m_createDocument_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, 0
     jmp .ret
-.L7:
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -242,10 +253,10 @@ f_DomHelper__m_createDocument_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DomHelper__m_createDocument_1__pO: ; jsig II>I
+f_DomHelper__m_createDocument_1__pO__xFile: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -275,7 +286,7 @@ f_DomHelper__m_createDocument_1__pO: ; jsig II>I
 .L3:
     push qword [rbp-24]
     push qword [rbp-8]
-    call f_jm_parse_1__hO ; jsig II>I
+    call f_jm_parse_1__hO__xFile ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -288,6 +299,17 @@ f_DomHelper__m_createDocument_1__pO: ; jsig II>I
     jmp .L0
 .L4:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -298,30 +320,19 @@ f_DomHelper__m_createDocument_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
-    test rax, rax
-    jz .L6
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L6:
     test rax, rax
     jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L6:
+    mov rax, [g_jexc]
+    mov [rbp-48], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -332,6 +343,17 @@ f_DomHelper__m_createDocument_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L8:
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -339,10 +361,10 @@ f_DomHelper__m_createDocument_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DomHelper__m_toString_1__pO: ; jsig II>I
+f_DomHelper__m_toString_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -410,7 +432,7 @@ f_DomHelper__m_toString_1__pO: ; jsig II>I
     push qword [rbp-48]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_transform_2__hOO ; jsig III>I
+    call f_jm_transform_2__hOO__xDOMSource_StreamResult ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -424,6 +446,17 @@ f_DomHelper__m_toString_1__pO: ; jsig II>I
     push qword [rbp-24]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -434,30 +467,19 @@ f_DomHelper__m_toString_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
-    test rax, rax
-    jz .L9
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-56]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L9:
     test rax, rax
     jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
+    mov rax, [g_jexc]
+    mov [rbp-64], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-64]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -468,6 +490,17 @@ f_DomHelper__m_toString_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L11:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -475,7 +508,7 @@ f_DomHelper__m_toString_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DomHelper__m_save_2__pOO: ; jsig III>I
+f_DomHelper__m_save_2__pOO__xFile_Document: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -549,7 +582,7 @@ f_DomHelper__m_save_2__pOO: ; jsig III>I
     push qword [rbp-32]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_transform_2__hOO ; jsig III>I
+    call f_jm_transform_2__hOO__xDOMSource_StreamResult ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -611,7 +644,7 @@ f_DomHelper__m_save_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr 106046d1c975b67af152 15 32 78 111 100 101 32 78 111 116 32 70 111 117 110 100
-f_DomHelper__m_getChildNodeList_2__pSO: ; jsig III>I
+f_DomHelper__m_getChildNodeList_2__pSO__xString_NodeList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -742,7 +775,7 @@ f_DomHelper__m_getChildNodeList_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_DomHelper__m_getChildrenWithoutTextNodes_2__pSO: ; jsig III>I
+f_DomHelper__m_getChildrenWithoutTextNodes_2__pSO__xString_NodeList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -765,7 +798,7 @@ f_DomHelper__m_getChildrenWithoutTextNodes_2__pSO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getChildNodeList_2__hSO ; jsig III>I
+    call f_jm_getChildNodeList_2__hSO__xString_NodeList ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -854,7 +887,7 @@ f_DomHelper__m_getChildrenWithoutTextNodes_2__pSO: ; jsig III>I
     jz .L8
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -887,7 +920,7 @@ f_DomHelper__m_getChildrenWithoutTextNodes_2__pSO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_DomHelper__m_getWithoutTextNodes_1__pO: ; jsig II>I
+f_DomHelper__m_getWithoutTextNodes_1__pO__xNodeList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -981,7 +1014,7 @@ f_DomHelper__m_getWithoutTextNodes_1__pO: ; jsig II>I
     jz .L7
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1017,7 +1050,7 @@ f_DomHelper__m_getWithoutTextNodes_1__pO: ; jsig II>I
 ; jstr 865e5d930a6608245a90 10 78 111 100 101 78 97 109 101 58 32
 ; jstr 3f67d2f5de45c7a3888f 14 115 101 97 114 99 104 78 111 100 101 76 105 115 116
 ; jstr 59f866a9ea3239eda56d 25 32 78 111 100 101 32 78 111 116 32 70 111 117 110 100 32 105 110 32 115 101 97 114 99 104
-f_DomHelper__m_searchNodeList_2__pSO: ; jsig III>I
+f_DomHelper__m_searchNodeList_2__pSO__xString_NodeList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1185,7 +1218,7 @@ f_DomHelper__m_searchNodeList_2__pSO: ; jsig III>I
 ; jstr 865e5d930a6608245a90 10 78 111 100 101 78 97 109 101 58 32
 ; jstr 3f67d2f5de45c7a3888f 14 115 101 97 114 99 104 78 111 100 101 76 105 115 116
 ; jstr 59f866a9ea3239eda56d 25 32 78 111 100 101 32 78 111 116 32 70 111 117 110 100 32 105 110 32 115 101 97 114 99 104
-f_DomHelper__m_searchNodeList_2__pSO: ; jsig III>I
+f_DomHelper__m_searchNodeList_2__pSO__xString_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

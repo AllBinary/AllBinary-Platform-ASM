@@ -77,7 +77,7 @@ f_BasicPlatormGeographicMapCellType__s_createType_1__pI: ; jsig I>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -305,7 +305,7 @@ f_BasicPlatormGeographicMapCellType__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPlatormGeographicMapCellType__m_isType_1__pO: ; jsig II>I
+f_BasicPlatormGeographicMapCellType__m_isType_1__pO__xGeographicMapCellType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

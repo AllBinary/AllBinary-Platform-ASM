@@ -178,7 +178,7 @@ f_LogUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putL_1__pO: ; jsig II>I
+f_LogUtil__m_putL_1__pO__xLog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -293,7 +293,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
+f_LogUtil__m_putF_3__pSOS__xString_Any_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -327,7 +327,7 @@ f_LogUtil__m_putFS_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
+f_LogUtil__m_put_4__pSOSO__xString_Any_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -355,7 +355,10 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     jmp .ret
 .L0:
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov rcx, 0
     cmp rax, rcx
@@ -367,7 +370,10 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     test rax, rax
     jz .L1
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_newString1 ; jsig I>I

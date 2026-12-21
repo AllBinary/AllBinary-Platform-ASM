@@ -208,7 +208,7 @@ f_ABCustomForm__m_delete_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomForm__m_append_1__pO: ; jsig II>I
+f_ABCustomForm__m_append_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -223,7 +223,7 @@ f_ABCustomForm__m_append_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomForm__m_insert_2__pIO: ; jsig III>I
+f_ABCustomForm__m_insert_2__pIO__xint_ABCustomItem: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -238,7 +238,7 @@ f_ABCustomForm__m_insert_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomForm__m_set_2__pIO: ; jsig III>I
+f_ABCustomForm__m_set_2__pIO__xint_ABCustomItem: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -292,7 +292,7 @@ f_ABCustomForm__m_getWidth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABCustomForm__m_paint_1__pO: ; jsig II>I
+f_ABCustomForm__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

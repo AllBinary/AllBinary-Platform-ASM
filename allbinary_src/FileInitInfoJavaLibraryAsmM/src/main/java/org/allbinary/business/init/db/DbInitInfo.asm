@@ -356,7 +356,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -396,7 +396,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L2:
 .L4:
     push qword [rbp-16]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -423,7 +423,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -599,7 +599,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L16:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -615,7 +615,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L17:
     push qword [rbp-32]
     push qword [rbp-48]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -631,7 +631,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L18:
     push qword [rbp-32]
     push qword [rbp-56]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -647,7 +647,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L19:
     push qword [rbp-32]
     push qword [rbp-64]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -663,7 +663,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L20:
     push qword [rbp-32]
     push qword [rbp-72]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -679,7 +679,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L21:
     push qword [rbp-32]
     push qword [rbp-80]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -695,7 +695,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 .L22:
     push qword [rbp-32]
     push qword [rbp-88]
-    call f_DatabaseEncoder__s_encode_1__hA ; jsig I>I
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
@@ -722,7 +722,7 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -869,7 +869,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
 .L0:
 .L2:
     push qword [rbp-8]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -890,7 +890,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     test rax, rax
     jz .L4
     push qword [rbp-16]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1058,7 +1058,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setJdbcDriver_1__hU ; jsig II>I
+    call f_jm_setJdbcDriver_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1078,7 +1078,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setName_1__hU ; jsig II>I
+    call f_jm_setName_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1098,7 +1098,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setUserName_1__hU ; jsig II>I
+    call f_jm_setUserName_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1118,7 +1118,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPassword_1__hU ; jsig II>I
+    call f_jm_setPassword_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1138,7 +1138,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setSchema_1__hU ; jsig II>I
+    call f_jm_setSchema_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1158,7 +1158,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setServer_1__hU ; jsig II>I
+    call f_jm_setServer_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1178,7 +1178,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_jm_decrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPort_1__hU ; jsig II>I
+    call f_jm_setPort_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1209,7 +1209,7 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

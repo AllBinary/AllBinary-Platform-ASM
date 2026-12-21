@@ -342,10 +342,10 @@ f_PixelDeltaFactory__s_getInstance_4__pIIII: ; jsig IIII>I
     push rax
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_PixelDelta__s_getKey_2__hOO ; jsig II>I
+    call f_PixelDelta__s_getKey_2__hOO__xGPoint_ColorDelta ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]

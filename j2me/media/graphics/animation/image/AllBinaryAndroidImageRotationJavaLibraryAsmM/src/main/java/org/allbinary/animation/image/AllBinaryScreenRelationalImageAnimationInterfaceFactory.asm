@@ -135,7 +135,7 @@ f_AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2: ; jsig III>I
     call f_ScreenRelationalUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_getScaleImage_1__hO ; jsig II>I
+    call f_jm_getScaleImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]

@@ -195,7 +195,7 @@ f_TransformInfoEntity__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoEntity__m_insert_1__pO: ; jsig II>I
+f_TransformInfoEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -204,7 +204,7 @@ f_TransformInfoEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -492,7 +492,7 @@ f_TransformInfoEntity__m_delete_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoEntity__m_get_3__pSOO: ; jsig IIII>I
+f_TransformInfoEntity__m_get_3__pSOO__xString_HashMap_PageContext: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -549,7 +549,7 @@ f_TransformInfoEntity__m_get_3__pSOO: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-40]
-    call f_AbSqlBean__m_getRow_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -614,7 +614,7 @@ f_TransformInfoEntity__m_get_3__pSOO: ; jsig IIII>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -669,7 +669,7 @@ f_TransformInfoEntity__m_get_3__pSOO: ; jsig IIII>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -689,7 +689,7 @@ f_TransformInfoEntity__m_get_3__pSOO: ; jsig IIII>I
     push qword [rbp-48]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_getInstance_3__hOOO ; jsig IIII>I
+    call f_jm_getInstance_3__hOOO__xHashMap_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     jmp .ret
     jmp .L11
@@ -839,7 +839,7 @@ f_TransformInfoEntity__m_getObjectConfigs_1__pS: ; jsig II>I
     call f_jm_getInstance_3__hOOU ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xTransformInfoObjectConfigInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1605,7 +1605,7 @@ f_TransformInfoEntity__m_createTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoEntity__m_update_1__pO: ; jsig II>I
+f_TransformInfoEntity__m_update_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1627,7 +1627,7 @@ f_TransformInfoEntity__m_update_1__pO: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_AbSqlBean__m_updateWhere_3__hSOO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSOO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

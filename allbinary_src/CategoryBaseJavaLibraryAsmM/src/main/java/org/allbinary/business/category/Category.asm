@@ -761,7 +761,7 @@ f_Category__m_getPath_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_addChildProperty_1__pO: ; jsig II>I
+f_Category__m_addChildProperty_1__pO__xCategoryPropertiesInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -792,7 +792,7 @@ f_Category__m_addChildProperty_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCategoryPropertiesInterface ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -804,7 +804,7 @@ f_Category__m_addChildProperty_1__pO: ; jsig II>I
     ret
 ; jstr 0c7af7078d2e27825120 6 97 100 100 105 110 103
 ; jstr 30c18f874cdf21f48932 8 97 100 100 67 104 105 108 100
-f_Category__m_addChild_1__pO: ; jsig II>I
+f_Category__m_addChild_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -812,7 +812,7 @@ f_Category__m_addChild_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_removeDuplicateChild_1__hO ; jsig II>I
+    call f_jm_removeDuplicateChild_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -902,7 +902,7 @@ f_Category__m_addChild_1__pO: ; jsig II>I
     call f_jm_getRoot_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setRoot_1__hU ; jsig II>I
+    call f_jm_setRoot_1__hU__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -916,7 +916,7 @@ f_Category__m_addChild_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_setHierarchy_1__hO ; jsig II>I
+    call f_jm_setHierarchy_1__hO__xCategoryHierarchyInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -953,7 +953,7 @@ f_Category__m_addChild_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -977,7 +977,7 @@ f_Category__m_getChildNodes_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_removeChild_1__pO: ; jsig II>I
+f_Category__m_removeChild_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -1112,7 +1112,7 @@ f_Category__m_removeChild_1__pO: ; jsig II>I
     jz .L8
     push qword [rbp-16]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1140,7 +1140,7 @@ f_Category__m_removeChild_1__pO: ; jsig II>I
 .L10:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_removal_1__hO ; jsig II>I
+    call f_jm_removal_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1161,7 +1161,7 @@ f_Category__m_removeChild_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_removal_1__pO: ; jsig II>I
+f_Category__m_removal_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1231,7 +1231,7 @@ f_Category__m_removal_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xAny ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1248,7 +1248,7 @@ f_Category__m_removal_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1264,7 +1264,7 @@ f_Category__m_removal_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_removeAt_1 ; jsig II>I
+    call f_jm_remove_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1294,7 +1294,7 @@ f_Category__m_removal_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_removeDuplicateChild_1__pO: ; jsig II>I
+f_Category__m_removeDuplicateChild_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1426,7 +1426,7 @@ f_Category__m_removeDuplicateChild_1__pO: ; jsig II>I
     jz .L8
     push qword [rbp-16]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCategoryPropertiesInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1502,7 +1502,7 @@ f_Category__m_removeDuplicateChild_1__pO: ; jsig II>I
     jz .L13
     push qword [rbp-16]
     push qword [rbp-72]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCategoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1532,7 +1532,7 @@ f_Category__m_removeDuplicateChild_1__pO: ; jsig II>I
 .L15:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_jm_removal_1__hO ; jsig II>I
+    call f_jm_removal_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1633,7 +1633,7 @@ f_Category__m_getProperties_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_setProperties_1__pO: ; jsig II>I
+f_Category__m_setProperties_1__pO__xCategoryPropertiesInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1664,7 +1664,7 @@ f_Category__m_getHierarchy_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_setHierarchy_1__pO: ; jsig II>I
+f_Category__m_setHierarchy_1__pO__xCategoryHierarchyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1887,7 +1887,7 @@ f_Category__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Category__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_Category__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

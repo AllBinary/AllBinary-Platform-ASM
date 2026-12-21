@@ -194,7 +194,7 @@ f_PathCacheFactory__m_getSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathCacheFactory__m_add_2__pOO: ; jsig III>I
+f_PathCacheFactory__m_add_2__pOO__xInteger_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -227,7 +227,7 @@ f_PathCacheFactory__m_add_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathCacheFactory__m_remove_1__pO: ; jsig II>I
+f_PathCacheFactory__m_remove_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -320,7 +320,7 @@ f_PathCacheFactory__m_removeAll_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathCacheFactory__m_getOrCreate_1__pO: ; jsig II>I
+f_PathCacheFactory__m_getOrCreate_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

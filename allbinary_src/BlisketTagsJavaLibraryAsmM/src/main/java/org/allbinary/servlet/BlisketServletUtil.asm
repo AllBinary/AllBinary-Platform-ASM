@@ -142,7 +142,7 @@ f_BlisketServletUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BlisketServletUtil__m_init_1__pO: ; jsig II>I
+f_BlisketServletUtil__m_init_1__pO__xHttpServletRequest: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -186,7 +186,7 @@ f_BlisketServletUtil__m_init_1__pO: ; jsig II>I
     jmp .ret
 .L1:
     push qword [rbp-16]
-    call f_URLGLOBALS__s_init_1__hO ; jsig I>I
+    call f_URLGLOBALS__s_init_1__hO__xAppUrlGlobals ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0

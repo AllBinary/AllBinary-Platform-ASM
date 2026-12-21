@@ -103,7 +103,7 @@ f_NotificationBuilderAPI23__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NotificationBuilderAPI23__m_build_5__pOOSOO: ; jsig IIIIII>I
+f_NotificationBuilderAPI23__m_build_5__pOOSOO__xContext_Command_String_Integer_PendingIntent: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -149,7 +149,7 @@ f_NotificationBuilderAPI23__m_build_5__pOOSOO: ; jsig IIIIII>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_setContentIntent_1__hO ; jsig II>I
+    call f_jm_setContentIntent_1__hO__xPendingIntent ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_build_0 ; jsig I>I

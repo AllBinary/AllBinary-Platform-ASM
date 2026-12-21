@@ -162,10 +162,10 @@ f_AcceptableResponseGenerator__new_0: ; jsig >I
 ; jstr 458b3fc68358dfbecd1d 6 97 99 99 101 112 116
 ; jstr aa768c412713c34033dd 14 82 101 113 117 101 115 116 32 84 121 112 101 58 32
 ; jstr 59d2f7c8987bafba6d42 15 82 101 115 112 111 110 115 101 32 84 121 112 101 58 32
-f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
+f_AcceptableResponseGenerator__m_get_1__pO__xHttpServletRequest: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_CommonStrings__s_getInstance_0 ; jsig >I
@@ -328,7 +328,7 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_compareTo_1__hU ; jsig II>I
+    call f_jm_compareTo_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rcx, 0
     cmp rax, rcx
@@ -411,6 +411,17 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
 .L18:
 .L17:
     mov rax, [rbp-40]
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L1
+.L19:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -421,15 +432,15 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L19:
+.L20:
     test rax, rax
-    jz .L20
+    jz .L21
     mov rax, [g_jexc]
-    mov [rbp-72], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -444,7 +455,7 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     push qword [rbp+24]
     call f_AcceptableResponseGenerator__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -458,23 +469,9 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    mov rax, 0
-    jmp .ret
-.L22:
-.L21:
-    push qword [rbp-72]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -485,7 +482,10 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L23:
-.L20:
+.L22:
+    push qword [rbp-80]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -496,6 +496,17 @@ f_AcceptableResponseGenerator__m_get_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L24:
+.L21:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L25
+    mov rax, 0
+    jmp .ret
+.L25:
     mov rax, 0
     jmp .ret
     xor eax, eax

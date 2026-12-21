@@ -144,7 +144,7 @@ f_DownloadableItemView__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
-f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
+f_DownloadableItemView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 200
@@ -469,7 +469,7 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -494,7 +494,7 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -519,7 +519,7 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -544,7 +544,7 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -569,7 +569,7 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -594,7 +594,7 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     call f_Integer__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -743,10 +743,10 @@ f_DownloadableItemView__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-192]
     push qword [rbp-200]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

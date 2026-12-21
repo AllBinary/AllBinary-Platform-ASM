@@ -192,7 +192,7 @@ f_RTSLayerUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_createWeaponProperties_3__pOII: ; jsig IIII>I
+f_RTSLayerUtil__m_createWeaponProperties_3__pOII__xWeaponProperties_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -301,7 +301,7 @@ f_RTSLayerUtil__m_createWeaponProperties_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_downgrade_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_downgrade_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -406,7 +406,7 @@ f_RTSLayerUtil__m_downgrade_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createWeaponProperties_3__hUII ; jsig IIII>I
+    call f_jm_createWeaponProperties_3__hUII__xWeaponProperties_int_int ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_setWeaponProperties_1__hO ; jsig II>I
@@ -452,7 +452,7 @@ f_RTSLayerUtil__m_downgrade_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_upgrade_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_upgrade_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -557,7 +557,7 @@ f_RTSLayerUtil__m_upgrade_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createWeaponProperties_3__hUII ; jsig IIII>I
+    call f_jm_createWeaponProperties_3__hUII__xWeaponProperties_int_int ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_setWeaponProperties_1__hO ; jsig II>I
@@ -633,7 +633,7 @@ f_RTSLayerUtil__m_getCostExponential_1__pL: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_getWeaponPropertiesCost_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_getWeaponPropertiesCost_1__pO__xWeaponProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -707,7 +707,7 @@ f_RTSLayerUtil__m_getWeaponPropertiesCost_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_getCost_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_getCost_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -845,7 +845,7 @@ f_RTSLayerUtil__m_getCost_1__pO: ; jsig II>I
     ret
 ; jstr e98c84ad89d3de00eee6 12 84 111 116 97 108 32 67 111 115 116 58 32
 ; jstr 0e601bce075dee38f2c6 16 103 101 116 68 111 119 110 103 114 97 100 101 67 111 115 116
-f_RTSLayerUtil__m_getDowngradeCost_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_getDowngradeCost_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -1075,7 +1075,7 @@ f_RTSLayerUtil__m_getDowngradeCost_1__pO: ; jsig II>I
     ret
 ; jstr e98c84ad89d3de00eee6 12 84 111 116 97 108 32 67 111 115 116 58 32
 ; jstr d35b164bb0063f20e1cd 14 103 101 116 85 112 103 114 97 100 101 67 111 115 116
-f_RTSLayerUtil__m_getUpgradeCost_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_getUpgradeCost_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -1292,7 +1292,7 @@ f_RTSLayerUtil__m_getUpgradeCost_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_destroyAndClear_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_destroyAndClear_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1397,7 +1397,7 @@ f_RTSLayerUtil__m_destroyAndClear_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO: ; jsig II>I
+f_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO__xBaseRaceTrackGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1447,7 +1447,7 @@ f_RTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO: ; jsig II>I
     add rsp, 24
     pop rax
     push rax
-    call f_jm_setGeographicMapInterface_1__hA ; jsig II>I
+    call f_jm_setGeographicMapInterface_1__hA__xBasicGeographicMapA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

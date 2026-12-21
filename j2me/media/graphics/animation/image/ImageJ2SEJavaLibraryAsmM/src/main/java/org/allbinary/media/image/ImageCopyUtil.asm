@@ -204,7 +204,7 @@ f_ImageCopyUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
+f_ImageCopyUtil__m_createImageForRotation_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -212,7 +212,7 @@ f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -223,7 +223,7 @@ f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
+f_ImageCopyUtil__m_createImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -273,7 +273,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     call f_ImageCopyUtil__uget_anchor ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_4__hOIII ; jsig IIIII>I
+    call f_jm_drawImage_4__hOIII__xImage_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -317,7 +317,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
+f_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -427,7 +427,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_getBufferedImage_1__hO ; jsig II>I
+    call f_jm_getBufferedImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -447,7 +447,7 @@ f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
     push qword [rbp-48]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_createBufferedImageWithLargerCanvas_3__hOII ; jsig IIII>I
+    call f_jm_createBufferedImageWithLargerCanvas_3__hOII__xBufferedImage_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]

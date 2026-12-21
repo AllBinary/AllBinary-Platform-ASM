@@ -136,7 +136,7 @@ f_InputAutomationServiceConsumer__init_3: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setBundleContext_1__hO ; jsig II>I
+    call f_jm_setBundleContext_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -150,7 +150,7 @@ f_InputAutomationServiceConsumer__init_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_jm_setOsgiServiceVisitorInterface_1__hO ; jsig II>I
+    call f_jm_setOsgiServiceVisitorInterface_1__hO__xOSGIServiceVisitorInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -378,7 +378,7 @@ f_InputAutomationServiceConsumer__m_process_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xOSGIServiceInterface ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -470,7 +470,7 @@ f_InputAutomationServiceConsumer__m_getBundleContext_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationServiceConsumer__m_setBundleContext_1__pO: ; jsig II>I
+f_InputAutomationServiceConsumer__m_setBundleContext_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -532,7 +532,7 @@ f_InputAutomationServiceConsumer__m_getOsgiServiceVisitorInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO: ; jsig II>I
+f_InputAutomationServiceConsumer__m_setOsgiServiceVisitorInterface_1__pO__xOSGIServiceVisitorInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

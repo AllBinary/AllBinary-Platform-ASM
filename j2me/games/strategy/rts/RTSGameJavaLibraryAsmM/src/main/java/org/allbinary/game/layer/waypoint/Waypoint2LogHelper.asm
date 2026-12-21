@@ -142,7 +142,7 @@ f_Waypoint2LogHelper__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_initRange_3__pOII: ; jsig IIII>I
+f_Waypoint2LogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -159,7 +159,7 @@ f_Waypoint2LogHelper__m_initRange_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ: ; jsig IIIIIII>I
+f_Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -182,7 +182,7 @@ f_Waypoint2LogHelper__m_processPossibleTarget_6__pOOOIZZ: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processSetTarget_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2LogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -201,7 +201,7 @@ f_Waypoint2LogHelper__m_processSetTarget_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -220,7 +220,7 @@ f_Waypoint2LogHelper__m_processPossibleTargetCloser_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_setTarget_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2LogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -239,7 +239,7 @@ f_Waypoint2LogHelper__m_setTarget_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_setTargetPath_1__pO: ; jsig II>I
+f_Waypoint2LogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -252,7 +252,7 @@ f_Waypoint2LogHelper__m_setTargetPath_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO: ; jsig III>I
+f_Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -267,7 +267,7 @@ f_Waypoint2LogHelper__m_setTargetPathIgnoreNewPath_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processWaypoint_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2LogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -286,7 +286,7 @@ f_Waypoint2LogHelper__m_processWaypoint_4__pOOOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processWaypointTracked_2__pOO: ; jsig III>I
+f_Waypoint2LogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -301,7 +301,7 @@ f_Waypoint2LogHelper__m_processWaypointTracked_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO: ; jsig III>I
+f_Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -316,7 +316,7 @@ f_Waypoint2LogHelper__m_processWaypointTrackedVisit_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS: ; jsig III>I
+f_Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -331,7 +331,7 @@ f_Waypoint2LogHelper__m_processWaypointTrackedWithoutProgress_2__pOS: ; jsig III
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_wander_1__pO: ; jsig II>I
+f_Waypoint2LogHelper__m_wander_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -344,7 +344,7 @@ f_Waypoint2LogHelper__m_wander_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_targetDestroyed_1__pO: ; jsig II>I
+f_Waypoint2LogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -357,7 +357,7 @@ f_Waypoint2LogHelper__m_targetDestroyed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processTargeting_3__pOII: ; jsig IIII>I
+f_Waypoint2LogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -374,7 +374,7 @@ f_Waypoint2LogHelper__m_processTargeting_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII: ; jsig IIII>I
+f_Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -391,7 +391,7 @@ f_Waypoint2LogHelper__m_processTargetingNonWayPoint_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_removeWaypoint_4__pOOOS: ; jsig IIIII>I
+f_Waypoint2LogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -410,7 +410,7 @@ f_Waypoint2LogHelper__m_removeWaypoint_4__pOOOS: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_removeWaypointList_3__pOOO: ; jsig IIII>I
+f_Waypoint2LogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -427,7 +427,7 @@ f_Waypoint2LogHelper__m_removeWaypointList_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_removeWaypointClear_1__pO: ; jsig II>I
+f_Waypoint2LogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -440,7 +440,7 @@ f_Waypoint2LogHelper__m_removeWaypointClear_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_clearTarget_1__pO: ; jsig II>I
+f_Waypoint2LogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -453,7 +453,7 @@ f_Waypoint2LogHelper__m_clearTarget_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_addWaypointFromUser_2__pOO: ; jsig III>I
+f_Waypoint2LogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -468,7 +468,7 @@ f_Waypoint2LogHelper__m_addWaypointFromUser_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO: ; jsig II>I
+f_Waypoint2LogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

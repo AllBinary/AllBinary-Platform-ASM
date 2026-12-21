@@ -125,7 +125,7 @@ f_InputPersistance__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
+f_InputPersistance__m_loadAll_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -316,7 +316,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     call f_jm_getAt_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -359,7 +359,7 @@ f_InputPersistance__m_loadAll_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputPersistance__m_save_2__pOO: ; jsig III>I
+f_InputPersistance__m_save_2__pOO__xAbeClientInformationInterface_ABHashtable: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96

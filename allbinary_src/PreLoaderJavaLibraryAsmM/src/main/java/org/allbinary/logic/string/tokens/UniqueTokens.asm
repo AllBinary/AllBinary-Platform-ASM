@@ -645,10 +645,10 @@ f_UniqueTokens__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr 910f29381ac9dd248a19 1 45
-f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
+f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
+    sub rsp, 136
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -726,7 +726,7 @@ f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
     push qword [rbp-40]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -886,7 +886,7 @@ f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
     push qword [rbp-80]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_getTokensFromString_2__hSO ; jsig III>I
+    call f_jm_getTokensFromString_2__hSO__xString_BasicArrayListD ; jsig III>I
     add rsp, 24
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1032,6 +1032,17 @@ f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
     jmp .L0
 .L31:
     mov rax, [rbp-16]
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    jmp .L0
+.L32:
+    mov rax, [rbp-128]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1042,30 +1053,19 @@ f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L33
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L32:
-    test rax, rax
-    jz .L33
-    mov rax, [g_jexc]
-    mov [rbp-128], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-128]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L33:
     test rax, rax
     jz .L34
-    mov rax, 0
-    jmp .ret
-.L34:
-.L33:
+    mov rax, [g_jexc]
+    mov [rbp-136], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-136]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1076,6 +1076,17 @@ f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L35:
+.L34:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L36
+    mov rax, 0
+    jmp .ret
+.L36:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1086,7 +1097,7 @@ f_UniqueTokens__m_getWhithoutDashesAndSkipNumberOnlyTokens_1__pO: ; jsig II>I
 f_UniqueTokens__m_numberOnly_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -1103,6 +1114,17 @@ f_UniqueTokens__m_numberOnly_1__pS: ; jsig II>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1113,29 +1135,29 @@ f_UniqueTokens__m_numberOnly_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_NumberFormatException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L4:
+.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, 0
     jmp .ret
-.L5:
+.L6:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1197,7 +1219,7 @@ f_UniqueTokens__m_isSpecialCharacter_1__pS: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_compareTo_1__hO ; jsig II>I
+    call f_jm_compareTo_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rcx, 0
     cmp rax, rcx

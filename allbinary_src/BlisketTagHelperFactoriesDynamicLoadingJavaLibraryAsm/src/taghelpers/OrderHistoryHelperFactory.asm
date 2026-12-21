@@ -183,7 +183,7 @@ f_OrderHistoryHelperFactory__s_getInstance_2__pOO: ; jsig II>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_HelperFactory__s_getInstance_4__hSSOO ; jsig IIII>I
+    call f_HelperFactory__s_getInstance_4__hSSOO__xString_String_HashMap_PageContext ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

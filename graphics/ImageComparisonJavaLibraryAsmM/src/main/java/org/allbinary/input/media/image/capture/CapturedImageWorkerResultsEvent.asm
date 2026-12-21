@@ -82,7 +82,7 @@ f_CapturedImageWorkerResultsEvent__init_3: ; jsig IIII>I
     add rsp, 16
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_jm_setBufferedImage_1__hO ; jsig II>I
+    call f_jm_setBufferedImage_1__hO__xBufferedImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -148,7 +148,7 @@ f_CapturedImageWorkerResultsEvent__m_getBufferedImage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO: ; jsig II>I
+f_CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO__xBufferedImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -213,7 +213,7 @@ f_JOGL11__m_glBindBuffer_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glBufferData_4__pIIOI: ; jsig IIIII>I
+f_JOGL11__m_glBufferData_4__pIIOI__xint_int_Buffer_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -233,7 +233,7 @@ f_JOGL11__m_glBufferData_4__pIIOI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glBufferData_4__hIIOI ; jsig IIIII>I
+    call f_jm_glBufferData_4__hIIOI__xint_int_Buffer_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -252,7 +252,7 @@ f_JOGL11__m_glBufferData_4__pIIOI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glBufferSubData_4__pIIIO: ; jsig IIIII>I
+f_JOGL11__m_glBufferSubData_4__pIIIO__xint_int_int_Buffer: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -272,7 +272,7 @@ f_JOGL11__m_glBufferSubData_4__pIIIO: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glBufferSubData_4__hIIIO ; jsig IIIII>I
+    call f_jm_glBufferSubData_4__hIIIO__xint_int_int_Buffer ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -291,7 +291,7 @@ f_JOGL11__m_glBufferSubData_4__pIIIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glClipPlanef_3__pIAI: ; jsig IIII>I
+f_JOGL11__m_glClipPlanef_3__pIAI__xint_floatA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -308,7 +308,7 @@ f_JOGL11__m_glClipPlanef_3__pIAI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glClipPlanef_3__hIAI ; jsig IIII>I
+    call f_jm_glClipPlanef_3__hIAI__xint_floatA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -327,7 +327,7 @@ f_JOGL11__m_glClipPlanef_3__pIAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glClipPlanef_2__pIO: ; jsig III>I
+f_JOGL11__m_glClipPlanef_2__pIO__xint_FloatBuffer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -341,7 +341,7 @@ f_JOGL11__m_glClipPlanef_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_glClipPlanef_2__hIO ; jsig III>I
+    call f_jm_glClipPlanef_2__hIO__xint_FloatBuffer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -438,7 +438,7 @@ f_JOGL11__m_glColorPointer_4__pIIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glDeleteBuffers_3__pIAI: ; jsig IIII>I
+f_JOGL11__m_glDeleteBuffers_3__pIAI__xint_intA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -455,7 +455,7 @@ f_JOGL11__m_glDeleteBuffers_3__pIAI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glDeleteBuffers_3__hIAI ; jsig IIII>I
+    call f_jm_glDeleteBuffers_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -474,7 +474,7 @@ f_JOGL11__m_glDeleteBuffers_3__pIAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glDeleteBuffers_2__pIO: ; jsig III>I
+f_JOGL11__m_glDeleteBuffers_2__pIO__xint_IntBuffer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -488,7 +488,7 @@ f_JOGL11__m_glDeleteBuffers_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_glDeleteBuffers_2__hIO ; jsig III>I
+    call f_jm_glDeleteBuffers_2__hIO__xint_IntBuffer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -546,7 +546,7 @@ f_JOGL11__m_glDrawElements_4__pIIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGenBuffers_3__pIAI: ; jsig IIII>I
+f_JOGL11__m_glGenBuffers_3__pIAI__xint_intA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -563,7 +563,7 @@ f_JOGL11__m_glGenBuffers_3__pIAI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGenBuffers_3__hIAI ; jsig IIII>I
+    call f_jm_glGenBuffers_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -582,7 +582,7 @@ f_JOGL11__m_glGenBuffers_3__pIAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGenBuffers_2__pIO: ; jsig III>I
+f_JOGL11__m_glGenBuffers_2__pIO__xint_IntBuffer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -596,7 +596,7 @@ f_JOGL11__m_glGenBuffers_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_glGenBuffers_2__hIO ; jsig III>I
+    call f_jm_glGenBuffers_2__hIO__xint_IntBuffer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -615,7 +615,7 @@ f_JOGL11__m_glGenBuffers_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetBufferParameteriv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glGetBufferParameteriv_4__pIIAI__xint_int_intA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -635,7 +635,7 @@ f_JOGL11__m_glGetBufferParameteriv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glGetBufferParameteriv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glGetBufferParameteriv_4__hIIAI__xint_int_intA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -654,7 +654,7 @@ f_JOGL11__m_glGetBufferParameteriv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetBufferParameteriv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glGetBufferParameteriv_3__pIIO__xint_int_IntBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -671,7 +671,7 @@ f_JOGL11__m_glGetBufferParameteriv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetBufferParameteriv_3__hIIO ; jsig IIII>I
+    call f_jm_glGetBufferParameteriv_3__hIIO__xint_int_IntBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -690,7 +690,7 @@ f_JOGL11__m_glGetBufferParameteriv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetClipPlanef_3__pIAI: ; jsig IIII>I
+f_JOGL11__m_glGetClipPlanef_3__pIAI__xint_floatA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -707,7 +707,7 @@ f_JOGL11__m_glGetClipPlanef_3__pIAI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetClipPlanef_3__hIAI ; jsig IIII>I
+    call f_jm_glGetClipPlanef_3__hIAI__xint_floatA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -726,7 +726,7 @@ f_JOGL11__m_glGetClipPlanef_3__pIAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetClipPlanef_2__pIO: ; jsig III>I
+f_JOGL11__m_glGetClipPlanef_2__pIO__xint_FloatBuffer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -740,7 +740,7 @@ f_JOGL11__m_glGetClipPlanef_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_glGetClipPlanef_2__hIO ; jsig III>I
+    call f_jm_glGetClipPlanef_2__hIO__xint_FloatBuffer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -759,7 +759,7 @@ f_JOGL11__m_glGetClipPlanef_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetFloatv_3__pIAI: ; jsig IIII>I
+f_JOGL11__m_glGetFloatv_3__pIAI__xint_floatA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -776,7 +776,7 @@ f_JOGL11__m_glGetFloatv_3__pIAI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetFloatv_3__hIAI ; jsig IIII>I
+    call f_jm_glGetFloatv_3__hIAI__xint_floatA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -795,7 +795,7 @@ f_JOGL11__m_glGetFloatv_3__pIAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetFloatv_2__pIO: ; jsig III>I
+f_JOGL11__m_glGetFloatv_2__pIO__xint_FloatBuffer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -809,7 +809,7 @@ f_JOGL11__m_glGetFloatv_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_glGetFloatv_2__hIO ; jsig III>I
+    call f_jm_glGetFloatv_2__hIO__xint_FloatBuffer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -828,7 +828,7 @@ f_JOGL11__m_glGetFloatv_2__pIO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetLightfv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glGetLightfv_4__pIIAI__xint_int_floatA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -848,7 +848,7 @@ f_JOGL11__m_glGetLightfv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glGetLightfv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glGetLightfv_4__hIIAI__xint_int_floatA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -867,7 +867,7 @@ f_JOGL11__m_glGetLightfv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetLightfv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glGetLightfv_3__pIIO__xint_int_FloatBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -884,7 +884,7 @@ f_JOGL11__m_glGetLightfv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetLightfv_3__hIIO ; jsig IIII>I
+    call f_jm_glGetLightfv_3__hIIO__xint_int_FloatBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -903,7 +903,7 @@ f_JOGL11__m_glGetLightfv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetMaterialfv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glGetMaterialfv_4__pIIAI__xint_int_floatA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -923,7 +923,7 @@ f_JOGL11__m_glGetMaterialfv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glGetMaterialfv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glGetMaterialfv_4__hIIAI__xint_int_floatA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -942,7 +942,7 @@ f_JOGL11__m_glGetMaterialfv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetMaterialfv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glGetMaterialfv_3__pIIO__xint_int_FloatBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -959,7 +959,7 @@ f_JOGL11__m_glGetMaterialfv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetMaterialfv_3__hIIO ; jsig IIII>I
+    call f_jm_glGetMaterialfv_3__hIIO__xint_int_FloatBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -978,7 +978,7 @@ f_JOGL11__m_glGetMaterialfv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetTexEnviv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glGetTexEnviv_4__pIIAI__xint_int_intA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -998,7 +998,7 @@ f_JOGL11__m_glGetTexEnviv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glGetTexEnviv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glGetTexEnviv_4__hIIAI__xint_int_intA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1017,7 +1017,7 @@ f_JOGL11__m_glGetTexEnviv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetTexEnviv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glGetTexEnviv_3__pIIO__xint_int_IntBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1034,7 +1034,7 @@ f_JOGL11__m_glGetTexEnviv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetTexEnviv_3__hIIO ; jsig IIII>I
+    call f_jm_glGetTexEnviv_3__hIIO__xint_int_IntBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1053,7 +1053,7 @@ f_JOGL11__m_glGetTexEnviv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetTexParameterfv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glGetTexParameterfv_4__pIIAI__xint_int_floatA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1073,7 +1073,7 @@ f_JOGL11__m_glGetTexParameterfv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glGetTexParameterfv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glGetTexParameterfv_4__hIIAI__xint_int_floatA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1092,7 +1092,7 @@ f_JOGL11__m_glGetTexParameterfv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetTexParameterfv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glGetTexParameterfv_3__pIIO__xint_int_FloatBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1109,7 +1109,7 @@ f_JOGL11__m_glGetTexParameterfv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetTexParameterfv_3__hIIO ; jsig IIII>I
+    call f_jm_glGetTexParameterfv_3__hIIO__xint_int_FloatBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1128,7 +1128,7 @@ f_JOGL11__m_glGetTexParameterfv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetTexParameteriv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glGetTexParameteriv_4__pIIAI__xint_int_intA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1148,7 +1148,7 @@ f_JOGL11__m_glGetTexParameteriv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glGetTexParameteriv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glGetTexParameteriv_4__hIIAI__xint_int_intA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1167,7 +1167,7 @@ f_JOGL11__m_glGetTexParameteriv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glGetTexParameteriv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glGetTexParameteriv_3__pIIO__xint_int_IntBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1184,7 +1184,7 @@ f_JOGL11__m_glGetTexParameteriv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glGetTexParameteriv_3__hIIO ; jsig IIII>I
+    call f_jm_glGetTexParameteriv_3__hIIO__xint_int_IntBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1335,7 +1335,7 @@ f_JOGL11__m_glPointParameterf_2__pID: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glPointParameterfv_3__pIAI: ; jsig IIII>I
+f_JOGL11__m_glPointParameterfv_3__pIAI__xint_floatA_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1352,7 +1352,7 @@ f_JOGL11__m_glPointParameterfv_3__pIAI: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glPointParameterfv_3__hIAI ; jsig IIII>I
+    call f_jm_glPointParameterfv_3__hIAI__xint_floatA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1371,7 +1371,7 @@ f_JOGL11__m_glPointParameterfv_3__pIAI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glPointParameterfv_2__pIO: ; jsig III>I
+f_JOGL11__m_glPointParameterfv_2__pIO__xint_FloatBuffer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1385,7 +1385,7 @@ f_JOGL11__m_glPointParameterfv_2__pIO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_glPointParameterfv_2__hIO ; jsig III>I
+    call f_jm_glPointParameterfv_2__hIO__xint_FloatBuffer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1479,7 +1479,7 @@ f_JOGL11__m_glTexEnvi_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexEnviv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glTexEnviv_4__pIIAI__xint_int_intA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1499,7 +1499,7 @@ f_JOGL11__m_glTexEnviv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glTexEnviv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glTexEnviv_4__hIIAI__xint_int_intA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1518,7 +1518,7 @@ f_JOGL11__m_glTexEnviv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexEnviv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glTexEnviv_3__pIIO__xint_int_IntBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1535,7 +1535,7 @@ f_JOGL11__m_glTexEnviv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glTexEnviv_3__hIIO ; jsig IIII>I
+    call f_jm_glTexEnviv_3__hIIO__xint_int_IntBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1554,7 +1554,7 @@ f_JOGL11__m_glTexEnviv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexParameterfv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glTexParameterfv_4__pIIAI__xint_int_floatA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1574,7 +1574,7 @@ f_JOGL11__m_glTexParameterfv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glTexParameterfv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glTexParameterfv_4__hIIAI__xint_int_floatA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1593,7 +1593,7 @@ f_JOGL11__m_glTexParameterfv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexParameterfv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glTexParameterfv_3__pIIO__xint_int_FloatBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1610,7 +1610,7 @@ f_JOGL11__m_glTexParameterfv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glTexParameterfv_3__hIIO ; jsig IIII>I
+    call f_jm_glTexParameterfv_3__hIIO__xint_int_FloatBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1665,7 +1665,7 @@ f_JOGL11__m_glTexParameteri_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexParameteriv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glTexParameteriv_4__pIIAI__xint_int_intA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1685,7 +1685,7 @@ f_JOGL11__m_glTexParameteriv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glTexParameteriv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glTexParameteriv_4__hIIAI__xint_int_intA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1704,7 +1704,7 @@ f_JOGL11__m_glTexParameteriv_4__pIIAI: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexParameteriv_3__pIIO: ; jsig IIII>I
+f_JOGL11__m_glTexParameteriv_3__pIIO__xint_int_IntBuffer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1721,7 +1721,7 @@ f_JOGL11__m_glTexParameteriv_3__pIIO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_glTexParameteriv_3__hIIO ; jsig IIII>I
+    call f_jm_glTexParameteriv_3__hIIO__xint_int_IntBuffer ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1740,7 +1740,7 @@ f_JOGL11__m_glTexParameteriv_3__pIIO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_JOGL11__m_glTexParameterxv_4__pIIAI: ; jsig IIIII>I
+f_JOGL11__m_glTexParameterxv_4__pIIAI__xint_int_intA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1760,7 +1760,7 @@ f_JOGL11__m_glTexParameterxv_4__pIIAI: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_glTexParameteriv_4__hIIAI ; jsig IIIII>I
+    call f_jm_glTexParameteriv_4__hIIAI__xint_int_intA_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

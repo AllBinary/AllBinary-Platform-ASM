@@ -74,7 +74,7 @@ f_Item__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setData_1__hO ; jsig II>I
+    call f_jm_setData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -227,7 +227,7 @@ f_Item__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_Item__m_setData_1__pO: ; jsig II>I
+f_Item__m_setData_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -337,7 +337,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Object ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -358,7 +358,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Object ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -379,7 +379,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Object ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -400,7 +400,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Object ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -421,7 +421,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Object ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -442,7 +442,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSU ; jsig III>I
+    call f_jm_put_2__hSU__xString_Object ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -456,7 +456,7 @@ f_Item__m_setData_1__pO: ; jsig II>I
 .L10:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_StreetAddress__new_1 ; jsig I>I
+    call f_StreetAddress__new_d_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_Item__uset_shippingAddress ; jsig II>I
@@ -546,7 +546,7 @@ f_Item__m_setShippingCost_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Item__m_setShippingAddress_1__pO: ; jsig II>I
+f_Item__m_setShippingAddress_1__pO__xStreetAddress: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

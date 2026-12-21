@@ -241,9 +241,6 @@ f_TrueTypeFontUtil__m_saveFontAtlasAsFile_0: ; jsig I>I
     call f_jm_getAbsolutePath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
     call f_CanvasStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_FONT_ATLAS ; jsig I>I
@@ -407,7 +404,7 @@ f_TrueTypeFontUtil__m_saveFontAtlasAsFile_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
+f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO__xGL10_String_int_BasicColor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 176
@@ -561,7 +558,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
 .L4:
     push qword [rbp-120]
     push qword [rbp-88]
-    call f_jm_setTypeface_1__hO ; jsig II>I
+    call f_jm_setTypeface_1__hO__xTypeface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1060,7 +1057,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     jmp .ret
 .L28:
     push qword [rbp-104]
-    call f_AndroidImmutableImage__s_create_1__hO ; jsig I>I
+    call f_AndroidImmutableImage__s_create_1__hO__xBitmap ; jsig I>I
     add rsp, 8
     mov [rbp-176], rax
     mov rax, [g_jexc]
@@ -1079,7 +1076,7 @@ f_TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-176]
-    call f_jm_encapsulate_1__hO ; jsig II>I
+    call f_jm_encapsulate_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_TrueTypeFontUtil__uset_fontImage ; jsig II>I
@@ -1136,7 +1133,7 @@ f_TrueTypeFontUtil__m_getFontWidths_2__pSI: ; jsig III>I
 .L0:
     push qword [rbp-32]
     push qword [rbp-24]
-    call f_jm_setTypeface_1__hO ; jsig II>I
+    call f_jm_setTypeface_1__hO__xTypeface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

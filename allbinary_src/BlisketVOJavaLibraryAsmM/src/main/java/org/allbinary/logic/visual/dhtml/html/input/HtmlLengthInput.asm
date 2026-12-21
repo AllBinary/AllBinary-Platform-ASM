@@ -164,7 +164,7 @@ f_HtmlLengthInput__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_HtmlLengthInput__m_setMaxLength_1__pO: ; jsig II>I
+f_HtmlLengthInput__m_setMaxLength_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -196,7 +196,7 @@ f_HtmlLengthInput__m_setMaxLength_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jr_alen ; jsig I>I
+    call f_HtmlLengthInput__uget_length ; jsig I>I
     add rsp, 8
     push rax
     call f_HtmlLengthInput__u_addAttribute_2__hSI ; jsig III>I
@@ -218,7 +218,7 @@ f_HtmlLengthInput__m_setMaxLength_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HtmlLengthInput__m_setSize_1__pO: ; jsig II>I
+f_HtmlLengthInput__m_setSize_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

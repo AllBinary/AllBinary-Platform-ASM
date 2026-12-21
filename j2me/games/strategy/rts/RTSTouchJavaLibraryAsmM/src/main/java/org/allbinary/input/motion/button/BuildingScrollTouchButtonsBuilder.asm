@@ -122,7 +122,7 @@ f_BuildingScrollTouchButtonsBuilder__new_0: ; jsig >I
 f_BuildingScrollTouchButtonsBuilder__m_getList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
 .L1:
     push qword [rbp+16]
     call f_BuildingScrollTouchButtonsBuilder__uget_logUtil ; jsig I>I
@@ -295,6 +295,17 @@ f_BuildingScrollTouchButtonsBuilder__m_getList_0: ; jsig I>I
     jmp .L0
 .L10:
     mov rax, [rbp-8]
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -305,15 +316,15 @@ f_BuildingScrollTouchButtonsBuilder__m_getList_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_BuildingScrollTouchButtonsBuilder__uget_logUtil ; jsig I>I
@@ -334,25 +345,9 @@ f_BuildingScrollTouchButtonsBuilder__m_getList_0: ; jsig I>I
     call f_jgetf_CONSTRUCTOR ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jm_getImmutableInstance_0 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -363,6 +358,22 @@ f_BuildingScrollTouchButtonsBuilder__m_getList_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
+    call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jm_getImmutableInstance_0 ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

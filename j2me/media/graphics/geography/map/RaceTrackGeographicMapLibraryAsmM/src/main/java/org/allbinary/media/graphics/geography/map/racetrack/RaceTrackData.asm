@@ -311,7 +311,7 @@ f_RaceTrackData__new_7: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackData__m_setMapArray_1__pA: ; jsig II>I
+f_RaceTrackData__m_setMapArray_1__pA__xintAA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -342,7 +342,7 @@ f_RaceTrackData__m_getMapArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA: ; jsig II>I
+f_RaceTrackData__m_setCellTypeIdToGeographicMapCellTypeArray_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -449,7 +449,7 @@ f_RaceTrackData__m_getOverPassGeographicMapCellPositionArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA: ; jsig II>I
+f_RaceTrackData__m_setOverPassGeographicMapCellPositionArray_1__pA__xCellPositionA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -480,7 +480,7 @@ f_RaceTrackData__m_getTileSetImage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackData__m_setTileSetImage_1__pO: ; jsig II>I
+f_RaceTrackData__m_setTileSetImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -511,7 +511,7 @@ f_RaceTrackData__m_getMiniTileSetImage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackData__m_setMiniTileSetImage_1__pO: ; jsig II>I
+f_RaceTrackData__m_setMiniTileSetImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -590,7 +590,7 @@ f_RaceTrackData__m_setMiniCellHeight_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackData__m_setId_1__pO: ; jsig II>I
+f_RaceTrackData__m_setId_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

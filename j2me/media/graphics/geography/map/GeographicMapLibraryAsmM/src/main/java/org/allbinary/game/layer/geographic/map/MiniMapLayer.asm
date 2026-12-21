@@ -325,7 +325,7 @@ f_MiniMapLayer__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MiniMapLayer__m_onEvent_1__pO: ; jsig II>I
+f_MiniMapLayer__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -356,7 +356,7 @@ f_MiniMapLayer__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO: ; jsig II>I
+f_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -463,7 +463,7 @@ f_MiniMapLayer__m_onRemoveGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
+f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO__xGeographicMapCellPositionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -586,7 +586,7 @@ f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     call f_jm_getGeographicMapCellPosition_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstance_1__hU ; jsig II>I
+    call f_jm_getInstance_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -738,7 +738,7 @@ f_MiniMapLayer__m_onGeographicMapCellPositionEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MiniMapLayer__m_paintDots_1__pO: ; jsig II>I
+f_MiniMapLayer__m_paintDots_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -917,7 +917,7 @@ f_MiniMapLayer__m_paintDots_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MiniMapLayer__m_paint_1__pO: ; jsig II>I
+f_MiniMapLayer__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

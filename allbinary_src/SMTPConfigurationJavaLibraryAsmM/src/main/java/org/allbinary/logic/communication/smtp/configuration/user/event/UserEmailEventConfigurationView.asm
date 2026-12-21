@@ -103,7 +103,7 @@ f_UserEmailEventConfigurationView__init_1: ; jsig II>I
     call f_UserEmailEventConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -135,7 +135,7 @@ f_UserEmailEventConfigurationView__init_1: ; jsig II>I
     call f_UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -169,7 +169,7 @@ f_UserEmailEventConfigurationView__init_1: ; jsig II>I
     call f_UserEmailEventConfiguration__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setUserEmailEventConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -243,7 +243,7 @@ f_UserEmailEventConfigurationView__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setUserEmailEventConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setUserEmailEventConfigurationInterface_1__hO__xUserEmailEventConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -293,7 +293,7 @@ f_UserEmailEventConfigurationView__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEmailEventConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+f_UserEmailEventConfigurationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -334,7 +334,7 @@ f_UserEmailEventConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     call f_UserEmailEventConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -370,7 +370,7 @@ f_UserEmailEventConfigurationView__m_getUserEmailEventConfigurationInterface_0: 
     mov rsp, rbp
     pop rbp
     ret
-f_UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO: ; jsig II>I
+f_UserEmailEventConfigurationView__m_setUserEmailEventConfigurationInterface_1__pO__xUserEmailEventConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

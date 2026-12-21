@@ -176,7 +176,7 @@ f_ImageCache__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCache__m_addListener_1__pO: ; jsig II>I
+f_ImageCache__m_addListener_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -190,7 +190,7 @@ f_ImageCache__m_addListener_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 1d069fa4ad1336941d4f 20 117 110 97 98 108 101 32 116 111 32 102 105 110 100 32 107 101 121 58 32
-f_ImageCache__m_getIndex_1__pO: ; jsig II>I
+f_ImageCache__m_getIndex_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -292,7 +292,7 @@ f_ImageCache__m_getIndex_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -543,7 +543,7 @@ f_ImageCache__m_get_3__pSII: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -567,7 +567,7 @@ f_ImageCache__m_get_3__pSII: ; jsig IIII>I
     ret
 ; jstr 76750ffbe532dd4685d0 32 69 120 99 101 112 116 105 111 110 58 32 84 114 121 105 110 103 32 65 103 97 105 110 32 65 102 116 101 114 32 71 67
 ; jstr 4ee0cde53ce6d175344e 13 73 110 112 117 116 83 116 114 101 97 109 58 32
-f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
+f_ImageCache__m_getWithKey_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -587,7 +587,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
 .L0:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_getResourceId_1__hO ; jsig II>I
+    call f_jm_getResourceId_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -602,7 +602,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_getImage_1__hO ; jsig II>I
+    call f_jm_getImage_1__hO__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -630,7 +630,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     jz .L3
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_getResourceAsStream_1__hO ; jsig II>I
+    call f_jm_getResourceAsStream_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -672,7 +672,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_createImageFromInputStream_2__hOO ; jsig III>I
+    call f_jm_createImageFromInputStream_2__hOO__xAny_InputStream ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -750,7 +750,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-40]
-    call f_jm_toString_1__hO ; jsig II>I
+    call f_jm_toString_1__hO__xInputStream ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -853,7 +853,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_createImageFromInputStream_2__hOO ; jsig III>I
+    call f_jm_createImageFromInputStream_2__hOO__xAny_InputStream ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -896,7 +896,7 @@ f_ImageCache__m_getWithKey_1__pO: ; jsig II>I
     push rax
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xInteger_Image ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

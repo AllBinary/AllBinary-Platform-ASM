@@ -45,7 +45,7 @@ f_AndroidTitleProgressBar__initFields: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_ShowTitleProgressBarRunnable__new_2 ; jsig II>I
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidTitleProgressBar__uset_showTitleProgressBarRunnable ; jsig II>I
@@ -63,7 +63,7 @@ f_AndroidTitleProgressBar__initFields: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_DismissTitleProgressBarRunnable__new_2 ; jsig II>I
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable ; jsig II>I
@@ -81,7 +81,7 @@ f_AndroidTitleProgressBar__initFields: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_TitleProgressBarPortionSetProgressRunnable__new_2 ; jsig II>I
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable ; jsig II>I
@@ -99,7 +99,7 @@ f_AndroidTitleProgressBar__initFields: ; jsig I>I
     push qword [rbp+16]
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_TitleProgressBarSetProgressRunnable__new_2 ; jsig II>I
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable ; jsig II>I
@@ -219,7 +219,7 @@ f_AndroidTitleProgressBar__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__m_init_1__pO: ; jsig II>I
+f_AndroidTitleProgressBar__m_init_1__pO__xProgressActivityInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -882,7 +882,7 @@ f_AndroidTitleProgressBar__m_waitUntilDisplayed_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__m_paint_1__pO: ; jsig II>I
+f_AndroidTitleProgressBar__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -895,13 +895,13 @@ f_AndroidTitleProgressBar__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass TitleProgressBarSetProgressRunnable extends ProgressCanvas implements Runnable
-; jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
-; jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
-f_TitleProgressBarSetProgressRunnable__clinit: ; jsig >I
+; jclass AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable extends Object implements Runnable
+; jfield AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+; jouter AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_TitleProgressBarSetProgressRunnable__sinit]
+    mov rax, [g_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit]
     mov rcx, 0
     cmp rax, rcx
     setne al
@@ -911,8 +911,8 @@ f_TitleProgressBarSetProgressRunnable__clinit: ; jsig >I
     mov rax, 0
     jmp .ret
 .L0:
-    mov qword [g_TitleProgressBarSetProgressRunnable__sinit], 1
-    call f_ProgressCanvas__clinit ; jsig >I
+    mov qword [g_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit], 1
+    call f_Object__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -920,7 +920,7 @@ f_TitleProgressBarSetProgressRunnable__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TitleProgressBarSetProgressRunnable__initFields: ; jsig I>I
+f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     mov rax, 0
@@ -930,14 +930,18 @@ f_TitleProgressBarSetProgressRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__init_1: ; jsig II>I
+f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_ProgressCanvas__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_Object__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -949,12 +953,12 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidTitleProgressBar__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidTitleProgressBar__uset_androidTitleProgressBar ; jsig II>I
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uset_androidTitleProgressBar ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -963,20 +967,21 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__new_1: ; jsig I>I
+f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidTitleProgressBar__clinit ; jsig >I
-    push jcid_AndroidTitleProgressBar
-    push jsize_AndroidTitleProgressBar
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__clinit ; jsig >I
+    push jcid_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable
+    push jsize_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -994,7 +999,7 @@ f_AndroidTitleProgressBar__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
+f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1024,7 +1029,7 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
 .L1:
 .L3:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getValue_0 ; jsig I>I
@@ -1043,7 +1048,7 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     jmp .L2
 .L4:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_progressActivity ; jsig I>I
@@ -1121,13 +1126,13 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass TitleProgressBarPortionSetProgressRunnable extends ProgressCanvas implements Runnable
-; jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
-; jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
-f_TitleProgressBarPortionSetProgressRunnable__clinit: ; jsig >I
+; jclass AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable extends Object implements Runnable
+; jfield AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+; jouter AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_TitleProgressBarPortionSetProgressRunnable__sinit]
+    mov rax, [g_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit]
     mov rcx, 0
     cmp rax, rcx
     setne al
@@ -1137,8 +1142,8 @@ f_TitleProgressBarPortionSetProgressRunnable__clinit: ; jsig >I
     mov rax, 0
     jmp .ret
 .L0:
-    mov qword [g_TitleProgressBarPortionSetProgressRunnable__sinit], 1
-    call f_ProgressCanvas__clinit ; jsig >I
+    mov qword [g_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit], 1
+    call f_Object__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1146,7 +1151,7 @@ f_TitleProgressBarPortionSetProgressRunnable__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TitleProgressBarPortionSetProgressRunnable__initFields: ; jsig I>I
+f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     mov rax, 0
@@ -1156,14 +1161,18 @@ f_TitleProgressBarPortionSetProgressRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__init_1: ; jsig II>I
+f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_ProgressCanvas__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_Object__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1175,12 +1184,12 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidTitleProgressBar__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidTitleProgressBar__uset_androidTitleProgressBar ; jsig II>I
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uset_androidTitleProgressBar ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1189,20 +1198,21 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__new_1: ; jsig I>I
+f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidTitleProgressBar__clinit ; jsig >I
-    push jcid_AndroidTitleProgressBar
-    push jsize_AndroidTitleProgressBar
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__clinit ; jsig >I
+    push jcid_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable
+    push jsize_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1220,7 +1230,7 @@ f_AndroidTitleProgressBar__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
+f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1250,21 +1260,21 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
 .L1:
 .L3:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getMaxValue_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_portion ; jsig I>I
@@ -1301,7 +1311,7 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     jmp .L2
 .L4:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_progressActivity ; jsig I>I
@@ -1379,13 +1389,13 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass ShowTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-; jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
-; jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
-f_ShowTitleProgressBarRunnable__clinit: ; jsig >I
+; jclass AndroidTitleProgressBar_ShowTitleProgressBarRunnable extends Object implements Runnable
+; jfield AndroidTitleProgressBar_ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+; jouter AndroidTitleProgressBar_ShowTitleProgressBarRunnable AndroidTitleProgressBar
+f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_ShowTitleProgressBarRunnable__sinit]
+    mov rax, [g_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit]
     mov rcx, 0
     cmp rax, rcx
     setne al
@@ -1395,8 +1405,8 @@ f_ShowTitleProgressBarRunnable__clinit: ; jsig >I
     mov rax, 0
     jmp .ret
 .L0:
-    mov qword [g_ShowTitleProgressBarRunnable__sinit], 1
-    call f_ProgressCanvas__clinit ; jsig >I
+    mov qword [g_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit], 1
+    call f_Object__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1404,7 +1414,7 @@ f_ShowTitleProgressBarRunnable__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ShowTitleProgressBarRunnable__initFields: ; jsig I>I
+f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     mov rax, 0
@@ -1414,14 +1424,18 @@ f_ShowTitleProgressBarRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__init_1: ; jsig II>I
+f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_ProgressCanvas__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_Object__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1433,12 +1447,12 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidTitleProgressBar__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidTitleProgressBar__uset_androidTitleProgressBar ; jsig II>I
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uset_androidTitleProgressBar ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1447,20 +1461,21 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__new_1: ; jsig I>I
+f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidTitleProgressBar__clinit ; jsig >I
-    push jcid_AndroidTitleProgressBar
-    push jsize_AndroidTitleProgressBar
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__clinit ; jsig >I
+    push jcid_AndroidTitleProgressBar_ShowTitleProgressBarRunnable
+    push jsize_AndroidTitleProgressBar_ShowTitleProgressBarRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1478,7 +1493,7 @@ f_AndroidTitleProgressBar__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
+f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1508,7 +1523,7 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
 .L1:
 .L3:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getMaxValue_0 ; jsig I>I
@@ -1527,7 +1542,7 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     jmp .L2
 .L4:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_progressActivity ; jsig I>I
@@ -1606,13 +1621,13 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass DismissTitleProgressBarRunnable extends ProgressCanvas implements Runnable
-; jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
-; jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
-f_DismissTitleProgressBarRunnable__clinit: ; jsig >I
+; jclass AndroidTitleProgressBar_DismissTitleProgressBarRunnable extends Object implements Runnable
+; jfield AndroidTitleProgressBar_DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+; jouter AndroidTitleProgressBar_DismissTitleProgressBarRunnable AndroidTitleProgressBar
+f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_DismissTitleProgressBarRunnable__sinit]
+    mov rax, [g_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit]
     mov rcx, 0
     cmp rax, rcx
     setne al
@@ -1622,8 +1637,8 @@ f_DismissTitleProgressBarRunnable__clinit: ; jsig >I
     mov rax, 0
     jmp .ret
 .L0:
-    mov qword [g_DismissTitleProgressBarRunnable__sinit], 1
-    call f_ProgressCanvas__clinit ; jsig >I
+    mov qword [g_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit], 1
+    call f_Object__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1631,7 +1646,7 @@ f_DismissTitleProgressBarRunnable__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DismissTitleProgressBarRunnable__initFields: ; jsig I>I
+f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     mov rax, 0
@@ -1641,14 +1656,18 @@ f_DismissTitleProgressBarRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__init_1: ; jsig II>I
+f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_ProgressCanvas__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_Object__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1660,12 +1679,12 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidTitleProgressBar__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidTitleProgressBar__uset_androidTitleProgressBar ; jsig II>I
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uset_androidTitleProgressBar ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1674,20 +1693,21 @@ f_AndroidTitleProgressBar__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__new_1: ; jsig I>I
+f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidTitleProgressBar__clinit ; jsig >I
-    push jcid_AndroidTitleProgressBar
-    push jsize_AndroidTitleProgressBar
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__clinit ; jsig >I
+    push jcid_AndroidTitleProgressBar_DismissTitleProgressBarRunnable
+    push jsize_AndroidTitleProgressBar_DismissTitleProgressBarRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1705,7 +1725,7 @@ f_AndroidTitleProgressBar__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
+f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1735,7 +1755,7 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
 .L1:
 .L3:
     push qword [rbp+16]
-    call f_AndroidTitleProgressBar__uget_androidTitleProgressBar ; jsig I>I
+    call f_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__uget_androidTitleProgressBar ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_progressActivity ; jsig I>I
@@ -1814,9 +1834,9 @@ f_AndroidTitleProgressBar__m_run_0: ; jsig I>I
     ret
 section .data
 g_AndroidTitleProgressBar__sinit: dq 0
-g_TitleProgressBarSetProgressRunnable__sinit: dq 0
-g_TitleProgressBarPortionSetProgressRunnable__sinit: dq 0
-g_ShowTitleProgressBarRunnable__sinit: dq 0
-g_DismissTitleProgressBarRunnable__sinit: dq 0
+g_AndroidTitleProgressBar_TitleProgressBarSetProgressRunnable__sinit: dq 0
+g_AndroidTitleProgressBar_TitleProgressBarPortionSetProgressRunnable__sinit: dq 0
+g_AndroidTitleProgressBar_ShowTitleProgressBarRunnable__sinit: dq 0
+g_AndroidTitleProgressBar_DismissTitleProgressBarRunnable__sinit: dq 0
 section .text
 

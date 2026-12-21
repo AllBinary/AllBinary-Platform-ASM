@@ -165,7 +165,7 @@ f_GeographicMapCellPositionTracking__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO: ; jsig II>I
+f_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -220,7 +220,7 @@ f_GeographicMapCellPositionTracking__m_getCurrentOverCellType_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPositionTracking__m_updateStart_2__pOO: ; jsig III>I
+f_GeographicMapCellPositionTracking__m_updateStart_2__pOO__xAllBinaryGameCanvasInterface_AllBinaryLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

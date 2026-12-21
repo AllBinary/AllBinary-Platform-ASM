@@ -258,7 +258,7 @@ f_Cpu__m_init_1__pS: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_init_2__hOS ; jsig III>I
+    call f_jm_init_2__hOS__xLineNumberReader_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -380,7 +380,7 @@ f_Cpu__m_init_1__pS: ; jsig II>I
     pop rbp
     ret
 ; jstr f29cf8677178230df407 30 67 112 117 32 70 105 108 101 32 66 97 115 105 99 65 114 114 97 121 76 105 115 116 32 83 105 122 101 58 32
-f_Cpu__m_init_2__pOS: ; jsig III>I
+f_Cpu__m_init_2__pOS__xLineNumberReader_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -453,7 +453,7 @@ f_Cpu__m_init_2__pOS: ; jsig III>I
     call f_AbFile__s_createAbFile_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_search_2__hSU ; jsig III>I
+    call f_jm_search_2__hSU__xString_AbFile ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1190,7 +1190,7 @@ f_Cpu__m_getCacheSize_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Cpu__m_compareTo_1__pO: ; jsig II>I
+f_Cpu__m_compareTo_1__pO__xCpuInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1205,7 +1205,7 @@ f_Cpu__m_compareTo_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_Cpu__m_compareTo_1__pO: ; jsig II>I
+f_Cpu__m_compareTo_1__pO__xHardwareComponentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1280,10 +1280,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getProcessor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1332,10 +1329,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getVendorId_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1384,10 +1378,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getCpuFamily_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1436,10 +1427,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getModel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1488,10 +1476,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getModelName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1540,10 +1525,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getStepping_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1592,10 +1574,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getCpuSpeed_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1644,10 +1623,7 @@ f_Cpu__m_toString_0: ; jsig I>I
     call f_jm_getCacheSize_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

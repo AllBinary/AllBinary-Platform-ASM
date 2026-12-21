@@ -186,7 +186,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_NewWorkAreaJDialog_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -220,7 +220,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -243,7 +243,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_JLabel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -266,7 +266,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_JLabel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -289,7 +289,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_JLabel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -331,7 +331,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_JLabel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -373,7 +373,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     call f_JLabel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -408,7 +408,7 @@ f_NewWorkAreaJDialog__init_4: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJButton ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -643,7 +643,7 @@ f_NewWorkAreaJDialog__m_disposeNewDialog_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -659,7 +659,7 @@ f_NewWorkAreaJDialog__m_disposeNewDialog_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xWorkAreaJPanelInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -740,7 +740,7 @@ f_NewWorkAreaJDialog__m_initComponents_0: ; jsig I>I
     call f_NewWorkAreaJDialog_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_NewWorkAreaJDialog__u_addWindowListener_1__hO ; jsig II>I
+    call f_NewWorkAreaJDialog__u_addWindowListener_1__hO__xWindowAdapter ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -772,7 +772,7 @@ f_NewWorkAreaJDialog__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NewWorkAreaJDialog__m_closeDialog_1__pO: ; jsig II>I
+f_NewWorkAreaJDialog__m_closeDialog_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -954,7 +954,7 @@ f_NewWorkAreaJDialog_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NewWorkAreaJDialog_1__m_actionPerformed_1__pO: ; jsig II>I
+f_NewWorkAreaJDialog_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1079,7 +1079,7 @@ f_NewWorkAreaJDialog_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NewWorkAreaJDialog_2__m_windowClosing_1__pO: ; jsig II>I
+f_NewWorkAreaJDialog_2__m_windowClosing_1__pO__xAwtWindowEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1087,7 +1087,7 @@ f_NewWorkAreaJDialog_2__m_windowClosing_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_NewWorkAreaJDialog_2__u_closeDialog_1__hU ; jsig II>I
+    call f_NewWorkAreaJDialog_2__u_closeDialog_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

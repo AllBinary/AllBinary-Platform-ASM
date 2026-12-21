@@ -142,7 +142,7 @@ f_CollidableUnitBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableUnitBehavior__m_collideNone_2__pOO: ; jsig III>I
+f_CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -206,7 +206,7 @@ f_CollidableUnitBehavior__m_collideNone_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr af57223e36cdc7bfce5b 5 69 114 114 111 114
-f_CollidableUnitBehavior__m_steer_2__pOO: ; jsig III>I
+f_CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -340,7 +340,7 @@ f_CollidableUnitBehavior__m_steer_2__pOO: ; jsig III>I
     call f_jm_getInstanceForKey_2__hOU ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -383,7 +383,7 @@ f_CollidableUnitBehavior__m_steer_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableUnitBehavior__m_chase_2__pOO: ; jsig III>I
+f_CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -507,7 +507,7 @@ f_CollidableUnitBehavior__m_chase_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableUnitBehavior__m_collideUnit_2__pOO: ; jsig III>I
+f_CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -1326,10 +1326,10 @@ f_SimpleSteeringVisitor__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_SimpleSteeringVisitor__m_visit_1__pO: ; jsig II>I
+f_SimpleSteeringVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_LogUtil__s_getInstance_0 ; jsig >I
@@ -1422,18 +1422,51 @@ f_SimpleSteeringVisitor__m_visit_1__pO: ; jsig II>I
     push rax
     call f_jgetf_NULL_OBJECT ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L1
+.L8:
+    mov rax, [rbp-48]
     jmp .ret
 .L6:
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_TRUE ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L1
+.L9:
+    mov rax, [rbp-56]
     jmp .ret
 .L3:
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_NULL_OBJECT ; jsig I>I
     add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L1
+.L10:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -1444,30 +1477,30 @@ f_SimpleSteeringVisitor__m_visit_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L11:
     test rax, rax
-    jz .L9
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L13
     mov rax, 0
     jmp .ret
-.L10:
+.L13:
     push qword [rbp-16]
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
@@ -1477,7 +1510,7 @@ f_SimpleSteeringVisitor__m_visit_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1486,26 +1519,26 @@ f_SimpleSteeringVisitor__m_visit_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L14
     mov rax, 0
     jmp .ret
-.L11:
+.L14:
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_NULL_OBJECT ; jsig I>I
     add rsp, 8
     jmp .ret
-.L9:
+.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L15
     mov rax, 0
     jmp .ret
-.L12:
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

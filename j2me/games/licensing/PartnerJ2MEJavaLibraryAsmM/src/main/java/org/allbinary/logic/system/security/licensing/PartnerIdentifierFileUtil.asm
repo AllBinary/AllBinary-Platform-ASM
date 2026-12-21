@@ -180,7 +180,7 @@ f_PartnerIdentifierFileUtil__s_getInstance_0: ; jsig >I
 f_PartnerIdentifierFileUtil__m_get_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 72
 .L1:
     call f_ResourceUtil__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
@@ -303,6 +303,17 @@ f_PartnerIdentifierFileUtil__m_get_0: ; jsig I>I
     jmp .L0
 .L10:
     mov rax, [rbp-48]
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -313,44 +324,18 @@ f_PartnerIdentifierFileUtil__m_get_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
-    test rax, rax
-    jz .L12
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L12:
     test rax, rax
     jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp+16]
-    call f_PartnerIdentifierFileUtil__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    push qword [rbp-64]
-    call f_jgetf_GET ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-64], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -361,12 +346,22 @@ f_PartnerIdentifierFileUtil__m_get_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L14:
-    call f_StringUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_NULL_STRING ; jsig I>I
+    push qword [rbp+16]
+    call f_PartnerIdentifierFileUtil__uget_logUtil ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L12:
+    push rax
+    push qword [rbp-72]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    push qword [rbp-72]
+    call f_jgetf_GET ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -377,6 +372,22 @@ f_PartnerIdentifierFileUtil__m_get_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L15:
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_NULL_STRING ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax

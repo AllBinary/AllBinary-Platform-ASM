@@ -229,7 +229,7 @@ f_BasicEmailInfo__m_getEmailServerConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO: ; jsig II>I
+f_BasicEmailInfo__m_setEmailServerConfigurationInterface_1__pO__xEmailServerConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -325,10 +325,7 @@ f_BasicEmailInfo__m_toString_0: ; jsig I>I
     call f_jm_getSubject_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -363,10 +360,7 @@ f_BasicEmailInfo__m_toString_0: ; jsig I>I
     call f_jm_getTextBody_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

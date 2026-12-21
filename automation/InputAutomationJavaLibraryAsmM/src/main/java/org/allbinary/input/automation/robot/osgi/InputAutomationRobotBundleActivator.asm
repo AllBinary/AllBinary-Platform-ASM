@@ -172,8 +172,7 @@ f_InputAutomationRobotBundleActivator__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 0ffed60da496064db624 36 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 83 101 114 118 105 99 101 73 110 116 101 114 102 97 99 101
-f_InputAutomationRobotBundleActivator__m_registerAsService_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_registerAsService_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -184,9 +183,8 @@ f_InputAutomationRobotBundleActivator__m_registerAsService_1__pO: ; jsig II>I
     call f_InputAutomationRobotBundleActivator__u_getServiceFactory_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_0ffed60da496064db624 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationRobotServiceInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -211,21 +209,18 @@ f_InputAutomationRobotBundleActivator__m_registerAsService_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 9c1e1a6562b80b7cd08c 34 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 67 104 97 110 103 101 76 105 115 116 101 110 101 114
 ; jstr 34634decd1a9b62ea302 31 78 111 32 83 101 114 118 105 99 101 32 70 111 114 32 83 101 114 118 105 99 101 82 101 102 101 114 101 110 99 101
 ; jstr ac14788457979a8aced0 21 78 111 32 83 101 114 118 105 99 101 82 101 102 101 114 101 110 99 101 58 32
-; jstr 9c1e1a6562b80b7cd08c 34 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 67 104 97 110 103 101 76 105 115 116 101 110 101 114
 ; jstr b5acd8e7069ecff92f84 37 103 101 116 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 82 111 98 111 116 67 104 97 110 103 101 76 105 115 116 101 110 101 114
-f_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_jlit_9c1e1a6562b80b7cd08c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationRobotChangeListener
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -256,7 +251,7 @@ f_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1
     jz .L1
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getService_1__hO ; jsig II>I
+    call f_jm_getService_1__hO__xServiceReference ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -313,9 +308,8 @@ f_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_9c1e1a6562b80b7cd08c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationRobotChangeListener
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -354,7 +348,7 @@ f_InputAutomationRobotBundleActivator__m_getInputAutomationRobotChangeListener_1
     ret
 ; jstr 88f8a73fff5adfbd6cef 9 97 100 100 82 111 98 111 116 115
 ; jstr 50cd1bddc3a704b61812 10 97 100 100 77 111 100 117 108 101 115
-f_InputAutomationRobotBundleActivator__m_addRobots_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_addRobots_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -391,7 +385,7 @@ f_InputAutomationRobotBundleActivator__m_addRobots_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getInputAutomationRobotChangeListener_1__hO ; jsig II>I
+    call f_jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -474,7 +468,7 @@ f_InputAutomationRobotBundleActivator__m_addRobots_1__pO: ; jsig II>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_onAdd_1__hO ; jsig II>I
+    call f_jm_onAdd_1__hO__xInputAutomationRobotChangeEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -565,7 +559,7 @@ f_InputAutomationRobotBundleActivator__m_addRobots_1__pO: ; jsig II>I
     ret
 ; jstr 451716f4e48eafaf9614 12 114 101 109 111 118 101 82 111 98 111 116 115
 ; jstr 451716f4e48eafaf9614 12 114 101 109 111 118 101 82 111 98 111 116 115
-f_InputAutomationRobotBundleActivator__m_removeRobots_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_removeRobots_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -602,7 +596,7 @@ f_InputAutomationRobotBundleActivator__m_removeRobots_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getInputAutomationRobotChangeListener_1__hO ; jsig II>I
+    call f_jm_getInputAutomationRobotChangeListener_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -685,7 +679,7 @@ f_InputAutomationRobotBundleActivator__m_removeRobots_1__pO: ; jsig II>I
 .L9:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_onRemove_1__hO ; jsig II>I
+    call f_jm_onRemove_1__hO__xInputAutomationRobotChangeEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -774,7 +768,7 @@ f_InputAutomationRobotBundleActivator__m_removeRobots_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationRobotBundleActivator__m_start_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_start_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -813,7 +807,7 @@ f_InputAutomationRobotBundleActivator__m_start_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_addRobots_1__hO ; jsig II>I
+    call f_jm_addRobots_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -827,7 +821,7 @@ f_InputAutomationRobotBundleActivator__m_start_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_registerAsService_1__hO ; jsig II>I
+    call f_jm_registerAsService_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -847,7 +841,7 @@ f_InputAutomationRobotBundleActivator__m_start_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr c08517d2de686fb9960d 4 83 116 111 112
-f_InputAutomationRobotBundleActivator__m_stop_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_stop_1__pO__xBundleContext: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -884,7 +878,7 @@ f_InputAutomationRobotBundleActivator__m_stop_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_removeRobots_1__hO ; jsig II>I
+    call f_jm_removeRobots_1__hO__xBundleContext ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -917,7 +911,7 @@ f_InputAutomationRobotBundleActivator__m_getServiceFactory_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_setServiceFactory_1__pO__xServiceFactory: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -948,7 +942,7 @@ f_InputAutomationRobotBundleActivator__m_getInputRobotInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA: ; jsig II>I
+f_InputAutomationRobotBundleActivator__m_setInputRobotInterface_1__pA__xInputRobotInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

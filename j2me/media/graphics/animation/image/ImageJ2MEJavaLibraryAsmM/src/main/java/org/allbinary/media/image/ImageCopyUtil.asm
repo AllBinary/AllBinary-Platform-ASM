@@ -253,7 +253,7 @@ f_ImageCopyUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
+f_ImageCopyUtil__m_createImageForRotation_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -272,7 +272,7 @@ f_ImageCopyUtil__m_createImageForRotation_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
+f_ImageCopyUtil__m_createImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -421,7 +421,7 @@ f_ImageCopyUtil__m_createImage_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageCopyUtil__m_createImageScale_3__pODZ: ; jsig IIII>I
+f_ImageCopyUtil__m_createImageScale_3__pODZ__xImage_float_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72

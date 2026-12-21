@@ -103,7 +103,7 @@ f_MidletActivityBase__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_onGameFeatureChange_1__pO: ; jsig II>I
+f_MidletActivityBase__m_onGameFeatureChange_1__pO__xGameFeatureEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -116,7 +116,7 @@ f_MidletActivityBase__m_onGameFeatureChange_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_onEvent_1__pO: ; jsig II>I
+f_MidletActivityBase__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -129,7 +129,7 @@ f_MidletActivityBase__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_onGameInitialized_1__pO: ; jsig II>I
+f_MidletActivityBase__m_onGameInitialized_1__pO__xGameInitializedEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -157,7 +157,7 @@ f_MidletActivityBase__m_onSetProgress_2__pIS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_onDismissProgress_1__pA: ; jsig II>I
+f_MidletActivityBase__m_onDismissProgress_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -170,7 +170,7 @@ f_MidletActivityBase__m_onDismissProgress_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_onShowProgress_2__pZA: ; jsig III>I
+f_MidletActivityBase__m_onShowProgress_2__pZA__xboolean_intA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -233,7 +233,7 @@ f_MidletActivityBase__m_getView_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_setKeyInputView_1__pO: ; jsig II>I
+f_MidletActivityBase__m_setKeyInputView_1__pO__xView: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -246,7 +246,7 @@ f_MidletActivityBase__m_setKeyInputView_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MidletActivityBase__m_onGenericMotionEvent_1__pO: ; jsig II>I
+f_MidletActivityBase__m_onGenericMotionEvent_1__pO__xMotionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

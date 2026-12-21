@@ -406,7 +406,7 @@ f_SelectedRTSLayersPlayerGameInput__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -440,7 +440,7 @@ f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -460,7 +460,7 @@ f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -480,7 +480,7 @@ f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -499,7 +499,7 @@ f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig
     mov rsp, rbp
     pop rbp
     ret
-f_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO: ; jsig II>I
+f_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -654,7 +654,7 @@ f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
     push rax
     call f_UpgradeSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -730,7 +730,7 @@ f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
     push rax
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -898,7 +898,7 @@ f_SelectedRTSLayersPlayerGameInput__m_downgrade_0: ; jsig I>I
     push rax
     call f_DowngradeSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1172,7 +1172,7 @@ f_SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO: ; jsig II>I
+f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1400,7 +1400,7 @@ f_SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO: ; jsig II>I
+f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1520,7 +1520,7 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO: ; jsig II>I
 ; jstr b70a916c95ca6fba5486 19 115 101 116 83 101 108 101 99 116 101 100 82 84 83 76 97 121 101 114
 ; jstr 81a08d2b3af1b538309a 13 80 114 101 115 101 108 101 99 116 101 100 58 32
 ; jstr b70a916c95ca6fba5486 19 115 101 116 83 101 108 101 99 116 101 100 82 84 83 76 97 121 101 114
-f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO: ; jsig II>I
+f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

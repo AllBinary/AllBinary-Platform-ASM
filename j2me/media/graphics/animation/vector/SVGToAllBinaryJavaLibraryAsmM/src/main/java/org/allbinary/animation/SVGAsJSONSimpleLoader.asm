@@ -502,7 +502,7 @@ f_SVGAsJSONSimpleLoader__s_getInstance_0: ; jsig >I
 f_SVGAsJSONSimpleLoader__m_load_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 96
+    sub rsp, 104
     mov rax, [rbp+16]
     mov [rbp-8], rax
     mov rax, [rbp-8]
@@ -522,7 +522,7 @@ f_SVGAsJSONSimpleLoader__m_load_1__pS: ; jsig II>I
 .L0:
 .L2:
     push qword [rbp-8]
-    call f_JSONObject__new_1 ; jsig I>I
+    call f_JSONObject__new_c_1 ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -816,6 +816,17 @@ f_SVGAsJSONSimpleLoader__m_load_1__pS: ; jsig II>I
     push qword [rbp-40]
     call f_jm_toPoints_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    jmp .L1
+.L26:
+    mov rax, [rbp-96]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -826,21 +837,21 @@ f_SVGAsJSONSimpleLoader__m_load_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     push jcid_JSONException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L26:
+.L27:
     test rax, rax
-    jz .L27
+    jz .L28
     mov rax, [g_jexc]
-    mov [rbp-96], rax
+    mov [rbp-104], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_SVGAsJSONSimpleLoader__uget_ERROR_PARSE_SVG_JSON ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-96]
+    push qword [rbp-104]
     call f_IllegalArgumentException__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -852,21 +863,21 @@ f_SVGAsJSONSimpleLoader__m_load_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L29
     mov rax, 0
     jmp .ret
+.L29:
 .L28:
-.L27:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L30
     mov rax, 0
     jmp .ret
-.L29:
+.L30:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -874,7 +885,7 @@ f_SVGAsJSONSimpleLoader__m_load_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO: ; jsig IIII>I
+f_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO__xBasicArrayList_Any_ShapeType: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -951,7 +962,7 @@ f_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO: ; jsig IIII>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_addShape_3__hOUO ; jsig IIII>I
+    call f_jm_addShape_3__hOUO__xBasicArrayList_Any_ShapeType ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1000,7 +1011,7 @@ f_SVGAsJSONSimpleLoader__m_addShapes_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addShape_3__pOOO: ; jsig IIII>I
+f_SVGAsJSONSimpleLoader__m_addShape_3__pOOO__xBasicArrayList_Any_ShapeType: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1123,7 +1134,7 @@ f_SVGAsJSONSimpleLoader__m_addShape_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addLine_2__pOO: ; jsig III>I
+f_SVGAsJSONSimpleLoader__m_addLine_2__pOO__xBasicArrayList_JSONObject: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1216,7 +1227,7 @@ f_SVGAsJSONSimpleLoader__m_addLine_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addCircle_2__pOO: ; jsig III>I
+f_SVGAsJSONSimpleLoader__m_addCircle_2__pOO__xBasicArrayList_JSONObject: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -1473,7 +1484,7 @@ f_SVGAsJSONSimpleLoader__m_addCircle_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO: ; jsig III>I
+f_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO__xBasicArrayList_JSONObject: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1690,7 +1701,7 @@ f_SVGAsJSONSimpleLoader__m_addRectangle_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addPoint_3__pOII: ; jsig IIII>I
+f_SVGAsJSONSimpleLoader__m_addPoint_3__pOII__xBasicArrayList_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1721,7 +1732,7 @@ f_SVGAsJSONSimpleLoader__m_addPoint_3__pOII: ; jsig IIII>I
     add rsp, 24
     pop rax
     push rax
-    call f_jm_add_1__hA ; jsig II>I
+    call f_jm_add_1__hA__xintA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1740,7 +1751,7 @@ f_SVGAsJSONSimpleLoader__m_addPoint_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_addSeparator_1__pO: ; jsig II>I
+f_SVGAsJSONSimpleLoader__m_addSeparator_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1779,7 +1790,7 @@ f_SVGAsJSONSimpleLoader__m_addSeparator_1__pO: ; jsig II>I
     add rsp, 24
     pop rax
     push rax
-    call f_jm_add_1__hA ; jsig II>I
+    call f_jm_add_1__hA__xintA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1798,7 +1809,7 @@ f_SVGAsJSONSimpleLoader__m_addSeparator_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_readInt_2__pOS: ; jsig III>I
+f_SVGAsJSONSimpleLoader__m_readInt_2__pOS__xJSONObject_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1868,10 +1879,10 @@ f_SVGAsJSONSimpleLoader__m_readInt_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_readInt_3__pOSI: ; jsig IIII>I
+f_SVGAsJSONSimpleLoader__m_readInt_3__pOSI__xJSONObject_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -1907,6 +1918,17 @@ f_SVGAsJSONSimpleLoader__m_readInt_3__pOSI: ; jsig IIII>I
     push qword [rbp-16]
     call f_jm_toInt_2__hOS__xAny_String ; jsig III>I
     add rsp, 24
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-40]
     jmp .ret
 .L2:
     jmp .L0
@@ -1918,30 +1940,19 @@ f_SVGAsJSONSimpleLoader__m_readInt_3__pOSI: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
-    test rax, rax
-    jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-40]
-    call f_jm_printStackTrace_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L5:
     test rax, rax
     jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
+    mov rax, [g_jexc]
+    mov [rbp-48], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-48]
+    call f_jm_printStackTrace_0 ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1952,6 +1963,17 @@ f_SVGAsJSONSimpleLoader__m_readInt_3__pOSI: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L7:
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
     mov rax, [rbp-24]
     jmp .ret
     mov rax, 0
@@ -1961,7 +1983,7 @@ f_SVGAsJSONSimpleLoader__m_readInt_3__pOSI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_toInt_2__pOS: ; jsig III>I
+f_SVGAsJSONSimpleLoader__m_toInt_2__pOS__xAny_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2045,7 +2067,7 @@ f_SVGAsJSONSimpleLoader__m_toInt_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_asObject_2__pOS: ; jsig III>I
+f_SVGAsJSONSimpleLoader__m_asObject_2__pOS__xAny_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2098,7 +2120,7 @@ f_SVGAsJSONSimpleLoader__m_asObject_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_SVGAsJSONSimpleLoader__m_toPoints_1__pO: ; jsig II>I
+f_SVGAsJSONSimpleLoader__m_toPoints_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

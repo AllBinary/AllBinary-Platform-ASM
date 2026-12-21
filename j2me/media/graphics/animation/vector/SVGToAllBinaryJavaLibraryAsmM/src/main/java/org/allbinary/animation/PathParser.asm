@@ -555,7 +555,7 @@ f_PathParser__s_tokenize_1__pS: ; jsig I>I
 .L35:
     push qword [rbp-16]
     push qword [rbp-56]
-    call f_jm_toArrayType_1__hA ; jsig II>I
+    call f_jm_toArrayType_1__hA__xStringA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1411,7 +1411,7 @@ f_PathParser__s_parsePath_4__pSAAI: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-48]
     push qword [rbp-32]
-    call f_jm_flattenCubicBezier_12__hIIIIIIIIAAAI ; jsig IIIIIIIIIIIII>I
+    call f_jm_flattenCubicBezier_12__hIIIIIIIIAAAI__xint_int_int_int_int_int_int_int_intA_intA_intA_int ; jsig IIIIIIIIIIIII>I
     add rsp, 104
     mov rax, [g_jexc]
     mov rcx, 0

@@ -247,7 +247,7 @@ f_StreamUtil__m_get_3__pOOA__xInputStream_OutputStream_byteA: ; jsig IIII>I
 f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -275,6 +275,17 @@ f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: 
     push qword [rbp-32]
     call f_jm_toByteArray_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -285,17 +296,17 @@ f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -304,13 +315,13 @@ f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, 0
     jmp .ret
+.L6:
 .L5:
-.L4:
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+40]
     push qword [rbp-32]
@@ -322,30 +333,30 @@ f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, 0
     jmp .ret
-.L6:
+.L7:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     sete al
     movzx eax, al
     test rax, rax
-    jz .L7
-    mov rax, [rbp-48]
+    jz .L8
+    mov rax, [rbp-56]
     mov [g_jexc], rax
-.L7:
+.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
-.L8:
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -356,7 +367,7 @@ f_StreamUtil__m_getByteArray_3__pOOA__xInputStream_ByteArrayOutputStream_byteA: 
 f_StreamUtil__m_close_1__pO__xCloseable: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -384,6 +395,17 @@ f_StreamUtil__m_close_1__pO__xCloseable: ; jsig II>I
 .L3:
 .L2:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -394,44 +416,18 @@ f_StreamUtil__m_close_1__pO__xCloseable: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
-    test rax, rax
-    jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L5:
     test rax, rax
     jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp+24]
-    call f_StreamUtil__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    push qword [rbp-24]
-    call f_jgetf_CLOSE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-24], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -442,9 +438,22 @@ f_StreamUtil__m_close_1__pO__xCloseable: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L7:
-    mov rax, 0
-    jmp .ret
-.L5:
+    push qword [rbp+24]
+    call f_StreamUtil__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp-32]
+    call f_jgetf_CLOSE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -455,6 +464,19 @@ f_StreamUtil__m_close_1__pO__xCloseable: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L8:
+    mov rax, 0
+    jmp .ret
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax

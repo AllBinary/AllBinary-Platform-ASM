@@ -842,7 +842,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1030,7 +1030,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1070,7 +1070,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1095,7 +1095,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1117,7 +1117,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1136,35 +1136,35 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_blueJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_greenJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_redJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_colorRangeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -1188,7 +1188,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1220,7 +1220,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     push 58
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_add_5__hUOUII ; jsig IIIIII>I
+    call f_jm_add_5__hIOUII ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp-8]
@@ -1236,7 +1236,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1254,7 +1254,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_minBlueJTextField ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUO ; jsig III>I
+    call f_jm_add_2__hIO__xint_JTextField ; jsig III>I
     add rsp, 24
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1272,7 +1272,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_minGreenJTextField ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUO ; jsig III>I
+    call f_jm_add_2__hIO__xint_JTextField ; jsig III>I
     add rsp, 24
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1304,7 +1304,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     push 42
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_add_5__hUOUII ; jsig IIIIII>I
+    call f_jm_add_5__hIOUII ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1322,7 +1322,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUO ; jsig III>I
+    call f_jm_add_2__hIO__xint_JButton ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -1357,7 +1357,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1388,7 +1388,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1406,7 +1406,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_maxRedJTextField ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUO ; jsig III>I
+    call f_jm_add_2__hIO__xint_JTextField ; jsig III>I
     add rsp, 24
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1442,14 +1442,14 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_maxBlueJTextField ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJTextField ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1485,7 +1485,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jm_add_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -1508,7 +1508,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1540,7 +1540,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     push 61
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_add_5__hUOUII ; jsig IIIIII>I
+    call f_jm_add_5__hIOUII ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -1571,7 +1571,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 25
@@ -1580,7 +1580,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jm_add_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -1614,7 +1614,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1625,7 +1625,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -1661,21 +1661,21 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_minJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_colorRangeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_maxJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hU ; jsig II>I
@@ -1707,14 +1707,14 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_redJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1844,14 +1844,14 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_greenJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1981,14 +1981,14 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageToolJFrame__uget_blueJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2102,7 +2102,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_org__sget_jdesktop ; jsig >I
@@ -2139,7 +2139,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     push qword [rbp+16]
     call f_WindowConstants__sget_EXIT_ON_CLOSE ; jsig >I
     push rax
-    call f_ImageToolJFrame__u_setDefaultCloseOperation_1__hU ; jsig II>I
+    call f_ImageToolJFrame__u_setDefaultCloseOperation_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2160,7 +2160,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2181,7 +2181,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2242,7 +2242,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2283,7 +2283,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2364,7 +2364,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2405,7 +2405,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2466,7 +2466,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2527,7 +2527,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_7__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2588,7 +2588,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_8__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2649,7 +2649,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_9__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2710,7 +2710,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_10__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2771,7 +2771,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_11__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2832,7 +2832,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_12__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2893,7 +2893,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_13__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2954,7 +2954,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     call f_ImageToolJFrame_14__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3044,7 +3044,7 @@ f_ImageToolJFrame__m_initComponents_0: ; jsig I>I
     pop rbp
     ret
 ; jstr aac9f114f126097ba1ce 40 99 114 101 97 116 101 83 116 114 105 112 73 109 97 103 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -3087,7 +3087,7 @@ f_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImageUnifierJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3186,7 +3186,7 @@ f_ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO: ; jsig II>I
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 7614efd67b2f3e0597c9 24 111 107 74 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 7614efd67b2f3e0597c9 24 111 107 74 66 117 116 116 111 110 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_okJButtonActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_okJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -3267,7 +3267,7 @@ f_ImageToolJFrame__m_okJButtonActionPerformed_1__pO: ; jsig II>I
     call f_ImageAnalysisResultsJPanel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xImageAnalysisResultsJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3379,7 +3379,7 @@ f_ImageToolJFrame__m_okJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_processingJMenuActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_processingJMenuActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3395,7 +3395,7 @@ f_ImageToolJFrame__m_processingJMenuActionPerformed_1__pO: ; jsig II>I
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 8132cb0d2469213658da 33 111 112 101 110 73 109 97 103 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 8132cb0d2469213658da 33 111 112 101 110 73 109 97 103 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3516,7 +3516,7 @@ f_ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO: ; jsig II>I
 ; jstr ffa9ee3828a1071e7fcf 7 111 110 70 105 108 101 115
 ; jstr 2fb13e0e5f9682edd2d7 21 85 110 97 98 108 101 32 116 111 32 114 101 97 100 32 102 105 108 101 58 32
 ; jstr ffa9ee3828a1071e7fcf 7 111 110 70 105 108 101 115
-f_ImageToolJFrame__m_onFiles_1__pA: ; jsig II>I
+f_ImageToolJFrame__m_onFiles_1__pA__xFileA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -3572,7 +3572,7 @@ f_ImageToolJFrame__m_onFiles_1__pA: ; jsig II>I
     call f_ImageToolJFrame_15__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Arrays__s_sort_2__hAO ; jsig II>I
+    call f_Arrays__s_sort_2__hAO__xFileA_Comparator ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3680,9 +3680,6 @@ f_ImageToolJFrame__m_onFiles_1__pA: ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getPath_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -3842,7 +3839,7 @@ f_ImageToolJFrame__m_onFiles_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_fileJMenuActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_fileJMenuActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3858,7 +3855,7 @@ f_ImageToolJFrame__m_fileJMenuActionPerformed_1__pO: ; jsig II>I
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 48472f76a9f1618d0844 31 97 110 97 108 121 122 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 48472f76a9f1618d0844 31 97 110 97 108 121 122 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3977,7 +3974,7 @@ f_ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO: ; jsig II>I
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 80278e32346d38adefd0 46 103 101 110 101 114 97 116 101 82 111 116 97 116 105 111 110 83 112 114 105 116 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 80278e32346d38adefd0 46 103 101 110 101 114 97 116 101 82 111 116 97 116 105 111 110 83 112 114 105 116 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4046,7 +4043,7 @@ f_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO: ; jsi
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRotationSpriteImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4145,7 +4142,7 @@ f_ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO: ; jsi
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 80278e32346d38adefd0 46 103 101 110 101 114 97 116 101 82 111 116 97 116 105 111 110 83 112 114 105 116 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 196d14136de8c4d399e8 39 103 101 110 101 114 97 116 101 82 111 116 97 116 105 111 110 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4214,7 +4211,7 @@ f_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO: ; jsig
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xSpriteSplitterImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4313,7 +4310,7 @@ f_ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO: ; jsig
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 80278e32346d38adefd0 46 103 101 110 101 114 97 116 101 82 111 116 97 116 105 111 110 83 112 114 105 116 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 196d14136de8c4d399e8 39 103 101 110 101 114 97 116 101 82 111 116 97 116 105 111 110 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4382,7 +4379,7 @@ f_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xRotationImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4480,7 +4477,7 @@ f_ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO: ; jsig II>I
     ret
 ; jstr 25e85fedc777e4706e5d 35 115 99 97 108 101 73 109 97 103 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 25e85fedc777e4706e5d 35 115 99 97 108 101 73 109 97 103 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4551,7 +4548,7 @@ f_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xResizeImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4649,7 +4646,7 @@ f_ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO: ; jsig II>I
     ret
 ; jstr ec9b25e4a369cf9d66c3 35 99 114 101 97 116 101 73 99 111 110 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 25e85fedc777e4706e5d 35 115 99 97 108 101 73 109 97 103 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4720,7 +4717,7 @@ f_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCreateIconImagesJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4818,7 +4815,7 @@ f_ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO: ; jsig II>I
     ret
 ; jstr a00025acfcd7fc6e2f6f 36 99 97 110 118 97 115 73 109 97 103 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 25e85fedc777e4706e5d 35 115 99 97 108 101 73 109 97 103 101 115 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -4889,7 +4886,7 @@ f_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xCanvasImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4988,7 +4985,7 @@ f_ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO: ; jsig II>I
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 586df65f6932c26a2d22 44 103 101 110 101 114 97 116 101 77 105 114 114 111 114 83 112 114 105 116 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 586df65f6932c26a2d22 44 103 101 110 101 114 97 116 101 77 105 114 114 111 114 83 112 114 105 116 101 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5057,7 +5054,7 @@ f_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO: ; jsig I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMirrorSpriteImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5156,7 +5153,7 @@ f_ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO: ; jsig I
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 96fe63a211d454675763 38 103 101 110 101 114 97 116 101 77 105 114 114 111 114 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
 ; jstr 96fe63a211d454675763 38 103 101 110 101 114 97 116 101 77 105 114 114 111 114 74 77 101 110 117 73 116 101 109 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5225,7 +5222,7 @@ f_ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMirrorImageJPanel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5516,7 +5513,7 @@ f_ImageToolJFrame__m_getMaxBlueJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_setMaxBlueJTextField_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_setMaxBlueJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5550,7 +5547,7 @@ f_ImageToolJFrame__m_getMaxGreenJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_setMaxGreenJTextField_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_setMaxGreenJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5584,7 +5581,7 @@ f_ImageToolJFrame__m_getMaxRedJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_setMaxRedJTextField_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_setMaxRedJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5618,7 +5615,7 @@ f_ImageToolJFrame__m_getMinBlueJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_setMinBlueJTextField_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_setMinBlueJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5652,7 +5649,7 @@ f_ImageToolJFrame__m_getMinGreenJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_setMinGreenJTextField_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_setMinGreenJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5686,7 +5683,7 @@ f_ImageToolJFrame__m_getMinRedJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame__m_setMinRedJTextField_1__pO: ; jsig II>I
+f_ImageToolJFrame__m_setMinRedJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5775,7 +5772,7 @@ f_ImageToolJFrame_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_1__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5783,7 +5780,7 @@ f_ImageToolJFrame_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5871,7 +5868,7 @@ f_ImageToolJFrame_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_2__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5879,7 +5876,7 @@ f_ImageToolJFrame_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5967,7 +5964,7 @@ f_ImageToolJFrame_3__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_3__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5975,7 +5972,7 @@ f_ImageToolJFrame_3__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6063,7 +6060,7 @@ f_ImageToolJFrame_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_4__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6071,7 +6068,7 @@ f_ImageToolJFrame_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6159,7 +6156,7 @@ f_ImageToolJFrame_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_5__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6167,7 +6164,7 @@ f_ImageToolJFrame_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6255,7 +6252,7 @@ f_ImageToolJFrame_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_6__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_6__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6263,7 +6260,7 @@ f_ImageToolJFrame_6__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6351,7 +6348,7 @@ f_ImageToolJFrame_7__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_7__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_7__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6359,7 +6356,7 @@ f_ImageToolJFrame_7__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6447,7 +6444,7 @@ f_ImageToolJFrame_8__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_8__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6455,7 +6452,7 @@ f_ImageToolJFrame_8__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6543,7 +6540,7 @@ f_ImageToolJFrame_9__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_9__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_9__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6551,7 +6548,7 @@ f_ImageToolJFrame_9__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6639,7 +6636,7 @@ f_ImageToolJFrame_10__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_10__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_10__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6647,7 +6644,7 @@ f_ImageToolJFrame_10__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6735,7 +6732,7 @@ f_ImageToolJFrame_11__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_11__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_11__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6743,7 +6740,7 @@ f_ImageToolJFrame_11__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6831,7 +6828,7 @@ f_ImageToolJFrame_12__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_12__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_12__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6839,7 +6836,7 @@ f_ImageToolJFrame_12__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -6927,7 +6924,7 @@ f_ImageToolJFrame_13__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_13__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_13__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -6935,7 +6932,7 @@ f_ImageToolJFrame_13__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7023,7 +7020,7 @@ f_ImageToolJFrame_14__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_14__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageToolJFrame_14__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -7031,7 +7028,7 @@ f_ImageToolJFrame_14__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU ; jsig II>I
+    call f_ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -7119,10 +7116,10 @@ f_ImageToolJFrame_15__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageToolJFrame_15__m_compare_2__pOO: ; jsig III>I
+f_ImageToolJFrame_15__m_compare_2__pOO__xFile_File: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -7169,6 +7166,18 @@ f_ImageToolJFrame_15__m_compare_2__pOO: ; jsig III>I
     push rax
     call f_ji ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    mov rax, 0
+    jmp .ret
+.L2:
+    mov rax, [rbp-40]
     jmp .ret
     mov rax, 0
     jmp .ret
@@ -7180,7 +7189,7 @@ f_ImageToolJFrame_15__m_compare_2__pOO: ; jsig III>I
 f_ImageToolJFrame_15__m_extractIndexNumberIfAnyFromFileName_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+16]
     mov [rbp-8], rax
     mov rax, 0
@@ -7279,6 +7288,18 @@ f_ImageToolJFrame_15__m_extractIndexNumberIfAnyFromFileName_1__pS: ; jsig II>I
     jmp .ret
 .L8:
     mov rax, [rbp-16]
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
+    mov rax, [rbp-56]
     jmp .ret
     mov rax, 0
     jmp .ret

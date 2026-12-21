@@ -131,7 +131,7 @@ f_HttpFilePermissions__init_1: ; jsig II>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     push rax
     call f_HttpFilePermissions__uset_file ; jsig II>I

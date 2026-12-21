@@ -153,7 +153,7 @@ f_NullRTSLayer__m_getName_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRTSLayer__m_processInput_1__pO: ; jsig II>I
+f_NullRTSLayer__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -252,7 +252,7 @@ f_NullRTSLayer__m_getCurrentScrollSelectionForm_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO: ; jsig II>I
+f_NullRTSLayer__m_setCurrentScrollSelectionForm_1__pO__xScrollSelectionForm: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -327,7 +327,7 @@ f_NullRTSLayer__m_getPlayerGameInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRTSLayer__m_onEvent_1__pO: ; jsig II>I
+f_NullRTSLayer__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -354,7 +354,7 @@ f_NullRTSLayer__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRTSLayer__m_onDestroyed_1__pO: ; jsig II>I
+f_NullRTSLayer__m_onDestroyed_1__pO__xDestroyedEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -381,7 +381,7 @@ f_NullRTSLayer__m_onDestroyed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRTSLayer__m_processTick_1__pO: ; jsig II>I
+f_NullRTSLayer__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -444,7 +444,7 @@ f_NullRTSLayer__m_getRTSFormInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRTSLayer__m_add_1__pO: ; jsig II>I
+f_NullRTSLayer__m_add_1__pO__xSound: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

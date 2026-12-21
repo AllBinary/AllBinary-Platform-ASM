@@ -190,7 +190,7 @@ f_CompositeRTSFormInput__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -307,7 +307,7 @@ f_CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeRTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
+f_CompositeRTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -474,7 +474,7 @@ f_CompositeRTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     pop rbp
     ret
 ; jstr 81f0ba434535525dcc6d 3 32 62 32
-f_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -682,7 +682,7 @@ f_CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeRTSFormInput__m_processSticky_4__pOOOO: ; jsig IIIII>I
+f_CompositeRTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -716,7 +716,7 @@ f_CompositeRTSFormInput__m_processSticky_4__pOOOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -859,7 +859,7 @@ f_CompositeRTSFormInput__m_getSelectedStickyItem_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CompositeRTSFormInput__m_setSelectedStickyItem_1__pO: ; jsig II>I
+f_CompositeRTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

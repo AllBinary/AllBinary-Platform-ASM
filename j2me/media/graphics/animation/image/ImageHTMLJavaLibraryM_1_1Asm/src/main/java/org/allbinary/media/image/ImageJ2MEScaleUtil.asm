@@ -159,7 +159,7 @@ f_ImageJ2MEScaleUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
+f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII__xImageA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -257,7 +257,7 @@ f_ImageJ2MEScaleUtil__m_scaleArray_3__pAII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
+f_ImageJ2MEScaleUtil__m_scale_3__pOII__xImage_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -345,7 +345,7 @@ f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
 .L5:
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_getCanvasSurface_1__hO ; jsig II>I
+    call f_jm_getCanvasSurface_1__hO__xCanvasImage ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -380,7 +380,7 @@ f_ImageJ2MEScaleUtil__m_scale_3__pOII: ; jsig IIII>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawImage_9__hOIIIIIIII ; jsig IIIIIIIIII>I
+    call f_jm_drawImage_9__hOIIIIIIII__xImage_int_int_int_int_int_int_int_int ; jsig IIIIIIIIII>I
     add rsp, 80
     mov rax, [g_jexc]
     mov rcx, 0

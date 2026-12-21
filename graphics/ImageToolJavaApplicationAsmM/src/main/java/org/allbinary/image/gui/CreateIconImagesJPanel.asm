@@ -85,6 +85,7 @@ f_CreateIconImagesJPanel__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
+    mov qword [rbp-16], 0
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp+24]
@@ -123,6 +124,15 @@ f_CreateIconImagesJPanel__init_1: ; jsig II>I
     push 101
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-16]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-16], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -287,6 +297,11 @@ f_CreateIconImagesJPanel__init_1: ; jsig II>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-16]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret
@@ -361,7 +376,7 @@ f_CreateIconImagesJPanel__m_getImageProcessorInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CreateIconImagesJPanel__m_setImageProcessorInput_1__pO: ; jsig II>I
+f_CreateIconImagesJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -427,7 +442,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
     call f_CreateIconImagesJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -455,7 +470,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
 .L3:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -474,7 +489,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -485,7 +500,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
     call f_CreateIconImagesJPanel__uget_aboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -517,7 +532,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -531,7 +546,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
     call f_CreateIconImagesJPanel__uget_aboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push 286
@@ -562,7 +577,7 @@ f_CreateIconImagesJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO: ; jsig II>I
+f_CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -875,7 +890,7 @@ f_CreateIconImagesJPanel_1__m_run_0: ; jsig I>I
     push qword [rbp-88]
     push qword [rbp-96]
     push 1
-    call f_jm_createBufferedImage3_4__hUIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage3_4__hUIIZ__xBufferedImageA_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     mov [rbp-120], rax
     mov rax, [g_jexc]
@@ -1321,7 +1336,7 @@ f_CreateIconImagesJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CreateIconImagesJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
+f_CreateIconImagesJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1329,7 +1344,7 @@ f_CreateIconImagesJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU ; jsig II>I
+    call f_CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

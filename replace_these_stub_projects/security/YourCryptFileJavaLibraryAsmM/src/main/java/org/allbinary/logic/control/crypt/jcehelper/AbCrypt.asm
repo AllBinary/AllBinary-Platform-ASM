@@ -111,7 +111,7 @@ f_AbCrypt__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbCrypt__m_encrypt_1__pA: ; jsig II>I
+f_AbCrypt__m_encrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -126,7 +126,7 @@ f_AbCrypt__m_encrypt_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbCrypt__m_decrypt_1__pA: ; jsig II>I
+f_AbCrypt__m_decrypt_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -141,7 +141,7 @@ f_AbCrypt__m_decrypt_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbCrypt__m_mutilate_1__pA: ; jsig II>I
+f_AbCrypt__m_mutilate_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

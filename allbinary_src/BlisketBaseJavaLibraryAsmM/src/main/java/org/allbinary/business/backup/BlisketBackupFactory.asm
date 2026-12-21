@@ -231,7 +231,7 @@ f_BlisketBackupFactory__m_getFileBasicArrayList_1__pS: ; jsig II>I
     jmp .ret
 .L0:
     push qword [rbp-16]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -250,7 +250,7 @@ f_BlisketBackupFactory__m_getFileBasicArrayList_1__pS: ; jsig II>I
     push rax
     push qword [rbp-24]
     push 1
-    call f_jm_search_2__hOZ ; jsig III>I
+    call f_jm_search_2__hOZ__xAbFile_boolean ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0
@@ -399,7 +399,7 @@ f_BlisketBackupFactory__m_backup_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_backup_2__hOS ; jsig III>I
+    call f_jm_backup_2__hOS__xBasicArrayList_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -905,7 +905,7 @@ f_BlisketBackupFactory__m_backupViews_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_backup_2__hOS ; jsig III>I
+    call f_jm_backup_2__hOS__xBasicArrayList_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1429,7 +1429,7 @@ f_BlisketBackupFactory__m_backupResources_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_backup_2__hOS ; jsig III>I
+    call f_jm_backup_2__hOS__xBasicArrayList_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1833,7 +1833,7 @@ f_BlisketBackupFactory__m_backupJsps_0: ; jsig I>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_backup_2__hOS ; jsig III>I
+    call f_jm_backup_2__hOS__xBasicArrayList_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1918,7 +1918,7 @@ f_BlisketBackupFactory__m_backupJsps_0: ; jsig I>I
 ; jstr c5326f9ed21921b5d9da 23 67 114 101 97 116 101 100 32 66 97 99 107 117 112 32 90 105 112 32 70 105 108 101
 ; jstr 7c746476ba822f2404d1 8 98 97 99 107 117 112 40 41
 ; jstr 7c746476ba822f2404d1 8 98 97 99 107 117 112 40 41
-f_BlisketBackupFactory__m_backup_2__pOS: ; jsig III>I
+f_BlisketBackupFactory__m_backup_2__pOS__xBasicArrayList_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2051,7 +2051,7 @@ f_BlisketBackupFactory__m_backup_2__pOS: ; jsig III>I
     push rax
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_create_2__hSO ; jsig III>I
+    call f_jm_create_2__hSO__xString_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

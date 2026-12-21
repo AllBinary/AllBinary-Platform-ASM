@@ -278,7 +278,7 @@ f_StoreThemeCategory__init_b_4: ; jsig IIIII>I
 .L1:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_addThemes_1__hO ; jsig II>I
+    call f_jm_addThemes_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -385,7 +385,7 @@ f_StoreThemeCategory__init_5: ; jsig IIIIII>I
 .L1:
     push qword [rbp+56]
     push qword [rbp-16]
-    call f_jm_addThemes_1__hO ; jsig II>I
+    call f_jm_addThemes_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -453,7 +453,7 @@ f_StoreThemeCategory__m_getTransformInfoInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreThemeCategory__m_addThemes_1__pO: ; jsig II>I
+f_StoreThemeCategory__m_addThemes_1__pO__xNode: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -571,10 +571,10 @@ f_StoreThemeCategory__m_addThemes_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_ThemeValidation__new_2 ; jsig II>I
+    call f_ThemeValidation__new_b_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xThemeValidation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -605,7 +605,7 @@ f_StoreThemeCategory__m_addThemes_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StoreThemeCategory__m_addTheme_1__pO: ; jsig II>I
+f_StoreThemeCategory__m_addTheme_1__pO__xThemeValidation: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -616,7 +616,7 @@ f_StoreThemeCategory__m_addTheme_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xThemeValidation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

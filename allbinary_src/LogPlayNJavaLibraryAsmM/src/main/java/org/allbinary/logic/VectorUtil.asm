@@ -142,7 +142,7 @@ f_VectorUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorUtil__m_getSize_1__pO: ; jsig II>I
+f_VectorUtil__m_getSize_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -161,7 +161,7 @@ f_VectorUtil__m_getSize_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_VectorUtil__m_elementAt_2__pOI: ; jsig III>I
+f_VectorUtil__m_elementAt_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

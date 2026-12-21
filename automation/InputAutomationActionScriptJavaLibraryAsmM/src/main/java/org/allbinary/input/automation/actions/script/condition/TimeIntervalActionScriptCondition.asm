@@ -232,7 +232,7 @@ f_TimeIntervalActionScriptCondition__init_1: ; jsig II>I
     test rax, rax
     jz .L9
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -252,7 +252,7 @@ f_TimeIntervalActionScriptCondition__init_1: ; jsig II>I
     call f_TimeDelayHelper__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setTimeDelayHelper_1__hO ; jsig II>I
+    call f_jm_setTimeDelayHelper_1__hO__xTimeDelayHelper ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -397,7 +397,7 @@ f_TimeIntervalActionScriptCondition__init_0: ; jsig I>I
     call f_TimeDelayHelper__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setTimeDelayHelper_1__hO ; jsig II>I
+    call f_jm_setTimeDelayHelper_1__hO__xTimeDelayHelper ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -605,7 +605,7 @@ f_TimeIntervalActionScriptCondition__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeIntervalActionScriptCondition__m_toXmlNode_1__pO: ; jsig II>I
+f_TimeIntervalActionScriptCondition__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -613,7 +613,7 @@ f_TimeIntervalActionScriptCondition__m_toXmlNode_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicProfileActionScriptCondition__m_toXmlNode_1__hO ; jsig II>I
+    call f_BasicProfileActionScriptCondition__m_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -637,7 +637,7 @@ f_TimeIntervalActionScriptCondition__m_toXmlNode_1__pO: ; jsig II>I
     call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -724,7 +724,7 @@ f_TimeIntervalActionScriptCondition__m_getTimeDelayHelper_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO: ; jsig II>I
+f_TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO__xTimeDelayHelper: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -741,7 +741,7 @@ f_TimeIntervalActionScriptCondition__m_setTimeDelayHelper_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TimeIntervalActionScriptCondition__m_shouldProcess_1__pO: ; jsig II>I
+f_TimeIntervalActionScriptCondition__m_shouldProcess_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -784,7 +784,7 @@ f_TimeIntervalActionScriptCondition__m_shouldProcess_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicProfileActionScriptCondition__m_shouldProcess_1__hO ; jsig II>I
+    call f_BasicProfileActionScriptCondition__m_shouldProcess_1__hO__xLong ; jsig II>I
     add rsp, 16
     jmp .ret
 .L1:

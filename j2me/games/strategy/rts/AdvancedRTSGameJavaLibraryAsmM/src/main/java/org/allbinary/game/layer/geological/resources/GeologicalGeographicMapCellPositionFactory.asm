@@ -113,7 +113,7 @@ f_GeologicalGeographicMapCellPositionFactory__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII: ; jsig IIIIIIII>I
+f_GeologicalGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII__xBasicGeographicMap_int_int_int_int_int_int: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72

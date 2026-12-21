@@ -220,7 +220,7 @@ f_ResizeImageJPanel__init_1: ; jsig II>I
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -459,7 +459,7 @@ f_ResizeImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel__m_setImageProcessorInput_1__pO: ; jsig II>I
+f_ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -731,7 +731,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -772,7 +772,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel_5__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -855,7 +855,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel_6__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -897,7 +897,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -938,7 +938,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel_7__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -979,7 +979,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel_8__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1007,7 +1007,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
 .L25:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1026,7 +1026,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1042,28 +1042,28 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1084,7 +1084,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -1096,21 +1096,21 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOIUI ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jTextField1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJTextField ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jTextField2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJTextField ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1130,7 +1130,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1143,21 +1143,21 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16AboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16BelowJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1167,7 +1167,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addContainerGap_2__hUI ; jsig III>I
+    call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1181,7 +1181,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel__uget_updateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1196,7 +1196,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel__uget_aboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -1228,7 +1228,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1251,7 +1251,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1264,7 +1264,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -1277,7 +1277,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1310,21 +1310,21 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16AboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1351,7 +1351,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1364,14 +1364,14 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16BelowJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1396,14 +1396,14 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_ResizeImageJPanel__uget_aboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_updateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1437,7 +1437,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1463,7 +1463,7 @@ f_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1489,7 +1489,7 @@ f_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1515,7 +1515,7 @@ f_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1647,7 +1647,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getSelectedItem_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hO ; jsig I>I
+    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1666,7 +1666,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Float__s_parseFloat_1__hU ; jsig I>I
+    call f_Float__s_parseFloat_1__hS ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1728,7 +1728,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     push qword [rbp-32]
     push 1
-    call f_jm_createBufferedImage2_3__hUOZ ; jsig IIII>I
+    call f_jm_createBufferedImage2_3__hUOZ__xBufferedImageA_Float_boolean ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1761,7 +1761,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     push qword [rbp-24]
     push 1
-    call f_jm_createBufferedImageForResize_3__hUOZ ; jsig IIII>I
+    call f_jm_createBufferedImageForResize_3__hUOZ__xBufferedImageA_Integer_boolean ; jsig IIII>I
     add rsp, 32
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1782,7 +1782,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hO ; jsig I>I
+    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -1801,7 +1801,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hO ; jsig I>I
+    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1821,7 +1821,7 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     push qword [rbp-64]
     push qword [rbp-72]
     push 1
-    call f_jm_createBufferedImage3_4__hUOOZ ; jsig IIIII>I
+    call f_jm_createBufferedImage3_4__hUOOZ__xBufferedImageA_Integer_Integer_boolean ; jsig IIIII>I
     add rsp, 40
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -3130,7 +3130,7 @@ f_ResizeImageJPanel_5__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3138,7 +3138,7 @@ f_ResizeImageJPanel_5__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3226,7 +3226,7 @@ f_ResizeImageJPanel_6__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel_6__m_actionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3234,7 +3234,7 @@ f_ResizeImageJPanel_6__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3322,7 +3322,7 @@ f_ResizeImageJPanel_7__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel_7__m_actionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3330,7 +3330,7 @@ f_ResizeImageJPanel_7__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3418,7 +3418,7 @@ f_ResizeImageJPanel_8__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResizeImageJPanel_8__m_actionPerformed_1__pO: ; jsig II>I
+f_ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3426,7 +3426,7 @@ f_ResizeImageJPanel_8__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -184,7 +184,7 @@ f_Payment__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_decrypt_1__hO ; jsig II>I
+    call f_jm_decrypt_1__hO__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_Payment__uset_number ; jsig II>I
@@ -1958,7 +1958,7 @@ f_Payment__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Payment__m_toXmlNode_1__pO: ; jsig II>I
+f_Payment__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1982,7 +1982,7 @@ f_Payment__m_toXmlNode_1__pO: ; jsig II>I
     call f_PaymentData__sget_PAYMENT ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -2040,7 +2040,7 @@ f_Payment__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Payment__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_Payment__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

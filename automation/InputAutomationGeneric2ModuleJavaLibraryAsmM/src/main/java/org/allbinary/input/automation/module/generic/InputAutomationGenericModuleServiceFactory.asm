@@ -141,7 +141,7 @@ f_InputAutomationGenericModuleServiceFactory__init_0: ; jsig I>I
 .L4:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_setInputAutomationModuleInterfaceArray_1__hA ; jsig II>I
+    call f_jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

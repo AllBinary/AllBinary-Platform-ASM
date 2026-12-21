@@ -317,7 +317,7 @@ f_AllBinaryArrayImageRotationAnimationFactory__m_init_0: ; jsig I>I
     call f_jm_generate_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setImageArray_1__hU ; jsig II>I
+    call f_jm_setImageArray_1__hU__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -636,7 +636,7 @@ f_AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA: ; jsig II>I
+f_AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

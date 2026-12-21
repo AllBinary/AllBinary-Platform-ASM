@@ -161,7 +161,7 @@ f_TransformInfoObjectConfigGeneratorFactory__new_0: ; jsig >I
     ret
 ; jstr b33944386108f71c0063 30 71 101 110 101 114 97 116 105 110 103 32 73 110 115 116 97 110 99 101 32 102 111 114 32 116 121 112 101 58 32
 ; jstr 55d2310d9dda6c6df6f3 47 78 111 32 83 117 99 104 32 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 71 101 110 101 114 97 116 111 114 32 84 121 112 101
-f_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO: ; jsig II>I
+f_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO__xTransformInfoInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -294,7 +294,7 @@ f_TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO: ; jsig II>I
     call f_jgetf_FILE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_compareTo_1__hU ; jsig II>I
+    call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
     mov rcx, 0
     cmp rax, rcx

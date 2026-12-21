@@ -183,7 +183,7 @@ f_LogConfig__init_1: ; jsig II>I
     jmp .ret
 .L1:
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -250,7 +250,7 @@ f_LogConfig__init_1: ; jsig II>I
 .L5:
     push qword [rbp+24]
     push qword [rbp-40]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_LogConfig__uset_name ; jsig II>I
@@ -288,7 +288,7 @@ f_LogConfig__init_1: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-48]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_LogConfig__uset_description ; jsig II>I
@@ -326,7 +326,7 @@ f_LogConfig__init_1: ; jsig II>I
 .L9:
     push qword [rbp+24]
     push qword [rbp-56]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_LogConfig__uset_fileName ; jsig II>I
@@ -585,10 +585,7 @@ f_LogConfig__m_getDoc_0: ; jsig I>I
     call f_jm_getFileName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -621,7 +618,7 @@ f_LogConfig__m_getDoc_0: ; jsig I>I
     call f_AbFileLocalInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DomDocumentHelper__s_create_1__hO ; jsig I>I
+    call f_DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -789,7 +786,7 @@ f_LogConfig__m_getTypeVector_0: ; jsig I>I
     jmp .L6
 .L10:
     push qword [rbp-72]
-    call f_LogConfigTypes__s_getInstance_1__hO ; jsig I>I
+    call f_LogConfigTypes__s_getInstance_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -803,7 +800,7 @@ f_LogConfig__m_getTypeVector_0: ; jsig I>I
 .L11:
     push qword [rbp-8]
     push qword [rbp-80]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xLogConfigType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -143,7 +143,7 @@ f_LogUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putP_1__pO: ; jsig II>I
+f_LogUtil__m_putP_1__pO__xLog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -156,7 +156,7 @@ f_LogUtil__m_putP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
+f_LogUtil__m_putF_3__pSOS__xString_Any_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -190,7 +190,7 @@ f_LogUtil__m_putFS_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
+f_LogUtil__m_put_4__pSOSO__xString_Any_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

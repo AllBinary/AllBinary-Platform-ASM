@@ -116,7 +116,7 @@ f_ShipOrderStoreAdminUserFactory__m_getInstance_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShipOrderStoreAdminUserFactory__m_getInstance_1__pO: ; jsig II>I
+f_ShipOrderStoreAdminUserFactory__m_getInstance_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

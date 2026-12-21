@@ -294,7 +294,7 @@ f_CanvasJPanel__init_4: ; jsig IIIII>I
 .L5:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -507,7 +507,7 @@ f_CanvasJPanel__init_3: ; jsig IIII>I
 .L5:
     push qword [rbp+40]
     push qword [rbp-16]
-    call f_jm_setSize_1__hO ; jsig II>I
+    call f_jm_setSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -533,7 +533,7 @@ f_CanvasJPanel__init_3: ; jsig IIII>I
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCanvasSize_2__hII ; jsig III>I
+    call f_jm_setCanvasSize_2__hUU ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -633,7 +633,7 @@ f_CanvasJPanel__init_3: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -672,7 +672,7 @@ f_CanvasJPanel__init_3: ; jsig IIII>I
     call f_jm_getAngle_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setAngle_1__hU ; jsig II>I
+    call f_jm_setAngle_1__hD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -968,7 +968,7 @@ f_CanvasJPanel__m_initMyComponents_0: ; jsig I>I
     call f_IntegerDimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setCanvasDimension_1__hO ; jsig II>I
+    call f_jm_setCanvasDimension_1__hO__xIntegerDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1069,7 +1069,7 @@ f_CanvasJPanel__m_initComponents_0: ; jsig I>I
     call f_GridLayout__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_CanvasJPanel__u_setLayout_1__hO ; jsig II>I
+    call f_CanvasJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1261,7 +1261,7 @@ f_CanvasJPanel__m_setCanvasSize_2__pII: ; jsig III>I
     call f_IntegerDimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setCanvasDimension_1__hO ; jsig II>I
+    call f_jm_setCanvasDimension_1__hO__xIntegerDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1287,7 +1287,7 @@ f_CanvasJPanel__m_setCanvasSize_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_setGrid_1__pO: ; jsig II>I
+f_CanvasJPanel__m_setGrid_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1819,7 +1819,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -1888,7 +1888,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
     call f_jm_removePoint_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_GPoint__s_getInstance_1__hU ; jsig I>I
+    call f_GPoint__s_getInstance_1__hU__xGPoint ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1904,7 +1904,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
     call f_jm_removePoint_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_GPoint__s_getInstance_1__hU ; jsig I>I
+    call f_GPoint__s_getInstance_1__hU__xGPoint ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1942,7 +1942,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
     jz .L15
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_addPoint_1__hO ; jsig II>I
+    call f_jm_addPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1955,7 +1955,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
 .L16:
     push qword [rbp-64]
     push qword [rbp-80]
-    call f_jm_addPoint_1__hO ; jsig II>I
+    call f_jm_addPoint_1__hO__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1969,7 +1969,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
 .L15:
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xGraphicItemInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2071,7 +2071,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2091,7 +2091,7 @@ f_CanvasJPanel__m_explodeAll_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_put_2__hUO ; jsig III>I
+    call f_jm_put_2__hUO__xMutableTreeNode_GraphicItemInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2293,7 +2293,7 @@ f_CanvasJPanel__m_explode_2__pII: ; jsig III>I
 .L7:
     push qword [rbp-72]
     push qword [rbp-64]
-    call f_jm_addPoints_1__hO ; jsig II>I
+    call f_jm_addPoints_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2306,7 +2306,7 @@ f_CanvasJPanel__m_explode_2__pII: ; jsig III>I
 .L8:
     push qword [rbp-56]
     push qword [rbp-72]
-    call f_jm_setPointsInterface_1__hO ; jsig II>I
+    call f_jm_setPointsInterface_1__hO__xPoints ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2509,7 +2509,7 @@ f_CanvasJPanel__m_mirror_0: ; jsig I>I
 .L8:
     push qword [rbp-64]
     push qword [rbp-56]
-    call f_jm_addPoints_1__hO ; jsig II>I
+    call f_jm_addPoints_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2522,7 +2522,7 @@ f_CanvasJPanel__m_mirror_0: ; jsig I>I
 .L9:
     push qword [rbp-48]
     push qword [rbp-64]
-    call f_jm_setPointsInterface_1__hO ; jsig II>I
+    call f_jm_setPointsInterface_1__hO__xPoints ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2694,7 +2694,7 @@ f_CanvasJPanel__m_setNewTool_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2780,7 +2780,7 @@ f_CanvasJPanel__m_setNewTool_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_duplicateGraphicItem_1__pO: ; jsig II>I
+f_CanvasJPanel__m_duplicateGraphicItem_1__pO__xGraphicItemInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2809,7 +2809,7 @@ f_CanvasJPanel__m_duplicateGraphicItem_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_put_2__hUO ; jsig III>I
+    call f_jm_put_2__hUO__xMutableTreeNode_GraphicItemInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2829,7 +2829,7 @@ f_CanvasJPanel__m_duplicateGraphicItem_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2848,7 +2848,7 @@ f_CanvasJPanel__m_duplicateGraphicItem_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO: ; jsig II>I
+f_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -2922,7 +2922,7 @@ f_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO: ; jsig II>I
 .L5:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -2936,7 +2936,7 @@ f_CanvasJPanel__m_duplicateGraphicItemHashMap_1__pO: ; jsig II>I
 .L6:
     push qword [rbp+24]
     push qword [rbp-56]
-    call f_jm_duplicateGraphicItem_1__hO ; jsig II>I
+    call f_jm_duplicateGraphicItem_1__hO__xGraphicItemInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3150,7 +3150,7 @@ f_CanvasJPanel__m_getSelectedTool_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_drawItems_1__pO: ; jsig II>I
+f_CanvasJPanel__m_drawItems_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -3294,7 +3294,7 @@ f_CanvasJPanel__m_drawItems_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_drawGrid_1__pO: ; jsig II>I
+f_CanvasJPanel__m_drawGrid_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -3562,7 +3562,7 @@ f_CanvasJPanel__m_drawGrid_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_paint_1__pO: ; jsig II>I
+f_CanvasJPanel__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3605,7 +3605,7 @@ f_CanvasJPanel__m_paint_1__pO: ; jsig II>I
     call f_CanvasJPanel__u_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_fillRect_4__hIIUU ; jsig IIIII>I
+    call f_jm_fillRect_4__hIIII ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3675,7 +3675,7 @@ f_CanvasJPanel__m_paint_1__pO: ; jsig II>I
 .L8:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_drawGrid_1__hO ; jsig II>I
+    call f_jm_drawGrid_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3689,7 +3689,7 @@ f_CanvasJPanel__m_paint_1__pO: ; jsig II>I
 .L7:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_drawItems_1__hO ; jsig II>I
+    call f_jm_drawItems_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3729,7 +3729,7 @@ f_CanvasJPanel__m_paint_1__pO: ; jsig II>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_drawString_3__hSUU ; jsig IIII>I
+    call f_jm_drawString_3__hSII ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3862,7 +3862,7 @@ f_CanvasJPanel__m_changed_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mouseClicked_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mouseClicked_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3877,7 +3877,7 @@ f_CanvasJPanel__m_mouseClicked_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I
@@ -3949,7 +3949,7 @@ f_CanvasJPanel__m_mouseClicked_1__pO: ; jsig II>I
     call f_jm_getYPixelsPerWorkAreaPixel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mouseClicked_3__hOII ; jsig IIII>I
+    call f_jm_mouseClicked_3__hOII__xMouseEvent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4010,7 +4010,7 @@ f_CanvasJPanel__m_mouseClicked_1__pO: ; jsig II>I
     call f_jm_getYPixelsPerWorkAreaPixel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mouseClicked_3__hOII ; jsig IIII>I
+    call f_jm_mouseClicked_3__hOII__xMouseEvent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4099,7 +4099,7 @@ f_CanvasJPanel__m_mouseClicked_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mouseEntered_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mouseEntered_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4109,7 +4109,7 @@ f_CanvasJPanel__m_mouseEntered_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setStatusNoLog_1__hO ; jsig II>I
@@ -4131,7 +4131,7 @@ f_CanvasJPanel__m_mouseEntered_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mouseExited_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mouseExited_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4141,7 +4141,7 @@ f_CanvasJPanel__m_mouseExited_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_setStatusNoLog_1__hO ; jsig II>I
@@ -4163,7 +4163,7 @@ f_CanvasJPanel__m_mouseExited_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mousePressed_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4178,7 +4178,7 @@ f_CanvasJPanel__m_mousePressed_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I
@@ -4235,7 +4235,7 @@ f_CanvasJPanel__m_mousePressed_1__pO: ; jsig II>I
     call f_jm_getYPixelsPerWorkAreaPixel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mousePressed_3__hOII ; jsig IIII>I
+    call f_jm_mousePressed_3__hOII__xMouseEvent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4288,7 +4288,7 @@ f_CanvasJPanel__m_mousePressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mouseReleased_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mouseReleased_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4303,7 +4303,7 @@ f_CanvasJPanel__m_mouseReleased_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I
@@ -4358,7 +4358,7 @@ f_CanvasJPanel__m_mouseReleased_1__pO: ; jsig II>I
     call f_jm_getYPixelsPerWorkAreaPixel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mouseReleased_3__hOII ; jsig IIII>I
+    call f_jm_mouseReleased_3__hOII__xMouseEvent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4411,7 +4411,7 @@ f_CanvasJPanel__m_mouseReleased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mouseDragged_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mouseDragged_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4426,7 +4426,7 @@ f_CanvasJPanel__m_mouseDragged_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I
@@ -4481,7 +4481,7 @@ f_CanvasJPanel__m_mouseDragged_1__pO: ; jsig II>I
     call f_jm_getYPixelsPerWorkAreaPixel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mouseDragged_3__hOII ; jsig IIII>I
+    call f_jm_mouseDragged_3__hOII__xMouseEvent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4534,7 +4534,7 @@ f_CanvasJPanel__m_mouseDragged_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_mouseMoved_1__pO: ; jsig II>I
+f_CanvasJPanel__m_mouseMoved_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4549,7 +4549,7 @@ f_CanvasJPanel__m_mouseMoved_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_logMouseEvent_1__hO ; jsig II>I
+    call f_jm_logMouseEvent_1__hO__xMouseEvent ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_strOf ; jsig I>I
@@ -4621,7 +4621,7 @@ f_CanvasJPanel__m_mouseMoved_1__pO: ; jsig II>I
     call f_jm_getYPixelsPerWorkAreaPixel_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_mouseMoved_3__hOII ; jsig IIII>I
+    call f_jm_mouseMoved_3__hOII__xMouseEvent_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4674,7 +4674,7 @@ f_CanvasJPanel__m_mouseMoved_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_logMouseEvent_1__pO: ; jsig II>I
+f_CanvasJPanel__m_logMouseEvent_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4807,7 +4807,7 @@ f_CanvasJPanel__m_logMouseEvent_1__pO: ; jsig II>I
     ret
 ; jstr 81c0a71bf96a7032bc69 11 75 101 121 32 80 114 101 115 115 101 100
 ; jstr 620ceb78982e075979b8 20 75 101 121 32 80 114 101 115 115 101 100 32 102 111 114 32 84 111 111 108
-f_CanvasJPanel__m_keyPressed_1__pO: ; jsig II>I
+f_CanvasJPanel__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -5200,7 +5200,7 @@ f_CanvasJPanel__m_keyPressed_1__pO: ; jsig II>I
 .L31:
     push qword [rbp-80]
     push qword [rbp-8]
-    call f_jm_keyPressed_1__hO ; jsig II>I
+    call f_jm_keyPressed_1__hO__xAwtKeyEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5255,7 +5255,7 @@ f_CanvasJPanel__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_keyReleased_1__pO: ; jsig II>I
+f_CanvasJPanel__m_keyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5268,7 +5268,7 @@ f_CanvasJPanel__m_keyReleased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_keyTyped_1__pO: ; jsig II>I
+f_CanvasJPanel__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5281,7 +5281,7 @@ f_CanvasJPanel__m_keyTyped_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_delete_1__pO: ; jsig II>I
+f_CanvasJPanel__m_delete_1__pO__xMyGraphicItemEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -5295,7 +5295,7 @@ f_CanvasJPanel__m_delete_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_remove_1__hU ; jsig II>I
+    call f_jm_remove_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5362,7 +5362,7 @@ f_CanvasJPanel__m_delete_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_deselect_1__pO: ; jsig II>I
+f_CanvasJPanel__m_deselect_1__pO__xMyGraphicItemEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -5376,7 +5376,7 @@ f_CanvasJPanel__m_deselect_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -5451,7 +5451,7 @@ f_CanvasJPanel__m_deselect_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_highlight_1__pO: ; jsig II>I
+f_CanvasJPanel__m_highlight_1__pO__xMyGraphicItemEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -5465,7 +5465,7 @@ f_CanvasJPanel__m_highlight_1__pO: ; jsig II>I
     call f_jm_getTreeNode_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -5587,7 +5587,7 @@ f_CanvasJPanel__m_duplicate_0: ; jsig I>I
     call f_jm_getGrid_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGrid_1__hU ; jsig II>I
+    call f_jm_setGrid_1__hU__xGPoint ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5690,7 +5690,7 @@ f_CanvasJPanel__m_duplicate_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_duplicate_1__pO: ; jsig II>I
+f_CanvasJPanel__m_duplicate_1__pO__xMyGraphicItemEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5715,7 +5715,7 @@ f_CanvasJPanel__m_duplicate_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -5740,7 +5740,7 @@ f_CanvasJPanel__m_duplicate_1__pO: ; jsig II>I
     jz .L2
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_duplicateGraphicItem_1__hO ; jsig II>I
+    call f_jm_duplicateGraphicItem_1__hO__xGraphicItemInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5808,7 +5808,7 @@ f_CanvasJPanel__m_duplicate_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_rotate_1__pO: ; jsig II>I
+f_CanvasJPanel__m_rotate_1__pO__xMyGraphicItemEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5833,7 +5833,7 @@ f_CanvasJPanel__m_rotate_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -5861,7 +5861,7 @@ f_CanvasJPanel__m_rotate_1__pO: ; jsig II>I
     call f_jm_getAngle_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addAngle_1__hU ; jsig II>I
+    call f_jm_addAngle_1__hD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5895,7 +5895,7 @@ f_CanvasJPanel__m_getCanvasDimension_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasJPanel__m_setCanvasDimension_1__pO: ; jsig II>I
+f_CanvasJPanel__m_setCanvasDimension_1__pO__xIntegerDimension: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -144,7 +144,7 @@ f_ImageRotationUtil__new_0: ; jsig >I
     pop rbp
     ret
 ; jstr dea9fd9f3fc99b3aa29e 11 78 111 116 32 77 117 116 97 98 108 101
-f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
+f_ImageRotationUtil__m_createRotatedImage_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -246,7 +246,7 @@ f_ImageRotationUtil__m_createRotatedImage_2__pOI: ; jsig III>I
 .L6:
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_getCanvasSurface_1__hO ; jsig II>I
+    call f_jm_getCanvasSurface_1__hO__xCanvasImage ; jsig II>I
     add rsp, 16
     mov [rbp-64], rax
     mov rax, [g_jexc]

@@ -117,6 +117,7 @@ f_JarUtil__m_show_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
+    mov qword [rbp-64], 0
     push 1024
     call f_jr_newArray ; jsig I>I
     add rsp, 8
@@ -219,7 +220,7 @@ f_JarUtil__m_show_0: ; jsig I>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_read_3__hAII ; jsig IIII>I
+    call f_jm_read_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov [rbp-48], rax
     mov rcx, -1
@@ -310,6 +311,15 @@ f_JarUtil__m_show_0: ; jsig I>I
     push qword [rbp-40]
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-64]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -430,6 +440,11 @@ f_JarUtil__m_show_0: ; jsig I>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-64]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

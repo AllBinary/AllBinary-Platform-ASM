@@ -233,7 +233,7 @@ f_MapSelectionGameInputProcessor__m_process_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MapSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
+f_MapSelectionGameInputProcessor__m_onInput_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -390,7 +390,7 @@ f_MapSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -585,7 +585,7 @@ f_MapSelectionGameInputProcessor__m_onInput_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MapSelectionGameInputProcessor__m_processInput_1__pO: ; jsig II>I
+f_MapSelectionGameInputProcessor__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -762,7 +762,7 @@ f_MapSelectionRunnable__m_run_0: ; jsig I>I
     push rax
     call f_SelectSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -873,7 +873,7 @@ f_MapSelectionRunnable__m_run_0: ; jsig I>I
     call f_jm_getPlayerGameInput_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_removeListener_1__hU ; jsig II>I
+    call f_jm_removeListener_1__hU__xPlayerGameInput ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

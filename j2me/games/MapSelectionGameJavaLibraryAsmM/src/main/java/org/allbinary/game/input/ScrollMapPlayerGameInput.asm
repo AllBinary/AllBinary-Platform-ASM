@@ -1266,7 +1266,7 @@ f_ScrollMapPlayerGameInput__m_processInputKey_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ScrollMapPlayerGameInput__m_processInput_1__pO: ; jsig II>I
+f_ScrollMapPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56

@@ -379,7 +379,7 @@ f_CellPositionsUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CellPositionsUtil__m_getAll_5__pOOIIO: ; jsig IIIIII>I
+f_CellPositionsUtil__m_getAll_5__pOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -667,7 +667,7 @@ f_CellPositionsUtil__m_getAll_5__pOOIIO: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CellPositionsUtil__m_getAllSurrounding_3__pOOO: ; jsig IIII>I
+f_CellPositionsUtil__m_getAllSurrounding_3__pOOO__xBasicGeographicMap_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -887,7 +887,7 @@ f_CellPositionsUtil__m_getAllSurrounding_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO: ; jsig IIII>I
+f_CellPositionsUtil__m_getAllSurroundingAt_3__pOOO__xBasicGeographicMap_GeographicMapCellPosition_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80

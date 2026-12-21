@@ -322,7 +322,7 @@ f_InitializerDatabase__init_2: ; jsig III>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -454,7 +454,7 @@ f_InitializerDatabase__init_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_getFormData_2__hOO ; jsig III>I
+    call f_jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -532,7 +532,7 @@ f_InitializerDatabase__init_b_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getFormData_2__hOO ; jsig III>I
+    call f_jm_getFormData_2__hOO__xAbeClientInformationInterface_HashMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -585,7 +585,7 @@ f_InitializerDatabase__new_b_2: ; jsig II>I
     ret
 ; jstr fef0113f41cd4c96c48d 23 85 110 97 98 108 101 32 116 111 32 103 101 116 32 102 111 114 109 32 100 97 116 97
 ; jstr 631308d52060724bc3dd 13 103 101 116 70 111 114 109 68 97 116 97 40 41
-f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
+f_InitializerDatabase__m_getFormData_2__pOO__xAbeClientInformationInterface_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -614,7 +614,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAdminDbUserName_1__hO ; jsig II>I
+    call f_jm_setAdminDbUserName_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -634,7 +634,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAdminDbPassword_1__hO ; jsig II>I
+    call f_jm_setAdminDbPassword_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -654,7 +654,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAdminJdbcDriver_1__hO ; jsig II>I
+    call f_jm_setAdminJdbcDriver_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -674,7 +674,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAdminSchema_1__hO ; jsig II>I
+    call f_jm_setAdminSchema_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -694,7 +694,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAdminServer_1__hO ; jsig II>I
+    call f_jm_setAdminServer_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -714,7 +714,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setAdminPort_1__hO ; jsig II>I
+    call f_jm_setAdminPort_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -944,7 +944,7 @@ f_InitializerDatabase__m_getFormData_2__pOO: ; jsig III>I
 f_InitializerDatabase__m_isJdbcDriverValid_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -964,6 +964,17 @@ f_InitializerDatabase__m_isJdbcDriverValid_1__pS: ; jsig II>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -974,15 +985,15 @@ f_InitializerDatabase__m_isJdbcDriverValid_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -997,35 +1008,9 @@ f_InitializerDatabase__m_isJdbcDriverValid_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp+24]
-    call f_InitializerDatabase__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    push qword [rbp-24]
-    call f_jgetf_IS_VALID ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1036,10 +1021,22 @@ f_InitializerDatabase__m_isJdbcDriverValid_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L7:
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
+    push qword [rbp+24]
+    call f_InitializerDatabase__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp-32]
+    call f_jgetf_IS_VALID ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1050,6 +1047,20 @@ f_InitializerDatabase__m_isJdbcDriverValid_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L8:
+.L6:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1275,10 +1286,7 @@ f_InitializerDatabase__m_getInvalidInfo_0: ; jsig I>I
     call f_jm_getJdbcDriverValidationInfo_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1486,7 +1494,7 @@ f_InitializerDatabase__m_getInvalidInfo_0: ; jsig I>I
 f_InitializerDatabase__m_createUsers_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_InitializerDatabase__uget_initDb ; jsig I>I
@@ -1504,6 +1512,17 @@ f_InitializerDatabase__m_createUsers_0: ; jsig I>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1514,15 +1533,15 @@ f_InitializerDatabase__m_createUsers_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_InitializerDatabase__uget_logUtil ; jsig I>I
@@ -1539,22 +1558,9 @@ f_InitializerDatabase__m_createUsers_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1567,6 +1573,19 @@ f_InitializerDatabase__m_createUsers_0: ; jsig I>I
 .L6:
     mov rax, 0
     jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, 0
+    jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
@@ -1577,7 +1596,7 @@ f_InitializerDatabase__m_createUsers_0: ; jsig I>I
 f_InitializerDatabase__m_createDatabases_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_InitializerDatabase__uget_initDb ; jsig I>I
@@ -1595,6 +1614,17 @@ f_InitializerDatabase__m_createDatabases_0: ; jsig I>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1605,15 +1635,15 @@ f_InitializerDatabase__m_createDatabases_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_InitializerDatabase__uget_logUtil ; jsig I>I
@@ -1630,22 +1660,9 @@ f_InitializerDatabase__m_createDatabases_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1658,6 +1675,19 @@ f_InitializerDatabase__m_createDatabases_0: ; jsig I>I
 .L6:
     mov rax, 0
     jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
+    mov rax, 0
+    jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
@@ -1668,7 +1698,7 @@ f_InitializerDatabase__m_createDatabases_0: ; jsig I>I
 f_InitializerDatabase__m_createTables_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_InitializerDatabase__uget_initDb ; jsig I>I
@@ -1686,6 +1716,17 @@ f_InitializerDatabase__m_createTables_0: ; jsig I>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1696,15 +1737,15 @@ f_InitializerDatabase__m_createTables_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_InitializerDatabase__uget_logUtil ; jsig I>I
@@ -1721,22 +1762,9 @@ f_InitializerDatabase__m_createTables_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1747,6 +1775,19 @@ f_InitializerDatabase__m_createTables_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L6:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax

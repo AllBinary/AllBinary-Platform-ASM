@@ -223,7 +223,7 @@ f_RTSLayerEvent__m_getRtsLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerEvent__m_setRtsLayer_1__pO: ; jsig II>I
+f_RTSLayerEvent__m_setRtsLayer_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

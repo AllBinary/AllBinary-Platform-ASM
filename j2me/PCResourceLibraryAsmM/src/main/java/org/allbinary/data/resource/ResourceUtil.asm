@@ -218,7 +218,7 @@ f_ResourceUtil__m_setLoadingPaths_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_setClassLoader_1__pO: ; jsig II>I
+f_ResourceUtil__m_setClassLoader_1__pO__xClassLoader: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -410,7 +410,7 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     call f_ByteArrayOutputStream__new_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_getByteArray_3__hOOA ; jsig IIII>I
+    call f_jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -436,7 +436,7 @@ f_ResourceUtil__m_getResourceAsStreamAtStart_2__pSI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ResourceUtil__m_addResource_2__pSO: ; jsig III>I
+f_ResourceUtil__m_addResource_2__pSO__xString_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

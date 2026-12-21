@@ -196,7 +196,7 @@ f_SavedCaptureImagesWorker__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SavedCaptureImagesWorker__m_setThread_1__pO: ; jsig II>I
+f_SavedCaptureImagesWorker__m_setThread_1__pO__xThread: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -476,7 +476,7 @@ f_SavedCaptureImagesWorker__m_run_0: ; jsig I>I
     test rax, rax
     jz .L16
     push qword [rbp-40]
-    call f_ImageIO__s_read_1__hO ; jsig I>I
+    call f_ImageIO__s_read_1__hO__xFile ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -503,7 +503,7 @@ f_SavedCaptureImagesWorker__m_run_0: ; jsig I>I
     call f_BufferedImageFrameCacheable__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xBufferedImageFrameCacheable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -531,7 +531,7 @@ f_SavedCaptureImagesWorker__m_run_0: ; jsig I>I
 .L19:
     push qword [rbp+16]
     push qword [rbp-56]
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hO__xCapturedImageWorkerResultsEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

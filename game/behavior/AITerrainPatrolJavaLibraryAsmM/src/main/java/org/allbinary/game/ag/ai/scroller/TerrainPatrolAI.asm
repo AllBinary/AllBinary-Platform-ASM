@@ -164,7 +164,7 @@ f_TerrainPatrolAI__init_3: ; jsig IIII>I
     call f_jm_getNext_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_onTerrainEvent_1__hU ; jsig II>I
+    call f_jm_onTerrainEvent_1__hU__xTerrainEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

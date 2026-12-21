@@ -245,7 +245,7 @@ f_FileJDialog__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileJDialog__m_addFinishedListener_1__pO: ; jsig II>I
+f_FileJDialog__m_addFinishedListener_1__pO__xFileJDialogListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -284,7 +284,7 @@ f_FileJDialog__m_initComponents_0: ; jsig I>I
     push qword [rbp+16]
     call f_WindowConstants__sget_DISPOSE_ON_CLOSE ; jsig >I
     push rax
-    call f_FileJDialog__u_setDefaultCloseOperation_1__hU ; jsig II>I
+    call f_FileJDialog__u_setDefaultCloseOperation_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -304,7 +304,7 @@ f_FileJDialog__m_initComponents_0: ; jsig I>I
     call f_FileJDialog_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -338,7 +338,7 @@ f_FileJDialog__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -561,7 +561,7 @@ f_FileJDialog__m_initComponents_0: ; jsig I>I
     ret
 ; jstr 1821bf416b391296fe04 25 83 116 97 114 116 105 110 103 32 65 99 116 105 111 110 32 67 111 109 109 97 110 100 58 32
 ; jstr d2dd9bc75466e186d7a6 15 65 99 116 105 111 110 80 101 114 102 111 114 109 101 100
-f_FileJDialog__m_jFileChooser1ActionPerformed_1__pO: ; jsig II>I
+f_FileJDialog__m_jFileChooser1ActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -578,9 +578,6 @@ f_FileJDialog__m_jFileChooser1ActionPerformed_1__pO: ; jsig II>I
     push rax
     push qword [rbp-8]
     call f_jm_getActionCommand_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -707,7 +704,7 @@ f_FileJDialog__m_jFileChooser1ActionPerformed_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_onFiles_1__hA ; jsig II>I
+    call f_jm_onFiles_1__hA__xFileA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -739,7 +736,7 @@ f_FileJDialog__s_main_1__pA: ; jsig I>I
     call f_FileJDialog_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_EventQueue__s_invokeLater_1__hO ; jsig I>I
+    call f_EventQueue__s_invokeLater_1__hO__xARunnable ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -772,7 +769,7 @@ f_FileJDialog__m_getJFileChooser1_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileJDialog__m_setJFileChooser1_1__pO: ; jsig II>I
+f_FileJDialog__m_setJFileChooser1_1__pO__xJFileChooser: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -858,7 +855,7 @@ f_FileJDialog_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileJDialog_1__m_actionPerformed_1__pO: ; jsig II>I
+f_FileJDialog_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -866,7 +863,7 @@ f_FileJDialog_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU ; jsig II>I
+    call f_FileJDialog_1__u_jFileChooser1ActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

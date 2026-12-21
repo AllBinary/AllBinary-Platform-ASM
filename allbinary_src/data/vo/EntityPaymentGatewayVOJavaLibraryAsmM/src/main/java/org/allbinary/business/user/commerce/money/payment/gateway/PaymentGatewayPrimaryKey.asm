@@ -202,10 +202,7 @@ f_PaymentGatewayPrimaryKey__m_setName_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr ea3199e01c62d0171721 24 80 97 121 109 101 110 116 71 97 116 101 119 97 121 80 114 105 109 97 114 121 75 101 121
-; jstr 53eb896cf810e0cccd1b 10 83 116 111 114 101 70 114 111 110 116
 ; jstr 859f40989b1f88243cef 2 32 61
-; jstr ead0958924de84652989 14 80 97 121 109 101 110 116 71 97 116 101 119 97 121
 ; jstr f83ba479f0a70ee12b70 1 61
 f_PaymentGatewayPrimaryKey__m_toString_0: ; jsig I>I
     push rbp
@@ -224,9 +221,8 @@ f_PaymentGatewayPrimaryKey__m_toString_0: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_jlit_ea3199e01c62d0171721 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_PaymentGatewayPrimaryKey
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -245,9 +241,8 @@ f_PaymentGatewayPrimaryKey__m_toString_0: ; jsig I>I
     jmp .ret
 .L1:
     push qword [rbp-8]
-    call f_jlit_53eb896cf810e0cccd1b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_StoreFront
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -288,10 +283,7 @@ f_PaymentGatewayPrimaryKey__m_toString_0: ; jsig I>I
     call f_jm_getStoreName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -322,9 +314,8 @@ f_PaymentGatewayPrimaryKey__m_toString_0: ; jsig I>I
     jmp .ret
 .L5:
     push qword [rbp-8]
-    call f_jlit_ead0958924de84652989 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_PaymentGateway
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I

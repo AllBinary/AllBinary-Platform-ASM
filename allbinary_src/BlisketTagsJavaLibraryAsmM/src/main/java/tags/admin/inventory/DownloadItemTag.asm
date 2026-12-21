@@ -120,7 +120,7 @@ f_DownloadItemTag__new_0: ; jsig >I
 f_DownloadItemTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_getCommand_0 ; jsig I>I
@@ -500,6 +500,17 @@ f_DownloadItemTag__m_doStartTag_0: ; jsig I>I
     push qword [rbp+16]
     call f_StoreValidationTransformTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    mov rax, [rbp-8]
     jmp .ret
 .L2:
     call f_jlit_f4a326b5ac1faccd1827 ; jsig >I
@@ -518,9 +529,9 @@ f_DownloadItemTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     jmp .L0
-.L27:
+.L28:
     jmp .L0
     jmp .L1
 .L0:
@@ -530,21 +541,21 @@ f_DownloadItemTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L29
     push jcid_LicensingException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L28:
+.L29:
     test rax, rax
-    jz .L29
+    jz .L30
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_DownloadItemTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -553,55 +564,39 @@ f_DownloadItemTag__m_doStartTag_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L31
     mov rax, 0
     jmp .ret
-.L30:
+.L31:
     push qword [rbp+16]
     call f_DownloadItemTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
     jmp .ret
-    jmp .L31
-.L29:
+    jmp .L32
+.L30:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L33
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L32:
+.L33:
     test rax, rax
-    jz .L33
+    jz .L34
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     push qword [rbp+16]
     call f_DownloadItemTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    mov rax, 0
-    jmp .ret
-.L34:
-    push qword [rbp+16]
-    call f_DownloadItemTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L33:
-.L31:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -612,6 +607,22 @@ f_DownloadItemTag__m_doStartTag_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L35:
+    push qword [rbp+16]
+    call f_DownloadItemTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L34:
+.L32:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L36
+    mov rax, 0
+    jmp .ret
+.L36:
     mov rax, 0
     jmp .ret
     xor eax, eax

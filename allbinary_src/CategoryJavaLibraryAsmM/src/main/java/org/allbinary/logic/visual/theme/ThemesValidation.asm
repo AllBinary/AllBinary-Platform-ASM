@@ -276,7 +276,7 @@ f_ThemesValidation__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThemesValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_ThemesValidation__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -291,7 +291,7 @@ f_ThemesValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ThemesValidation__m_toXmlNode_1__pO: ; jsig II>I
+f_ThemesValidation__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -384,10 +384,10 @@ f_ThemesValidation__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-16]
     push qword [rbp-48]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

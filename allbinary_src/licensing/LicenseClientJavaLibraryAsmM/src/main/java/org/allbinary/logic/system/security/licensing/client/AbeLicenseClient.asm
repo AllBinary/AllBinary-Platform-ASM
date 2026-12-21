@@ -149,10 +149,10 @@ f_AbeLicenseClient__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
+f_AbeLicenseClient__m_get_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 88
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -303,7 +303,7 @@ f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
     jz .L10
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_isLargerOrDifferentServerList_1__hO ; jsig II>I
+    call f_jm_isLargerOrDifferentServerList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -361,7 +361,7 @@ f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
 .L15:
     push qword [rbp-72]
     push qword [rbp-40]
-    call f_jm_setServerList_1__hO ; jsig II>I
+    call f_jm_setServerList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -375,7 +375,7 @@ f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
     call f_LicenseInitInfoUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-72]
-    call f_jm_write_1__hO ; jsig II>I
+    call f_jm_write_1__hO__xLicenseInitInfo ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -430,6 +430,17 @@ f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
     jmp .L0
 .L19:
     mov rax, [rbp-24]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -440,30 +451,19 @@ f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L21
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L20:
-    test rax, rax
-    jz .L21
-    mov rax, [g_jexc]
-    mov [rbp-80], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-80]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L21:
     test rax, rax
     jz .L22
-    mov rax, 0
-    jmp .ret
-.L22:
-.L21:
+    mov rax, [g_jexc]
+    mov [rbp-88], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-88]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -474,6 +474,17 @@ f_AbeLicenseClient__m_get_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L23:
+.L22:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L24
+    mov rax, 0
+    jmp .ret
+.L24:
     mov rax, 0
     jmp .ret
     xor eax, eax

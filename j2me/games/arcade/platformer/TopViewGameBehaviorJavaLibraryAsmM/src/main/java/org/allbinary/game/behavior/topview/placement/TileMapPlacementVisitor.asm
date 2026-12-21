@@ -103,7 +103,7 @@ f_TileMapPlacementVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TileMapPlacementVisitor__m_visit_2__pOA: ; jsig III>I
+f_TileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

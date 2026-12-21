@@ -208,7 +208,7 @@ f_AppRendererShaderUpdaterFactory__m_getTestShaders_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO: ; jsig II>I
+f_AppRendererShaderUpdaterFactory__m_setShaderComposite_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

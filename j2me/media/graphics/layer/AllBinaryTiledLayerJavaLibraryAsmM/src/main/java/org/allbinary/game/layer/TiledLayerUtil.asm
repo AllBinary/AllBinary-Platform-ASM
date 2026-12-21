@@ -142,7 +142,7 @@ f_TiledLayerUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII: ; jsig IIIII>I
+f_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII__xAllBinaryTiledLayer_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -220,7 +220,7 @@ f_TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII: ; jsig IIIII>I
+f_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII__xAllBinaryTiledLayer_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -298,7 +298,7 @@ f_TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TiledLayerUtil__m_keepOnMapX_3__pOII: ; jsig IIII>I
+f_TiledLayerUtil__m_keepOnMapX_3__pOII__xAllBinaryTiledLayer_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -363,7 +363,7 @@ f_TiledLayerUtil__m_keepOnMapX_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TiledLayerUtil__m_keepOnMapY_3__pOII: ; jsig IIII>I
+f_TiledLayerUtil__m_keepOnMapY_3__pOII__xAllBinaryTiledLayer_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

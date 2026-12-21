@@ -176,7 +176,7 @@ f_TechRTSFormInput__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -224,7 +224,7 @@ f_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU ; jsig II>I
+    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -245,7 +245,7 @@ f_TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     ret
 ; jstr b334ad0eebfd9d3deeb0 15 105 115 85 112 103 114 97 100 101 97 98 108 101 58 32
 ; jstr 652b9d9a570db8bfd750 2 60 61
-f_TechRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_TechRTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -469,7 +469,7 @@ f_TechRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-16]
     call f_BuildingSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -544,7 +544,7 @@ f_TechRTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     push qword [rbp-16]
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xSound ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -105,7 +105,7 @@ f_ImageFileFilter__new_0: ; jsig >I
     ret
 ; jstr 57da9b83d5fc90e4463d 3 106 112 103
 ; jstr 056c0063afdc5546da36 4 106 112 101 103
-f_ImageFileFilter__m_accept_1__pO: ; jsig II>I
+f_ImageFileFilter__m_accept_1__pO__xFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -218,7 +218,7 @@ f_ConstructorUtil__s_viewAll_2__pOS: ; jsig II>I
     call f_ConstructorUtil__s_view_2__hOS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

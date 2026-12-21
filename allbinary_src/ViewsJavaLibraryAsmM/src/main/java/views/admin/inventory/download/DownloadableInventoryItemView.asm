@@ -308,7 +308,7 @@ f_DownloadableInventoryItemView__m_getFormData_0: ; jsig I>I
     call f_jm_toHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setRequestHashMap_1__hU ; jsig II>I
+    call f_jm_setRequestHashMap_1__hU__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -390,7 +390,7 @@ f_DownloadableInventoryItemView__m_addDomNodeInterfaces_0: ; jsig I>I
     call f_DownloadableItemView__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xDownloadableItemView ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -412,7 +412,7 @@ f_DownloadableInventoryItemView__m_addDomNodeInterfaces_0: ; jsig I>I
     call f_BasicItemView__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addDomNodeInterface_1__hO ; jsig II>I
+    call f_jm_addDomNodeInterface_1__hO__xBasicItemView ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -435,7 +435,7 @@ f_DownloadableInventoryItemView__m_addDomNodeInterfaces_0: ; jsig I>I
 f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     push qword [rbp+16]
     call f_jm_addDomNodeInterfaces_0 ; jsig I>I
@@ -452,6 +452,17 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     push qword [rbp+16]
     call f_HttpStoreComponentView__m_view_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -462,15 +473,15 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -485,7 +496,7 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_DownloadableInventoryItemView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -503,23 +514,9 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    push qword [rbp-8]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -530,7 +527,10 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
-.L4:
+.L6:
+    push qword [rbp-16]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -541,6 +541,17 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L8:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -551,7 +562,7 @@ f_DownloadableInventoryItemView__m_view_0: ; jsig I>I
 ; jstr 99282aa243116317c78d 10 70 105 108 101 78 97 109 101 58 32
 ; jstr 8a79287398246d0796b5 13 112 114 111 99 101 115 115 70 105 108 101 40 41
 ; jstr e1bf5922c9c8e4a93228 14 112 114 111 99 101 115 115 70 105 108 101 115 40 41
-f_DownloadableInventoryItemView__m_processFile_1__pO: ; jsig II>I
+f_DownloadableInventoryItemView__m_processFile_1__pO__xFileItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -760,7 +771,7 @@ f_DownloadableInventoryItemView__m_processFile_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xByteArrayInputStream_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -782,7 +793,7 @@ f_DownloadableInventoryItemView__m_processFile_1__pO: ; jsig II>I
 ; jstr 99282aa243116317c78d 10 70 105 108 101 78 97 109 101 58 32
 ; jstr bb797ce7125e9ba78705 7 117 110 122 105 112 40 41
 ; jstr bb797ce7125e9ba78705 7 117 110 122 105 112 40 41
-f_DownloadableInventoryItemView__m_unzip_1__pO: ; jsig II>I
+f_DownloadableInventoryItemView__m_unzip_1__pO__xFileItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -935,7 +946,7 @@ f_DownloadableInventoryItemView__m_unzip_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-40]
     push qword [rbp-16]
-    call f_jm_unzip_3__hSOS ; jsig IIII>I
+    call f_jm_unzip_3__hSOS__xString_AbFile_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1156,7 +1167,7 @@ f_DownloadableInventoryItemView__m_getItemFilePath_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DownloadableInventoryItemView__m_setRequestHashMap_1__pO: ; jsig II>I
+f_DownloadableInventoryItemView__m_setRequestHashMap_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

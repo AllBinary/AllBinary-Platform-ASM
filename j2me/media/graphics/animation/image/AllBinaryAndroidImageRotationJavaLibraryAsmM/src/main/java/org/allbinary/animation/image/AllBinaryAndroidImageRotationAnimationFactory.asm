@@ -625,7 +625,7 @@ f_AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>
     call f_jgetf_scaleHeight ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createImage_5__hOIIII ; jsig IIIIII>I
+    call f_jm_createImage_5__hOIIII__xImage_int_int_int_int ; jsig IIIIII>I
     add rsp, 48
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -641,7 +641,7 @@ f_AllBinaryAndroidImageRotationAnimationFactory__m_getInstance_1__pI: ; jsig II>
     call f_ImageCopyUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]

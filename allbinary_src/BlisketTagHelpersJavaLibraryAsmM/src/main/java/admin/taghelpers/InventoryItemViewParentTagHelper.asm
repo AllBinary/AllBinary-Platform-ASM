@@ -145,7 +145,7 @@ f_InventoryItemViewParentTagHelper__s_getInstance_0: ; jsig >I
 ; jstr ca9b019202ba12fbab1c 10 77 117 115 116 32 104 97 118 101 32
 ; jstr ee5d87c39e697684d6f0 27 73 110 118 101 110 116 111 114 121 73 116 101 109 86 105 101 119 32 97 110 100 32 110 111 116 58 32
 ; jstr fa79afaa9fa291216013 21 77 117 115 116 32 104 97 118 101 32 112 97 114 101 110 116 32 116 97 103 46
-f_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO: ; jsig II>I
+f_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO__xHelperTag: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -166,7 +166,7 @@ f_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO: ; jsig II>I
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_checkForValidationViewHelper_1__hU ; jsig II>I
+    call f_jm_checkForValidationViewHelper_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -274,7 +274,10 @@ f_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO: ; jsig II>I
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -344,7 +347,7 @@ f_InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO: ; jsig II>I
 ; jstr ca9b019202ba12fbab1c 10 77 117 115 116 32 104 97 118 101 32
 ; jstr e04742ac5d205f34a5b9 39 68 111 119 110 108 111 97 100 97 98 108 101 73 110 118 101 110 116 111 114 121 73 116 101 109 86 105 101 119 32 97 110 100 32 110 111 116 58 32
 ; jstr fa79afaa9fa291216013 21 77 117 115 116 32 104 97 118 101 32 112 97 114 101 110 116 32 116 97 103 46
-f_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO: ; jsig II>I
+f_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO__xHelperTag: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -365,7 +368,7 @@ f_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO: ; 
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_checkForValidationViewHelper_1__hU ; jsig II>I
+    call f_jm_checkForValidationViewHelper_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -473,7 +476,10 @@ f_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO: ; 
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -543,7 +549,7 @@ f_InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO: ; 
 ; jstr ca9b019202ba12fbab1c 10 77 117 115 116 32 104 97 118 101 32
 ; jstr 34ed82b93bf47896fd4b 26 115 112 101 99 105 102 105 99 32 84 89 80 69 95 73 68 32 97 110 100 32 110 111 116 58 32
 ; jstr fa79afaa9fa291216013 21 77 117 115 116 32 104 97 118 101 32 112 97 114 101 110 116 32 116 97 103 46
-f_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO: ; jsig II>I
+f_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO__xHelperTag: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -564,7 +570,7 @@ f_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO: ; jsig II>I
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_checkForValidationViewHelper_1__hU ; jsig II>I
+    call f_jm_checkForValidationViewHelper_1__hU__xAny ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -691,7 +697,10 @@ f_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO: ; jsig II>I
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -761,7 +770,7 @@ f_InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO: ; jsig II>I
 ; jstr ca9b019202ba12fbab1c 10 77 117 115 116 32 104 97 118 101 32
 ; jstr 177612fc5024addf0d2b 20 86 97 108 105 100 97 116 105 111 110 86 105 101 119 72 101 108 112 101 114
 ; jstr 91e908c317463fcd5dfa 9 97 110 100 32 110 111 116 58 32
-f_InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO: ; jsig II>I
+f_InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -850,7 +859,10 @@ f_InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO: ; jsig
 .L4:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

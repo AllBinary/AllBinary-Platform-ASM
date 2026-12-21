@@ -196,7 +196,7 @@ f_UpgradableRTSLayerHudPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_UpgradableRTSLayerHudPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -479,7 +479,7 @@ f_UpgradableRTSLayerHudPaintable__m_updateSelectionInfo_0: ; jsig I>I
     call f_jm_getVerticleBuildAnimationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setAnimationInterface_1__hU ; jsig II>I
+    call f_jm_setAnimationInterface_1__hU__xAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -643,7 +643,7 @@ f_UpgradableRTSLayerHudPaintable__m_updateInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UpgradableRTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
+f_UpgradableRTSLayerHudPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -779,7 +779,7 @@ f_UpgradableRTSLayerHudPaintable__m_paint_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO: ; jsig II>I
+f_UpgradableRTSLayerHudPaintable__m_setRtsLayer_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

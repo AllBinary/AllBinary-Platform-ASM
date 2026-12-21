@@ -170,7 +170,7 @@ f_TransformHttpRequestDocument__init_2: ; jsig III>I
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -259,7 +259,7 @@ f_TransformHttpRequestDocument__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -272,7 +272,7 @@ f_TransformHttpRequestDocument__init_2: ; jsig III>I
 .L8:
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -288,7 +288,7 @@ f_TransformHttpRequestDocument__init_2: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -583,7 +583,7 @@ f_TransformHttpRequestDocument__init_1: ; jsig II>I
     add rsp, 16
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -596,7 +596,7 @@ f_TransformHttpRequestDocument__init_1: ; jsig II>I
 .L8:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -612,7 +612,7 @@ f_TransformHttpRequestDocument__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -140,7 +140,7 @@ f_NonPlayerTopViewCharacterBehavior__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: ; jsig IIIIIIII>I
+f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition: ; jsig IIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -324,7 +324,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: ; jsig IIIIIIII
     push qword [rbp-40]
     push qword [rbp-48]
     push qword [rbp-72]
-    call f_jm_getCellTypeAt_3__hAAO ; jsig IIII>I
+    call f_jm_getCellTypeAt_3__hAAO__xBasicGeographicMapA_GeographicMapCellTypeA_GeographicMapCellPosition ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -339,7 +339,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: ; jsig IIIIIIII
     push qword [rbp+72]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_hasSolidBlock_2__hAA ; jsig III>I
+    call f_jm_hasSolidBlock_2__hAA__xBasicGeographicMapA_GeographicMapCellTypeA ; jsig III>I
     add rsp, 24
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -405,7 +405,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO: ; jsig IIIIIIII
     mov rsp, rbp
     pop rbp
     ret
-f_NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII: ; jsig IIIII>I
+f_NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

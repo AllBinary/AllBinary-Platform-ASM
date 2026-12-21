@@ -104,7 +104,7 @@ f_TestRemoteLogUtil__init_0: ; jsig I>I
     call f_Globals__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getClassLoader_0 ; jsig I>I
@@ -171,7 +171,7 @@ f_TestRemoteLogUtil__init_0: ; jsig I>I
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_4__hSSSO ; jsig IIIII>I
+    call f_jm_put_4__hSSSO__xString_String_String_Exception ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

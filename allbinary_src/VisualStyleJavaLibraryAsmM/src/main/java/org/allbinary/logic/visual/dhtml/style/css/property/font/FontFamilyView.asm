@@ -60,7 +60,7 @@ f_FontFamilyView__init_0: ; jsig I>I
     call f_CssProperty__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_CssPropertyView__init_1 ; jsig II>I
+    call f_CssPropertyView__init_c_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -120,10 +120,10 @@ f_FontFamilyView__init_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CssProperty__new_1 ; jsig I>I
+    call f_CssProperty__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_CssPropertyView__init_1 ; jsig II>I
+    call f_CssPropertyView__init_c_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

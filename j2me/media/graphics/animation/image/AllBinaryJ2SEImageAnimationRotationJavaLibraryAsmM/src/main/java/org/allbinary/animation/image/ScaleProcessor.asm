@@ -188,7 +188,7 @@ f_ScaleProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ScaleProcessor__m_update_8__pOAAIDDDD: ; jsig IIIIIIIII>I
+f_ScaleProcessor__m_update_8__pOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -221,7 +221,7 @@ f_ScaleProcessor__m_update_8__pOAAIDDDD: ; jsig IIIIIIIII>I
     push qword [rbp-48]
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_jm_scale2_8__hOAAIDDDD ; jsig IIIIIIIII>I
+    call f_jm_scale2_8__hOAAIDDDD__xImage_ImageA_ImageA_int_float_float_float_float ; jsig IIIIIIIII>I
     add rsp, 72
     mov rax, [g_jexc]
     mov rcx, 0

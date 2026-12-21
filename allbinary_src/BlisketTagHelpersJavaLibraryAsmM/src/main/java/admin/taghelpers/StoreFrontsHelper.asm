@@ -223,7 +223,7 @@ f_StoreFrontsHelper__new_2: ; jsig II>I
 f_StoreFrontsHelper__m_drop_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_StoreFrontsEntityFactory__s_getInstance_0 ; jsig >I
     push rax
@@ -282,6 +282,17 @@ f_StoreFrontsHelper__m_drop_0: ; jsig I>I
 .L4:
 .L3:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -292,21 +303,21 @@ f_StoreFrontsHelper__m_drop_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_jlit_1cc44506cd8964a63770 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -320,7 +331,7 @@ f_StoreFrontsHelper__m_drop_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_StoreFrontsHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -340,23 +351,9 @@ f_StoreFrontsHelper__m_drop_0: ; jsig I>I
     call f_jgetf_DROP ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-24]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -367,6 +364,20 @@ f_StoreFrontsHelper__m_drop_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-32]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -380,7 +391,7 @@ f_StoreFrontsHelper__m_drop_0: ; jsig I>I
 f_StoreFrontsHelper__m_create_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
 .L1:
     call f_StoreFrontsEntityFactory__s_getInstance_0 ; jsig >I
     push rax
@@ -437,6 +448,17 @@ f_StoreFrontsHelper__m_create_0: ; jsig I>I
 .L4:
 .L3:
     mov rax, [rbp-8]
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -447,21 +469,21 @@ f_StoreFrontsHelper__m_create_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_jlit_56ade11236fae9b46fcd ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -475,7 +497,7 @@ f_StoreFrontsHelper__m_create_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_StoreFrontsHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -493,23 +515,9 @@ f_StoreFrontsHelper__m_create_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-24]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -520,6 +528,20 @@ f_StoreFrontsHelper__m_create_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-32]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -534,7 +556,7 @@ f_StoreFrontsHelper__m_create_0: ; jsig I>I
 f_StoreFrontsHelper__m_restore_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     call f_jlit_ed952f0208971c4d69a9 ; jsig >I
     push rax
@@ -602,6 +624,17 @@ f_StoreFrontsHelper__m_restore_0: ; jsig I>I
 .L4:
 .L3:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -612,21 +645,21 @@ f_StoreFrontsHelper__m_restore_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_jlit_03e4ac36192734cdef0d ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -640,7 +673,7 @@ f_StoreFrontsHelper__m_restore_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_StoreFrontsHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -658,23 +691,9 @@ f_StoreFrontsHelper__m_restore_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-32]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -685,6 +704,20 @@ f_StoreFrontsHelper__m_restore_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-40]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -699,7 +732,7 @@ f_StoreFrontsHelper__m_restore_0: ; jsig I>I
 f_StoreFrontsHelper__m_backup_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
 .L1:
     call f_jlit_ed952f0208971c4d69a9 ; jsig >I
     push rax
@@ -713,7 +746,7 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
     call f_jm_getStoreFrontsEntityInstance_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_backupTable_1__hU ; jsig II>I
+    call f_jm_backupTable_1__hU__xStoreFrontsEntity ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -763,6 +796,17 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
 .L4:
 .L3:
     mov rax, [rbp-16]
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -773,21 +817,21 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_jlit_fa89dadc7017dadf97e1 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -801,7 +845,7 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+16]
     call f_StoreFrontsHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -819,23 +863,9 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    mov rax, [rbp-32]
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -846,6 +876,20 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    mov rax, [rbp-40]
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -859,7 +903,7 @@ f_StoreFrontsHelper__m_backup_0: ; jsig I>I
 f_StoreFrontsHelper__m_generateSelect_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 80
 .L1:
     call f_CommonSeps__s_getInstance_0 ; jsig >I
     push rax
@@ -1070,6 +1114,17 @@ f_StoreFrontsHelper__m_generateSelect_0: ; jsig I>I
 .L15:
 .L14:
     mov rax, [rbp-8]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1080,21 +1135,21 @@ f_StoreFrontsHelper__m_generateSelect_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L16:
+.L17:
     test rax, rax
-    jz .L17
+    jz .L18
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_jlit_9d95357f6e5e76306785 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
+    mov [rbp-80], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1108,7 +1163,7 @@ f_StoreFrontsHelper__m_generateSelect_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L19
     push qword [rbp+16]
     call f_StoreFrontsHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1126,23 +1181,9 @@ f_StoreFrontsHelper__m_generateSelect_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    mov rax, 0
-    jmp .ret
-.L19:
-.L18:
-    mov rax, [rbp-72]
-    jmp .ret
-.L17:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1153,6 +1194,20 @@ f_StoreFrontsHelper__m_generateSelect_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L20:
+.L19:
+    mov rax, [rbp-80]
+    jmp .ret
+.L18:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    mov rax, 0
+    jmp .ret
+.L21:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -204,7 +204,7 @@ f_PathAnimation__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathAnimation__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_PathAnimation__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -232,7 +232,7 @@ f_PathAnimation__m_nextFrame_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 65ac08f5f878e6448178 14 67 108 101 97 114 101 100 32 84 97 114 103 101 116
-f_PathAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_PathAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 136

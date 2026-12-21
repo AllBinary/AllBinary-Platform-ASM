@@ -158,7 +158,7 @@ f_InitInfo2__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InitInfo2__m_isTestHtmlPathValid_1__pO: ; jsig II>I
+f_InitInfo2__m_isTestHtmlPathValid_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -169,7 +169,7 @@ f_InitInfo2__m_isTestHtmlPathValid_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -179,7 +179,7 @@ f_InitInfo2__m_isTestHtmlPathValid_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitInfo2__m_isMainPathValid_1__pO: ; jsig II>I
+f_InitInfo2__m_isMainPathValid_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -190,7 +190,7 @@ f_InitInfo2__m_isMainPathValid_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

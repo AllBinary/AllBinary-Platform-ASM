@@ -479,7 +479,7 @@ f_PaymentTypeUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PaymentTypeUtil__m_add_1__pO: ; jsig II>I
+f_PaymentTypeUtil__m_add_1__pO__xPaymentType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -490,7 +490,7 @@ f_PaymentTypeUtil__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPaymentType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -847,7 +847,7 @@ f_PaymentTypeUtil__m_initDefault_1__pS: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -962,7 +962,7 @@ f_PaymentTypeUtil__m_initDefault_1__pS: ; jsig II>I
     jmp .L13
 .L18:
     push qword [rbp-80]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -1182,7 +1182,7 @@ f_PaymentTypeUtil__m_getDefault_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaymentTypeUtil__m_isContain_1__pO: ; jsig II>I
+f_PaymentTypeUtil__m_isContain_1__pO__xPaymentType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1193,7 +1193,7 @@ f_PaymentTypeUtil__m_isContain_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPaymentType ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -1203,7 +1203,7 @@ f_PaymentTypeUtil__m_isContain_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PaymentTypeUtil__m_difference_1__pO: ; jsig II>I
+f_PaymentTypeUtil__m_difference_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1288,7 +1288,7 @@ f_PaymentTypeUtil__m_difference_1__pO: ; jsig II>I
 .L6:
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_contains_1__hO ; jsig II>I
+    call f_jm_contains_1__hO__xPaymentType ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -1300,7 +1300,7 @@ f_PaymentTypeUtil__m_difference_1__pO: ; jsig II>I
     jz .L7
     push qword [rbp-16]
     push qword [rbp-48]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xPaymentType ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

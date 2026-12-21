@@ -333,7 +333,7 @@ f_GenericProfileDataWorkerType__m_setName_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericProfileDataWorkerType__m_toXmlNode_1__pO: ; jsig II>I
+f_GenericProfileDataWorkerType__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -346,7 +346,7 @@ f_GenericProfileDataWorkerType__m_toXmlNode_1__pO: ; jsig II>I
     call f_GenericProfileDataWorkerType__uget_name ; jsig I>I
     add rsp, 8
     push rax
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -399,7 +399,7 @@ f_GenericProfileDataWorkerType__s_getInstance_1__pO: ; jsig I>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]

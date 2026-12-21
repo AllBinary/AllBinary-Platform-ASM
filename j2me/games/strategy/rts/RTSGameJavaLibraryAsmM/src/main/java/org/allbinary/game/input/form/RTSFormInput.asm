@@ -337,7 +337,7 @@ f_RTSFormInput__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
+f_RTSFormInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -350,7 +350,7 @@ f_RTSFormInput__m_setAllBinaryGameLayerManager_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
+f_RTSFormInput__m_processAtPoint_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -458,7 +458,7 @@ f_RTSFormInput__m_processAtPoint_4__pOOOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_process_1__pO: ; jsig II>I
+f_RTSFormInput__m_process_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -485,7 +485,7 @@ f_RTSFormInput__m_process_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_RTSFormInput__m_processGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -506,7 +506,7 @@ f_RTSFormInput__m_processGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_processSticky_4__pOOOO: ; jsig IIIII>I
+f_RTSFormInput__m_processSticky_4__pOOOO__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_GPoint: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -616,7 +616,7 @@ f_RTSFormInput__m_processSticky_4__pOOOO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_processStickyGameSpecific_5__pOOOOI: ; jsig IIIIII>I
+f_RTSFormInput__m_processStickyGameSpecific_5__pOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -639,7 +639,7 @@ f_RTSFormInput__m_processStickyGameSpecific_5__pOOOOI: ; jsig IIIIII>I
     ret
 ; jstr dedbd8b2c5c4ecd623be 7 80 111 105 110 116 58 32
 ; jstr a88c50cd97cab755dbb0 9 103 101 116 73 116 101 109 65 116
-f_RTSFormInput__m_getItemAt_2__pOO: ; jsig III>I
+f_RTSFormInput__m_getItemAt_2__pOO__xRTSPlayerLayerInterface_GPoint: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -719,7 +719,7 @@ f_RTSFormInput__m_getItemAt_2__pOO: ; jsig III>I
     ret
 ; jstr dedbd8b2c5c4ecd623be 7 80 111 105 110 116 58 32
 ; jstr a88c50cd97cab755dbb0 9 103 101 116 73 116 101 109 65 116
-f_RTSFormInput__m_getIndexAt_2__pOO: ; jsig III>I
+f_RTSFormInput__m_getIndexAt_2__pOO__xRTSPlayerLayerInterface_GPoint: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -797,7 +797,7 @@ f_RTSFormInput__m_getIndexAt_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_getInstance_3__pOOO: ; jsig IIII>I
+f_RTSFormInput__m_getInstance_3__pOOO__xAllBinaryLayerManager_ABCustomItem_GeographicMapCellPosition: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -912,7 +912,7 @@ f_RTSFormInput__m_getSelectedGeographicCellPosition_0: ; jsig I>I
     ret
 ; jstr ad48c7f61be3e0323517 36 83 101 108 101 99 116 101 100 32 71 101 111 103 114 97 112 104 105 99 77 97 112 67 101 108 108 80 111 115 105 116 105 111 110 58 32
 ; jstr 13ffcd24de51951e9e2d 33 115 101 116 83 101 108 101 99 116 101 100 71 101 111 103 114 97 112 104 105 99 67 101 108 108 80 111 115 105 116 105 111 110
-f_RTSFormInput__m_setSelectedGeographicCellPosition_1__pO: ; jsig II>I
+f_RTSFormInput__m_setSelectedGeographicCellPosition_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1016,7 +1016,7 @@ f_RTSFormInput__m_getSelectedStickyItem_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSFormInput__m_setSelectedStickyItem_1__pO: ; jsig II>I
+f_RTSFormInput__m_setSelectedStickyItem_1__pO__xABCustomItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

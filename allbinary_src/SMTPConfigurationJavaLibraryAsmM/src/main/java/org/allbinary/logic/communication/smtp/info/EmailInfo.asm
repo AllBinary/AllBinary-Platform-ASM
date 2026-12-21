@@ -326,7 +326,7 @@ f_EmailInfo__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_EmailInfo__m_init_3__pOSS: ; jsig IIII>I
+f_EmailInfo__m_init_3__pOSS__xBasicEmailInfo_String_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

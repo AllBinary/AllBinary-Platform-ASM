@@ -243,7 +243,7 @@ f_CaptureWorkerUtil__s_processProfileActionConditions_2__pOO: ; jsig II>I
 .L8:
     push qword [rbp-64]
     push qword [rbp-16]
-    call f_jm_shouldProcess_1__hO ; jsig II>I
+    call f_jm_shouldProcess_1__hO__xLong ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -252,7 +252,7 @@ f_CaptureWorkerUtil__s_processProfileActionConditions_2__pOO: ; jsig II>I
     jz .L9
     push qword [rbp-64]
     push qword [rbp-16]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

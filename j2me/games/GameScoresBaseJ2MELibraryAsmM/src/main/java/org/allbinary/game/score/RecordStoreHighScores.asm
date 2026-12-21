@@ -2283,7 +2283,7 @@ f_RecordStoreHighScores__m_isTooManyHighScores_0: ; jsig I>I
 f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -2325,12 +2325,6 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     jmp .L0
 .L3:
     mov rax, 1
-    jmp .ret
-    jmp .L4
-.L2:
-    push qword [rbp+24]
-    call f_jm_getList_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2338,11 +2332,15 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L4
     jmp .L0
-.L5:
-    push qword [rbp-16]
-    call f_jm_size_0 ; jsig I>I
+.L4:
+    mov rax, [rbp-16]
+    jmp .ret
+    jmp .L5
+.L2:
+    push qword [rbp+24]
+    call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -2354,26 +2352,39 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     jz .L6
     jmp .L0
 .L6:
-    mov rax, 0
+    push qword [rbp-24]
+    call f_jm_size_0 ; jsig I>I
+    add rsp, 8
     mov [rbp-32], rax
-    mov rax, 1
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, 0
     mov [rbp-40], rax
-.L8:
-    mov rax, [rbp-40]
+    mov rax, 1
+    mov [rbp-48], rax
+.L9:
+    mov rax, [rbp-48]
     xor eax, 1
     test rax, rax
-    jz .L9
-    mov rax, [rbp-32]
+    jz .L10
+    mov rax, [rbp-40]
     mov rcx, 1
     add rax, rcx
     push rax
     call f_ji ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-.L9:
-    mov qword [rbp-40], 0
-    mov rax, [rbp-32]
-    mov rcx, [rbp-24]
+    mov [rbp-40], rax
+.L10:
+    mov qword [rbp-48], 0
+    mov rax, [rbp-40]
+    mov rcx, [rbp-32]
     cmp rax, rcx
     setl al
     movzx eax, al
@@ -2382,26 +2393,26 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     movzx eax, al
     xor eax, 1
     test rax, rax
-    jz .L10
-    jmp .L7
-.L10:
-    push qword [rbp-16]
+    jz .L11
+    jmp .L8
+.L11:
+    push qword [rbp-24]
     call f_jgetf_objectArray ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
-    jmp .L7
-.L11:
+    jz .L12
+    jmp .L8
+.L12:
     push qword [rbp+24]
     call f_RecordStoreHighScores__uget_recordComparatorInterface ; jsig I>I
     add rsp, 8
@@ -2410,7 +2421,7 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     call f_jm_getAsBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_getAsBytes_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2427,7 +2438,7 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+24]
     call f_RecordStoreHighScores__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2451,24 +2462,35 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
-    jmp .L7
-.L13:
-    mov rax, 1
-    jmp .ret
-.L12:
+    jz .L14
     jmp .L8
-.L7:
+.L14:
+    mov rax, 1
+    mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
+    jmp .L8
+.L15:
+    mov rax, [rbp-64]
+    jmp .ret
+.L13:
+    jmp .L9
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
     jmp .L0
-.L14:
-.L4:
+.L16:
+.L5:
     push qword [rbp+24]
     call f_RecordStoreHighScores__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2492,10 +2514,21 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     jmp .L0
-.L15:
+.L17:
     mov rax, 0
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    jmp .L0
+.L18:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2506,15 +2539,15 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L19
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L16:
+.L19:
     test rax, rax
-    jz .L17
+    jz .L20
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_RecordStoreHighScores__uget_logUtil ; jsig I>I
@@ -2535,7 +2568,7 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     call f_jgetf_ADD ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -2544,11 +2577,11 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L21
     mov rax, 0
     jmp .ret
-.L18:
-    push qword [rbp-56]
+.L21:
+    push qword [rbp-80]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -2557,21 +2590,21 @@ f_RecordStoreHighScores__m_isBestScore_1__pO__xHighScore: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L22
     mov rax, 0
     jmp .ret
-.L19:
-.L17:
+.L22:
+.L20:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L23
     mov rax, 0
     jmp .ret
-.L20:
+.L23:
     mov rax, 0
     jmp .ret
     xor eax, eax

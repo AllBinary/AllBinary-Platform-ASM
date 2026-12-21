@@ -234,7 +234,7 @@ f_MediaData__m_getExtension_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MediaData__m_isConvertableTo_1__pO: ; jsig II>I
+f_MediaData__m_isConvertableTo_1__pO__xMediaData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

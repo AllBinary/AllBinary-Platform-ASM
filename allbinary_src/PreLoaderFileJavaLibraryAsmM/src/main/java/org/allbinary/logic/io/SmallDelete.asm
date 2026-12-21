@@ -166,7 +166,7 @@ f_SmallDelete__new_1: ; jsig I>I
 f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 80
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -343,9 +343,31 @@ f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
     jmp .L0
 .L12:
     mov rax, 1
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
+    jmp .L0
+.L13:
+    mov rax, [rbp-64]
     jmp .ret
 .L8:
     mov rax, 0
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    jmp .L0
+.L14:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -356,15 +378,15 @@ f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L13:
+.L15:
     test rax, rax
-    jz .L14
+    jz .L16
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -379,7 +401,7 @@ f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     push qword [rbp+32]
     call f_SmallDelete__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -397,7 +419,7 @@ f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -406,24 +428,24 @@ f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L18
+    mov rax, 0
+    jmp .ret
+.L18:
+.L17:
     mov rax, 0
     jmp .ret
 .L16:
-.L15:
-    mov rax, 0
-    jmp .ret
-.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L19
     mov rax, 0
     jmp .ret
-.L17:
+.L19:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -435,7 +457,7 @@ f_SmallDelete__m_deleteAtStart_2__pSS: ; jsig III>I
 f_SmallDelete__m_deleteBetween_3__pSSS: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 96
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -651,9 +673,31 @@ f_SmallDelete__m_deleteBetween_3__pSSS: ; jsig IIII>I
     jmp .L0
 .L13:
     mov rax, 1
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    jmp .L0
+.L14:
+    mov rax, [rbp-80]
     jmp .ret
 .L8:
     mov rax, 0
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    jmp .L0
+.L15:
+    mov rax, [rbp-88]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -664,15 +708,15 @@ f_SmallDelete__m_deleteBetween_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L16
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L14:
+.L16:
     test rax, rax
-    jz .L15
+    jz .L17
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-96], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -687,7 +731,7 @@ f_SmallDelete__m_deleteBetween_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L18
     push qword [rbp+40]
     call f_SmallDelete__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -705,7 +749,7 @@ f_SmallDelete__m_deleteBetween_3__pSSS: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-96]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -714,24 +758,24 @@ f_SmallDelete__m_deleteBetween_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L19
+    mov rax, 0
+    jmp .ret
+.L19:
+.L18:
     mov rax, 0
     jmp .ret
 .L17:
-.L16:
-    mov rax, 0
-    jmp .ret
-.L15:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L20
     mov rax, 0
     jmp .ret
-.L18:
+.L20:
     mov rax, 0
     jmp .ret
     xor eax, eax

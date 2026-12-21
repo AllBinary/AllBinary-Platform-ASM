@@ -109,7 +109,7 @@ f_ExcludeFileExtensionsBooleanFileVisitor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -135,7 +135,7 @@ f_ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_BooleanFileVisitor__m_visit_1__hO ; jsig II>I
+    call f_BooleanFileVisitor__m_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -145,7 +145,7 @@ f_ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS: ; jsig III>I
+f_ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

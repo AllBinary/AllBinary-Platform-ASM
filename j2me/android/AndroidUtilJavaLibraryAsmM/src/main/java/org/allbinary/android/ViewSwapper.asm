@@ -178,7 +178,7 @@ f_ViewSwapper__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ViewSwapper__m_setMainViews_1__pA: ; jsig II>I
+f_ViewSwapper__m_setMainViews_1__pA__xViewA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -195,7 +195,7 @@ f_ViewSwapper__m_setMainViews_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ViewSwapper__m_setTopViewArray_1__pA: ; jsig II>I
+f_ViewSwapper__m_setTopViewArray_1__pA__xViewA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

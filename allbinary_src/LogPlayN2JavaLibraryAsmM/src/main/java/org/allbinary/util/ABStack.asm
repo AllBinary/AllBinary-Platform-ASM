@@ -103,7 +103,7 @@ f_ABStack__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ABStack__m_push_1__pO: ; jsig II>I
+f_ABStack__m_push_1__pO__xE: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -111,7 +111,7 @@ f_ABStack__m_push_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Stack__m_push_1__hO ; jsig II>I
+    call f_Stack__m_push_1__hO__xE ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -163,7 +163,7 @@ f_ABStack__m_empty_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABStack__m_search_1__pO: ; jsig II>I
+f_ABStack__m_search_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -171,7 +171,7 @@ f_ABStack__m_search_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Stack__m_search_1__hO ; jsig II>I
+    call f_Stack__m_search_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -181,7 +181,7 @@ f_ABStack__m_search_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABStack__m_removeElement_1__pO: ; jsig II>I
+f_ABStack__m_removeElement_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -189,7 +189,7 @@ f_ABStack__m_removeElement_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_Stack__m_removeElement_1__hO ; jsig II>I
+    call f_Stack__m_removeElement_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

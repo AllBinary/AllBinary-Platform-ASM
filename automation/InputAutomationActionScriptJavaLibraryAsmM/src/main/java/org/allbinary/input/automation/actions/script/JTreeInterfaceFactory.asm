@@ -135,7 +135,7 @@ f_JTreeInterfaceFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_JTreeInterfaceFactory__m_set_1__pO: ; jsig II>I
+f_JTreeInterfaceFactory__m_set_1__pO__xJTreeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

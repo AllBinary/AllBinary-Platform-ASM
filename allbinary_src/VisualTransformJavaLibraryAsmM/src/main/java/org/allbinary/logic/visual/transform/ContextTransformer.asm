@@ -82,7 +82,7 @@ f_ContextTransformer__init_2: ; jsig III>I
     call f_ContextUriResolver__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setURIResolver_1__hO ; jsig II>I
+    call f_jm_setURIResolver_1__hO__xURIResolver ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

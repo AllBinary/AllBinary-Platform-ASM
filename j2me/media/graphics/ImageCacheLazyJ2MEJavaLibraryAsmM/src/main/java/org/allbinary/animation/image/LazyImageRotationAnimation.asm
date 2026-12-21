@@ -219,6 +219,10 @@ f_LazyImageRotationAnimation__init_5: ; jsig IIIIII>I
     call f_ActualRotationAnimation__new_1 ; jsig I>I
     add rsp, 8
     push rax
+    push qword [rbp-40]
+    call f_ActualRotationAnimation__initCaptured ; jsig II>I
+    add rsp, 16
+    push rax
     call f_LazyImageRotationAnimation__uset_animation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -329,7 +333,7 @@ f_LazyImageRotationAnimation__m_setRealAnimation_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setState_1__hO ; jsig II>I
+    call f_jm_setState_1__hO__xIndexedAnimation ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -454,7 +458,7 @@ f_LazyImageRotationAnimation__m_getAnimationBehavior_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_set_1__pO: ; jsig II>I
+f_LazyImageRotationAnimation__m_set_1__pO__xGL: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -465,7 +469,7 @@ f_LazyImageRotationAnimation__m_set_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_set_1__hO ; jsig II>I
+    call f_jm_set_1__hO__xGL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -775,7 +779,7 @@ f_LazyImageRotationAnimation__m_previousRotationZ_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_changeBasicColor_1__pO: ; jsig II>I
+f_LazyImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -786,7 +790,7 @@ f_LazyImageRotationAnimation__m_changeBasicColor_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_changeBasicColor_1__hO ; jsig II>I
+    call f_jm_changeBasicColor_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1100,7 +1104,7 @@ f_LazyImageRotationAnimation__m_isLastFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_setSequence_1__pA: ; jsig II>I
+f_LazyImageRotationAnimation__m_setSequence_1__pA__xintA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1111,7 +1115,7 @@ f_LazyImageRotationAnimation__m_setSequence_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setSequence_1__hA ; jsig II>I
+    call f_jm_setSequence_1__hA__xintA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1164,7 +1168,7 @@ f_LazyImageRotationAnimation__m_getWidth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_LazyImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1182,7 +1186,7 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1262,7 +1266,7 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1283,7 +1287,7 @@ f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_paintThreedXYZ_4__hOIII ; jsig IIIII>I
+    call f_jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1430,10 +1434,7 @@ f_LazyImageRotationAnimation__m_toString_0: ; jsig I>I
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hU ; jsig II>I
+    call f_jm_appendint_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1461,7 +1462,31 @@ f_LazyImageRotationAnimation__m_toString_0: ; jsig I>I
     pop rbp
     ret
 ; jclass ActualRotationAnimation extends RotationAnimation
-; jfield ActualRotationAnimation lazyImageRotationAnimation index
+; jfield ActualRotationAnimation c_animationBehavior lazyImageRotationAnimation index
+f_ActualRotationAnimation__initCaptured: ; jsig II>I
+    push rbp
+    mov rbp, rsp
+    mov rax, [rbp+24]
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    jz .L0
+    mov rax, 0
+    jmp .ret
+.L0:
+    push qword [rbp+24]
+    push qword [rbp+16]
+    call f_ActualRotationAnimation__uset_c_animationBehavior ; jsig II>I
+    add rsp, 16
+    mov rax, [rbp+24]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
 ; jouter ActualRotationAnimation LazyImageRotationAnimation
 f_ActualRotationAnimation__clinit: ; jsig >I
     push rbp
@@ -1495,7 +1520,7 @@ f_ActualRotationAnimation__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__init_1: ; jsig II>I
+f_ActualRotationAnimation__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1515,7 +1540,7 @@ f_LazyImageRotationAnimation__init_1: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_LazyImageRotationAnimation__uget_animationBehavior ; jsig I>I
+    call f_ActualRotationAnimation__uget_c_animationBehavior ; jsig I>I
     add rsp, 8
     push rax
     call f_RotationAnimation__init_3 ; jsig IIII>I
@@ -1531,11 +1556,11 @@ f_LazyImageRotationAnimation__init_1: ; jsig II>I
     jmp .ret
 .L0:
     push qword [rbp+24]
-    call f_LazyImageRotationAnimation__initFields ; jsig I>I
+    call f_ActualRotationAnimation__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_LazyImageRotationAnimation__uset_lazyImageRotationAnimation ; jsig II>I
+    call f_ActualRotationAnimation__uset_lazyImageRotationAnimation ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1544,19 +1569,19 @@ f_LazyImageRotationAnimation__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__new_1: ; jsig I>I
+f_ActualRotationAnimation__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_LazyImageRotationAnimation__clinit ; jsig >I
-    push jcid_LazyImageRotationAnimation
-    push jsize_LazyImageRotationAnimation
+    call f_ActualRotationAnimation__clinit ; jsig >I
+    push jcid_ActualRotationAnimation
+    push jsize_ActualRotationAnimation
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_LazyImageRotationAnimation__init_1 ; jsig II>I
+    call f_ActualRotationAnimation__init_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1575,7 +1600,7 @@ f_LazyImageRotationAnimation__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_setFrame_1__pI: ; jsig II>I
+f_ActualRotationAnimation__m_setFrame_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1583,7 +1608,7 @@ f_LazyImageRotationAnimation__m_setFrame_1__pI: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_LazyImageRotationAnimation__uset_index ; jsig II>I
+    call f_ActualRotationAnimation__uset_index ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1592,11 +1617,11 @@ f_LazyImageRotationAnimation__m_setFrame_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_getFrame_0: ; jsig I>I
+f_ActualRotationAnimation__m_getFrame_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_LazyImageRotationAnimation__uget_index ; jsig I>I
+    call f_ActualRotationAnimation__uget_index ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -1606,7 +1631,7 @@ f_LazyImageRotationAnimation__m_getFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_ActualRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1620,6 +1645,9 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     call f_ImageCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+40]
+    call f_ActualRotationAnimation__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_insertFirst_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -1632,11 +1660,11 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     jmp .L0
 .L2:
     push qword [rbp+40]
-    call f_LazyImageRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
+    call f_ActualRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+40]
-    call f_LazyImageRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
+    call f_ActualRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_NULL_INDEX_ANIMATION ; jsig I>I
@@ -1677,7 +1705,7 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
 .L5:
     push qword [rbp-40]
     push qword [rbp+40]
-    call f_LazyImageRotationAnimation__uget_commonStrings ; jsig I>I
+    call f_ActualRotationAnimation__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_EXCEPTION ; jsig I>I
@@ -1685,7 +1713,7 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     push rax
     push qword [rbp+40]
     push qword [rbp+40]
-    call f_LazyImageRotationAnimation__uget_commonStrings ; jsig I>I
+    call f_ActualRotationAnimation__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_PROCESS ; jsig I>I
@@ -1722,7 +1750,7 @@ f_LazyImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
+f_ActualRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1738,6 +1766,9 @@ f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     call f_ImageCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+48]
+    call f_ActualRotationAnimation__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_insertFirst_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
@@ -1750,11 +1781,11 @@ f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     jmp .L0
 .L2:
     push qword [rbp+48]
-    call f_LazyImageRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
+    call f_ActualRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+48]
-    call f_LazyImageRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
+    call f_ActualRotationAnimation__uget_lazyImageRotationAnimation ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_NULL_INDEX_ANIMATION ; jsig I>I
@@ -1795,7 +1826,7 @@ f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
 .L5:
     push qword [rbp-48]
     push qword [rbp+48]
-    call f_LazyImageRotationAnimation__uget_commonStrings ; jsig I>I
+    call f_ActualRotationAnimation__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_EXCEPTION ; jsig I>I
@@ -1803,7 +1834,7 @@ f_LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII: ; jsig IIIII>I
     push rax
     push qword [rbp+48]
     push qword [rbp+48]
-    call f_LazyImageRotationAnimation__uget_commonStrings ; jsig I>I
+    call f_ActualRotationAnimation__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_PROCESS ; jsig I>I

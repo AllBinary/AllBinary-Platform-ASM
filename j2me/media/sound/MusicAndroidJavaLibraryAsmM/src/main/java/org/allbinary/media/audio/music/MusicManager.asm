@@ -405,7 +405,7 @@ f_MusicManager__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_MusicManager__m_nextSong_3__pOII: ; jsig IIII>I
+f_MusicManager__m_nextSong_3__pOII__xSound_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1216,7 +1216,7 @@ f_MusicManager__s_pause_2__pOO: ; jsig II>I
 .L2:
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_startService_1__hO ; jsig II>I
+    call f_jm_startService_1__hO__xIntent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1304,7 +1304,7 @@ f_MusicManager__s_resume_2__pOO: ; jsig II>I
 .L3:
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_startService_1__hO ; jsig II>I
+    call f_jm_startService_1__hO__xIntent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

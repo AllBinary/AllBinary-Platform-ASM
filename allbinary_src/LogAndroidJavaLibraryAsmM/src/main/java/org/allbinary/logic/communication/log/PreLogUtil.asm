@@ -188,7 +188,10 @@ f_PreLogUtil__s_putOE_4__pSOSO: ; jsig IIII>I
     call f_PreLogUtil__sget_LABEL ; jsig >I
     mov [rbp-40], rax
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -220,7 +223,7 @@ f_PreLogUtil__s_putOE_4__pSOSO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_get_4__hSSSO ; jsig IIIII>I
+    call f_jm_get_4__hSSSO__xString_String_String_Any ; jsig IIIII>I
     add rsp, 40
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -317,7 +320,7 @@ f_PreLogUtil__s_putSE_4__pSSSO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_get_4__hSSSO ; jsig IIIII>I
+    call f_jm_get_4__hSSSO__xString_String_String_Any ; jsig IIIII>I
     add rsp, 40
     mov [rbp-40], rax
     mov rax, [g_jexc]

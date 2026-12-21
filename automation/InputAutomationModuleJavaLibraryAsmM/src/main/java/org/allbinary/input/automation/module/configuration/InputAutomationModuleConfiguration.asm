@@ -162,7 +162,7 @@ f_InputAutomationModuleConfiguration__init_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_init_2__hOO ; jsig III>I
+    call f_jm_init_2__hOO__xAbeClientInformationInterface_Node ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -269,7 +269,7 @@ f_InputAutomationModuleConfiguration__init_3: ; jsig IIII>I
 .L2:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -345,7 +345,7 @@ f_InputAutomationModuleConfiguration__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setInputAutomationModuleInterface_1__hO ; jsig II>I
+    call f_jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -362,7 +362,10 @@ f_InputAutomationModuleConfiguration__init_1: ; jsig II>I
     call f_InputAutomationModuleConfiguration__uget_inputAutomationModuleInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setClassName_1__hS ; jsig II>I
@@ -418,7 +421,7 @@ f_InputAutomationModuleConfiguration__new_1: ; jsig I>I
 ; jstr 6cc8399f78cc23ac3b73 15 67 108 97 115 115 32 78 111 100 101 32 78 117 108 108
 ; jstr e73cf43d7e0f623e5ccc 21 32 78 111 100 101 32 72 97 115 32 78 111 32 67 104 105 108 100 114 101 110
 ; jstr 2df6bd72b229b6d4561b 10 67 111 110 116 114 117 99 116 111 114
-f_InputAutomationModuleConfiguration__m_init_2__pOO: ; jsig III>I
+f_InputAutomationModuleConfiguration__m_init_2__pOO__xAbeClientInformationInterface_Node: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -453,7 +456,7 @@ f_InputAutomationModuleConfiguration__m_init_2__pOO: ; jsig III>I
     call f_DynamicObjectData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_DomSearchHelper__s_getNode_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -478,7 +481,7 @@ f_InputAutomationModuleConfiguration__m_init_2__pOO: ; jsig III>I
     jz .L3
     push qword [rbp+32]
     push qword [rbp-32]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setClassName_1__hS ; jsig II>I
@@ -495,7 +498,7 @@ f_InputAutomationModuleConfiguration__m_init_2__pOO: ; jsig III>I
 .L4:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_init_1__hO ; jsig II>I
+    call f_jm_init_1__hO__xAbeClientInformationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -583,7 +586,7 @@ f_InputAutomationModuleConfiguration__m_init_2__pOO: ; jsig III>I
     ret
 ; jstr 5e76f9640107b2bb2487 6 78 97 109 101 58 32
 ; jstr f95cfb631e762aa9b1ae 11 67 108 97 115 115 78 97 109 101 58 32
-f_InputAutomationModuleConfiguration__m_init_1__pO: ; jsig II>I
+f_InputAutomationModuleConfiguration__m_init_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -674,7 +677,7 @@ f_InputAutomationModuleConfiguration__m_init_1__pO: ; jsig II>I
     call f_jm_getInstance_2__hOO ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setInputAutomationModuleInterface_1__hO ; jsig II>I
+    call f_jm_setInputAutomationModuleInterface_1__hO__xInputAutomationModuleFactoryInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -768,7 +771,7 @@ f_InputAutomationModuleConfiguration__m_init_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleConfiguration__m_toDomNode_1__pO: ; jsig II>I
+f_InputAutomationModuleConfiguration__m_toDomNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -812,7 +815,7 @@ f_InputAutomationModuleConfiguration__m_toDomNode_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -977,7 +980,7 @@ f_InputAutomationModuleConfiguration__m_getInputAutomationModuleInterface_0: ; j
     ret
 ; jstr 332da6b54de7f64cb633 40 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 70 97 99 116 111 114 121 73 110 116 101 114 102 97 99 101 32 58 32
 ; jstr 477161e3ec34e045767c 33 115 101 116 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 73 110 116 101 114 102 97 99 101
-f_InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO: ; jsig II>I
+f_InputAutomationModuleConfiguration__m_setInputAutomationModuleInterface_1__pO__xInputAutomationModuleFactoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

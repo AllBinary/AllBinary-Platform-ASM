@@ -286,7 +286,7 @@ f_SimpleGeographicMap__m_getAllBinaryTiledLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleGeographicMap__m_getCellTypeAt_1__pO: ; jsig II>I
+f_SimpleGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -425,7 +425,7 @@ f_SimpleGeographicMap__m_getForegroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleGeographicMap__m_setForegroundBasicColor_1__pO: ; jsig II>I
+f_SimpleGeographicMap__m_setForegroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -456,7 +456,7 @@ f_SimpleGeographicMap__m_getBackgroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleGeographicMap__m_setBackgroundBasicColor_1__pO: ; jsig II>I
+f_SimpleGeographicMap__m_setBackgroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -154,7 +154,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: ; 
     call f_ImageCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_initImageCache_2__hUI ; jsig III>I
+    call f_jm_initImageCache_2__hUI__xImageCache_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -173,7 +173,7 @@ f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI: ; 
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI: ; jsig III>I
+f_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI__xImageCache_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

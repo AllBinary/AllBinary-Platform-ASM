@@ -549,7 +549,7 @@ f_UnitWaypointBehavior2__m_isRunning_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 305980d755b56fb0a261 17 83 104 111 117 108 100 32 110 111 116 32 104 97 112 112 101 110
-f_UnitWaypointBehavior2__m_processTick_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -795,7 +795,7 @@ f_UnitWaypointBehavior2__m_processTick_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_onEnemyMovement_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_onEnemyMovement_1__pO__xAdvancedRTSGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -877,7 +877,7 @@ f_UnitWaypointBehavior2__m_onEnemyMovement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_processPossibleTarget_2__pOI: ; jsig III>I
+f_UnitWaypointBehavior2__m_processPossibleTarget_2__pOI__xAdvancedRTSGameLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1282,7 +1282,7 @@ f_UnitWaypointBehavior2__m_teleportIfNoProgress_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_setTarget_2__pOI: ; jsig III>I
+f_UnitWaypointBehavior2__m_setTarget_2__pOI__xAdvancedRTSGameLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1767,7 +1767,7 @@ f_UnitWaypointBehavior2__m_setTargetPath_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_setGeographicMapCellHistoryPath_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2490,7 +2490,7 @@ f_UnitWaypointBehavior2__m_wander_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_visitIfAtMidPoint_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -3673,7 +3673,7 @@ f_UnitWaypointBehavior2__m_updateCurrentPathGeographicMapCellPosition_0: ; jsig 
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_setWaypointPath_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_setWaypointPath_1__pO__xAdvancedRTSGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -3829,7 +3829,7 @@ f_UnitWaypointBehavior2__m_setWaypointPath_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 5d78374f51a358661151 28 83 104 111 117 108 100 32 110 101 118 101 114 32 98 101 32 114 117 110 110 105 110 103 32 104 101 114 101
-f_UnitWaypointBehavior2__m_runWaypointPathTask_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_runWaypointPathTask_1__pO__xAdvancedRTSGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3963,7 +3963,7 @@ f_UnitWaypointBehavior2__m_runWaypointPathTask_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_removeWaypoint_2__pOS: ; jsig III>I
+f_UnitWaypointBehavior2__m_removeWaypoint_2__pOS__xRTSLayer_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4128,7 +4128,7 @@ f_UnitWaypointBehavior2__m_clearTarget_0: ; jsig I>I
     push qword [rbp+16]
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     push rax
-    call f_jm_setCurrentTargetLayerInterface_1__hU ; jsig II>I
+    call f_jm_setCurrentTargetLayerInterface_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4305,7 +4305,7 @@ f_UnitWaypointBehavior2__m_isWaypointListEmptyOrOnlyTargets_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_isCloseRange_2__pOI: ; jsig III>I
+f_UnitWaypointBehavior2__m_isCloseRange_2__pOI__xAdvancedRTSGameLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4341,7 +4341,7 @@ f_UnitWaypointBehavior2__m_isCloseRange_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_isInSensorRange_2__pOI: ; jsig III>I
+f_UnitWaypointBehavior2__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4547,7 +4547,7 @@ f_UnitWaypointBehavior2__m_getCurrentTargetingStateString_0: ; jsig I>I
     pop rbp
     ret
 ; jstr 055a33724eedddf61e5a 22 84 114 121 105 110 103 32 116 111 32 97 100 100 32 97 32 100 101 97 100 58 32
-f_UnitWaypointBehavior2__m_addWaypointFromUser_1__pO: ; jsig II>I
+f_UnitWaypointBehavior2__m_addWaypointFromUser_1__pO__xAdvancedRTSGameLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -4666,7 +4666,7 @@ f_UnitWaypointBehavior2__m_addWaypointFromUser_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_addBuildingChase_2__pOO: ; jsig III>I
+f_UnitWaypointBehavior2__m_addBuildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4779,7 +4779,7 @@ f_UnitWaypointBehavior2__m_addBuildingChase_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitWaypointBehavior2__m_buildingChase_2__pOO: ; jsig III>I
+f_UnitWaypointBehavior2__m_buildingChase_2__pOO__xAllBinaryLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -4914,10 +4914,10 @@ f_BuildingSteeringVisitor__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_BuildingSteeringVisitor__m_visit_1__pO: ; jsig II>I
+f_BuildingSteeringVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 80
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_LogUtil__s_getInstance_0 ; jsig >I
@@ -5040,18 +5040,51 @@ f_BuildingSteeringVisitor__m_visit_1__pO: ; jsig II>I
     push rax
     call f_jgetf_NULL_OBJECT ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L1
+.L10:
+    mov rax, [rbp-48]
     jmp .ret
 .L7:
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_FALSE ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L1
+.L11:
+    mov rax, [rbp-56]
     jmp .ret
 .L3:
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_NULL_OBJECT ; jsig I>I
     add rsp, 8
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L1
+.L12:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -5062,30 +5095,30 @@ f_BuildingSteeringVisitor__m_visit_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L13:
     test rax, rax
-    jz .L11
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
+    mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L15
     mov rax, 0
     jmp .ret
-.L12:
+.L15:
     push qword [rbp-16]
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jgetf_EXCEPTION ; jsig I>I
     add rsp, 8
     push rax
@@ -5095,7 +5128,7 @@ f_BuildingSteeringVisitor__m_visit_1__pO: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -5104,26 +5137,26 @@ f_BuildingSteeringVisitor__m_visit_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L16
     mov rax, 0
     jmp .ret
-.L13:
+.L16:
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_NULL_OBJECT ; jsig I>I
     add rsp, 8
     jmp .ret
-.L11:
+.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L17
     mov rax, 0
     jmp .ret
-.L14:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -225,7 +225,7 @@ f_VectorRotationGenerator__m_getInstance_1__pO__xVectorInfo: ; jsig II>I
 f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 120
+    sub rsp, 128
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -451,6 +451,17 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: ; j
     jmp .L0
 .L15:
     mov rax, [rbp-104]
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    jmp .L0
+.L16:
+    mov rax, [rbp-112]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -461,44 +472,18 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: ; j
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L16:
-    test rax, rax
-    jz .L17
-    mov rax, [g_jexc]
-    mov [rbp-112], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-120], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L17:
     test rax, rax
     jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    push qword [rbp+48]
-    call f_VectorRotationGenerator__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-120]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+48]
-    push qword [rbp-120]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-112]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    mov rax, [g_jexc]
+    mov [rbp-120], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-128], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -509,12 +494,22 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: ; j
     mov rax, 0
     jmp .ret
 .L19:
-    call f_NullUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_NULL_INT_ARRAY_ARRAY_ARRAY ; jsig I>I
+    push qword [rbp+48]
+    call f_VectorRotationGenerator__uget_logUtil ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L17:
+    push rax
+    push qword [rbp-128]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+48]
+    push qword [rbp-128]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-120]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -525,6 +520,22 @@ f_VectorRotationGenerator__m_getInstanceFrames_4__pIIAI__xint_int_intAA_int: ; j
     mov rax, 0
     jmp .ret
 .L20:
+    call f_NullUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_NULL_INT_ARRAY_ARRAY_ARRAY ; jsig I>I
+    add rsp, 8
+    jmp .ret
+.L18:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    mov rax, 0
+    jmp .ret
+.L21:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -328,7 +328,7 @@ f_AbeClassLoader__m_loadClass_1__pS: ; jsig II>I
 f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 80
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -407,6 +407,17 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     test rax, rax
     jz .L8
     mov rax, [rbp-48]
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L5
+.L9:
+    mov rax, [rbp-56]
     jmp .ret
 .L8:
     jmp .L5
@@ -418,15 +429,15 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push jcid_ClassNotFoundException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L9:
+.L10:
     test rax, rax
-    jz .L10
+    jz .L11
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     push qword [rbp-32]
     call f_jlit_cc7de9fe3e8c4dda1f85 ; jsig >I
@@ -455,11 +466,11 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     call f_AbeClassLoader__uget_LOAD_CLASS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_LogFactory__s_getInstance_4__hSOSU ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xLog ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -467,26 +478,26 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     jmp .L1
+.L12:
+    jmp .L13
 .L11:
-    jmp .L12
-.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L13:
+.L14:
     test rax, rax
-    jz .L14
+    jz .L15
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     push qword [rbp-32]
     call f_jlit_cc7de9fe3e8c4dda1f85 ; jsig >I
@@ -515,11 +526,11 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     call f_AbeClassLoader__uget_LOAD_CLASS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_LogFactory__s_getInstance_4__hSOSU ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xLog ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -527,26 +538,26 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L16
     jmp .L1
+.L16:
+    jmp .L17
 .L15:
-    jmp .L16
-.L14:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     push jcid_NoClassDefFoundError
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L18:
     test rax, rax
-    jz .L18
+    jz .L19
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     push qword [rbp-32]
     call f_jlit_26b1b44ce28e5073b869 ; jsig >I
@@ -578,20 +589,8 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     call f_LogFactory__s_getInstanceF_3__hSOS ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xLog ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    jmp .L1
-.L19:
-.L18:
-.L16:
-.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -601,11 +600,9 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     jz .L20
     jmp .L1
 .L20:
-    push qword [rbp+32]
-    push qword [rbp-8]
-    call f_jm_loadClassBytesFromFile_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-64], rax
+.L19:
+.L17:
+.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -615,7 +612,21 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     jz .L21
     jmp .L1
 .L21:
-    mov rax, [rbp-64]
+    push qword [rbp+32]
+    push qword [rbp-8]
+    call f_jm_loadClassBytesFromFile_1__hS ; jsig II>I
+    add rsp, 16
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L22
+    jmp .L1
+.L22:
+    mov rax, [rbp-72]
     mov rcx, 0
     cmp rax, rcx
     sete al
@@ -624,7 +635,7 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L23
     call f_jlit_d5ccbd9d6eb82c8950ec ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -661,19 +672,19 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L24
     jmp .L1
+.L24:
 .L23:
-.L22:
     push qword [rbp+32]
     push qword [rbp-8]
-    push qword [rbp-64]
+    push qword [rbp-72]
     push 0
-    push qword [rbp-64]
+    push qword [rbp-72]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbeClassLoader__u_defineClass_4__hSAII ; jsig IIIII>I
+    call f_AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -682,9 +693,9 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     jmp .L1
-.L24:
+.L25:
     mov rax, [rbp-40]
     mov rcx, 0
     cmp rax, rcx
@@ -694,7 +705,7 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     call f_jlit_bc578b99c665e7de5323 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -731,15 +742,15 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     jmp .L1
+.L27:
 .L26:
-.L25:
     call f_AbeClassLoader__sget_classes ; jsig >I
     push rax
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Class ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -747,10 +758,10 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     jmp .L1
-.L27:
-    jmp .L28
+.L28:
+    jmp .L29
 .L4:
     push qword [rbp-32]
     call f_jlit_5245bf5f30524d9e60af ; jsig >I
@@ -782,21 +793,7 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     call f_LogFactory__s_getInstanceF_3__hSOS ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    jmp .L1
-.L29:
-.L28:
-    push qword [rbp+32]
-    push qword [rbp-40]
-    call f_AbeClassLoader__u_resolveClass_1__hO ; jsig II>I
+    call f_jm_add_1__hU__xLog ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -807,7 +804,32 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     jz .L30
     jmp .L1
 .L30:
+.L29:
+    push qword [rbp+32]
+    push qword [rbp-40]
+    call f_AbeClassLoader__u_resolveClass_1__hO__xClass ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L31
+    jmp .L1
+.L31:
     mov rax, [rbp-40]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    jmp .L1
+.L32:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -818,15 +840,15 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L33
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L31:
+.L33:
     test rax, rax
-    jz .L32
+    jz .L34
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -841,7 +863,7 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L35
     push qword [rbp-32]
     call f_jm_logAll_0 ; jsig I>I
     add rsp, 8
@@ -851,10 +873,10 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L36
     mov rax, 0
     jmp .ret
-.L34:
+.L36:
     push qword [rbp+32]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -885,7 +907,7 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     call f_AbeClassLoader__uget_LOAD_CLASS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -894,24 +916,24 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L37
     mov rax, 0
     jmp .ret
+.L37:
 .L35:
-.L33:
     mov rax, 0
     jmp .ret
-.L32:
+.L34:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L38
     mov rax, 0
     jmp .ret
-.L36:
+.L38:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -936,7 +958,7 @@ f_AbeClassLoader__m_loadClass_2__pSZ: ; jsig III>I
 f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+16]
     mov [rbp-8], rax
     mov rax, 0
@@ -1010,7 +1032,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     call f_AbeClassLoader__uget_key ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_decrypt_2__hOS ; jsig III>I
+    call f_jm_decrypt_2__hOS__xFileInputStream_String ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1023,6 +1045,17 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     jmp .L1
 .L5:
     mov rax, [rbp-32]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L1
+.L6:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -1033,15 +1066,15 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_IOException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1056,7 +1089,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push qword [rbp+24]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1092,25 +1125,9 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSSSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L8:
-    call f_StreamUtil__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
-    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1121,29 +1138,45 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L10:
-    jmp .L11
-.L7:
+.L9:
+    call f_StreamUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_jm_close_1__hO__xFileInputStream ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L11
+    mov rax, 0
+    jmp .ret
+.L11:
+    jmp .L12
+.L8:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L12:
+.L13:
     test rax, rax
-    jz .L13
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_af33df3b3d74880b29d7 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1157,7 +1190,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     push qword [rbp+24]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1191,7 +1224,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -1201,7 +1234,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1210,34 +1243,34 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L16
     mov rax, 0
     jmp .ret
+.L16:
 .L15:
+    jmp .L17
 .L14:
-    jmp .L16
-.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     push jcid_NoClassDefFoundError
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L18:
     test rax, rax
-    jz .L18
+    jz .L19
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_jlit_af33df3b3d74880b29d7 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1251,7 +1284,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     push qword [rbp+24]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1285,7 +1318,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -1303,24 +1336,24 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L21
     mov rax, 0
     jmp .ret
+.L21:
 .L20:
 .L19:
-.L18:
-.L16:
-.L11:
+.L17:
+.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     mov rax, 0
     jmp .ret
-.L21:
+.L22:
     mov rax, 0
     jmp .ret
     mov rax, 0
@@ -1348,7 +1381,7 @@ f_AbeClassLoader__m_loadClassBytesFromFile_1__pS: ; jsig II>I
 f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 72
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -1415,6 +1448,17 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     test rax, rax
     jz .L7
     mov rax, [rbp-40]
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L4
+.L8:
+    mov rax, [rbp-48]
     jmp .ret
 .L7:
     jmp .L4
@@ -1426,15 +1470,15 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_ClassNotFoundException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1446,84 +1490,10 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     call f_jm_contains_1__hU ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    push qword [rbp+32]
-    call f_AbeClassLoader__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_a917a32e925f11d9aa5f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jlit_8d186d2c85914c1e0639 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp-24]
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp+32]
-    push qword [rbp+32]
-    call f_AbeClassLoader__uget_LOAD_CLASS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
     jz .L11
-    jmp .L0
-.L11:
-.L10:
-    jmp .L12
-.L9:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L13:
-    test rax, rax
-    jz .L14
-    mov rax, [g_jexc]
-    mov [rbp-48], rax
-    mov qword [g_jexc], 0
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_LOADER ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
     push qword [rbp+32]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1559,45 +1529,45 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+.L11:
+    jmp .L13
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    push jcid_Exception
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L14:
+    test rax, rax
+    jz .L15
+    mov rax, [g_jexc]
+    mov [rbp-56], rax
+    mov qword [g_jexc], 0
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_LOADER ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
     setne al
     movzx eax, al
     test rax, rax
     jz .L16
-    jmp .L0
-.L16:
-.L15:
-    jmp .L17
-.L14:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    push jcid_NoClassDefFoundError
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L18:
-    test rax, rax
-    jz .L19
-    mov rax, [g_jexc]
-    mov [rbp-48], rax
-    mov qword [g_jexc], 0
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_LOADER ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
     push qword [rbp+32]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1636,13 +1606,74 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L17
     jmp .L0
-.L21:
-.L20:
-.L19:
 .L17:
-.L12:
+.L16:
+    jmp .L18
+.L15:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    push jcid_NoClassDefFoundError
+    call f_jr_catch ; jsig I>B
+    add rsp, 8
+.L19:
+    test rax, rax
+    jz .L20
+    mov rax, [g_jexc]
+    mov [rbp-56], rax
+    mov qword [g_jexc], 0
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_LOADER ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hU ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    push qword [rbp+32]
+    call f_AbeClassLoader__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jlit_a917a32e925f11d9aa5f ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jlit_8d186d2c85914c1e0639 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-24]
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+32]
+    push qword [rbp+32]
+    call f_AbeClassLoader__uget_LOAD_CLASS ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1652,16 +1683,10 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     jz .L22
     jmp .L0
 .L22:
-    call f_jlit_af33df3b3d74880b29d7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
-    push qword [rbp+32]
-    push qword [rbp-8]
-    call f_jm_loadClassBytesFromFile_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-56], rax
+.L21:
+.L20:
+.L18:
+.L13:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1671,7 +1696,26 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     jz .L23
     jmp .L0
 .L23:
-    mov rax, [rbp-56]
+    call f_jlit_af33df3b3d74880b29d7 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp+32]
+    push qword [rbp-8]
+    call f_jm_loadClassBytesFromFile_1__hS ; jsig II>I
+    add rsp, 16
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L24
+    jmp .L0
+.L24:
+    mov rax, [rbp-64]
     mov rcx, 0
     cmp rax, rcx
     sete al
@@ -1680,7 +1724,7 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     call f_jlit_5a6b9da79e8007c57490 ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -1701,19 +1745,19 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     jmp .L0
+.L26:
 .L25:
-.L24:
     push qword [rbp+32]
     push qword [rbp-8]
-    push qword [rbp-56]
+    push qword [rbp-64]
     push 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbeClassLoader__u_defineClass_4__hSAII ; jsig IIIII>I
+    call f_AbeClassLoader__u_defineClass_4__hSAII__xString_byteA_int_int ; jsig IIIII>I
     add rsp, 40
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1722,9 +1766,9 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     jmp .L0
-.L26:
+.L27:
     mov rax, [rbp-32]
     mov rcx, 0
     cmp rax, rcx
@@ -1734,7 +1778,7 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     call f_jlit_1776358259aeb7e8dcbd ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
@@ -1755,15 +1799,15 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L29
     jmp .L0
+.L29:
 .L28:
-.L27:
     call f_AbeClassLoader__sget_classes ; jsig >I
     push rax
     push qword [rbp-8]
     push qword [rbp-32]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Class ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1771,10 +1815,10 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L30
     jmp .L0
-.L29:
-    jmp .L30
+.L30:
+    jmp .L31
 .L3:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1789,7 +1833,7 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L32
     push qword [rbp+32]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1828,14 +1872,14 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L33
     jmp .L0
+.L33:
 .L32:
 .L31:
-.L30:
     push qword [rbp+32]
     push qword [rbp-32]
-    call f_AbeClassLoader__u_resolveClass_1__hO ; jsig II>I
+    call f_AbeClassLoader__u_resolveClass_1__hO__xClass ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1843,10 +1887,21 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L34
     jmp .L0
-.L33:
+.L34:
     mov rax, [rbp-32]
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    jmp .L0
+.L35:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1857,15 +1912,15 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L36
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L34:
+.L36:
     test rax, rax
-    jz .L35
+    jz .L37
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1880,7 +1935,7 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L38
     push qword [rbp+32]
     call f_AbeClassLoader__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1903,7 +1958,7 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     call f_AbeClassLoader__uget_LOAD_CLASS ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_put_4__hSSSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1912,24 +1967,24 @@ f_AbeClassLoader__m_oldLoadClass_2__pSZ: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L39
+    mov rax, 0
+    jmp .ret
+.L39:
+.L38:
     mov rax, 0
     jmp .ret
 .L37:
-.L36:
-    mov rax, 0
-    jmp .ret
-.L35:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L38
+    jz .L40
     mov rax, 0
     jmp .ret
-.L38:
+.L40:
     mov rax, 0
     jmp .ret
     xor eax, eax

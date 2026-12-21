@@ -166,7 +166,7 @@ f_ImagePersistanceUtil__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr 22a7280741b2877f9649 13 87 114 111 116 101 32 73 109 97 103 101 58 32
-f_ImagePersistanceUtil__m_saveWithBatik_2__pOO: ; jsig III>I
+f_ImagePersistanceUtil__m_saveWithBatik_2__pOO__xAbFile_BufferedImage: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -187,7 +187,7 @@ f_ImagePersistanceUtil__m_saveWithBatik_2__pOO: ; jsig III>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_AbFileOutputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -204,7 +204,7 @@ f_ImagePersistanceUtil__m_saveWithBatik_2__pOO: ; jsig III>I
     push qword [rbp-24]
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_writeImage_2__hOO ; jsig III>I
+    call f_jm_writeImage_2__hOO__xBufferedImage_AbFileOutputStream ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -237,7 +237,7 @@ f_ImagePersistanceUtil__m_saveWithBatik_2__pOO: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbFileOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -312,7 +312,7 @@ f_ImagePersistanceUtil__m_saveWithBatik_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImagePersistanceUtil__m_saveWithImageIO_2__pSO: ; jsig III>I
+f_ImagePersistanceUtil__m_saveWithImageIO_2__pSO__xString_BufferedImage: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -326,7 +326,7 @@ f_ImagePersistanceUtil__m_saveWithImageIO_2__pSO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_saveWithImageIO_2__hOO ; jsig III>I
+    call f_jm_saveWithImageIO_2__hOO__xFile_BufferedImage ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -348,7 +348,7 @@ f_ImagePersistanceUtil__m_saveWithImageIO_2__pSO: ; jsig III>I
 ; jstr 056c0063afdc5546da36 4 106 112 101 103
 ; jstr bbacf508bb2d4ce7532e 39 85 110 97 98 108 101 32 116 111 32 115 97 118 101 32 105 109 97 103 101 32 116 111 32 106 112 101 103 32 102 105 108 101 32 116 121 112 101 46
 ; jstr 22a7280741b2877f9649 13 87 114 111 116 101 32 73 109 97 103 101 58 32
-f_ImagePersistanceUtil__m_saveWithImageIO_2__pOO: ; jsig III>I
+f_ImagePersistanceUtil__m_saveWithImageIO_2__pOO__xFile_BufferedImage: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -434,7 +434,7 @@ f_ImagePersistanceUtil__m_saveWithImageIO_2__pOO: ; jsig III>I
     jmp .L0
 .L5:
     push qword [rbp-8]
-    call f_ImageIO__s_createImageOutputStream_1__hO ; jsig I>I
+    call f_ImageIO__s_createImageOutputStream_1__hO__xFile ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -448,7 +448,7 @@ f_ImagePersistanceUtil__m_saveWithImageIO_2__pOO: ; jsig III>I
 .L6:
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_setOutput_1__hO ; jsig II>I
+    call f_jm_setOutput_1__hO__xImageOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -475,7 +475,7 @@ f_ImagePersistanceUtil__m_saveWithImageIO_2__pOO: ; jsig III>I
     push qword [rbp-48]
     call f_ImageWriteParam__sget_MODE_EXPLICIT ; jsig >I
     push rax
-    call f_jm_setCompressionMode_1__hU ; jsig II>I
+    call f_jm_setCompressionMode_1__hI ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -660,7 +660,7 @@ f_ImagePersistanceUtil__m_saveWithImageIO_2__pOO: ; jsig III>I
     call f_jgetf_CLOSE ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
+    call f_jm_putF_3__hSOS__xString_ImageOutputStream_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

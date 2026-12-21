@@ -170,7 +170,10 @@ f_WaypointBehaviorBase__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0
@@ -192,7 +195,7 @@ f_WaypointBehaviorBase__m_isRunning_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointBehaviorBase__m_processTick_1__pO: ; jsig II>I
+f_WaypointBehaviorBase__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -233,7 +236,7 @@ f_WaypointBehaviorBase__m_getWaypoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointBehaviorBase__m_setWaypoint_1__pO: ; jsig II>I
+f_WaypointBehaviorBase__m_setWaypoint_1__pO__xWaypointBase: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -312,7 +315,7 @@ f_WaypointBehaviorBase__m_isWaypointListEmptyOrOnlyTargets_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointBehaviorBase__m_isInSensorRange_2__pOI: ; jsig III>I
+f_WaypointBehaviorBase__m_isInSensorRange_2__pOI__xCollidableDestroyableDamageableLayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -523,7 +526,7 @@ f_WaypointBehaviorBase__m_needToMove_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointBehaviorBase__m_setWaypointPathsList_1__pO: ; jsig II>I
+f_WaypointBehaviorBase__m_setWaypointPathsList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -574,7 +577,7 @@ f_WaypointBehaviorBase__m_getWaypointPathsList_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointBehaviorBase__m_setTarget_1__pO: ; jsig II>I
+f_WaypointBehaviorBase__m_setTarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -601,7 +604,7 @@ f_WaypointBehaviorBase__m_setTarget_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_WaypointBehaviorBase__m_setTargetWithDistance_2__pOI: ; jsig III>I
+f_WaypointBehaviorBase__m_setTargetWithDistance_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

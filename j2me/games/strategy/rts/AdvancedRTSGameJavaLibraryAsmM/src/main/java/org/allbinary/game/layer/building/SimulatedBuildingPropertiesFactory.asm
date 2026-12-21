@@ -142,7 +142,7 @@ f_SimulatedBuildingPropertiesFactory__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO: ; jsig II>I
+f_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO__xBuildingLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -157,7 +157,7 @@ f_SimulatedBuildingPropertiesFactory__m_getEfficiencyPerLevel_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO: ; jsig II>I
+f_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO__xBuildingLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -188,7 +188,7 @@ f_SimulatedBuildingPropertiesFactory__m_getDamageFloaters_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO: ; jsig II>I
+f_SimulatedBuildingPropertiesFactory__m_getHealthBar_1__pO__xBuildingLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_SimulatedBuildingPropertiesFactory__m_getHashtable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO: ; jsig II>I
+f_SimulatedBuildingPropertiesFactory__m_getTrackingEvent_1__pO__xBuildingLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

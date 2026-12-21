@@ -642,7 +642,7 @@ f_AbSqlTableUtil__s_getInstance_0: ; jsig >I
 f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -714,7 +714,7 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     jmp .L0
 .L4:
     push qword [rbp-32]
-    call f_AbFile__s_createAbFile_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFile_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -738,7 +738,7 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     push qword [rbp-32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_backupFile_3__hOSS ; jsig IIII>I
+    call f_jm_backupFile_3__hOSS__xAbPath_String_String ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -788,6 +788,17 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     jmp .L0
 .L10:
     mov rax, [rbp-48]
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L11
+    jmp .L0
+.L11:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -798,15 +809,15 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L12:
     test rax, rax
-    jz .L12
+    jz .L13
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -821,7 +832,7 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+32]
     call f_AbSqlTableUtil__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -836,23 +847,9 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     call f_AbSqlTableUtil__uget_METHOD_GET_OUTPUT_STREAM ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -863,6 +860,20 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L15:
+.L14:
+    mov rax, 0
+    jmp .ret
+.L13:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -870,10 +881,10 @@ f_AbSqlTableUtil__m_getOutputStream_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
+f_AbSqlTableUtil__m_backupFile_3__pOSS__xAbPath_String_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 96
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -1117,7 +1128,7 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
 .L16:
 .L10:
     push qword [rbp-72]
-    call f_Directory__s_create_1__hO ; jsig I>I
+    call f_Directory__s_create_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1160,7 +1171,7 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
     push rax
     push qword [rbp-8]
     push qword [rbp-72]
-    call f_jm_copy_2__hOO ; jsig III>I
+    call f_jm_copy_2__hOO__xAbPath_AbPath ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1172,6 +1183,17 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
     jmp .L0
 .L20:
     mov rax, 1
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    mov rax, [rbp-88]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1182,15 +1204,15 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L21:
+.L22:
     test rax, rax
-    jz .L22
+    jz .L23
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-96], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1205,7 +1227,7 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L24
     push qword [rbp+40]
     call f_AbSqlTableUtil__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1222,23 +1244,9 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
     call f_AbSqlTableUtil__uget_METHOD_BACKUP_FILE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-96]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    mov rax, 0
-    jmp .ret
-.L24:
-.L23:
-    mov rax, 0
-    jmp .ret
-.L22:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1249,6 +1257,20 @@ f_AbSqlTableUtil__m_backupFile_3__pOSS: ; jsig IIII>I
     mov rax, 0
     jmp .ret
 .L25:
+.L24:
+    mov rax, 0
+    jmp .ret
+.L23:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    mov rax, 0
+    jmp .ret
+.L26:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1450,10 +1472,10 @@ f_AbSqlTableUtil__m_convertNewLines_1__pS: ; jsig II>I
     ret
 ; jstr b07f197030a97ad019dd 33 66 97 99 107 117 112 32 84 97 98 108 101 32 70 97 105 108 101 100 10 83 81 76 32 83 116 97 116 101 109 101 110 116
 ; jstr dfba89ccfda13af7edd8 14 32 66 97 99 107 117 112 32 70 97 105 108 101 100
-f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
+f_AbSqlTableUtil__m_backupTable_1__pO__xAbSqlTable: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
+    sub rsp, 136
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp-8]
@@ -1507,7 +1529,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_AbPath__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Directory__s_create_1__hO ; jsig I>I
+    call f_Directory__s_create_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     push rax
     call f_jnot ; jsig I>I
@@ -1755,10 +1777,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_jm_convertNewLines_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1805,7 +1824,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_jm_getString_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1893,7 +1912,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_1__hU ; jsig II>I
+    call f_jm_write_1__hU__xbyteA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1918,7 +1937,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-88]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1943,6 +1962,17 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L33
+    jmp .L1
+.L33:
+    mov rax, [rbp-128]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -1953,15 +1983,15 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L34
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L33:
+.L34:
     test rax, rax
-    jz .L34
+    jz .L35
     mov rax, [g_jexc]
-    mov [rbp-128], rax
+    mov [rbp-136], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1976,7 +2006,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     push qword [rbp+24]
     call f_AbSqlTableUtil__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1991,7 +2021,7 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_AbSqlTableUtil__uget_METHOD_BACKUP_TABLE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-128]
+    push qword [rbp-136]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -2000,11 +2030,11 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L37
     mov rax, 0
     jmp .ret
+.L37:
 .L36:
-.L35:
     push qword [rbp+24]
     call f_AbSqlTableUtil__uget_TABLE_LABEL ; jsig I>I
     add rsp, 8
@@ -2021,17 +2051,17 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L34:
+.L35:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L38
     mov rax, 0
     jmp .ret
-.L37:
+.L38:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2041,10 +2071,10 @@ f_AbSqlTableUtil__m_backupTable_1__pO: ; jsig II>I
     ret
 ; jstr 4d80ebda15d3afa7326f 34 82 101 115 116 111 114 101 32 84 97 98 108 101 32 70 97 105 108 101 100 10 83 81 76 32 83 116 97 116 101 109 101 110 116
 ; jstr 856c6e0e9512b5b536ff 19 32 82 101 115 116 111 114 97 116 105 111 110 32 70 97 105 108 101 100
-f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
+f_AbSqlTableUtil__m_restoreTable_2__pOO__xAbSqlTable_Portion: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 112
+    sub rsp, 120
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -2113,7 +2143,7 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     call f_AbPath__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Directory__s_create_1__hO ; jsig I>I
+    call f_Directory__s_create_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     test rax, rax
     setne al
@@ -2567,6 +2597,17 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     push qword [rbp-96]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    jmp .L1
+.L35:
+    mov rax, [rbp-112]
     jmp .ret
     jmp .L1
     jmp .L2
@@ -2577,15 +2618,15 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L35:
+.L36:
     test rax, rax
-    jz .L36
+    jz .L37
     mov rax, [g_jexc]
-    mov [rbp-112], rax
+    mov [rbp-120], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2600,7 +2641,7 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L38
     push qword [rbp+32]
     call f_AbSqlTableUtil__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2615,22 +2656,9 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     call f_AbSqlTableUtil__uget_METHOD_RESTORE_TABLE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-112]
+    push qword [rbp-120]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
-    mov rax, 0
-    jmp .ret
-.L38:
-.L37:
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2641,6 +2669,19 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L39:
+.L38:
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L40
+    mov rax, 0
+    jmp .ret
+.L40:
     push qword [rbp-96]
     push qword [rbp+32]
     call f_AbSqlTableUtil__uget_TABLE_LABEL ; jsig I>I
@@ -2654,10 +2695,10 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L41
     mov rax, 0
     jmp .ret
-.L40:
+.L41:
     push qword [rbp-96]
     push qword [rbp-24]
     call f_jm_append_1__hS ; jsig II>I
@@ -2668,10 +2709,10 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L42
     mov rax, 0
     jmp .ret
-.L41:
+.L42:
     push qword [rbp-96]
     call f_jlit_856c6e0e9512b5b536ff ; jsig >I
     push rax
@@ -2686,25 +2727,25 @@ f_AbSqlTableUtil__m_restoreTable_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L42
+    jz .L43
     mov rax, 0
     jmp .ret
-.L42:
+.L43:
     push qword [rbp-96]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     jmp .ret
-.L36:
+.L37:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L43
+    jz .L44
     mov rax, 0
     jmp .ret
-.L43:
+.L44:
     mov rax, 0
     jmp .ret
     xor eax, eax

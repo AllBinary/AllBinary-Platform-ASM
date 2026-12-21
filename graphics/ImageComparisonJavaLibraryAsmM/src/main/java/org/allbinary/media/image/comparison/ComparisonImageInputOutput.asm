@@ -152,7 +152,7 @@ f_ComparisonImageInputOutput__new_0: ; jsig >I
     ret
 ; jstr 3dba5c0205876872a665 45 67 111 109 112 97 114 105 115 111 110 32 82 101 115 117 108 116 115 32 78 111 116 32 65 118 97 105 108 97 98 108 101 32 102 111 114 32 79 117 116 112 117 116 58 32
 ; jstr c0a45b52d6ae7733633e 40 78 111 32 67 111 109 112 97 114 105 115 111 110 32 82 101 115 117 108 116 115 58 32 102 111 114 32 102 105 114 115 116 32 102 114 97 109 101 58 32
-f_ComparisonImageInputOutput__m_save_1__pO: ; jsig II>I
+f_ComparisonImageInputOutput__m_save_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -183,7 +183,7 @@ f_ComparisonImageInputOutput__m_save_1__pO: ; jsig II>I
     call f_ImageComparisonResultCacheSingleton__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -226,7 +226,7 @@ f_ComparisonImageInputOutput__m_save_1__pO: ; jsig II>I
     call f_jm_getFrame_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_save_2__hOU ; jsig III>I
+    call f_jm_save_2__hOU__xImageComparisonResult_Long ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -321,10 +321,11 @@ f_ComparisonImageInputOutput__m_save_1__pO: ; jsig II>I
 ; jstr 8af89a865228bf849438 2 95 50
 ; jstr 287a6874b0c6a7d413f4 30 67 111 109 112 97 114 105 115 111 110 32 73 109 97 103 101 32 70 105 108 101 32 80 97 116 104 32 49 58 32
 ; jstr 7186147dfa0ec89db48b 30 67 111 109 112 97 114 105 115 111 110 32 73 109 97 103 101 32 70 105 108 101 32 80 97 116 104 32 50 58 32
-f_ComparisonImageInputOutput__m_save_2__pOO: ; jsig III>I
+f_ComparisonImageInputOutput__m_save_2__pOO__xImageComparisonResult_Long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
+    mov qword [rbp-80], 0
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -568,7 +569,7 @@ f_ComparisonImageInputOutput__m_save_2__pOO: ; jsig III>I
     jmp .ret
 .L14:
     push qword [rbp-8]
-    call f_ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO ; jsig I>I
+    call f_ChangedPixelsUtil__s_generateBufferedImageChacheables_1__hO__xImageComparisonResult ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -644,6 +645,15 @@ f_ComparisonImageInputOutput__m_save_2__pOO: ; jsig III>I
     push 2
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-80]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-80], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -753,6 +763,11 @@ f_ComparisonImageInputOutput__m_save_2__pOO: ; jsig III>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-80]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

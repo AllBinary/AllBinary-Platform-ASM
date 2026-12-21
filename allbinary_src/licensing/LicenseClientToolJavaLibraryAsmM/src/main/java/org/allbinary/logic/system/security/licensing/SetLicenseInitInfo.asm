@@ -297,7 +297,7 @@ f_SetLicenseInitInfo__m_getLicenseInitInfo_0: ; jsig I>I
 ; jstr f699091ff346bf4b84c0 73 76 105 99 101 110 115 101 32 83 101 114 118 32 69 120 97 109 112 108 101 58 32 104 116 116 112 58 47 47 119 119 119 46 100 97 114 116 115 116 97 116 105 115 116 105 99 115 46 99 111 109 47 76 105 99 83 101 114 118 47 115 101 114 118 101 114 115 115 108 46 112 104 112
 ; jstr 3421cc3bd2f46b6c9ec6 18 108 105 99 101 110 115 101 115 101 114 118 101 114 115 46 116 120 116
 ; jstr 8dfdd94fc8cfef0eecb1 7 69 114 114 111 114 58 32
-f_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO: ; jsig II>I
+f_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -437,7 +437,7 @@ f_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO: ; jsig II>I
     call f_jm_readLine_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addServer_1__hU ; jsig II>I
+    call f_jm_addServer_1__hS ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -462,7 +462,7 @@ f_SetLicenseInitInfo__m_createNewLicenseInitInfo_1__pO: ; jsig II>I
     call f_LicenseInitInfoUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_write_1__hO ; jsig II>I
+    call f_jm_write_1__hO__xLicenseInitInfo ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -584,7 +584,7 @@ f_SetLicenseInitInfo__s_main_1__pA: ; jsig I>I
     push qword [rbp-16]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
-    call f_jm_createNewLicenseInitInfo_1__hO ; jsig II>I
+    call f_jm_createNewLicenseInitInfo_1__hO__xBasicArrayListD ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -470,7 +470,7 @@ f_BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO: ; jsig II>I
+f_BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -372,7 +372,7 @@ f_InitSql__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setDatabaseConnectionInfoInterface_1__hO ; jsig II>I
+    call f_jm_setDatabaseConnectionInfoInterface_1__hO__xDbConnectionInfo ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -439,7 +439,7 @@ f_InitSql__m_setTable_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitSql__m_setDatabaseConnectionInfoInterface_1__pO: ; jsig II>I
+f_InitSql__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -462,7 +462,7 @@ f_InitSql__m_setDatabaseConnectionInfoInterface_1__pO: ; jsig II>I
 f_InitSql__m_createTable_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -545,6 +545,17 @@ f_InitSql__m_createTable_1__pS: ; jsig II>I
     jmp .L0
 .L6:
     mov rax, 1
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    jmp .L0
+.L7:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -555,15 +566,15 @@ f_InitSql__m_createTable_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L7:
+.L8:
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -578,7 +589,7 @@ f_InitSql__m_createTable_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     push qword [rbp+24]
     call f_InitSql__uget_commonStrings ; jsig I>I
     add rsp, 8
@@ -595,23 +606,9 @@ f_InitSql__m_createTable_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
-    mov rax, 0
-    jmp .ret
-.L8:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -622,6 +619,20 @@ f_InitSql__m_createTable_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L11:
+.L10:
+    mov rax, 0
+    jmp .ret
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    mov rax, 0
+    jmp .ret
+.L12:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -633,7 +644,7 @@ f_InitSql__m_createTable_1__pS: ; jsig II>I
 f_InitSql__m_dropTable_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     push qword [rbp+16]
     call f_InitSql__uget_sqlStrings ; jsig I>I
     add rsp, 8
@@ -663,6 +674,17 @@ f_InitSql__m_dropTable_0: ; jsig I>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -673,15 +695,15 @@ f_InitSql__m_dropTable_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -696,7 +718,7 @@ f_InitSql__m_dropTable_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_InitSql__uget_commonStrings ; jsig I>I
     add rsp, 8
@@ -713,23 +735,9 @@ f_InitSql__m_dropTable_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -740,6 +748,20 @@ f_InitSql__m_dropTable_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L7:
+.L6:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -747,10 +769,10 @@ f_InitSql__m_dropTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitSql__m_getRow_1__pO: ; jsig II>I
+f_InitSql__m_getRow_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 152
+    sub rsp, 168
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_StringMaker__new_0 ; jsig >I
@@ -955,10 +977,7 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1290,6 +1309,17 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
 .L39:
 .L38:
     mov rax, [rbp-24]
+    mov [rbp-152], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L40
+    jmp .L26
+.L40:
+    mov rax, [rbp-152]
     jmp .ret
     jmp .L27
 .L26:
@@ -1299,9 +1329,9 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L41
     jmp .L4
-.L40:
+.L41:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1315,7 +1345,7 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L42
     push qword [rbp+24]
     call f_InitSql__uget_NO_RESULTS_IN_RESULT_SET ; jsig I>I
     add rsp, 8
@@ -1336,11 +1366,22 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L42
+    jz .L43
     jmp .L4
+.L43:
 .L42:
-.L41:
     mov rax, 0
+    mov [rbp-160], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L44
+    jmp .L4
+.L44:
+    mov rax, [rbp-160]
     jmp .ret
     jmp .L4
     jmp .L5
@@ -1351,15 +1392,15 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L43
+    jz .L45
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L43:
+.L45:
     test rax, rax
-    jz .L44
+    jz .L46
     mov rax, [g_jexc]
-    mov [rbp-152], rax
+    mov [rbp-168], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1374,7 +1415,7 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L45
+    jz .L47
     push qword [rbp+24]
     call f_InitSql__uget_FAILED_SQL_STATEMENT ; jsig I>I
     add rsp, 8
@@ -1394,7 +1435,7 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     call f_InitSql__uget_METHOD_GET_ROW ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-152]
+    push qword [rbp-168]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
@@ -1403,24 +1444,24 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L46
+    jz .L48
+    mov rax, 0
+    jmp .ret
+.L48:
+.L47:
     mov rax, 0
     jmp .ret
 .L46:
-.L45:
-    mov rax, 0
-    jmp .ret
-.L44:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L47
+    jz .L49
     mov rax, 0
     jmp .ret
-.L47:
+.L49:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1428,7 +1469,7 @@ f_InitSql__m_getRow_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitSql__m_updateWhere_3__pSSO: ; jsig IIII>I
+f_InitSql__m_updateWhere_3__pSSO__xString_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -1664,10 +1705,7 @@ f_InitSql__m_updateWhere_3__pSSO: ; jsig IIII>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1803,10 +1841,7 @@ f_InitSql__m_updateWhere_3__pSSO: ; jsig IIII>I
     call f_jm_getValue_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1988,7 +2023,7 @@ f_InitSql__m_updateWhere_3__pSSO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitSql__m_insert_1__pO: ; jsig II>I
+f_InitSql__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -2122,7 +2157,7 @@ f_InitSql__m_insert_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getValue_1__hO ; jsig II>I
+    call f_jm_getValue_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2191,7 +2226,7 @@ f_InitSql__m_insert_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getValue_1__hO ; jsig II>I
+    call f_jm_getValue_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2424,7 +2459,7 @@ f_InitSql__m_getValue_1__pS: ; jsig II>I
 f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -2508,6 +2543,17 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     jmp .L0
 .L7:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2518,15 +2564,15 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_SQLException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2541,7 +2587,7 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push qword [rbp+24]
     call f_InitSql__uget_commonStrings ; jsig I>I
     add rsp, 8
@@ -2558,23 +2604,9 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-.L10:
-    push qword [rbp-32]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2585,23 +2617,37 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L12:
-    jmp .L13
-.L9:
+.L11:
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L13
+    mov rax, 0
+    jmp .ret
+.L13:
+    jmp .L14
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L14:
+.L15:
     test rax, rax
-    jz .L15
+    jz .L16
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2616,7 +2662,7 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     push qword [rbp+24]
     call f_InitSql__uget_commonStrings ; jsig I>I
     add rsp, 8
@@ -2633,23 +2679,9 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_PreLogUtil__s_putOE_4__hSSSU ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
-    jmp .ret
-.L17:
-.L16:
-    push qword [rbp-32]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2660,8 +2692,10 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L18:
-.L15:
-.L13:
+.L17:
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2672,6 +2706,18 @@ f_InitSql__m_executeSQLStatement_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L19:
+.L16:
+.L14:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    mov rax, 0
+    jmp .ret
+.L20:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2873,7 +2919,10 @@ f_InitSql__m_initialize_0: ; jsig I>I
     call f_InitSql__uget_databaseConnectionInfoInterface ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

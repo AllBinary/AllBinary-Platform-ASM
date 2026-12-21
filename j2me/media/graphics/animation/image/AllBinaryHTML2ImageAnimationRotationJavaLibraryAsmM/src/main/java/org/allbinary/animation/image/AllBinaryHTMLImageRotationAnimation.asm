@@ -196,7 +196,7 @@ f_AllBinaryHTMLImageRotationAnimation__init_5: ; jsig IIIIII>I
     call f_ImageCopyUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_createImage_1__hO ; jsig II>I
+    call f_jm_createImage_1__hO__xImage ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_aset ; jsig III>I
@@ -311,7 +311,7 @@ f_AllBinaryHTMLImageRotationAnimation__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO: ; jsig II>I
+f_AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -361,7 +361,7 @@ f_AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO: ; jsig II>I
 .L2:
     push qword [rbp-40]
     push qword [rbp-24]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xHtmlImage ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -418,7 +418,7 @@ f_AllBinaryHTMLImageRotationAnimation__m_getCanvasSurface_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -466,7 +466,7 @@ f_AllBinaryHTMLImageRotationAnimation__m_setBasicColorP_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageBaseRotationAnimation__m_setBasicColorP_1__hO ; jsig II>I
+    call f_ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -931,7 +931,7 @@ f_AllBinaryHTMLImageRotationAnimation__m_swap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII: ; jsig IIII>I
+f_AllBinaryHTMLImageRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

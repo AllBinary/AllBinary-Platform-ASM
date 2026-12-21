@@ -161,7 +161,7 @@ f_AbstractInputAutomationFactory__init_2: ; jsig III>I
     call f_AbstractInputAutomationFactory__uset_jPanel ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jlit_0ae6e144978bf67be358 ; jsig >I
@@ -186,7 +186,7 @@ f_AbstractInputAutomationFactory__init_2: ; jsig III>I
     call f_JavaHelpUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_getHelpSet_1__hO ; jsig II>I
+    call f_jm_getHelpSet_1__hO__xURL ; jsig II>I
     add rsp, 16
     push rax
     call f_AbstractInputAutomationFactory__uset_helpSet ; jsig II>I

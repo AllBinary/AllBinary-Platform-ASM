@@ -119,7 +119,7 @@ f_BasePathFindingInfoFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
+f_BasePathFindingInfoFactory__m_init_3__pOOA__xBasicGeographicMap_PathFindingInfo_intAA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -160,7 +160,7 @@ f_BasePathFindingInfoFactory__m_init_3__pOOA: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO: ; jsig III>I
+f_BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -197,7 +197,7 @@ f_BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO: ; jsig III>I
+f_BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO__xPathFindingInfo_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -234,7 +234,7 @@ f_BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA: ; jsig III>I
+f_BasePathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA__xBasicGeographicMap_intAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -433,7 +433,7 @@ f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4: ; jsig IIII>I
     ret
 ; jstr e421d85af40293ec991f 6 93 32 105 110 32 91
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO: ; jsig III>I
+f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO__xAllBinaryTiledLayer_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -688,7 +688,7 @@ f_RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO: ; jsig I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_isPath_1__hU ; jsig II>I
+    call f_jm_isPath_1__hU__xGeographicMapCellType ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

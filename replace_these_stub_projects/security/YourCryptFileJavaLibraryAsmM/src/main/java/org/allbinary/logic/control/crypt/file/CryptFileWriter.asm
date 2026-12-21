@@ -97,7 +97,7 @@ f_CryptFileWriter__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_CryptFileWriter__m_write_2__pOO: ; jsig III>I
+f_CryptFileWriter__m_write_2__pOO__xAbPath_Document: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

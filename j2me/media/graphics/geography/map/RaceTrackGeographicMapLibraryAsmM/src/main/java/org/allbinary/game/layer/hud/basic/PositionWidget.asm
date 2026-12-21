@@ -199,7 +199,7 @@ f_PositionWidget__m_set_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PositionWidget__m_paint_1__pO: ; jsig II>I
+f_PositionWidget__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

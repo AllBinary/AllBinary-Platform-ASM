@@ -104,7 +104,7 @@ f_FrictionProperties__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FrictionProperties__m_friction_2__pOI: ; jsig III>I
+f_FrictionProperties__m_friction_2__pOI__xVelocityProperties_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

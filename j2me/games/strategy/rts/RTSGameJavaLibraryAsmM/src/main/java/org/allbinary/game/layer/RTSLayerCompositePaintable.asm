@@ -187,7 +187,7 @@ f_RTSLayerCompositePaintable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerCompositePaintable__m_update_1__pO: ; jsig II>I
+f_RTSLayerCompositePaintable__m_update_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -215,10 +215,7 @@ f_RTSLayerCompositePaintable__m_update_1__pO: ; jsig II>I
     call f_jm_getUpgradeCost_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hU ; jsig II>I
+    call f_jm_appendint_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -325,7 +322,7 @@ f_RTSLayerCompositePaintable__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerCompositePaintable__m_paint_1__pO: ; jsig II>I
+f_RTSLayerCompositePaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

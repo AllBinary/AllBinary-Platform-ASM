@@ -481,7 +481,7 @@ f_MediaPlayerOnBufferingUpdateListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI: ; jsig III>I
+f_MediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -591,7 +591,7 @@ f_MediaPlayerOnPreparedListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO: ; jsig II>I
+f_MediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -699,7 +699,7 @@ f_MediaPlayerOnErrorListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__m_onError_3__pOII: ; jsig IIII>I
+f_MediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -813,7 +813,7 @@ f_MediaPlayerOnCompletionListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO: ; jsig II>I
+f_MediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -826,7 +826,7 @@ f_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass AndroidMediaPlayerOnBufferingUpdateListener extends Object
+; jclass AndroidMediaPlayerOnBufferingUpdateListener extends MediaPlayerOnBufferingUpdateListener
 ; jfield AndroidMediaPlayerOnBufferingUpdateListener jouter ON_BUFFERING_UPDATE androidMediaPlayerWrapperListener
 ; jouter AndroidMediaPlayerOnBufferingUpdateListener AndroidMediaPlayerWrapperListener
 f_AndroidMediaPlayerOnBufferingUpdateListener__clinit: ; jsig >I
@@ -843,7 +843,7 @@ f_AndroidMediaPlayerOnBufferingUpdateListener__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_AndroidMediaPlayerOnBufferingUpdateListener__sinit], 1
-    call f_Object__clinit ; jsig >I
+    call f_MediaPlayerOnBufferingUpdateListener__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -880,14 +880,18 @@ f_AndroidMediaPlayerOnBufferingUpdateListener__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
+f_AndroidMediaPlayerOnBufferingUpdateListener__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_Object__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_MediaPlayerOnBufferingUpdateListener__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -899,12 +903,12 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -913,20 +917,21 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
+f_AndroidMediaPlayerOnBufferingUpdateListener__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidMediaPlayerWrapperListener__clinit ; jsig >I
-    push jcid_AndroidMediaPlayerWrapperListener
-    push jsize_AndroidMediaPlayerWrapperListener
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__clinit ; jsig >I
+    push jcid_AndroidMediaPlayerOnBufferingUpdateListener
+    push jsize_AndroidMediaPlayerOnBufferingUpdateListener
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidMediaPlayerWrapperListener__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -946,7 +951,7 @@ f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
     ret
 ; jstr b1ae58b947c46afeba5c 15 85 112 100 97 116 101 32 98 117 102 102 101 114 58 32
 ; jstr 79849975473505fdd1ea 1 37
-f_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI: ; jsig III>I
+f_AndroidMediaPlayerOnBufferingUpdateListener__m_onBufferingUpdate_2__pOI__xMediaPlayer_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -994,7 +999,7 @@ f_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI: ; jsig III>I
     push rax
     push qword [rbp+32]
     push qword [rbp+32]
-    call f_AndroidMediaPlayerWrapperListener__uget_ON_BUFFERING_UPDATE ; jsig I>I
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__uget_ON_BUFFERING_UPDATE ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
@@ -1010,7 +1015,7 @@ f_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI: ; jsig III>I
     jmp .ret
 .L1:
     push qword [rbp+32]
-    call f_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
+    call f_AndroidMediaPlayerOnBufferingUpdateListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_androidMediaPlayerWrapper ; jsig I>I
@@ -1037,7 +1042,7 @@ f_AndroidMediaPlayerWrapperListener__m_onBufferingUpdate_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass AndroidMediaPlayerOnPreparedListener extends Object
+; jclass AndroidMediaPlayerOnPreparedListener extends MediaPlayerOnPreparedListener
 ; jfield AndroidMediaPlayerOnPreparedListener jouter ON_PREPARE androidMediaPlayerWrapperListener
 ; jouter AndroidMediaPlayerOnPreparedListener AndroidMediaPlayerWrapperListener
 f_AndroidMediaPlayerOnPreparedListener__clinit: ; jsig >I
@@ -1054,7 +1059,7 @@ f_AndroidMediaPlayerOnPreparedListener__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_AndroidMediaPlayerOnPreparedListener__sinit], 1
-    call f_Object__clinit ; jsig >I
+    call f_MediaPlayerOnPreparedListener__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1091,14 +1096,18 @@ f_AndroidMediaPlayerOnPreparedListener__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
+f_AndroidMediaPlayerOnPreparedListener__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidMediaPlayerOnPreparedListener__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_Object__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_MediaPlayerOnPreparedListener__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1110,12 +1119,12 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidMediaPlayerOnPreparedListener__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
+    call f_AndroidMediaPlayerOnPreparedListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1124,20 +1133,21 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
+f_AndroidMediaPlayerOnPreparedListener__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidMediaPlayerWrapperListener__clinit ; jsig >I
-    push jcid_AndroidMediaPlayerWrapperListener
-    push jsize_AndroidMediaPlayerWrapperListener
+    call f_AndroidMediaPlayerOnPreparedListener__clinit ; jsig >I
+    push jcid_AndroidMediaPlayerOnPreparedListener
+    push jsize_AndroidMediaPlayerOnPreparedListener
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidMediaPlayerWrapperListener__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidMediaPlayerOnPreparedListener__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1155,7 +1165,7 @@ f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO: ; jsig II>I
+f_AndroidMediaPlayerOnPreparedListener__m_onPrepared_1__pO__xMediaPlayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1192,7 +1202,7 @@ f_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__uget_ON_PREPARE ; jsig I>I
+    call f_AndroidMediaPlayerOnPreparedListener__uget_ON_PREPARE ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
@@ -1208,7 +1218,7 @@ f_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO: ; jsig II>I
     jmp .ret
 .L2:
     push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
+    call f_AndroidMediaPlayerOnPreparedListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_androidMediaPlayerWrapper ; jsig I>I
@@ -1235,7 +1245,7 @@ f_AndroidMediaPlayerWrapperListener__m_onPrepared_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass AndroidMediaPlayerOnErrorListener extends Object
+; jclass AndroidMediaPlayerOnErrorListener extends MediaPlayerOnErrorListener
 ; jfield AndroidMediaPlayerOnErrorListener jouter ON_ERROR androidMediaPlayerWrapperListener
 ; jouter AndroidMediaPlayerOnErrorListener AndroidMediaPlayerWrapperListener
 f_AndroidMediaPlayerOnErrorListener__clinit: ; jsig >I
@@ -1252,7 +1262,7 @@ f_AndroidMediaPlayerOnErrorListener__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_AndroidMediaPlayerOnErrorListener__sinit], 1
-    call f_Object__clinit ; jsig >I
+    call f_MediaPlayerOnErrorListener__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1289,14 +1299,18 @@ f_AndroidMediaPlayerOnErrorListener__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
+f_AndroidMediaPlayerOnErrorListener__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidMediaPlayerOnErrorListener__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_Object__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_MediaPlayerOnErrorListener__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1308,12 +1322,12 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidMediaPlayerOnErrorListener__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
+    call f_AndroidMediaPlayerOnErrorListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1322,20 +1336,21 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
+f_AndroidMediaPlayerOnErrorListener__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidMediaPlayerWrapperListener__clinit ; jsig >I
-    push jcid_AndroidMediaPlayerWrapperListener
-    push jsize_AndroidMediaPlayerWrapperListener
+    call f_AndroidMediaPlayerOnErrorListener__clinit ; jsig >I
+    push jcid_AndroidMediaPlayerOnErrorListener
+    push jsize_AndroidMediaPlayerOnErrorListener
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidMediaPlayerWrapperListener__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidMediaPlayerOnErrorListener__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1355,7 +1370,7 @@ f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
     ret
 ; jstr d251fe087912af96f79b 6 87 104 97 116 58 32
 ; jstr 525c17754cc2611a0319 8 32 69 120 116 114 97 58 32
-f_AndroidMediaPlayerWrapperListener__m_onError_3__pOII: ; jsig IIII>I
+f_AndroidMediaPlayerOnErrorListener__m_onError_3__pOII__xMediaPlayer_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -1417,7 +1432,7 @@ f_AndroidMediaPlayerWrapperListener__m_onError_3__pOII: ; jsig IIII>I
     push rax
     push qword [rbp+40]
     push qword [rbp+40]
-    call f_AndroidMediaPlayerWrapperListener__uget_ON_ERROR ; jsig I>I
+    call f_AndroidMediaPlayerOnErrorListener__uget_ON_ERROR ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
@@ -1433,7 +1448,7 @@ f_AndroidMediaPlayerWrapperListener__m_onError_3__pOII: ; jsig IIII>I
     jmp .ret
 .L1:
     push qword [rbp+40]
-    call f_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
+    call f_AndroidMediaPlayerOnErrorListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_androidMediaPlayerWrapper ; jsig I>I
@@ -1462,7 +1477,7 @@ f_AndroidMediaPlayerWrapperListener__m_onError_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass AndroidMediaPlayerOnCompletionListener extends Object
+; jclass AndroidMediaPlayerOnCompletionListener extends MediaPlayerOnCompletionListener
 ; jfield AndroidMediaPlayerOnCompletionListener jouter ON_COMPLETE androidMediaPlayerWrapperListener
 ; jouter AndroidMediaPlayerOnCompletionListener AndroidMediaPlayerWrapperListener
 f_AndroidMediaPlayerOnCompletionListener__clinit: ; jsig >I
@@ -1479,7 +1494,7 @@ f_AndroidMediaPlayerOnCompletionListener__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_AndroidMediaPlayerOnCompletionListener__sinit], 1
-    call f_Object__clinit ; jsig >I
+    call f_MediaPlayerOnCompletionListener__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1516,14 +1531,18 @@ f_AndroidMediaPlayerOnCompletionListener__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
+f_AndroidMediaPlayerOnCompletionListener__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_AndroidMediaPlayerOnCompletionListener__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_Object__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_MediaPlayerOnCompletionListener__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1535,12 +1554,12 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_AndroidMediaPlayerOnCompletionListener__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_AndroidMediaPlayerWrapperListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
+    call f_AndroidMediaPlayerOnCompletionListener__uset_androidMediaPlayerWrapperListener ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -1549,20 +1568,21 @@ f_AndroidMediaPlayerWrapperListener__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
+f_AndroidMediaPlayerOnCompletionListener__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_AndroidMediaPlayerWrapperListener__clinit ; jsig >I
-    push jcid_AndroidMediaPlayerWrapperListener
-    push jsize_AndroidMediaPlayerWrapperListener
+    call f_AndroidMediaPlayerOnCompletionListener__clinit ; jsig >I
+    push jcid_AndroidMediaPlayerOnCompletionListener
+    push jsize_AndroidMediaPlayerOnCompletionListener
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_AndroidMediaPlayerWrapperListener__init_1 ; jsig II>I
-    add rsp, 16
+    call f_AndroidMediaPlayerOnCompletionListener__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1580,7 +1600,7 @@ f_AndroidMediaPlayerWrapperListener__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO: ; jsig II>I
+f_AndroidMediaPlayerOnCompletionListener__m_onCompletion_1__pO__xMediaPlayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1617,7 +1637,7 @@ f_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO: ; jsig II>I
     push rax
     push qword [rbp+24]
     push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__uget_ON_COMPLETE ; jsig I>I
+    call f_AndroidMediaPlayerOnCompletionListener__uget_ON_COMPLETE ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
@@ -1633,7 +1653,7 @@ f_AndroidMediaPlayerWrapperListener__m_onCompletion_1__pO: ; jsig II>I
     jmp .ret
 .L2:
     push qword [rbp+24]
-    call f_AndroidMediaPlayerWrapperListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
+    call f_AndroidMediaPlayerOnCompletionListener__uget_androidMediaPlayerWrapperListener ; jsig I>I
     add rsp, 8
     push rax
     call f_jgetf_androidMediaPlayerWrapper ; jsig I>I

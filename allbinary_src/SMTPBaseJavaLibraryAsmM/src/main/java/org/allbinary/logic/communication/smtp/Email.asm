@@ -819,7 +819,7 @@ f_Email__m_init_7__pSSSSSSS: ; jsig IIIIIIII>I
 ; jstr a089df1990628c84af91 6 105 110 105 116 40 41
 ; jstr 81694397d051a817c494 12 70 97 107 101 72 111 115 116 78 97 109 101
 ; jstr 9ca960a7ebf9165bd54f 4 116 114 117 101
-f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
+f_Email__m_init_8__pSOAAAASA__xString_Authenticator_InternetAddressA_InternetAddressA_InternetAddressA_InternetAddressA_String_MimeBodyPartA: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 120
@@ -1164,7 +1164,7 @@ f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
 .L21:
     push qword [rbp-88]
     push qword [rbp-96]
-    call f_jm_setDebugOut_1__hO ; jsig II>I
+    call f_jm_setDebugOut_1__hO__xPrintStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1199,7 +1199,7 @@ f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_addFrom_1__hA ; jsig II>I
+    call f_jm_addFrom_1__hA__xInternetAddressA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1221,7 +1221,7 @@ f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_setRecipients_2__hSA ; jsig III>I
+    call f_jm_setRecipients_2__hSA__xString_InternetAddressA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1243,7 +1243,7 @@ f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_setRecipients_2__hSA ; jsig III>I
+    call f_jm_setRecipients_2__hSA__xString_InternetAddressA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1265,7 +1265,7 @@ f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_setRecipients_2__hSA ; jsig III>I
+    call f_jm_setRecipients_2__hSA__xString_InternetAddressA ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1376,7 +1376,7 @@ f_Email__m_init_8__pSOAAAASA: ; jsig IIIIIIIII>I
     add rsp, 8
     push rax
     push qword [rbp-104]
-    call f_jm_setContent_1__hO ; jsig II>I
+    call f_jm_setContent_1__hO__xMimeMultipart ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1488,7 +1488,7 @@ f_Email__m_log_0: ; jsig I>I
 f_Email__m_toHashMap_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 96
 .L1:
     call f_StdUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -1516,7 +1516,7 @@ f_Email__m_toHashMap_0: ; jsig I>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2054,6 +2054,17 @@ f_Email__m_toHashMap_0: ; jsig I>I
 .L45:
 .L38:
     mov rax, [rbp-8]
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L46
+    jmp .L0
+.L46:
+    mov rax, [rbp-88]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -2064,15 +2075,15 @@ f_Email__m_toHashMap_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L46
+    jz .L47
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L46:
+.L47:
     test rax, rax
-    jz .L47
+    jz .L48
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-96], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -2087,7 +2098,7 @@ f_Email__m_toHashMap_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L48
+    jz .L49
     push qword [rbp+16]
     call f_Email__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2105,23 +2116,9 @@ f_Email__m_toHashMap_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-96]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L49
-    mov rax, 0
-    jmp .ret
-.L49:
-.L48:
-    push qword [rbp-88]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2132,7 +2129,10 @@ f_Email__m_toHashMap_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L50:
-.L47:
+.L49:
+    push qword [rbp-96]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -2143,6 +2143,17 @@ f_Email__m_toHashMap_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L51:
+.L48:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L52
+    mov rax, 0
+    jmp .ret
+.L52:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2150,7 +2161,7 @@ f_Email__m_toHashMap_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Email__m_toXmlNode_1__pO: ; jsig II>I
+f_Email__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

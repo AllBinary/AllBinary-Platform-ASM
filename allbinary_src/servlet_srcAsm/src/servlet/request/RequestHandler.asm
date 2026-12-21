@@ -119,7 +119,7 @@ f_RequestHandler__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RequestHandler__m_init_1__pO: ; jsig II>I
+f_RequestHandler__m_init_1__pO__xServletConfig: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -127,7 +127,7 @@ f_RequestHandler__m_init_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_HttpServlet__m_init_1__hO ; jsig II>I
+    call f_HttpServlet__m_init_1__hO__xServletConfig ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -161,7 +161,7 @@ f_RequestHandler__m_destroy_0: ; jsig I>I
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
 ; jstr 2ad86cf2e0c728839c6c 17 83 101 114 118 108 101 116 32 69 120 99 101 112 116 105 111 110
 ; jstr d391f95661861f72b58c 16 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
-f_RequestHandler__m_processRequest_2__pOO: ; jsig III>I
+f_RequestHandler__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -237,7 +237,7 @@ f_RequestHandler__m_processRequest_2__pOO: ; jsig III>I
     call f_jm_process_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_print_1__hU ; jsig II>I
+    call f_jm_print_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -467,7 +467,7 @@ f_RequestHandler__m_processRequest_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RequestHandler__m_doGet_2__pOO: ; jsig III>I
+f_RequestHandler__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -478,7 +478,7 @@ f_RequestHandler__m_doGet_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processRequest_2__hOO ; jsig III>I
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -497,7 +497,7 @@ f_RequestHandler__m_doGet_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RequestHandler__m_doPost_2__pOO: ; jsig III>I
+f_RequestHandler__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -508,7 +508,7 @@ f_RequestHandler__m_doPost_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_processRequest_2__hOO ; jsig III>I
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

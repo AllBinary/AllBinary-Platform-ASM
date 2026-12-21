@@ -73,7 +73,7 @@ f_InputAutomationModuleService__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setInputAutomationModuleInterfaceArray_1__hA ; jsig II>I
+    call f_jm_setInputAutomationModuleInterfaceArray_1__hA__xInputAutomationModuleFactoryInterfaceA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -137,7 +137,7 @@ f_InputAutomationModuleService__m_getInputAutomationModuleInterfaceArray_0: ; js
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA: ; jsig II>I
+f_InputAutomationModuleService__m_setInputAutomationModuleInterfaceArray_1__pA__xInputAutomationModuleFactoryInterfaceA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

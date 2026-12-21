@@ -137,7 +137,7 @@ f_AnyRandomDropCellPositionGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AnyRandomDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
+f_AnyRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -337,7 +337,7 @@ f_AnyRandomDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AnyRandomDropCellPositionGenerator__m_processTick_1__pO: ; jsig II>I
+f_AnyRandomDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

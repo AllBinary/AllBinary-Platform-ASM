@@ -282,7 +282,7 @@ f_InputRobotFactory__init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_InputRobotInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -441,7 +441,7 @@ f_InputRobotFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InputRobotFactory__m_addListener_1__pO: ; jsig II>I
+f_InputRobotFactory__m_addListener_1__pO__xHelpSetListener: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -464,7 +464,7 @@ f_InputRobotFactory__m_addListener_1__pO: ; jsig II>I
 ; jstr ca677246a9cde1b0c205 3 97 100 100
 ; jstr 49491689a92baefd9c46 19 78 111 32 72 101 108 112 83 101 116 32 76 105 115 116 101 110 101 114
 ; jstr ca677246a9cde1b0c205 3 97 100 100
-f_InputRobotFactory__m_add_1__pO: ; jsig II>I
+f_InputRobotFactory__m_add_1__pO__xInputRobotInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -513,7 +513,7 @@ f_InputRobotFactory__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_InputRobotInterface ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -562,7 +562,7 @@ f_InputRobotFactory__m_add_1__pO: ; jsig II>I
     test rax, rax
     jz .L4
     push qword [rbp-16]
-    call f_JavaHelpSetNotifier__s_isNotified_1__hO ; jsig I>I
+    call f_JavaHelpSetNotifier__s_isNotified_1__hO__xHelpSet ; jsig I>I
     add rsp, 8
     push rax
     call f_jnot ; jsig I>I
@@ -594,7 +594,7 @@ f_InputRobotFactory__m_add_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_helpSetAdded_1__hO ; jsig II>I
+    call f_jm_helpSetAdded_1__hO__xHelpSetEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -787,7 +787,7 @@ f_InputRobotFactory__m_loadLibraries_0: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -800,7 +800,7 @@ f_InputRobotFactory__m_loadLibraries_0: ; jsig I>I
     jmp .L3
 .L7:
     push qword [rbp-48]
-    call f_InputRobotFactory__s_loadLibrary_1__hO ; jsig I>I
+    call f_InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -907,7 +907,7 @@ f_InputRobotFactory__s_loadLibraries_1__pO: ; jsig I>I
     call f_jm_next_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_InputRobotFactory__s_loadLibrary_1__hO ; jsig I>I
+    call f_InputRobotFactory__s_loadLibrary_1__hO__xInputRobotInterface ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -937,7 +937,6 @@ f_InputRobotFactory__s_loadLibraries_1__pO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr b0af598e180f6a699923 29 83 101 99 117 114 101 100 78 97 116 105 118 101 76 105 98 114 97 114 121 73 110 116 101 114 102 97 99 101
 ; jstr c614412c19b2e3288094 17 76 111 97 100 105 110 103 32 76 105 98 114 97 114 121 58 32
 ; jstr 073b959a0fec9e08d226 17 73 110 112 117 116 82 111 98 111 116 70 97 99 116 111 114 121
 ; jstr c40d29a7f15537eb583a 13 108 111 97 100 76 105 98 114 97 114 105 101 115
@@ -960,13 +959,12 @@ f_InputRobotFactory__s_loadLibrary_1__pO: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L0:
-    call f_jlit_b0af598e180f6a699923 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_SecuredNativeLibraryInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_InterfaceUtil__s_isImplemented_2__hUO ; jsig II>I
+    call f_InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -1033,7 +1031,6 @@ f_InputRobotFactory__s_loadLibrary_1__pO: ; jsig I>I
     ret
 ; jstr 0cea98bed9b1839c0d8d 19 85 110 108 111 97 100 105 110 103 32 76 105 98 114 97 114 105 101 115
 ; jstr d00f5936ab5563262443 15 117 110 108 111 97 100 76 105 98 114 97 114 105 101 115
-; jstr b0af598e180f6a699923 29 83 101 99 117 114 101 100 78 97 116 105 118 101 76 105 98 114 97 114 121 73 110 116 101 114 102 97 99 101
 ; jstr a60ab6c0c4c17d97949d 19 85 110 108 111 97 100 105 110 103 32 76 105 98 114 97 114 121 58 32
 ; jstr d00f5936ab5563262443 15 117 110 108 111 97 100 76 105 98 114 97 114 105 101 115
 f_InputRobotFactory__m_unloadLibraries_0: ; jsig I>I
@@ -1141,7 +1138,7 @@ f_InputRobotFactory__m_unloadLibraries_0: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -1153,13 +1150,12 @@ f_InputRobotFactory__m_unloadLibraries_0: ; jsig I>I
     jz .L7
     jmp .L3
 .L7:
-    call f_jlit_b0af598e180f6a699923 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_SecuredNativeLibraryInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_InterfaceUtil__s_isImplemented_2__hUO ; jsig II>I
+    call f_InterfaceUtil__s_isImplemented_2__hUO__xClass_InputRobotInterface ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al

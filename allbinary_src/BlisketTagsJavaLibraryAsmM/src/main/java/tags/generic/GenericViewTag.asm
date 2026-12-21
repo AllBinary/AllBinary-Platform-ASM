@@ -231,7 +231,7 @@ f_GenericViewTag__m_setFile_1__pS: ; jsig II>I
     call f_GenericViewTag__uget_file ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hUS ; jsig III>I
+    call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

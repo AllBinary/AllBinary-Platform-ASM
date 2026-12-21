@@ -88,7 +88,7 @@ f_AbstractInputRobot__init_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setHelpSet_1__hO ; jsig II>I
+    call f_jm_setHelpSet_1__hO__xHelpSet ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -155,7 +155,7 @@ f_AbstractInputRobot__m_getHelpSet_0: ; jsig I>I
 ; jstr 7a4fae4bc912db698f34 19 77 111 118 101 100 32 77 111 117 115 101 32 84 111 58 32 120 58 32
 ; jstr cde30ef03a33059f6562 4 32 121 58 32
 ; jstr 2bb14462e25034fb08d3 9 109 111 118 101 77 111 117 115 101
-f_AbstractInputRobot__m_mouseMove_1__pO: ; jsig II>I
+f_AbstractInputRobot__m_mouseMove_1__pO__xPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -248,7 +248,7 @@ f_AbstractInputRobot__m_mouseMove_1__pO: ; jsig II>I
 ; jstr cde30ef03a33059f6562 4 32 121 58 32
 ; jstr 7c0110c408dcb1c4d14f 19 32 105 110 32 116 104 101 32 109 105 100 100 108 101 32 111 102 58 32
 ; jstr a4c85ba22cb2d5c16083 17 109 111 118 101 77 111 117 115 101 84 111 84 97 114 103 101 116
-f_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO: ; jsig IIII>I
+f_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO__xRectangle_Integer_Integer: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -259,7 +259,7 @@ f_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO: ; jsig IIII>I
     mov rax, [rbp+16]
     mov [rbp-24], rax
     push qword [rbp-8]
-    call f_PointHelper__s_getCenterPoint_1__hO ; jsig I>I
+    call f_PointHelper__s_getCenterPoint_1__hO__xRectangle ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -378,7 +378,7 @@ f_AbstractInputRobot__m_mouseMoveToTarget_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputRobot__m_mouseMoveToTarget_1__pO: ; jsig II>I
+f_AbstractInputRobot__m_mouseMoveToTarget_1__pO__xRectangle: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -388,7 +388,7 @@ f_AbstractInputRobot__m_mouseMoveToTarget_1__pO: ; jsig II>I
     push qword [rbp-8]
     push 0
     push 0
-    call f_jm_mouseMoveToTarget_3__hOII ; jsig IIII>I
+    call f_jm_mouseMoveToTarget_3__hOII__xRectangle_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -407,7 +407,7 @@ f_AbstractInputRobot__m_mouseMoveToTarget_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputRobot__m_mouseMove_2__pOO: ; jsig III>I
+f_AbstractInputRobot__m_mouseMove_2__pOO__xInteger_Integer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -436,7 +436,7 @@ f_AbstractInputRobot__m_mouseMove_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbstractInputRobot__m_setHelpSet_1__pO: ; jsig II>I
+f_AbstractInputRobot__m_setHelpSet_1__pO__xHelpSet: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

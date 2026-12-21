@@ -320,7 +320,7 @@ f_AbFileSystem__m_readAsString_1__pS: ; jsig II>I
 f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -385,6 +385,17 @@ f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     push qword [rbp-40]
     call f_jr_newString3 ; jsig III>I
     add rsp, 24
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L6
+    jmp .L1
+.L6:
+    mov rax, [rbp-48]
     jmp .ret
 .L5:
     jmp .L1
@@ -396,15 +407,15 @@ f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L6
+    jz .L7
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L6:
+.L7:
     test rax, rax
-    jz .L7
+    jz .L8
     mov rax, [g_jexc]
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_AbFileSystem__uget_logUtil ; jsig I>I
@@ -423,7 +434,7 @@ f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -432,13 +443,13 @@ f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     mov rax, 0
     jmp .ret
+.L9:
 .L8:
-.L7:
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     push qword [rbp-24]
@@ -450,30 +461,30 @@ f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, 0
     jmp .ret
-.L9:
+.L10:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     sete al
     movzx eax, al
     test rax, rax
-    jz .L10
-    mov rax, [rbp-56]
+    jz .L11
+    mov rax, [rbp-64]
     mov [g_jexc], rax
-.L10:
+.L11:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, 0
     jmp .ret
-.L11:
+.L12:
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_EMPTY_STRING ; jsig I>I
@@ -489,7 +500,7 @@ f_AbFileSystem__m_readAsString_2__pSA__xString_byteA: ; jsig III>I
 f_AbFileSystem__m_close_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -519,6 +530,17 @@ f_AbFileSystem__m_close_1__pO__xAny: ; jsig II>I
 .L3:
 .L2:
     mov rax, 1
+    mov [rbp-24], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-24]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -529,15 +551,15 @@ f_AbFileSystem__m_close_1__pO__xAny: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L4:
+.L5:
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, [g_jexc]
-    mov [rbp-24], rax
+    mov [rbp-32], rax
     mov qword [g_jexc], 0
     push qword [rbp+24]
     call f_AbFileSystem__uget_logUtil ; jsig I>I
@@ -558,22 +580,9 @@ f_AbFileSystem__m_close_1__pO__xAny: ; jsig II>I
     call f_jgetf_CLOSE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    mov rax, 0
-    jmp .ret
-.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -584,6 +593,19 @@ f_AbFileSystem__m_close_1__pO__xAny: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L7:
+    mov rax, 0
+    jmp .ret
+.L6:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    mov rax, 0
+    jmp .ret
+.L8:
     mov rax, 0
     jmp .ret
     xor eax, eax

@@ -20616,6 +20616,8 @@ f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 160
+    mov qword [rbp-96], 0
+    mov qword [rbp-104], 0
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -20743,6 +20745,15 @@ f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     push 4
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-96]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -20841,6 +20852,15 @@ f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     push 4
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-104]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-104], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -21227,6 +21247,14 @@ f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-96]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    push qword [rbp-104]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

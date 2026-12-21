@@ -212,7 +212,7 @@ f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2: ; jsig II>
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO: ; jsig II>I
+f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -266,7 +266,7 @@ f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO: ; 
     jz .L2
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO ; jsig II>I
+    call f_IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     jmp .ret
     jmp .L3
@@ -281,7 +281,7 @@ f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO: ; 
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS: ; jsig III>I
+f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -306,7 +306,7 @@ f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS: ;
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS ; jsig III>I
+    call f_IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS__xAbFile_String ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -411,7 +411,7 @@ f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS: ;
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_isTracked_1__hO ; jsig II>I
+    call f_jm_isTracked_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
@@ -502,7 +502,7 @@ f_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA: ; j
     call f_AbFile__s_createAbFileFromRawPath_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_visit_1__hU ; jsig II>I
+    call f_jm_visit_1__hU__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]

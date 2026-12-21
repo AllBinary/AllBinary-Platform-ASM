@@ -150,10 +150,10 @@ f_XmlRpcRemoteHighScoresClient__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
+f_XmlRpcRemoteHighScoresClient__m_get_2__pOO__xAny_CryptInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 88
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -346,7 +346,7 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
 .L12:
     push qword [rbp+32]
     push qword [rbp-56]
-    call f_jm_setClient_1__hO ; jsig II>I
+    call f_jm_setClient_1__hO__xXmlRpcClient ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -420,7 +420,7 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
 .L15:
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xABHashtable ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -492,6 +492,17 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     call f_XmlRpcRemoteHighScoresClient__uset_isOnline ; jsig II>I
     add rsp, 16
     mov rax, [rbp-72]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -502,15 +513,15 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     push jcid_IOException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L19:
+.L20:
     test rax, rax
-    jz .L20
+    jz .L21
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_XmlRpcRemoteHighScoresClient__uget_logUtil ; jsig I>I
@@ -525,7 +536,7 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     push rax
     call f_ExceptionUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_getStackTrace_1__hU ; jsig II>I
     add rsp, 16
     push rax
@@ -540,7 +551,7 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -549,11 +560,11 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L22
     mov rax, 0
     jmp .ret
-.L21:
-    push qword [rbp-80]
+.L22:
+    push qword [rbp-88]
     call f_jm_getMessage_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -570,14 +581,14 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L23
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L23
-.L22:
+    jmp .L24
+.L23:
     push qword [rbp+32]
     call f_XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG ; jsig I>I
     add rsp, 8
@@ -593,28 +604,28 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     mov rax, 0
     jmp .ret
+.L25:
 .L24:
-.L23:
-    jmp .L25
-.L20:
+    jmp .L26
+.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     push jcid_XmlRpcException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L26:
+.L27:
     test rax, rax
-    jz .L27
+    jz .L28
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_XmlRpcRemoteHighScoresClient__uget_logUtil ; jsig I>I
@@ -632,7 +643,7 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -641,32 +652,32 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L29
     mov rax, 0
     jmp .ret
-.L28:
+.L29:
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L29
-.L27:
+    jmp .L30
+.L28:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L31
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L30:
+.L31:
     test rax, rax
-    jz .L31
+    jz .L32
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     push qword [rbp+32]
     call f_XmlRpcRemoteHighScoresClient__uget_logUtil ; jsig I>I
@@ -684,27 +695,9 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     call f_jgetf_GET ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jm_put_4__hUOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L32
-    mov rax, 0
-    jmp .ret
-.L32:
-    push qword [rbp+32]
-    push qword [rbp-8]
-    call f_jm_tryAnother_1__hO ; jsig II>I
-    add rsp, 16
-    jmp .ret
-.L31:
-.L29:
-.L25:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -715,6 +708,24 @@ f_XmlRpcRemoteHighScoresClient__m_get_2__pOO: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L33:
+    push qword [rbp+32]
+    push qword [rbp-8]
+    call f_jm_tryAnother_1__hO__xAny ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L32:
+.L30:
+.L26:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L34
+    mov rax, 0
+    jmp .ret
+.L34:
     mov rax, 0
     jmp .ret
     xor eax, eax

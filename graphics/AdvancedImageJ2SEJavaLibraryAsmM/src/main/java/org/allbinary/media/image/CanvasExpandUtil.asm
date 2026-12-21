@@ -173,10 +173,11 @@ f_CanvasExpandUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CanvasExpandUtil__m_process_4__pOIIO: ; jsig IIIII>I
+f_CanvasExpandUtil__m_process_4__pOIIO__xImageProcessorInput_int_int_ImageProcessedVisitor: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
+    mov qword [rbp-56], 0
     mov rax, [rbp+40]
     mov [rbp-8], rax
     mov rax, [rbp+32]
@@ -217,6 +218,15 @@ f_CanvasExpandUtil__m_process_4__pOIIO: ; jsig IIIII>I
     push rax
     call f_jr_newArray ; jsig I>I
     add rsp, 8
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-56]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -302,7 +312,7 @@ f_CanvasExpandUtil__m_process_4__pOIIO: ; jsig IIIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createBufferedImage_4__hOIIZ ; jsig IIIII>I
+    call f_jm_createBufferedImage_4__hOIIZ__xBufferedImage_int_int_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jr_aset ; jsig III>I
@@ -357,6 +367,11 @@ f_CanvasExpandUtil__m_process_4__pOIIO: ; jsig IIIII>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-56]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

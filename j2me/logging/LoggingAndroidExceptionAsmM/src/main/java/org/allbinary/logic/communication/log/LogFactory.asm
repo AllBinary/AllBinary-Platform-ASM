@@ -167,7 +167,7 @@ f_LogFactory__s_getInstanceSE_4__pSSSO: ; jsig IIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_LogFactory__s_getInstance_4__hSSSO ; jsig IIII>I
+    call f_LogFactory__s_getInstance_4__hSSSO__xString_String_String_Any ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

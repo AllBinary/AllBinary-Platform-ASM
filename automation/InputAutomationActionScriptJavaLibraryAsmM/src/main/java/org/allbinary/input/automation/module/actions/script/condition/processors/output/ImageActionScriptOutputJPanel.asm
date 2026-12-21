@@ -363,7 +363,7 @@ f_ImageActionScriptOutputJPanel__m_set_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_setSelectedIndices_1__hA ; jsig II>I
+    call f_jm_setSelectedIndices_1__hA__xintA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -478,7 +478,7 @@ f_ImageActionScriptOutputJPanel__m_update_0: ; jsig I>I
     jmp .ret
 .L0:
     push qword [rbp-8]
-    call f_ImageTypes__s_valueOf_1__hA ; jsig I>I
+    call f_ImageTypes__s_valueOf_1__hA__xAnyA ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -496,7 +496,7 @@ f_ImageActionScriptOutputJPanel__m_update_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_setImageTypes_1__hO ; jsig II>I
+    call f_jm_setImageTypes_1__hO__xImageTypes ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -747,7 +747,7 @@ f_ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultListModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -780,7 +780,7 @@ f_ImageActionScriptOutputJPanel__m_getCapturedImageActionJDialog_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO__xJDialog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -951,7 +951,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1013,7 +1013,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1057,7 +1057,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1080,7 +1080,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1124,7 +1124,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_BorderFactory__s_createEmptyBorder_4__hIIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setBorder_1__hU ; jsig II>I
+    call f_jm_setBorder_1__hU__xBorder ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1147,7 +1147,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_Insets__new_4 ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setMargin_1__hO ; jsig II>I
+    call f_jm_setMargin_1__hO__xInsets ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1167,7 +1167,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1187,7 +1187,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xAbstractListModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1247,7 +1247,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1266,7 +1266,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1279,7 +1279,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1296,7 +1296,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1315,7 +1315,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1324,14 +1324,14 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageActionScriptOutputJPanel__uget_displayJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1343,7 +1343,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_2__hOU ; jsig III>I
+    call f_jm_addComponent_2__hOI__xJCheckBox_int ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1363,7 +1363,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1391,7 +1391,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     push 216
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1425,7 +1425,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1436,7 +1436,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 5
@@ -1454,7 +1454,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     push 105
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1469,7 +1469,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_saveJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1484,7 +1484,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_displayJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJCheckBox ; jsig II>I
     add rsp, 16
     push rax
     push 9
@@ -1497,7 +1497,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
@@ -1524,7 +1524,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_ImageActionScriptOutputJPanel__u_setMinimumSize_1__hO ; jsig II>I
+    call f_ImageActionScriptOutputJPanel__u_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1565,7 +1565,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1614,7 +1614,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
 .L30:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1633,7 +1633,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -1644,7 +1644,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1656,14 +1656,14 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUUI ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
     push qword [rbp+16]
     call f_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1688,7 +1688,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -1704,14 +1704,14 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     call f_ImageActionScriptOutputJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ImageActionScriptOutputJPanel__uget_capturedImageActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1736,7 +1736,7 @@ f_ImageActionScriptOutputJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1749,7 +1749,7 @@ f_ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO: ; jsig
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1792,7 +1792,7 @@ f_ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1891,7 +1891,7 @@ f_ImageActionScriptOutputJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1899,7 +1899,7 @@ f_ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1987,7 +1987,7 @@ f_ImageActionScriptOutputJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1995,7 +1995,7 @@ f_ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU ; jsig II>I
+    call f_ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2160,7 +2160,10 @@ f_ImageActionScriptOutputJPanel_3__new_1: ; jsig I>I
 f_ImageActionScriptOutputJPanel_3__m_getSize_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [g_l_strings]
+    push qword [rbp+16]
+    call f_ImageActionScriptOutputJPanel_3__uget_strings ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
     jmp .ret
@@ -2177,7 +2180,10 @@ f_ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI: ; jsig II>I
     sub rsp, 8
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [g_l_strings]
+    push qword [rbp+24]
+    call f_ImageActionScriptOutputJPanel_3__uget_strings ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-8]
     call f_jr_aget ; jsig II>I
     add rsp, 16
@@ -2258,7 +2264,7 @@ f_ImageActionScriptOutputJPanel_4__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
+f_ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2266,7 +2272,7 @@ f_ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

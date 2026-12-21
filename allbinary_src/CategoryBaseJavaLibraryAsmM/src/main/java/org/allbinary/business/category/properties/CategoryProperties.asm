@@ -177,7 +177,7 @@ f_CategoryProperties__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CategoryUtil__s_getNameFromNode_1__hO ; jsig I>I
+    call f_CategoryUtil__s_getNameFromNode_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_CategoryProperties__uset_category ; jsig II>I
@@ -370,7 +370,7 @@ f_CategoryProperties__m_getValue_0: ; jsig I>I
 ; jstr 1b3d468e2726de553e62 20 80 114 111 98 97 98 108 121 32 77 97 106 111 114 32 69 114 114 111 114
 ; jstr 60dc505490f73d50c33a 7 112 97 116 104 32 61 32
 ; jstr 04a3d78cfe089f9db3aa 7 103 101 116 80 97 116 104
-f_CategoryProperties__m_getPath_1__pO: ; jsig II>I
+f_CategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -671,10 +671,7 @@ f_CategoryProperties__m_getPath_1__pO: ; jsig II>I
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -737,10 +734,7 @@ f_CategoryProperties__m_getPath_1__pO: ; jsig II>I
     call f_jm_get_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1066,7 +1060,7 @@ f_CategoryProperties__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CategoryProperties__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_CategoryProperties__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

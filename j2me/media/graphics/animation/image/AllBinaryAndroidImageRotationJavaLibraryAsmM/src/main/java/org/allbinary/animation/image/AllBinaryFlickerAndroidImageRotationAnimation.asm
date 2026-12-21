@@ -239,7 +239,7 @@ f_AllBinaryFlickerAndroidImageRotationAnimation__new_5: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO: ; jsig II>I
+f_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -313,7 +313,7 @@ f_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO: ; jsig 
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageBaseRotationAnimation__m_setBasicColorP_1__hO ; jsig II>I
+    call f_ImageBaseRotationAnimation__m_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -390,7 +390,7 @@ f_AllBinaryFlickerAndroidImageRotationAnimation__m_setBasicColorP_1__pO: ; jsig 
     mov rsp, rbp
     pop rbp
     ret
-f_AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO: ; jsig II>I
+f_AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -398,7 +398,7 @@ f_AllBinaryFlickerAndroidImageRotationAnimation__m_changeBasicColor_1__pO: ; jsi
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setBasicColorP_1__hO ; jsig II>I
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

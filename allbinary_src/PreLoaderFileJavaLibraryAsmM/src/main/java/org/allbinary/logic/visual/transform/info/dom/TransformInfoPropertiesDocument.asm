@@ -102,7 +102,7 @@ f_TransformInfoPropertiesDocument__init_1: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_DomDocumentFileHelper__s_createDocument_1__hO ; jsig I>I
+    call f_DomDocumentFileHelper__s_createDocument_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
     call f_TransformInfoPropertiesDocument__uset_document ; jsig II>I
@@ -161,7 +161,7 @@ f_TransformInfoPropertiesDocument__new_1: ; jsig I>I
 f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 96
 .L1:
     call f_StdUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -221,7 +221,7 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_DomSearchHelper__s_getAllNodes_2__hSO ; jsig II>I
+    call f_DomSearchHelper__s_getAllNodes_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -349,7 +349,7 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     call f_TransformInfoPropertiesFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-48]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -367,7 +367,7 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     add rsp, 8
     push rax
     push qword [rbp-56]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_TransformInfoProperties ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -390,6 +390,17 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     jmp .L0
 .L16:
     mov rax, [rbp-8]
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    jmp .L0
+.L17:
+    mov rax, [rbp-80]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -400,15 +411,15 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L17:
+.L18:
     test rax, rax
-    jz .L18
+    jz .L19
     mov rax, [g_jexc]
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -423,36 +434,9 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L20
-    mov rax, 0
-    jmp .ret
-.L20:
-    push qword [rbp+16]
-    call f_TransformInfoPropertiesDocument__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-88]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_jlit_9a5b38768899aafef61c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-80]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -463,10 +447,23 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     mov rax, 0
     jmp .ret
 .L21:
-.L19:
-    mov rax, 0
-    jmp .ret
-.L18:
+    push qword [rbp+16]
+    call f_TransformInfoPropertiesDocument__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-96]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_jlit_9a5b38768899aafef61c ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-88]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -477,6 +474,20 @@ f_TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0: ; jsig 
     mov rax, 0
     jmp .ret
 .L22:
+.L20:
+    mov rax, 0
+    jmp .ret
+.L19:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L23
+    mov rax, 0
+    jmp .ret
+.L23:
     mov rax, 0
     jmp .ret
     xor eax, eax

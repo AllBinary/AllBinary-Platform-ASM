@@ -163,6 +163,7 @@ f_J2MEKeyFactory__m_init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
+    mov qword [rbp-8], 0
     push 24
     call f_jr_newArray ; jsig I>I
     add rsp, 8
@@ -456,6 +457,15 @@ f_J2MEKeyFactory__m_init_0: ; jsig I>I
     call f_jr_aset ; jsig III>I
     add rsp, 24
     pop rax
+    push rax
+    push rcx
+    push rdx
+    push qword [rbp-8]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rdx
+    pop rcx
+    pop rax
     mov [rbp-8], rax
     call f_InputFactory__s_getInstance_0 ; jsig >I
     mov [rbp-16], rax
@@ -536,6 +546,11 @@ f_J2MEKeyFactory__m_init_0: ; jsig I>I
     jmp .ret
     xor eax, eax
 .ret:
+    push rax
+    push qword [rbp-8]
+    call f_jr_freeArray ; jsig I>I
+    add rsp, 8
+    pop rax
     mov rsp, rbp
     pop rbp
     ret

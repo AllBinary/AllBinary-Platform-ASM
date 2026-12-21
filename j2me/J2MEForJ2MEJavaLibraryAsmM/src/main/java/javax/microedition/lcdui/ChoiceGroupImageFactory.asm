@@ -4191,7 +4191,7 @@ f_ChoiceGroupImageFactory__m_getImageArray_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ChoiceGroupImageFactory__m_init_1__pA: ; jsig II>I
+f_ChoiceGroupImageFactory__m_init_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

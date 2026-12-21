@@ -169,7 +169,7 @@ f_GameKeyCompleteMotionGestureInputEvent__m_update_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO: ; jsig II>I
+f_GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO__xGameKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -200,7 +200,7 @@ f_GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO: ; jsig II>I
+f_GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO__xGameKey: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

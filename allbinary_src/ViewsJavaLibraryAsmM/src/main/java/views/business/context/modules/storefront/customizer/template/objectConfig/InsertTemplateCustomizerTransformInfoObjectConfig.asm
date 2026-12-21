@@ -494,7 +494,7 @@ f_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS: ; jsig II>I
     jz .L9
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_removeChild_1__hO ; jsig II>I
+    call f_jm_removeChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -513,14 +513,14 @@ f_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_TransformInfoDomNodeView__new_1 ; jsig I>I
+    call f_TransformInfoDomNodeView__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -620,7 +620,7 @@ f_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS: ; jsig II>I
 .L16:
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -633,7 +633,7 @@ f_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS: ; jsig II>I
     jmp .ret
 .L17:
     push qword [rbp-8]
-    call f_TransformInfoDomNodeView__new_1 ; jsig I>I
+    call f_TransformInfoDomNodeView__new_b_1 ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -649,10 +649,10 @@ f_InsertTemplateCustomizerTransformInfoObjectConfig__m_set_1__pS: ; jsig II>I
     push qword [rbp-48]
     push qword [rbp-56]
     push qword [rbp-16]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

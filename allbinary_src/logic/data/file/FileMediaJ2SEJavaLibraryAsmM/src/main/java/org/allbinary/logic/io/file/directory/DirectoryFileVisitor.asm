@@ -104,7 +104,7 @@ f_DirectoryFileVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryFileVisitor__m_accept_1__pO: ; jsig II>I
+f_DirectoryFileVisitor__m_accept_1__pO__xFile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -112,7 +112,7 @@ f_DirectoryFileVisitor__m_accept_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_visit_1__hO ; jsig II>I
+    call f_jm_visit_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_booleanValue_0 ; jsig I>I
@@ -125,7 +125,7 @@ f_DirectoryFileVisitor__m_accept_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryFileVisitor__m_visit_1__pO: ; jsig II>I
+f_DirectoryFileVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

@@ -112,7 +112,7 @@ f_ReviewOrderStoreAdminUser__init_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_User__init_1 ; jsig II>I
+    call f_User__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -165,7 +165,7 @@ f_ReviewOrderStoreAdminUser__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ReviewOrderStoreAdminUser__m_validateSession_1__pO: ; jsig II>I
+f_ReviewOrderStoreAdminUser__m_validateSession_1__pO__xWeblisketSessionInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -173,7 +173,7 @@ f_ReviewOrderStoreAdminUser__m_validateSession_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_User__m_validateSession_1__hO ; jsig II>I
+    call f_User__m_validateSession_1__hO__xWeblisketSessionInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -187,7 +187,7 @@ f_ReviewOrderStoreAdminUser__m_validateSession_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_updateSession_1__hO ; jsig II>I
+    call f_jm_updateSession_1__hO__xWeblisketSessionInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -206,7 +206,7 @@ f_ReviewOrderStoreAdminUser__m_validateSession_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ReviewOrderStoreAdminUser__m_updateSession_1__pO: ; jsig II>I
+f_ReviewOrderStoreAdminUser__m_updateSession_1__pO__xWeblisketSessionInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

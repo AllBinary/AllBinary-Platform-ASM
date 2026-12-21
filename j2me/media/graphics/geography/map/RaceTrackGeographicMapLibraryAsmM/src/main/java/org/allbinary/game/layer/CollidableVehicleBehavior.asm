@@ -124,7 +124,7 @@ f_CollidableVehicleBehavior__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableVehicleBehavior__m_collide_2__pOO: ; jsig III>I
+f_CollidableVehicleBehavior__m_collide_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -255,7 +255,7 @@ f_CollidableVehicleBehavior__m_collide_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr 9c9a6e6e356407b95250 40 68 111 110 39 116 32 85 115 101 32 73 110 116 101 114 102 97 99 101 32 86 101 114 115 105 111 110 32 73 116 32 73 115 32 83 108 111 119 101 114
-f_CollidableVehicleBehavior__m_collideInterface_2__pOO: ; jsig III>I
+f_CollidableVehicleBehavior__m_collideInterface_2__pOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -288,7 +288,7 @@ f_CollidableVehicleBehavior__m_collideInterface_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableVehicleBehavior__m_collideVehicle_2__pOO: ; jsig III>I
+f_CollidableVehicleBehavior__m_collideVehicle_2__pOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -569,7 +569,7 @@ f_CollidableVehicleBehavior__m_collideVehicle_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CollidableVehicleBehavior__m_collideFriction_1__pO: ; jsig II>I
+f_CollidableVehicleBehavior__m_collideFriction_1__pO__xVehiclePropertiesCompositeInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

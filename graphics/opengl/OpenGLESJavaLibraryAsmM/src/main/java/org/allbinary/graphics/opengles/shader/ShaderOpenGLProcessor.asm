@@ -90,7 +90,7 @@ f_ShaderOpenGLProcessor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderOpenGLProcessor__m_process0_1__pO: ; jsig II>I
+f_ShaderOpenGLProcessor__m_process0_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -103,7 +103,7 @@ f_ShaderOpenGLProcessor__m_process0_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderOpenGLProcessor__m_process1_1__pO: ; jsig II>I
+f_ShaderOpenGLProcessor__m_process1_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -116,7 +116,7 @@ f_ShaderOpenGLProcessor__m_process1_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderOpenGLProcessor__m_process_1__pO: ; jsig II>I
+f_ShaderOpenGLProcessor__m_process_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -129,7 +129,7 @@ f_ShaderOpenGLProcessor__m_process_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderOpenGLProcessor__m_process2_1__pO: ; jsig II>I
+f_ShaderOpenGLProcessor__m_process2_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -142,7 +142,7 @@ f_ShaderOpenGLProcessor__m_process2_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ShaderOpenGLProcessor__m_process3_1__pO: ; jsig II>I
+f_ShaderOpenGLProcessor__m_process3_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

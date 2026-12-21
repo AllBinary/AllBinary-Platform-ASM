@@ -189,7 +189,7 @@ f_WebCommandProcessor__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr 2f87bba8eb4a1e523cce 7 112 114 111 99 101 115 115
-f_WebCommandProcessor__m_process_3__pOOO: ; jsig IIII>I
+f_WebCommandProcessor__m_process_3__pOOO__xCommandListener_Command_Canvas: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

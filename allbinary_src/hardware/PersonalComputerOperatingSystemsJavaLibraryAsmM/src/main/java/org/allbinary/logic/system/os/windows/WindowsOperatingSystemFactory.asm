@@ -163,7 +163,7 @@ f_WindowsOperatingSystemFactory__new_0: ; jsig >I
 f_WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
 .L1:
     call f_OperatingSystems__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
@@ -418,6 +418,17 @@ f_WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
 .L9:
 .L6:
     mov rax, [rbp-24]
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    jmp .L0
+.L26:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -428,15 +439,15 @@ f_WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L26:
+.L27:
     test rax, rax
-    jz .L27
+    jz .L28
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -451,35 +462,9 @@ f_WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L29
-    mov rax, 0
-    jmp .ret
-.L29:
-    push qword [rbp+16]
-    call f_WindowsOperatingSystemFactory__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-40]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    push qword [rbp-40]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -490,10 +475,22 @@ f_WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L30:
-.L28:
-    call f_NoOperatingSystem__sget_NO_OPERATING_SYSTEM ; jsig >I
-    jmp .ret
-.L27:
+    push qword [rbp+16]
+    call f_WindowsOperatingSystemFactory__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    push qword [rbp-48]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -504,6 +501,20 @@ f_WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L31:
+.L29:
+    call f_NoOperatingSystem__sget_NO_OPERATING_SYSTEM ; jsig >I
+    jmp .ret
+.L28:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L32
+    mov rax, 0
+    jmp .ret
+.L32:
     mov rax, 0
     jmp .ret
     xor eax, eax

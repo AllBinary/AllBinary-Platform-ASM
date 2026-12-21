@@ -212,7 +212,7 @@ f_OperatingSystemFactory__new_0: ; jsig >I
 f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
 .L1:
     call f_OperatingSystems__s_getInstance_0 ; jsig >I
     mov [rbp-8], rax
@@ -670,6 +670,17 @@ f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     push qword [rbp+16]
     call f_OperatingSystemFactory__uget_genericOperatingSystem ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L28
+    jmp .L0
+.L28:
+    mov rax, [rbp-56]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -680,15 +691,15 @@ f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L29
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L28:
+.L29:
     test rax, rax
-    jz .L29
+    jz .L30
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-64], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -703,7 +714,7 @@ f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L31
     push qword [rbp+16]
     call f_OperatingSystemFactory__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -723,23 +734,9 @@ f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     call f_jgetf_GET_INSTANCE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L31
-    mov rax, 0
-    jmp .ret
-.L31:
-.L30:
-    call f_NoOperatingSystem__sget_NO_OPERATING_SYSTEM ; jsig >I
-    jmp .ret
-.L29:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -750,6 +747,20 @@ f_OperatingSystemFactory__m_getOperatingSystemInstance_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L32:
+.L31:
+    call f_NoOperatingSystem__sget_NO_OPERATING_SYSTEM ; jsig >I
+    jmp .ret
+.L30:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L33
+    mov rax, 0
+    jmp .ret
+.L33:
     mov rax, 0
     jmp .ret
     xor eax, eax

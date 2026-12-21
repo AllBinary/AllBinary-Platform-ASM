@@ -142,7 +142,7 @@ f_TsUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_hashCode_1__pO: ; jsig II>I
+f_TsUtil__m_hashCode_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -159,7 +159,7 @@ f_TsUtil__m_hashCode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_waitFor_2__pOL: ; jsig III>I
+f_TsUtil__m_waitFor_2__pOL__xAny_long: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -190,7 +190,7 @@ f_TsUtil__m_waitFor_2__pOL: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_getRecord_2__pOI: ; jsig III>I
+f_TsUtil__m_getRecord_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -249,7 +249,7 @@ f_TsUtil__m_equalIgnoreCase_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_equalsNotstring_2__pOO: ; jsig III>I
+f_TsUtil__m_equalsNotstring_2__pOO__xAny_Any: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -316,7 +316,7 @@ f_TsUtil__m_getByteArray_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_isItemListener_1__pO: ; jsig II>I
+f_TsUtil__m_isItemListener_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -331,7 +331,7 @@ f_TsUtil__m_isItemListener_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TsUtil__m_printAvailableMethods_1__pO: ; jsig II>I
+f_TsUtil__m_printAvailableMethods_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

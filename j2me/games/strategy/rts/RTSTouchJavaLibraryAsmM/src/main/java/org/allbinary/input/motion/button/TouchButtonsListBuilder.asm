@@ -119,7 +119,7 @@ f_TouchButtonsListBuilder__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonsListBuilder__m_addList_1__pO: ; jsig II>I
+f_TouchButtonsListBuilder__m_addList_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -197,7 +197,7 @@ f_TouchButtonsListBuilder__m_addList_1__pO: ; jsig II>I
     call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addAllList_1__hU ; jsig II>I
+    call f_jm_addAllList_1__hU__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -227,7 +227,7 @@ f_TouchButtonsListBuilder__m_addList_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TouchButtonsListBuilder__m_add_1__pO: ; jsig II>I
+f_TouchButtonsListBuilder__m_add_1__pO__xBaseTouchInput: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

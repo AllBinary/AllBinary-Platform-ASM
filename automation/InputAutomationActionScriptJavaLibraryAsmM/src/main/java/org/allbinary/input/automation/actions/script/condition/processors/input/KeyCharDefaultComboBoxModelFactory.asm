@@ -201,7 +201,7 @@ f_KeyCharDefaultComboBoxModelFactory__s_getInstance_0: ; jsig >I
     jmp .L2
 .L7:
     push qword [rbp-48]
-    call f_KeyStrokeMap__s_getChar_1__hO ; jsig I>I
+    call f_KeyStrokeMap__s_getChar_1__hO__xKeyStroke ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]

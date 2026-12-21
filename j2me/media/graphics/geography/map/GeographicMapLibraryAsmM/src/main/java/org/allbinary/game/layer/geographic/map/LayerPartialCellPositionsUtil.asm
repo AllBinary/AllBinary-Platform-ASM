@@ -129,7 +129,7 @@ f_LayerPartialCellPositionsUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
+f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO__xBasicGeographicMap_AllBinaryLayer_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -447,7 +447,7 @@ f_LayerPartialCellPositionsUtil__m_getAll_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO: ; jsig IIIIII>I
+f_LayerPartialCellPositionsUtil__m_getAllDXY_5__pOOIIO__xBasicGeographicMap_AllBinaryLayer_int_int_BasicArrayList: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72

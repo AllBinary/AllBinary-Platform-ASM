@@ -104,7 +104,6 @@ f_UserEmailEventListenerFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 9cbec3dfeb9130fee331 13 85 115 101 114 73 110 116 101 114 102 97 99 101
 f_UserEmailEventListenerFactory__s_getInstance_3__pOOO: ; jsig III>I
     push rbp
     mov rbp, rsp
@@ -146,9 +145,8 @@ f_UserEmailEventListenerFactory__s_getInstance_3__pOOO: ; jsig III>I
 .L1:
     push qword [rbp-40]
     push 0
-    call f_jlit_9cbec3dfeb9130fee331 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_UserInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
@@ -187,7 +185,7 @@ f_UserEmailEventListenerFactory__s_getInstance_3__pOOO: ; jsig III>I
     push rax
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_getInstance_4__hOSAA ; jsig IIIII>I
+    call f_jm_getInstance_4__hOSAA__xAbeClientInformationInterface_String_ClassA_AnyA ; jsig IIIII>I
     add rsp, 40
     jmp .ret
     mov rax, 0

@@ -173,7 +173,7 @@ f_EditCssStyleValidation__init_b_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_CssStyleValidation__init_1 ; jsig II>I
+    call f_CssStyleValidation__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -266,7 +266,7 @@ f_EditCssStyleValidation__m_toValidationInfoDoc_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_EditCssStyleValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
+f_EditCssStyleValidation__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -281,7 +281,7 @@ f_EditCssStyleValidation__m_toValidationInfoNode_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_EditCssStyleValidation__m_toXmlNode_1__pO: ; jsig II>I
+f_EditCssStyleValidation__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -327,7 +327,7 @@ f_EditCssStyleValidation__m_toXmlNode_1__pO: ; jsig II>I
 .L1:
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -343,10 +343,10 @@ f_EditCssStyleValidation__m_toXmlNode_1__pO: ; jsig II>I
     call f_ColorsView__new_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -426,10 +426,10 @@ f_EditCssStyleValidation__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-56]
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

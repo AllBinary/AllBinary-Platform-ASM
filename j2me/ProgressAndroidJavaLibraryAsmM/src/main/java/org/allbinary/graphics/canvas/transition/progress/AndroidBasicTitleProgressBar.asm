@@ -432,7 +432,7 @@ f_AndroidBasicTitleProgressBar__m_init_0: ; jsig I>I
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addResource_2__hSO ; jsig III>I
+    call f_jm_addResource_2__hSO__xString_Integer ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -542,7 +542,7 @@ f_AndroidBasicTitleProgressBar__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidBasicTitleProgressBar__m_initActivity_1__pO: ; jsig II>I
+f_AndroidBasicTitleProgressBar__m_initActivity_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -957,7 +957,7 @@ f_AndroidBasicTitleProgressBar__m_updateCurrent_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidBasicTitleProgressBar__m_onEvent_1__pO: ; jsig II>I
+f_AndroidBasicTitleProgressBar__m_onEvent_1__pO__xAllBinaryEventObject: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -988,7 +988,7 @@ f_AndroidBasicTitleProgressBar__m_onEvent_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO: ; jsig II>I
+f_AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2261,7 +2261,7 @@ f_AndroidBasicTitleProgressBar__m_setImages_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createImage2_7__hUODDDDZ ; jsig IIIIIIII>I
+    call f_jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean ; jsig IIIIIIII>I
     add rsp, 64
     push rax
     call f_jr_aset ; jsig III>I
@@ -2358,7 +2358,7 @@ f_AndroidBasicTitleProgressBar__m_setImages_3__pIII: ; jsig IIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createImage2_7__hUODDDDZ ; jsig IIIIIIII>I
+    call f_jm_createImage2_7__hUODDDDZ__xImageCache_Image_float_float_float_float_boolean ; jsig IIIIIIII>I
     add rsp, 64
     push rax
     call f_jr_aset ; jsig III>I
@@ -2383,7 +2383,7 @@ f_AndroidBasicTitleProgressBar__m_setImages_3__pIII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidBasicTitleProgressBar__m_initOpenGL_1__pO: ; jsig II>I
+f_AndroidBasicTitleProgressBar__m_initOpenGL_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2570,7 +2570,7 @@ f_AndroidBasicTitleProgressBar__m_initOpenGL_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidBasicTitleProgressBar__m_update_1__pO: ; jsig II>I
+f_AndroidBasicTitleProgressBar__m_update_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2609,7 +2609,7 @@ f_AndroidBasicTitleProgressBar__m_update_1__pO: ; jsig II>I
 .L0:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_initOpenGL_1__hO ; jsig II>I
+    call f_jm_initOpenGL_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2827,7 +2827,7 @@ f_AndroidBasicTitleProgressBar__m_getImage_1__pI: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AndroidBasicTitleProgressBar__m_paint2_1__pO: ; jsig II>I
+f_AndroidBasicTitleProgressBar__m_paint2_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2841,7 +2841,7 @@ f_AndroidBasicTitleProgressBar__m_paint2_1__pO: ; jsig II>I
     push qword [rbp-8]
     push 0
     push 20
-    call f_jm_paintXY_3__hOII ; jsig IIII>I
+    call f_jm_paintXY_3__hOII__xGraphics_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2854,7 +2854,7 @@ f_AndroidBasicTitleProgressBar__m_paint2_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ProgressCanvas__m_paint2_1__hO ; jsig II>I
+    call f_ProgressCanvas__m_paint2_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

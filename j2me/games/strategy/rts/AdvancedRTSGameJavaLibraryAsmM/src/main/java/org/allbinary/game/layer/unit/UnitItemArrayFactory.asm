@@ -175,7 +175,7 @@ f_UnitItemArrayFactory__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitItemArrayFactory__m_createFlagItem_2__pOO: ; jsig III>I
+f_UnitItemArrayFactory__m_createFlagItem_2__pOO__xFlagGameResources_LayerInterfaceFactoryInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -248,7 +248,7 @@ f_UnitItemArrayFactory__m_createFlagItem_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO: ; jsig IIII>I
+f_UnitItemArrayFactory__m_createNamedFlagItem_3__pOSO__xFlagGameResources_String_LayerInterfaceFactoryInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -369,7 +369,7 @@ f_UnitItemArrayFactory__m_getResources_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UnitItemArrayFactory__m_indexOf_1__pO: ; jsig II>I
+f_UnitItemArrayFactory__m_indexOf_1__pO__xBasicGameResources: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

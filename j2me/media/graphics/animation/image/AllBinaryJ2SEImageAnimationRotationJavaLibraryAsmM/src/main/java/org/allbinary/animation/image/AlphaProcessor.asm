@@ -142,7 +142,7 @@ f_AlphaProcessor__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AlphaProcessor__m_updateAlpha_5__pOOOII: ; jsig IIIIII>I
+f_AlphaProcessor__m_updateAlpha_5__pOOOII__xImageModifierUtil_Image_Image_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -161,7 +161,7 @@ f_AlphaProcessor__m_updateAlpha_5__pOOOII: ; jsig IIIIII>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_setAlpha_4__hOOII ; jsig IIIII>I
+    call f_jm_setAlpha_4__hOOII__xImage_Image_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0

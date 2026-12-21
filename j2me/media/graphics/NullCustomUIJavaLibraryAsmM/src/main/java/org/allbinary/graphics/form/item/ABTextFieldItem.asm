@@ -217,7 +217,7 @@ f_ABTextFieldItem__m_getFontHeight_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO: ; jsig II>I
+f_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -230,7 +230,7 @@ f_ABTextFieldItem__m_setBackgroundBasicColorP_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABTextFieldItem__m_setForegroundBasicColorP_1__pO: ; jsig II>I
+f_ABTextFieldItem__m_setForegroundBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -142,7 +142,7 @@ f_LinePathRelativeAnimation__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LinePathRelativeAnimation__m_paint_4__pOOOO: ; jsig IIIII>I
+f_LinePathRelativeAnimation__m_paint_4__pOOOO__xGraphics_GPoint_GPoint_Layer: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

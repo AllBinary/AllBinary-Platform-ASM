@@ -797,7 +797,7 @@ f_Order__m_viewOrder_1__pS: ; jsig II>I
     pop rbp
     ret
 ; jstr 491efef0516d1dbc47d0 32 67 114 101 97 116 101 32 121 111 117 114 32 111 119 110 32 79 114 100 101 114 46 101 109 97 105 108 79 114 100 101 114
-f_Order__m_emailOrder_3__pSSO: ; jsig IIII>I
+f_Order__m_emailOrder_3__pSSO__xString_String_StoreFrontInterface: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1024,7 +1024,7 @@ f_Order__m_toHashMapOrder_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Order__m_toXmlNode_1__pO: ; jsig II>I
+f_Order__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -1170,10 +1170,10 @@ f_Order__m_toXmlNode_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU ; jsig II>I
+    call f_jm_appendChild_1__hU__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -137,7 +137,7 @@ f_PathFinderGraphHackVisitor__new_4: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
+f_PathFinderGraphHackVisitor__m_visit_3__pOOO__xSimpleWeightedGraph_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -150,7 +150,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_fixStart_2__hOO ; jsig III>I
+    call f_jm_fixStart_2__hOO__xSimpleWeightedGraph_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -165,7 +165,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_fixEnd_2__hOO ; jsig III>I
+    call f_jm_fixEnd_2__hOO__xSimpleWeightedGraph_BasicArrayList ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -179,7 +179,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
 .L1:
     push qword [rbp+40]
     push qword [rbp-8]
-    call f_jm_fixOverPassEdges_1__hO ; jsig II>I
+    call f_jm_fixOverPassEdges_1__hO__xSimpleWeightedGraph ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -198,7 +198,7 @@ f_PathFinderGraphHackVisitor__m_visit_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixStart_2__pOO: ; jsig III>I
+f_PathFinderGraphHackVisitor__m_fixStart_2__pOO__xSimpleWeightedGraph_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -357,7 +357,7 @@ f_PathFinderGraphHackVisitor__m_fixStart_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-64]
     push qword [rbp-96]
-    call f_jm_removeEdge_2__hOO ; jsig III>I
+    call f_jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -388,7 +388,7 @@ f_PathFinderGraphHackVisitor__m_fixStart_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO: ; jsig III>I
+f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO__xSimpleWeightedGraph_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -488,7 +488,7 @@ f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO: ; jsig III>I
     mov [rbp-64], rax
     push qword [rbp-8]
     push qword [rbp-64]
-    call f_jm_addVertex_1__hO ; jsig II>I
+    call f_jm_addVertex_1__hO__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -560,7 +560,7 @@ f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO: ; jsig III>I
     push qword [rbp-8]
     push qword [rbp-64]
     push qword [rbp-96]
-    call f_jm_addEdge_2__hOO ; jsig III>I
+    call f_jm_addEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -594,7 +594,7 @@ f_PathFinderGraphHackVisitor__m_fixEnd_2__pOO: ; jsig III>I
 ; jstr dff72989c050ada1c685 18 70 105 120 105 110 103 32 79 118 101 114 32 80 97 115 115 58 32
 ; jstr 7e5b7db3e0de85a2adce 2 44 32
 ; jstr 75b98899298091e322e9 16 102 105 120 79 118 101 114 80 97 115 115 69 100 103 101 115
-f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO__xSimpleWeightedGraph: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -820,7 +820,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-64]
     push qword [rbp-72]
-    call f_jm_removeEdge_2__hOO ; jsig III>I
+    call f_jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -834,7 +834,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-64]
     push qword [rbp-80]
-    call f_jm_removeEdge_2__hOO ; jsig III>I
+    call f_jm_removeEdge_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -847,7 +847,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
 .L12:
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_addVertex_1__hO ; jsig II>I
+    call f_jm_addVertex_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -861,7 +861,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-56]
     push qword [rbp-72]
-    call f_jm_addEdge_2__hOO ; jsig III>I
+    call f_jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -875,7 +875,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-56]
     push qword [rbp-80]
-    call f_jm_addEdge_2__hOO ; jsig III>I
+    call f_jm_addEdge_2__hOO__xCellPosition_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -905,7 +905,7 @@ f_PathFinderGraphHackVisitor__m_fixOverPassEdges_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
+f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO__xBasicArrayList_BasicArrayList_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -1059,7 +1059,7 @@ f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
 .L10:
     push qword [rbp+40]
     push qword [rbp-24]
-    call f_jm_removeOverPassEdges_1__hO ; jsig II>I
+    call f_jm_removeOverPassEdges_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1078,7 +1078,7 @@ f_PathFinderGraphHackVisitor__m_fixPath_3__pOOO: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1197,7 +1197,7 @@ f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: ; jsig II>I
 .L7:
     push qword [rbp-8]
     push qword [rbp-56]
-    call f_jm_indexOf_1__hO ; jsig II>I
+    call f_jm_indexOf_1__hO__xCellPosition ; jsig II>I
     add rsp, 16
     mov [rbp-72], rax
     mov rax, [g_jexc]
@@ -1222,7 +1222,7 @@ f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: ; jsig II>I
     push qword [rbp-8]
     push qword [rbp-72]
     push qword [rbp-64]
-    call f_jm_set_2__hIO ; jsig III>I
+    call f_jm_set_2__hIO__xint_GeographicMapCellPosition ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1253,7 +1253,7 @@ f_PathFinderGraphHackVisitor__m_removeOverPassEdges_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PathFinderGraphHackVisitor__m_isValid_1__pO: ; jsig II>I
+f_PathFinderGraphHackVisitor__m_isValid_1__pO__xGraphPath: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

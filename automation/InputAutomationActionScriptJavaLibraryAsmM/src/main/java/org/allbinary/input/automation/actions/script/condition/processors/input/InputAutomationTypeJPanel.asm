@@ -132,7 +132,7 @@ f_InputAutomationTypeJPanel__m_getInputAutomationTypeJComboBox_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO: ; jsig II>I
+f_InputAutomationTypeJPanel__m_setInputAutomationTypeJComboBox_1__pO__xJComboBox: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -241,7 +241,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setModel_1__hO ; jsig II>I
+    call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -290,7 +290,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
 .L4:
     push qword [rbp+16]
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -309,7 +309,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -320,7 +320,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     call f_InputAutomationTypeJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -339,7 +339,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     push 98
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOIII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -364,7 +364,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -380,7 +380,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     call f_InputAutomationTypeJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -393,7 +393,7 @@ f_InputAutomationTypeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I

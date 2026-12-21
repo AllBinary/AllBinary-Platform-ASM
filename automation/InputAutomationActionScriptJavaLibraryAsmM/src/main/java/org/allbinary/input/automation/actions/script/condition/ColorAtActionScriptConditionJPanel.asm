@@ -469,7 +469,7 @@ f_ColorAtActionScriptConditionJPanel__m_update_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I
@@ -495,7 +495,7 @@ f_ColorAtActionScriptConditionJPanel__m_update_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I
@@ -521,7 +521,7 @@ f_ColorAtActionScriptConditionJPanel__m_update_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I
@@ -547,7 +547,7 @@ f_ColorAtActionScriptConditionJPanel__m_update_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I
@@ -573,7 +573,7 @@ f_ColorAtActionScriptConditionJPanel__m_update_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I
@@ -599,7 +599,7 @@ f_ColorAtActionScriptConditionJPanel__m_update_0: ; jsig I>I
     call f_jm_getText_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hU ; jsig I>I
+    call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_intValue_0 ; jsig I>I
@@ -790,7 +790,7 @@ f_ColorAtActionScriptConditionJPanel__m_getColorAtXJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setColorAtXJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -821,7 +821,7 @@ f_ColorAtActionScriptConditionJPanel__m_getColorAtYJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setColorAtYJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -852,7 +852,7 @@ f_ColorAtActionScriptConditionJPanel__m_getMaxBlueJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setMaxBlueJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -883,7 +883,7 @@ f_ColorAtActionScriptConditionJPanel__m_getMaxGreenJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setMaxGreenJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -914,7 +914,7 @@ f_ColorAtActionScriptConditionJPanel__m_getMaxRedJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setMaxRedJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -945,7 +945,7 @@ f_ColorAtActionScriptConditionJPanel__m_getMinBlueJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setMinBlueJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -976,7 +976,7 @@ f_ColorAtActionScriptConditionJPanel__m_getMinGreenJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setMinGreenJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1007,7 +1007,7 @@ f_ColorAtActionScriptConditionJPanel__m_getMinRedJTextField_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setMinRedJTextField_1__pO__xJTextField: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1038,7 +1038,7 @@ f_ColorAtActionScriptConditionJPanel__m_getYJLabel_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setYJLabel_1__pO__xJLabel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1069,7 +1069,7 @@ f_ColorAtActionScriptConditionJPanel__m_getColorAtActionJDialog_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_setColorAtActionJDialog_1__pO__xJDialog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1442,7 +1442,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinimumSize_1__hO ; jsig II>I
+    call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1693,7 +1693,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1733,7 +1733,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1752,7 +1752,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1768,7 +1768,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1781,14 +1781,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -1802,7 +1802,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp-8]
@@ -1815,35 +1815,35 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_blueJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_greenJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_redJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1871,7 +1871,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_locationJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1883,14 +1883,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addPreferredGap_3__hUUI ; jsig IIII>I
+    call f_jm_addPreferredGap_3__hUII ; jsig IIII>I
     add rsp, 32
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_xJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 18
@@ -1899,7 +1899,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -1911,7 +1911,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1923,7 +1923,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 40
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -1935,7 +1935,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 40
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -1953,7 +1953,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUUI ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJLabel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -1965,7 +1965,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 40
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
@@ -1977,7 +1977,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 40
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUII ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2005,7 +2005,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_yJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 24
@@ -2020,7 +2020,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2038,7 +2038,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUUI ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJLabel_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_GroupLayout__sget_Alignment ; jsig >I
@@ -2063,7 +2063,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_createParallelGroup_2__hUZ ; jsig III>I
+    call f_jm_createParallelGroup_2__hIZ ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -2075,7 +2075,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_2__hOU ; jsig III>I
+    call f_jm_addComponent_2__hOI__xJTextField_int ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -2092,7 +2092,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 43
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     push qword [rbp+16]
@@ -2109,13 +2109,13 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 43
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUIU ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_int ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp+16]
@@ -2132,7 +2132,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push 44
     call f_Short__sget_MAX_VALUE ; jsig >I
     push rax
-    call f_jm_addComponent_5__hOUUII ; jsig IIIIII>I
+    call f_jm_addComponent_5__hOIIII__xJTextField_int_int_int_short ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2160,7 +2160,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push 33
@@ -2169,7 +2169,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_2__hUU ; jsig III>I
+    call f_jm_addGroup_2__hIU ; jsig III>I
     add rsp, 24
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2197,7 +2197,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2211,7 +2211,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_titleJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2228,7 +2228,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-8]
@@ -2254,14 +2254,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_xJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_locationJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2274,14 +2274,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_yJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2308,14 +2308,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_minJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_colorRangeJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2348,14 +2348,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_redJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2382,7 +2382,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_greenJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2395,7 +2395,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2422,7 +2422,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_blueJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -2435,7 +2435,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2456,7 +2456,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_okJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2482,7 +2482,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2497,7 +2497,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_maxJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2518,7 +2518,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2539,7 +2539,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2560,7 +2560,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_GroupLayout__sget_PREFERRED_SIZE ; jsig >I
     push rax
-    call f_jm_addComponent_4__hOUUU ; jsig IIIII>I
+    call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2593,7 +2593,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO ; jsig II>I
+    call f_ColorAtActionScriptConditionJPanel__u_setPreferredSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2634,7 +2634,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addActionListener_1__hO ; jsig II>I
+    call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2683,7 +2683,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
 .L43:
     push qword [rbp+16]
     push qword [rbp-16]
-    call f_jm_setLayout_1__hO ; jsig II>I
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2702,7 +2702,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -2713,7 +2713,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2731,7 +2731,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2756,7 +2756,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_LEADING ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createParallelGroup_1__hU ; jsig II>I
+    call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
@@ -2772,14 +2772,14 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     call f_ColorAtActionScriptConditionJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_ColorAtActionScriptConditionJPanel__uget_colorAtActionJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addComponent_1__hO ; jsig II>I
+    call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addGroup_1__hU ; jsig II>I
@@ -2804,7 +2804,7 @@ f_ColorAtActionScriptConditionJPanel__m_initComponents_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2847,7 +2847,7 @@ f_ColorAtActionScriptConditionJPanel__m_okJButtonActionPerformed_1__pO: ; jsig I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel__m_colorAtActionJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2946,7 +2946,7 @@ f_ColorAtActionScriptConditionJPanel_1__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2954,7 +2954,7 @@ f_ColorAtActionScriptConditionJPanel_1__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ColorAtActionScriptConditionJPanel_1__u_okJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3042,7 +3042,7 @@ f_ColorAtActionScriptConditionJPanel_2__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
+f_ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3050,7 +3050,7 @@ f_ColorAtActionScriptConditionJPanel_2__m_actionPerformed_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU ; jsig II>I
+    call f_ColorAtActionScriptConditionJPanel_2__u_colorAtActionJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -154,7 +154,10 @@ f_ImageCreationUtil__m_createImageWH_2__pII: ; jsig III>I
     call f_GameFeatureImageCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+32]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
@@ -196,7 +199,10 @@ f_ImageCreationUtil__m_createImage_4__pIIDD: ; jsig IIIII>I
     call f_GameFeatureImageCacheFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+48]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]

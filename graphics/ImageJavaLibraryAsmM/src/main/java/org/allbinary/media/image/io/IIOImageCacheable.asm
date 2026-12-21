@@ -127,7 +127,7 @@ f_IIOImageCacheable__m_getKey_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_IIOImageCacheable__m_setBufferedImage_1__pO: ; jsig II>I
+f_IIOImageCacheable__m_setBufferedImage_1__pO__xBufferedImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -140,7 +140,7 @@ f_IIOImageCacheable__m_setBufferedImage_1__pO: ; jsig II>I
     call f_IIOImage__new_3 ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setIioImage_1__hO ; jsig II>I
+    call f_jm_setIioImage_1__hO__xIIOImage ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -173,7 +173,7 @@ f_IIOImageCacheable__m_getIioImage_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_IIOImageCacheable__m_setIioImage_1__pO: ; jsig II>I
+f_IIOImageCacheable__m_setIioImage_1__pO__xIIOImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -209,7 +209,10 @@ f_IIOImageCacheable__m_toString_0: ; jsig I>I
 .L0:
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

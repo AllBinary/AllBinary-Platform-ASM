@@ -128,7 +128,7 @@ f_UpgradableWideRTSLayerPaintable__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UpgradableWideRTSLayerPaintable__m_update_1__pO: ; jsig II>I
+f_UpgradableWideRTSLayerPaintable__m_update_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -195,7 +195,7 @@ f_UpgradableWideRTSLayerPaintable__m_update_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UpgradableWideRTSLayerPaintable__m_paint_1__pO: ; jsig II>I
+f_UpgradableWideRTSLayerPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

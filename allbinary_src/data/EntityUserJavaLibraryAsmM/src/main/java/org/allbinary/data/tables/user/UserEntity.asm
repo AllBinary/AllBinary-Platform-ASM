@@ -290,7 +290,7 @@ f_UserEntity__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEntity__m_insert_1__pO: ; jsig II>I
+f_UserEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -299,7 +299,7 @@ f_UserEntity__m_insert_1__pO: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -452,7 +452,7 @@ f_UserEntity__m_getAdministrators_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEntity__m_getStoreManagers_1__pO: ; jsig II>I
+f_UserEntity__m_getStoreManagers_1__pO__xStoreFrontInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -532,7 +532,7 @@ f_UserEntity__m_getStoreManagers_1__pO: ; jsig II>I
 .L3:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -616,10 +616,10 @@ f_UserEntity__m_getStoreManagers_1__pO: ; jsig II>I
     jz .L11
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_User__new_1 ; jsig I>I
+    call f_User__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xUser ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -671,7 +671,7 @@ f_UserEntity__m_getCustomers_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEntity__m_getUsersWithRole_1__pO: ; jsig II>I
+f_UserEntity__m_getUsersWithRole_1__pO__xUserRole: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -728,7 +728,7 @@ f_UserEntity__m_getUsersWithRole_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -812,10 +812,10 @@ f_UserEntity__m_getUsersWithRole_1__pO: ; jsig II>I
     jz .L10
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_User__new_1 ; jsig I>I
+    call f_User__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xUser ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -848,7 +848,7 @@ f_UserEntity__m_getUsersWithRole_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEntity__m_getUsers_1__pO: ; jsig II>I
+f_UserEntity__m_getUsers_1__pO__xStoreFrontInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -905,7 +905,7 @@ f_UserEntity__m_getUsers_1__pO: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -989,10 +989,10 @@ f_UserEntity__m_getUsers_1__pO: ; jsig II>I
     jz .L10
     push qword [rbp-24]
     push qword [rbp-64]
-    call f_User__new_1 ; jsig I>I
+    call f_User__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xUser ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1064,7 +1064,7 @@ f_UserEntity__m_getUser_1__pS: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-16]
-    call f_AbSqlBean__m_getRow_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRow_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1088,7 +1088,7 @@ f_UserEntity__m_getUser_1__pS: ; jsig II>I
     test rax, rax
     jz .L3
     push qword [rbp-24]
-    call f_CreateUserFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CreateUserFactory__s_getInstance_1__hO__xHashMap ; jsig I>I
     add rsp, 8
     jmp .ret
     jmp .L4
@@ -1263,7 +1263,7 @@ f_UserEntity__m_deleteWhere_2__pSS: ; jsig III>I
 f_UserEntity__m_login_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 80
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -1358,7 +1358,7 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_compareTo_1__hU ; jsig II>I
+    call f_jm_compareTo_1__hU__xString ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -1426,6 +1426,17 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
 .L9:
 .L8:
     call f_GLOBALS2__sget_LOGINFAILED ; jsig >I
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-48]
     jmp .ret
 .L7:
     mov rax, [rbp-24]
@@ -1437,7 +1448,7 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1451,19 +1462,19 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-48], rax
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     jmp .L0
-.L12:
-    push qword [rbp-48]
+.L13:
+    push qword [rbp-56]
     push qword [rbp+32]
     call f_UserEntity__uget_COMMAND_SUCCESS_FOR_USER ; jsig I>I
     add rsp, 8
@@ -1476,10 +1487,10 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     jmp .L0
-.L13:
-    push qword [rbp-48]
+.L14:
+    push qword [rbp-56]
     push qword [rbp-8]
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
@@ -1489,10 +1500,10 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L15
     jmp .L0
-.L14:
-    push qword [rbp-48]
+.L15:
+    push qword [rbp-56]
     push qword [rbp+32]
     call f_UserEntity__uget_PASSWORD_LABEL ; jsig I>I
     add rsp, 8
@@ -1505,10 +1516,10 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L16
     jmp .L0
-.L15:
-    push qword [rbp-48]
+.L16:
+    push qword [rbp-56]
     push qword [rbp-16]
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
@@ -1518,10 +1529,10 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
+    jz .L17
     jmp .L0
-.L16:
-    push qword [rbp-48]
+.L17:
+    push qword [rbp-56]
     push qword [rbp+32]
     call f_UserEntity__uget_EQUALS ; jsig I>I
     add rsp, 8
@@ -1534,10 +1545,10 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     jmp .L0
-.L17:
-    push qword [rbp-48]
+.L18:
+    push qword [rbp-56]
     push qword [rbp-32]
     call f_jm_append_1__hS ; jsig II>I
     add rsp, 16
@@ -1547,14 +1558,14 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L19
     jmp .L0
-.L18:
+.L19:
     push qword [rbp+32]
     call f_UserEntity__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1572,14 +1583,25 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     jmp .L0
-.L19:
-.L11:
+.L20:
+.L12:
     call f_GLOBALS2__sget_LOGINSUCCESS ; jsig >I
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    mov rax, [rbp-64]
     jmp .ret
-    jmp .L20
-.L10:
+    jmp .L22
+.L11:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1593,38 +1615,9 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    jmp .L0
-.L22:
-    push qword [rbp-48]
-    push qword [rbp+32]
-    call f_UserEntity__uget_COMMAND_SUCCESS_BUT_LOGIN_FAILED ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L23
-    jmp .L0
-.L23:
-    push qword [rbp-48]
-    push qword [rbp-8]
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1634,9 +1627,9 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     jz .L24
     jmp .L0
 .L24:
-    push qword [rbp-48]
+    push qword [rbp-56]
     push qword [rbp+32]
-    call f_UserEntity__uget_INVALID_PASSWORD_LABEL ; jsig I>I
+    call f_UserEntity__uget_COMMAND_SUCCESS_BUT_LOGIN_FAILED ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1650,7 +1643,36 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     jz .L25
     jmp .L0
 .L25:
-    push qword [rbp-48]
+    push qword [rbp-56]
+    push qword [rbp-8]
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    jmp .L0
+.L26:
+    push qword [rbp-56]
+    push qword [rbp+32]
+    call f_UserEntity__uget_INVALID_PASSWORD_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    push qword [rbp-56]
     push qword [rbp-40]
     call f_Integer__new_1 ; jsig I>I
     add rsp, 8
@@ -1665,36 +1687,7 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     call f_jm_encrypt_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_append_1__hU ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    jmp .L0
-.L26:
-    push qword [rbp-48]
-    push qword [rbp+32]
-    call f_UserEntity__uget_NOT_EQUAL ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    jmp .L0
-.L27:
-    push qword [rbp-48]
-    push qword [rbp-32]
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1705,9 +1698,9 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     jz .L28
     jmp .L0
 .L28:
-    push qword [rbp-48]
+    push qword [rbp-56]
     push qword [rbp+32]
-    call f_UserEntity__uget_END_QUOTES ; jsig I>I
+    call f_UserEntity__uget_NOT_EQUAL ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1721,11 +1714,40 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     jz .L29
     jmp .L0
 .L29:
+    push qword [rbp-56]
+    push qword [rbp-32]
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L30
+    jmp .L0
+.L30:
+    push qword [rbp-56]
+    push qword [rbp+32]
+    call f_UserEntity__uget_END_QUOTES ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L31
+    jmp .L0
+.L31:
     push qword [rbp+32]
     call f_UserEntity__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1743,13 +1765,24 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L32
     jmp .L0
-.L30:
-.L21:
+.L32:
+.L23:
     call f_GLOBALS2__sget_LOGINFAILED ; jsig >I
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L33
+    jmp .L0
+.L33:
+    mov rax, [rbp-72]
     jmp .ret
-.L20:
+.L22:
     jmp .L0
     jmp .L1
 .L0:
@@ -1759,15 +1792,15 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L34
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L31:
+.L34:
     test rax, rax
-    jz .L32
+    jz .L35
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1782,7 +1815,7 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L36
     push qword [rbp+32]
     call f_UserEntity__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1800,7 +1833,7 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1809,27 +1842,27 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L37
     mov rax, 0
     jmp .ret
-.L34:
-.L33:
+.L37:
+.L36:
     call f_jlit_af57223e36cdc7bfce5b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
     jmp .ret
-.L32:
+.L35:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L38
     mov rax, 0
     jmp .ret
-.L35:
+.L38:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1837,7 +1870,7 @@ f_UserEntity__m_login_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEntity__m_update_2__pSO: ; jsig III>I
+f_UserEntity__m_update_2__pSO__xString_HashMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1850,7 +1883,7 @@ f_UserEntity__m_update_2__pSO: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_AbSqlBean__m_updateWhere_3__hSSO ; jsig IIII>I
+    call f_AbSqlBean__m_updateWhere_3__hSSO__xString_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

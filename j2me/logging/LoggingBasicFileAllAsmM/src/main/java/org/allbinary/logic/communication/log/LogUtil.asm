@@ -143,7 +143,7 @@ f_LogUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putL_1__pO: ; jsig II>I
+f_LogUtil__m_putL_1__pO__xLog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -210,7 +210,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    call f_jm_put_4__hSOSO__xString_Any_String_Any ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -229,7 +229,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
+f_LogUtil__m_putF_3__pSOS__xString_Any_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -242,7 +242,7 @@ f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_FileLog__s_put_3__hSOS ; jsig III>I
+    call f_FileLog__s_put_3__hSOS__xString_Any_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -293,7 +293,7 @@ f_LogUtil__m_putFS_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
+f_LogUtil__m_put_4__pSOSO__xString_Any_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -309,7 +309,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_FileLog__s_put_4__hSOSO ; jsig IIII>I
+    call f_FileLog__s_put_4__hSOSO__xString_Any_String_Throwable ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0

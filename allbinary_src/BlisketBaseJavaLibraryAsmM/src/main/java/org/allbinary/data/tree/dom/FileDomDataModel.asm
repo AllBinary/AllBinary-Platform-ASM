@@ -114,7 +114,7 @@ f_FileDomDataModel__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr aca5337dca3de218533e 4 102 105 108 101
-f_FileDomDataModel__m_toXmlNode_1__pO: ; jsig II>I
+f_FileDomDataModel__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -158,7 +158,7 @@ f_FileDomDataModel__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNodeWithValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

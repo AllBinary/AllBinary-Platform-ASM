@@ -133,7 +133,7 @@ f_DeleteCloud__new_0: ; jsig >I
 f_DeleteCloud__m_delete_3__pSII: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 120
+    sub rsp, 128
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -215,7 +215,7 @@ f_DeleteCloud__m_delete_3__pSII: ; jsig IIII>I
     jmp .L0
 .L6:
     push qword [rbp-40]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -231,7 +231,7 @@ f_DeleteCloud__m_delete_3__pSII: ; jsig IIII>I
     push rax
     push qword [rbp-48]
     push 1
-    call f_jm_search_2__hOZ ; jsig III>I
+    call f_jm_search_2__hOZ__xAbFile_boolean ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -607,6 +607,17 @@ f_DeleteCloud__m_delete_3__pSII: ; jsig IIII>I
 .L34:
 .L2:
     mov rax, 1
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    jmp .L0
+.L35:
+    mov rax, [rbp-128]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -617,13 +628,13 @@ f_DeleteCloud__m_delete_3__pSII: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L35:
+.L36:
     test rax, rax
-    jz .L36
+    jz .L37
     mov rax, [g_jexc]
     mov [rbp-120], rax
     mov qword [g_jexc], 0
@@ -651,23 +662,23 @@ f_DeleteCloud__m_delete_3__pSII: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L38
+    mov rax, 0
+    jmp .ret
+.L38:
     mov rax, 0
     jmp .ret
 .L37:
-    mov rax, 0
-    jmp .ret
-.L36:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L38
+    jz .L39
     mov rax, 0
     jmp .ret
-.L38:
+.L39:
     mov rax, 0
     jmp .ret
     xor eax, eax

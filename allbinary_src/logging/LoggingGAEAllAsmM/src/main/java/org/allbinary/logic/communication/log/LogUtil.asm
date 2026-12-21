@@ -65,14 +65,12 @@ f_LogUtil__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-; jstr ac92a2f7dce787e02dd4 7 76 111 103 85 116 105 108
 f_LogUtil__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     push qword [rbp+16]
-    call f_jlit_ac92a2f7dce787e02dd4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_LogUtil
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
@@ -184,7 +182,7 @@ f_LogUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putL_1__pO: ; jsig II>I
+f_LogUtil__m_putL_1__pO__xLog: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -251,7 +249,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    call f_jm_put_4__hSOSO__xString_Any_String_Any ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -270,7 +268,7 @@ f_LogUtil__m_putL_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putF_3__pSOS: ; jsig IIII>I
+f_LogUtil__m_putF_3__pSOS__xString_Any_String: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -346,7 +344,7 @@ f_LogUtil__m_putFS_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
+f_LogUtil__m_put_4__pSOSO__xString_Any_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -374,7 +372,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     jmp .L0
 .L2:
     push qword [rbp-16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -518,7 +516,7 @@ f_LogUtil__m_put_4__pSOSO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_LogUtil__m_putS_4__pSSSO: ; jsig IIIII>I
+f_LogUtil__m_putS_4__pSSSO__xString_String_String_Any: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

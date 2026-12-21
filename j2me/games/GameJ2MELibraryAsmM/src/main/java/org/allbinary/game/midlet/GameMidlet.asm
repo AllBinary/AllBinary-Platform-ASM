@@ -5844,7 +5844,7 @@ f_GameMidlet__m_getCurrentStateHashtable_0: ; jsig I>I
     call f_jm_get_1__hO__xAny ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_put_2__hOU ; jsig III>I
+    call f_jm_put_2__hOU__xAny_V ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

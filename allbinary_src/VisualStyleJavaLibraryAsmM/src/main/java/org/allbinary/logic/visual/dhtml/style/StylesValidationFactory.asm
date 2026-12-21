@@ -164,7 +164,7 @@ f_StylesValidationFactory__new_0: ; jsig >I
 ; jstr 439088b13c63a6f2b4a9 31 78 117 109 98 101 114 32 79 102 32 83 116 121 108 101 32 78 111 100 101 115 32 80 114 101 115 101 110 116 58 32
 ; jstr 7d203654f6f2d5ae38f5 33 78 117 109 98 101 114 32 79 102 32 69 108 101 109 101 110 116 32 78 111 100 101 115 32 80 114 101 115 101 110 116 58 32
 ; jstr b74ea1a5c6d306ed95f0 16 78 111 32 83 116 121 108 101 32 80 114 101 115 101 110 116
-f_StylesValidationFactory__m_getInstance_1__pO: ; jsig II>I
+f_StylesValidationFactory__m_getInstance_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -225,7 +225,7 @@ f_StylesValidationFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -276,7 +276,7 @@ f_StylesValidationFactory__m_getInstance_1__pO: ; jsig II>I
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
+    call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -543,7 +543,7 @@ f_StylesValidationFactory__m_getInstance_1__pO: ; jsig II>I
 .L21:
 .L20:
     push qword [rbp-88]
-    call f_CssElementsValidationFactory__s_getInstance_1__hO ; jsig I>I
+    call f_CssElementsValidationFactory__s_getInstance_1__hO__xBasicArrayList ; jsig I>I
     add rsp, 8
     jmp .ret
     jmp .L15
@@ -619,7 +619,7 @@ f_StylesValidationFactory__m_getInstance_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_StylesValidationFactory__s_getInstance_1__pO: ; jsig I>I
+f_StylesValidationFactory__s_getInstance_1__pO__xHashMap: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -645,7 +645,7 @@ f_StylesValidationFactory__s_getInstance_1__pO: ; jsig I>I
     call f_StylesValidationFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getInstance_1__hO ; jsig II>I
+    call f_jm_getInstance_1__hO__xDocument ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

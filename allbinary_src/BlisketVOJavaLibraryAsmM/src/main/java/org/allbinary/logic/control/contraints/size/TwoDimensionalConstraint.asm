@@ -137,7 +137,7 @@ f_TwoDimensionalConstraint__m_getWidth_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TwoDimensionalConstraint__m_setHeight_1__pO: ; jsig II>I
+f_TwoDimensionalConstraint__m_setHeight_1__pO__xSizeConstraintInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -154,7 +154,7 @@ f_TwoDimensionalConstraint__m_setHeight_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TwoDimensionalConstraint__m_setWidth_1__pO: ; jsig II>I
+f_TwoDimensionalConstraint__m_setWidth_1__pO__xSizeConstraintInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

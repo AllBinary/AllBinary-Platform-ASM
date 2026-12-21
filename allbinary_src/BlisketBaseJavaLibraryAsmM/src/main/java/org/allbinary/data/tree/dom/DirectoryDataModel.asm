@@ -89,7 +89,7 @@ f_DirectoryDataModel__init_1: ; jsig II>I
     call f_Directory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_search_1__hO ; jsig II>I
+    call f_jm_search_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     push rax
     call f_DirectoryDataModel__uset_fileBasicArrayList ; jsig II>I
@@ -183,7 +183,7 @@ f_DirectoryDataModel__m_getTransformInfoInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_DirectoryDataModel__m_setTransformDocumentInterface_1__pO: ; jsig II>I
+f_DirectoryDataModel__m_setTransformDocumentInterface_1__pO__xTransformDocumentInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -215,7 +215,7 @@ f_DirectoryDataModel__m_getTransformDocumentInterface_0: ; jsig I>I
     pop rbp
     ret
 ; jstr e0a8bf5a3e5721e518fe 3 100 105 114
-f_DirectoryDataModel__m_toXmlNode_1__pO: ; jsig II>I
+f_DirectoryDataModel__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -314,7 +314,7 @@ f_DirectoryDataModel__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_toXmlNode_1__hO ; jsig II>I
+    call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -328,7 +328,7 @@ f_DirectoryDataModel__m_toXmlNode_1__pO: ; jsig II>I
 .L7:
     push qword [rbp-16]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -389,7 +389,7 @@ f_DirectoryDataModel__m_view_0: ; jsig I>I
     call f_jm_getDoc_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toXmlNode_1__hU ; jsig II>I
+    call f_jm_toXmlNode_1__hU__xDocument ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -410,7 +410,7 @@ f_DirectoryDataModel__m_view_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -429,7 +429,7 @@ f_DirectoryDataModel__m_view_0: ; jsig I>I
     call f_jm_getDoc_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_XmlDocumentHelper__s_toString_1__hU ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hU__xDocument ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

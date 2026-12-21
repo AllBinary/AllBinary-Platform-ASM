@@ -118,7 +118,7 @@ f_ImageArrayRotationAnimation__init_4: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_initImageArray_3__hAOI ; jsig IIII>I
+    call f_jm_initImageArray_3__hAOI__xImageA_AngleInfo_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -172,7 +172,7 @@ f_ImageArrayRotationAnimation__new_4: ; jsig IIII>I
     pop rbp
     ret
 ; jstr 645ef9a5e656f58ab02f 22 87 114 111 110 103 32 78 117 109 98 101 114 32 111 102 32 70 114 97 109 101 115
-f_ImageArrayRotationAnimation__m_initImageArray_3__pAOI: ; jsig IIII>I
+f_ImageArrayRotationAnimation__m_initImageArray_3__pAOI__xImageA_AngleInfo_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -271,7 +271,7 @@ f_ImageArrayRotationAnimation__m_initImageArray_3__pAOI: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_ImageArrayRotationAnimation__m_setImageArray_1__pA: ; jsig II>I
+f_ImageArrayRotationAnimation__m_setImageArray_1__pA__xImageA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -279,7 +279,7 @@ f_ImageArrayRotationAnimation__m_setImageArray_1__pA: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_ImageArrayBaseRotationAnimation__m_setImageArray_1__hA ; jsig II>I
+    call f_ImageArrayBaseRotationAnimation__m_setImageArray_1__hA__xImageA ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

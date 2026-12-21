@@ -225,7 +225,7 @@ f_NullRaceTrackGeographicMap__m_getAllBinaryTiledLayer_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA: ; jsig IIII>I
+f_NullRaceTrackGeographicMap__m_getCellPositionsAt_3__pOAA__xLayer_GeographicMapCellPositionAA_GeographicMapCellPositionAA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -370,7 +370,7 @@ f_NullRaceTrackGeographicMap__m_getCellTypeAtXY_2__pII: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO: ; jsig II>I
+f_NullRaceTrackGeographicMap__m_getCellTypeAt_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -517,7 +517,7 @@ f_NullRaceTrackGeographicMap__m_getRaceTrackInfo_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO: ; jsig II>I
+f_NullRaceTrackGeographicMap__m_setRaceTrackInfo_1__pO__xRaceTrackInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -568,7 +568,7 @@ f_NullRaceTrackGeographicMap__m_getRaceTrackData_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO: ; jsig II>I
+f_NullRaceTrackGeographicMap__m_setRaceTrackData_1__pO__xRaceTrackData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

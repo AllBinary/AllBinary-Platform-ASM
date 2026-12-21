@@ -510,7 +510,7 @@ f_AbSqlBasic__new_1: ; jsig I>I
 f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -600,7 +600,7 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_add_2__hSO ; jsig III>I
+    call f_jm_add_2__hSO__xString_Connection ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -612,6 +612,17 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     jmp .L0
 .L7:
     mov rax, [rbp-24]
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -622,15 +633,15 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L9
     push jcid_SQLException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
+.L9:
     test rax, rax
-    jz .L9
+    jz .L10
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -645,7 +656,7 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push qword [rbp+24]
     call f_AbSqlBasic__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -663,7 +674,7 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     call f_AbSqlBasic__uget_METHOD_EXECUTED_SQL_STATEMENT ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -672,11 +683,11 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, 0
     jmp .ret
+.L12:
 .L11:
-.L10:
     push qword [rbp+24]
     call f_AbSqlBasic__uget_conn ; jsig I>I
     add rsp, 8
@@ -689,28 +700,17 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp+24]
-    push 0
-    call f_AbSqlBasic__uset_conn ; jsig II>I
-    add rsp, 16
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L13
     mov rax, 0
     jmp .ret
 .L13:
-.L9:
+    push qword [rbp+24]
+    push 0
+    call f_AbSqlBasic__uset_conn ; jsig II>I
+    add rsp, 16
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -721,6 +721,17 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L14:
+.L10:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -731,7 +742,7 @@ f_AbSqlBasic__m_executeSQLStatement_1__pS: ; jsig II>I
 f_AbSqlBasic__m_create_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -811,6 +822,17 @@ f_AbSqlBasic__m_create_1__pS: ; jsig II>I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L5
+    jmp .L0
+.L5:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -821,15 +843,15 @@ f_AbSqlBasic__m_create_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L5:
+.L6:
     test rax, rax
-    jz .L6
+    jz .L7
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -844,7 +866,7 @@ f_AbSqlBasic__m_create_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L7
+    jz .L8
     push qword [rbp+24]
     call f_AbSqlBasic__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -862,29 +884,9 @@ f_AbSqlBasic__m_create_1__pS: ; jsig II>I
     call f_AbSqlBasic__uget_METHOD_CREATE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L7:
-    push qword [rbp+24]
-    call f_AbSqlBasic__uget_DATABASE_CREATION_FAILED_LABEL ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    jmp .ret
-.L6:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -895,6 +897,26 @@ f_AbSqlBasic__m_create_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L9:
+.L8:
+    push qword [rbp+24]
+    call f_AbSqlBasic__uget_DATABASE_CREATION_FAILED_LABEL ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-8]
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    mov rax, 0
+    jmp .ret
+.L10:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1376,7 +1398,7 @@ f_AbSqlBasic__m_getDatabaseConnectionInfoInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO: ; jsig II>I
+f_AbSqlBasic__m_setDatabaseConnectionInfoInterface_1__pO__xDbConnectionInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

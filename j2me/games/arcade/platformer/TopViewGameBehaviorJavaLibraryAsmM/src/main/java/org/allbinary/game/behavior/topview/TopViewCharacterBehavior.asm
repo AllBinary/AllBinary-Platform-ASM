@@ -103,7 +103,7 @@ f_TopViewCharacterBehavior__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: ; jsig IIIIIII>I
+f_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Direction_int_int_BasicGeographicMapA_GeographicMapCellPosition: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -126,7 +126,7 @@ f_TopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewCharacterBehavior__m_terrainMove_4__pOAII: ; jsig IIIII>I
+f_TopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_BasicGeographicMapA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -145,7 +145,7 @@ f_TopViewCharacterBehavior__m_terrainMove_4__pOAII: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA: ; jsig III>I
+f_TopViewCharacterBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMapA_GeographicMapCellTypeA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48

@@ -671,7 +671,7 @@ f_BasicItem__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_Money__new_1 ; jsig I>I
+    call f_Money__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_BasicItem__uset_price ; jsig II>I
@@ -746,7 +746,7 @@ f_BasicItem__init_1: ; jsig II>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setDownloads_1__hO ; jsig II>I
+    call f_jm_setDownloads_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1515,7 +1515,7 @@ f_BasicItem__m_setLastModified_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicItem__m_setPrice_1__pO: ; jsig II>I
+f_BasicItem__m_setPrice_1__pO__xMoney: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

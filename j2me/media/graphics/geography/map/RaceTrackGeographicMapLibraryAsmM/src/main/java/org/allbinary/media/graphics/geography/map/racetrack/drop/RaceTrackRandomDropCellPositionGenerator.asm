@@ -364,7 +364,7 @@ f_RaceTrackRandomDropCellPositionGenerator__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
+f_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -456,7 +456,7 @@ f_RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
+f_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -692,10 +692,7 @@ f_RaceTrackRandomDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
 .L10:
     push qword [rbp-8]
     push qword [rbp-96]
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO__xRaceTrackPickupLayer ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

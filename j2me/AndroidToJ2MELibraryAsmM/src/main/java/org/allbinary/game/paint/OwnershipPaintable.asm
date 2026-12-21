@@ -237,7 +237,7 @@ f_OwnershipPaintable__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OwnershipPaintable__m_updateMeasurement_1__pO: ; jsig II>I
+f_OwnershipPaintable__m_updateMeasurement_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -329,7 +329,7 @@ f_OwnershipPaintable__m_updateMeasurement_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OwnershipPaintable__m_setBasicColorP_1__pO: ; jsig II>I
+f_OwnershipPaintable__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -377,7 +377,7 @@ f_OwnershipPaintable__m_getBasicColorP_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OwnershipPaintable__m_paint_1__pO: ; jsig II>I
+f_OwnershipPaintable__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -388,7 +388,7 @@ f_OwnershipPaintable__m_paint_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_process_1__hO ; jsig II>I
+    call f_jm_process_1__hO__xGraphics ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -263,7 +263,7 @@ f_AbFileInputStream__m_read_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFileInputStream__m_read_1__pA: ; jsig II>I
+f_AbFileInputStream__m_read_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -274,7 +274,7 @@ f_AbFileInputStream__m_read_1__pA: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_read_1__hA ; jsig II>I
+    call f_jm_read_1__hA__xbyteA ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0
@@ -284,7 +284,7 @@ f_AbFileInputStream__m_read_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbFileInputStream__m_read_3__pAII: ; jsig IIII>I
+f_AbFileInputStream__m_read_3__pAII__xbyteA_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -301,7 +301,7 @@ f_AbFileInputStream__m_read_3__pAII: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_read_3__hAII ; jsig IIII>I
+    call f_jm_read_3__hAII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

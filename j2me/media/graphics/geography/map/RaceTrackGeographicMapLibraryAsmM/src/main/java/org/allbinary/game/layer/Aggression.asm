@@ -228,7 +228,7 @@ f_Aggression__m_getRam_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Aggression__m_setRam_1__pO: ; jsig II>I
+f_Aggression__m_setRam_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -259,7 +259,7 @@ f_Aggression__m_getProjectile_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Aggression__m_setProjectile_1__pO: ; jsig II>I
+f_Aggression__m_setProjectile_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -290,7 +290,7 @@ f_Aggression__m_getDrops_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_Aggression__m_setDrops_1__pO: ; jsig II>I
+f_Aggression__m_setDrops_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -161,7 +161,7 @@ f_FileFactory__s_getInstance_0: ; jsig >I
 f_FileFactory__m_isFile_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -182,6 +182,17 @@ f_FileFactory__m_isFile_1__pS: ; jsig II>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -192,29 +203,29 @@ f_FileFactory__m_isFile_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_FileNotFoundException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     mov rax, 0
     jmp .ret
-.L4:
+.L5:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     mov rax, 0
     jmp .ret
-.L5:
+.L6:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -253,7 +264,7 @@ f_FileFactory__m_getFile_1__pS: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileFactory__m_getInstance_2__pOS: ; jsig III>I
+f_FileFactory__m_getInstance_2__pOS__xAbFile_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -263,7 +274,7 @@ f_FileFactory__m_getInstance_2__pOS: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_AbFile__s_createAbFileWithChild_2__hOS ; jsig II>I
+    call f_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ; jsig II>I
     add rsp, 16
     jmp .ret
     mov rax, 0

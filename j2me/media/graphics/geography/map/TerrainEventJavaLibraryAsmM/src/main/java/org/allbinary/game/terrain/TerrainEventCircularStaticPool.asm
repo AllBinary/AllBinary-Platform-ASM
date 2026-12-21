@@ -188,7 +188,7 @@ f_TerrainEventCircularStaticPool__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TerrainEventCircularStaticPool__m_getNext_1__pO: ; jsig II>I
+f_TerrainEventCircularStaticPool__m_getNext_1__pO__xBasicTerrainInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

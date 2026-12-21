@@ -74,7 +74,7 @@ f_FtpConfigurationView__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_FtpConfiguration__new_0 ; jsig >I
     push rax
-    call f_jm_setFtpConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -103,7 +103,7 @@ f_FtpConfigurationView__init_1: ; jsig II>I
     call f_FtpConfigurationData__sget_SERVER ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -136,7 +136,7 @@ f_FtpConfigurationView__init_1: ; jsig II>I
     call f_FtpConfigurationData__sget_USERNAME ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -169,7 +169,7 @@ f_FtpConfigurationView__init_1: ; jsig II>I
     call f_FtpConfigurationData__sget_PASSWORD ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -202,7 +202,7 @@ f_FtpConfigurationView__init_1: ; jsig II>I
     call f_FtpConfigurationData__sget_PATH ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_DomNodeHelper__s_getTextNodeValue_2__hSO ; jsig II>I
+    call f_DomNodeHelper__s_getTextNodeValue_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -294,7 +294,7 @@ f_FtpConfigurationView__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_setFtpConfigurationInterface_1__hO ; jsig II>I
+    call f_jm_setFtpConfigurationInterface_1__hO__xFtpConfigurationInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -344,7 +344,7 @@ f_FtpConfigurationView__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FtpConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
+f_FtpConfigurationView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -385,7 +385,7 @@ f_FtpConfigurationView__m_toXmlNode_1__pO: ; jsig II>I
     call f_FtpConfigurationData__sget_NAME ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -421,7 +421,7 @@ f_FtpConfigurationView__m_getFtpConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FtpConfigurationView__m_setFtpConfigurationInterface_1__pO: ; jsig II>I
+f_FtpConfigurationView__m_setFtpConfigurationInterface_1__pO__xFtpConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

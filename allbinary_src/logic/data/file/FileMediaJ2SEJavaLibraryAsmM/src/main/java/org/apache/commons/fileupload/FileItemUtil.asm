@@ -163,7 +163,7 @@ f_FileItemUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FileItemUtil__m_getString_1__pA: ; jsig II>I
+f_FileItemUtil__m_getString_1__pA__xbyteA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -180,7 +180,7 @@ f_FileItemUtil__m_getString_1__pA: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileItemUtil__m_getString_1__pO: ; jsig II>I
+f_FileItemUtil__m_getString_1__pO__xFileItemStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -188,7 +188,7 @@ f_FileItemUtil__m_getString_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getBytes_1__hO ; jsig II>I
+    call f_jm_getBytes_1__hO__xFileItemStream ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_newString1 ; jsig I>I
@@ -206,10 +206,10 @@ f_FileItemUtil__m_getString_1__pO: ; jsig II>I
 ; jstr 79cdb9211fbf011bac20 25 85 112 108 111 97 100 101 100 32 70 105 108 101 32 70 105 101 108 100 78 97 109 101 58 32
 ; jstr 88b69ea2537b62545694 8 32 110 97 109 101 32 61 32
 ; jstr ebd2f01f4a55a3c05196 7 119 114 105 116 101 40 41
-f_FileItemUtil__m_getBytes_1__pO: ; jsig II>I
+f_FileItemUtil__m_getBytes_1__pO__xFileItemStream: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 56
     mov rax, [rbp+16]
     mov [rbp-8], rax
     call f_StreamUtil__s_getInstance_0 ; jsig >I
@@ -409,7 +409,7 @@ f_FileItemUtil__m_getBytes_1__pO: ; jsig II>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -424,17 +424,7 @@ f_FileItemUtil__m_getBytes_1__pO: ; jsig II>I
     push qword [rbp-32]
     call f_jm_toByteArray_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
     mov [rbp-48], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-16]
-    push qword [rbp-32]
-    call f_jm_close_1__hO ; jsig II>I
-    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -442,12 +432,19 @@ f_FileItemUtil__m_getBytes_1__pO: ; jsig II>I
     movzx eax, al
     test rax, rax
     jz .L15
-    mov rax, 0
-    jmp .ret
+    jmp .L1
 .L15:
+    mov rax, [rbp-48]
+    jmp .ret
+    jmp .L1
+    jmp .L2
+.L1:
+    mov rax, [g_jexc]
+    mov [rbp-56], rax
+    mov qword [g_jexc], 0
     push qword [rbp-16]
-    push qword [rbp-24]
-    call f_jm_close_1__hO ; jsig II>I
+    push qword [rbp-32]
+    call f_jm_close_1__hO__xByteArrayOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -459,26 +456,40 @@ f_FileItemUtil__m_getBytes_1__pO: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L16:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, [rbp-48]
-    mov [g_jexc], rax
-.L17:
+    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_jm_close_1__hO__xInputStream ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L17
     mov rax, 0
     jmp .ret
+.L17:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    test rax, rax
+    jz .L18
+    mov rax, [rbp-56]
+    mov [g_jexc], rax
 .L18:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    mov rax, 0
+    jmp .ret
+.L19:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -486,7 +497,7 @@ f_FileItemUtil__m_getBytes_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileItemUtil__m_write_2__pOO: ; jsig III>I
+f_FileItemUtil__m_write_2__pOO__xFileItem_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -496,10 +507,10 @@ f_FileItemUtil__m_write_2__pOO: ; jsig III>I
     mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_AbFileNativeUtil__s_get_1__hO ; jsig I>I
+    call f_AbFileNativeUtil__s_get_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_1__hU ; jsig II>I
+    call f_jm_write_1__hU__xFile ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

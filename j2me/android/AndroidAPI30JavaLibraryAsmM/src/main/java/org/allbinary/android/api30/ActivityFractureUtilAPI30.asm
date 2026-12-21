@@ -142,7 +142,7 @@ f_ActivityFractureUtilAPI30__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_ActivityFractureUtilAPI30__m_setFullScreen_1__pO: ; jsig II>I
+f_ActivityFractureUtilAPI30__m_setFullScreen_1__pO__xActivity: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

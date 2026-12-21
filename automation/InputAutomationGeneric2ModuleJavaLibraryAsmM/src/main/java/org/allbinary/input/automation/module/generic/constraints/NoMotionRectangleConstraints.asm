@@ -73,7 +73,7 @@ f_NoMotionRectangleConstraints__init_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMinDimension_1__hO ; jsig II>I
+    call f_jm_setMinDimension_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -107,7 +107,7 @@ f_NoMotionRectangleConstraints__init_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setMaxDimension_1__hO ; jsig II>I
+    call f_jm_setMaxDimension_1__hO__xDimension ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -171,7 +171,7 @@ f_NoMotionRectangleConstraints__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_NoMotionRectangleConstraints__m_isValid_3__pOOO: ; jsig IIII>I
+f_NoMotionRectangleConstraints__m_isValid_3__pOOO__xLong_BufferedImage_Rectangle: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

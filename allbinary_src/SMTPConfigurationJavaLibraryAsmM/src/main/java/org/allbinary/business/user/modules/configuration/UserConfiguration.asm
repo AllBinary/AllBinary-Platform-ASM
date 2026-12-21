@@ -85,7 +85,7 @@ f_UserConfiguration__init_0: ; jsig I>I
 .L1:
     push qword [rbp+16]
     push 0
-    call f_TimeCreated__new_1 ; jsig I>I
+    call f_TimeCreated__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_UserConfiguration__uset_timeCreated ; jsig II>I
@@ -102,7 +102,7 @@ f_UserConfiguration__init_0: ; jsig I>I
 .L2:
     push qword [rbp+16]
     push 0
-    call f_TimeLastModified__new_1 ; jsig I>I
+    call f_TimeLastModified__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_UserConfiguration__uset_timeLastModified ; jsig II>I
@@ -295,7 +295,7 @@ f_UserConfiguration__m_getUserEmailConfigurationInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserConfiguration__m_setUserEmailConfigurationInterface_1__pO: ; jsig II>I
+f_UserConfiguration__m_setUserEmailConfigurationInterface_1__pO__xUserEmailConfigurationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -340,7 +340,7 @@ f_UserConfiguration__m_getTimeLastModified_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserConfiguration__m_setTimeCreated_1__pO: ; jsig II>I
+f_UserConfiguration__m_setTimeCreated_1__pO__xTimeCreated: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -357,7 +357,7 @@ f_UserConfiguration__m_setTimeCreated_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserConfiguration__m_setTimeLastModified_1__pO: ; jsig II>I
+f_UserConfiguration__m_setTimeLastModified_1__pO__xTimeLastModified: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

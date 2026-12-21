@@ -134,7 +134,7 @@ f_UserConfigurationInterfaceFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_UserConfigurationInterfaceFactory__s_getInstance_1__pO: ; jsig I>I
+f_UserConfigurationInterfaceFactory__s_getInstance_1__pO__xDocument: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -174,7 +174,7 @@ f_UserConfigurationInterfaceFactory__s_getInstance_1__pO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserConfigurationInterfaceFactory__s_getInstance_1__pO: ; jsig I>I
+f_UserConfigurationInterfaceFactory__s_getInstance_1__pO__xUserRole: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -234,7 +234,7 @@ f_UserConfigurationInterfaceFactory__s_getInstance_1__pO: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_jm_get_1__hO ; jsig II>I
+    call f_jm_get_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -262,7 +262,7 @@ f_UserConfigurationInterfaceFactory__s_getInstance_1__pO: ; jsig I>I
     jmp .ret
 .L2:
     push qword [rbp-32]
-    call f_UserConfigurationInterfaceFactory__s_getInstance_1__hO ; jsig I>I
+    call f_UserConfigurationInterfaceFactory__s_getInstance_1__hO__xDocument ; jsig I>I
     add rsp, 8
     jmp .ret
     mov rax, 0

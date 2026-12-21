@@ -611,7 +611,7 @@ f_OpenGLCapabilities__m_requireInitialization_0: ; jsig I>I
 ; jstr da8ac71ae325840ad86a 17 79 112 101 110 71 76 32 105 115 32 111 110 32 98 117 116 32
 ; jstr 75213d4d69af3d46795e 18 32 119 97 115 32 110 111 116 32 97 118 97 105 108 97 98 108 101
 ; jstr 5f77bd9418dcd944b020 10 32 105 115 32 110 111 116 32 111 110
-f_OpenGLCapabilities__m_initCapabilities_1__pO: ; jsig II>I
+f_OpenGLCapabilities__m_initCapabilities_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -1672,7 +1672,7 @@ f_OpenGLCapabilities__m_initCapabilities_1__pO: ; jsig II>I
     push rax
     push qword [rbp-96]
     push 0
-    call f_jm_glGetIntegerv_3__hIAI ; jsig IIII>I
+    call f_jm_glGetIntegerv_3__hIAI__xint_intA_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1776,7 +1776,7 @@ f_OpenGLCapabilities__m_initCapabilities_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLCapabilities__m_isExtension_1__pO: ; jsig II>I
+f_OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

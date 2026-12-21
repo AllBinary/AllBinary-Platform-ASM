@@ -103,7 +103,7 @@ f_SelectionToolFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionToolFactory__m_getInstance_1__pO: ; jsig II>I
+f_SelectionToolFactory__m_getInstance_1__pO__xCanvasJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -166,7 +166,7 @@ f_AbSqlBean__new_1: ; jsig I>I
 f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 80
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -524,6 +524,17 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
 .L23:
 .L17:
     mov rax, [rbp-48]
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L24
+    jmp .L14
+.L24:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L15
 .L14:
@@ -533,10 +544,21 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     jmp .L11
-.L24:
+.L25:
     mov rax, 0
+    mov [rbp-72], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L26
+    jmp .L11
+.L26:
+    mov rax, [rbp-72]
     jmp .ret
     jmp .L11
     jmp .L12
@@ -547,15 +569,15 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L27
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L25:
+.L27:
     test rax, rax
-    jz .L26
+    jz .L28
     mov rax, [g_jexc]
-    mov [rbp-64], rax
+    mov [rbp-80], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -570,7 +592,7 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L29
     push qword [rbp+40]
     call f_AbSqlBean__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -591,7 +613,7 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     call f_AbSqlBean__uget_METHOD_GET_FIELD ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -600,11 +622,11 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L30
     mov rax, 0
     jmp .ret
-.L28:
-.L27:
+.L30:
+.L29:
     push qword [rbp+40]
     call f_AbSqlBean__uget_FAILED_SQL_STATEMENT ; jsig I>I
     add rsp, 8
@@ -616,17 +638,17 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L26:
+.L28:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L31
     mov rax, 0
     jmp .ret
-.L29:
+.L31:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -634,10 +656,10 @@ f_AbSqlBean__m_getField_3__pSSS: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
+f_AbSqlBean__m_getField_2__pOS__xHashMap_String: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 112
+    sub rsp, 128
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -1133,6 +1155,17 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
 .L34:
 .L28:
     mov rax, [rbp-32]
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L35
+    jmp .L25
+.L35:
+    mov rax, [rbp-112]
     jmp .ret
     jmp .L26
 .L25:
@@ -1142,10 +1175,21 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     jmp .L6
-.L35:
+.L36:
     mov rax, 0
+    mov [rbp-120], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L37
+    jmp .L6
+.L37:
+    mov rax, [rbp-120]
     jmp .ret
     jmp .L6
     jmp .L7
@@ -1156,15 +1200,15 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L36
+    jz .L38
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L36:
+.L38:
     test rax, rax
-    jz .L37
+    jz .L39
     mov rax, [g_jexc]
-    mov [rbp-112], rax
+    mov [rbp-128], rax
     mov qword [g_jexc], 0
     push qword [rbp-24]
     call f_jm_toString_0 ; jsig I>I
@@ -1176,10 +1220,10 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L38
+    jz .L40
     mov rax, 0
     jmp .ret
-.L38:
+.L40:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1193,7 +1237,7 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L39
+    jz .L41
     push qword [rbp+32]
     call f_AbSqlBean__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1214,7 +1258,7 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     call f_AbSqlBean__uget_METHOD_GET_FIELD ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-112]
+    push qword [rbp-128]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1223,11 +1267,11 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L42
     mov rax, 0
     jmp .ret
-.L40:
-.L39:
+.L42:
+.L41:
     push qword [rbp+32]
     call f_AbSqlBean__uget_FAILED_SQL_STATEMENT ; jsig I>I
     add rsp, 8
@@ -1239,17 +1283,17 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L37:
+.L39:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L43
     mov rax, 0
     jmp .ret
-.L41:
+.L43:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1257,10 +1301,10 @@ f_AbSqlBean__m_getField_2__pOS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
+f_AbSqlBean__m_isSubsetOfEntry_3__pSSO__xString_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
+    sub rsp, 152
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -1682,7 +1726,7 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_compareTo_1__hO ; jsig II>I
+    call f_jm_compareTo_1__hO__xString ; jsig II>I
     add rsp, 16
     mov rcx, 0
     cmp rax, rcx
@@ -1694,6 +1738,17 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     test rax, rax
     jz .L32
     call f_GLOBALS2__sget_NOTASUBSET ; jsig >I
+    mov [rbp-128], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L33
+    jmp .L26
+.L33:
+    mov rax, [rbp-128]
     jmp .ret
 .L32:
     jmp .L27
@@ -1704,9 +1759,9 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L33
+    jz .L34
     jmp .L23
-.L33:
+.L34:
     jmp .L24
 .L23:
     mov rax, [g_jexc]
@@ -1715,9 +1770,9 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L34
+    jz .L35
     jmp .L2
-.L34:
+.L35:
     push qword [rbp-80]
     call f_jm_getRow_0 ; jsig I>I
     add rsp, 8
@@ -1729,14 +1784,36 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L35
+    jz .L36
     call f_GLOBALS2__sget_NOTASUBSET ; jsig >I
+    mov [rbp-136], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L37
+    jmp .L2
+.L37:
+    mov rax, [rbp-136]
     jmp .ret
-    jmp .L36
-.L35:
-    call f_GLOBALS2__sget_ISASUBSET ; jsig >I
-    jmp .ret
+    jmp .L38
 .L36:
+    call f_GLOBALS2__sget_ISASUBSET ; jsig >I
+    mov [rbp-144], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L39
+    jmp .L2
+.L39:
+    mov rax, [rbp-144]
+    jmp .ret
+.L38:
     jmp .L2
     jmp .L3
 .L2:
@@ -1746,15 +1823,15 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L37
+    jz .L40
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L37:
+.L40:
     test rax, rax
-    jz .L38
+    jz .L41
     mov rax, [g_jexc]
-    mov [rbp-128], rax
+    mov [rbp-152], rax
     mov qword [g_jexc], 0
     push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
@@ -1766,10 +1843,10 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L39
+    jz .L42
     mov rax, 0
     jmp .ret
-.L39:
+.L42:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1783,7 +1860,7 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L40
+    jz .L43
     push qword [rbp+40]
     call f_AbSqlBean__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1804,7 +1881,7 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     call f_AbSqlBean__uget_METHOD_IS_SUBSET_OF_ENTRY ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-128]
+    push qword [rbp-152]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1813,11 +1890,11 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L41
+    jz .L44
     mov rax, 0
     jmp .ret
-.L41:
-.L40:
+.L44:
+.L43:
     push qword [rbp+40]
     call f_AbSqlBean__uget_FAILED_SQL_STATEMENT ; jsig I>I
     add rsp, 8
@@ -1829,17 +1906,17 @@ f_AbSqlBean__m_isSubsetOfEntry_3__pSSO: ; jsig IIII>I
     call f_jr_concat ; jsig II>I
     add rsp, 16
     jmp .ret
-.L38:
+.L41:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L42
+    jz .L45
     mov rax, 0
     jmp .ret
-.L42:
+.L45:
     mov rax, 0
     jmp .ret
     xor eax, eax

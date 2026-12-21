@@ -153,7 +153,7 @@ f_CustomUriResolver__new_2: ; jsig II>I
 f_CustomUriResolver__m_resolve_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -470,11 +470,22 @@ f_CustomUriResolver__m_resolve_2__pSS: ; jsig III>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_getInputStream_1__hO ; jsig II>I
+    call f_jm_getInputStream_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     push rax
     call f_StreamSource__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    mov rax, [rbp-40]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -485,17 +496,17 @@ f_CustomUriResolver__m_resolve_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L21
     push jcid_TransformerException
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L20:
+.L21:
     test rax, rax
-    jz .L21
+    jz .L22
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jthrow ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
@@ -504,29 +515,29 @@ f_CustomUriResolver__m_resolve_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L23
     mov rax, 0
     jmp .ret
+.L23:
+    jmp .L24
 .L22:
-    jmp .L23
-.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L25
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L24:
+.L25:
     test rax, rax
-    jz .L25
+    jz .L26
     mov rax, [g_jexc]
-    mov [rbp-40], rax
+    mov [rbp-48], rax
     mov qword [g_jexc], 0
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_TransformerException__new_1 ; jsig I>I
     add rsp, 8
     push rax
@@ -538,22 +549,22 @@ f_CustomUriResolver__m_resolve_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L27
     mov rax, 0
     jmp .ret
+.L27:
 .L26:
-.L25:
-.L23:
+.L24:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     mov rax, 0
     jmp .ret
-.L27:
+.L28:
     mov rax, 0
     jmp .ret
     xor eax, eax

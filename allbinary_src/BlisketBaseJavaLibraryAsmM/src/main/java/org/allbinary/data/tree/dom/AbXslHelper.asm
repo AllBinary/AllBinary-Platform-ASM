@@ -142,7 +142,7 @@ f_AbXslHelper__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_AbXslHelper__m_translate_2__pOO: ; jsig III>I
+f_AbXslHelper__m_translate_2__pOO__xAbFile_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -169,7 +169,7 @@ f_AbXslHelper__m_translate_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbXslHelper__m_translate_2__pOO: ; jsig III>I
+f_AbXslHelper__m_translate_2__pOO__xAbPath_AbPath: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -199,7 +199,7 @@ f_AbXslHelper__m_translate_2__pOO: ; jsig III>I
 f_AbXslHelper__m_translate_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -230,11 +230,22 @@ f_AbXslHelper__m_translate_2__pSS: ; jsig III>I
     call f_StreamResult__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_translate_3__hOOO ; jsig IIII>I
+    call f_jm_translate_3__hOOO__xStreamSource_StreamSource_StreamResult ; jsig IIII>I
     add rsp, 32
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -245,30 +256,19 @@ f_AbXslHelper__m_translate_2__pSS: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
-    test rax, rax
-    jz .L4
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-32]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L4:
     test rax, rax
     jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-.L4:
+    mov rax, [g_jexc]
+    mov [rbp-40], rax
+    mov qword [g_jexc], 0
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -279,6 +279,17 @@ f_AbXslHelper__m_translate_2__pSS: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L6:
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax

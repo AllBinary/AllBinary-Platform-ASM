@@ -176,7 +176,7 @@ f_MirrorImageUtil__new_0: ; jsig >I
     ret
 ; jstr 1a53ceb7b79950445593 8 83 116 97 114 116 105 110 103
 ; jstr 93edcb91e5cd29a7895c 8 103 101 116 73 109 97 103 101
-f_MirrorImageUtil__m_getImage_3__pOZZ: ; jsig IIII>I
+f_MirrorImageUtil__m_getImage_3__pOZZ__xBufferedImage_boolean_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -227,7 +227,7 @@ f_MirrorImageUtil__m_getImage_3__pOZZ: ; jsig IIII>I
     call f_jm_getHeight_1__hN ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_create_2__hUU ; jsig III>I
+    call f_jm_create_2__hII ; jsig III>I
     add rsp, 24
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -290,7 +290,7 @@ f_MirrorImageUtil__m_getImage_3__pOZZ: ; jsig IIII>I
     call f_ji ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_translate_2__hIU ; jsig III>I
+    call f_jm_translate_2__hII ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -371,7 +371,7 @@ f_MirrorImageUtil__m_getImage_3__pOZZ: ; jsig IIII>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_translate_2__hUI ; jsig III>I
+    call f_jm_translate_2__hII ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -431,7 +431,7 @@ f_MirrorImageUtil__m_getImage_3__pOZZ: ; jsig IIII>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hOIIUUN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hOIIIIN ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -468,7 +468,7 @@ f_MirrorImageUtil__m_getImage_3__pOZZ: ; jsig IIII>I
 ; jstr 57a6754d3dfa569c6b54 30 110 117 109 98 101 114 79 102 70 114 97 109 101 115 80 101 114 79 114 105 101 110 116 97 116 105 111 110 58 32
 ; jstr cc30f55cf654a1c9d3d4 17 32 110 117 109 98 101 114 79 102 70 114 97 109 101 115 58 32
 ; jstr a4bc01ca1c08fff81e9c 9 103 101 116 73 109 97 103 101 115
-f_MirrorImageUtil__m_getImages_3__pOZZ: ; jsig IIII>I
+f_MirrorImageUtil__m_getImages_3__pOZZ__xBufferedImage_boolean_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 120

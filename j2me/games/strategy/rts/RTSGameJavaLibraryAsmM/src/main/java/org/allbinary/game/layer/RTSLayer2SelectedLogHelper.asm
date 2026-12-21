@@ -197,7 +197,7 @@ f_RTSLayer2SelectedLogHelper__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr 295eda4cbb79cb07e9eb 14 32 115 116 101 101 114 105 110 103 32 45 32 85 112
-f_RTSLayer2SelectedLogHelper__m_steeringUp_1__pO: ; jsig II>I
+f_RTSLayer2SelectedLogHelper__m_steeringUp_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -252,7 +252,7 @@ f_RTSLayer2SelectedLogHelper__m_steeringUp_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 8caafe48e942aef2a098 25 32 115 116 101 101 114 105 110 103 32 45 32 70 105 114 101 47 65 108 108 32 83 116 111 112
-f_RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO: ; jsig II>I
+f_RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -307,7 +307,7 @@ f_RTSLayer2SelectedLogHelper__m_steeringFireOrStop_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr ef6684c8ad586b69beb5 15 32 66 117 105 108 100 105 110 103 32 65 98 111 118 101
-f_RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO: ; jsig II>I
+f_RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -362,7 +362,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingAbove_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 14b26f7705036a9984bc 24 32 115 116 101 101 114 105 110 103 32 45 32 71 111 105 110 103 32 76 101 102 116 58 32
-f_RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI: ; jsig III>I
+f_RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -423,7 +423,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingChaseLeft_2__pOI: ; jsig III>I
     pop rbp
     ret
 ; jstr 90f8eea92225460e772c 25 32 115 116 101 101 114 105 110 103 32 45 32 71 111 105 110 103 32 82 105 103 104 116 58 32
-f_RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI: ; jsig III>I
+f_RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -484,7 +484,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingChaseRight_2__pOI: ; jsig III>I
     pop rbp
     ret
 ; jstr 7c42d2961ef3ed7a072c 15 32 66 117 105 108 100 105 110 103 32 66 101 108 111 119
-f_RTSLayer2SelectedLogHelper__m_buildingDown_1__pO: ; jsig II>I
+f_RTSLayer2SelectedLogHelper__m_buildingDown_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -539,7 +539,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingDown_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr a780161d6c65006f769b 24 32 115 116 101 101 114 105 110 103 32 45 32 71 111 105 110 103 32 68 111 119 110 58 32
-f_RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI: ; jsig III>I
+f_RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -600,7 +600,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingChaseDown_2__pOI: ; jsig III>I
     pop rbp
     ret
 ; jstr e123b631865c3ff8d80d 22 32 115 116 101 101 114 105 110 103 32 45 32 71 111 105 110 103 32 85 112 58 32
-f_RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI: ; jsig III>I
+f_RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI__xPathFindingLayerInterface_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -661,7 +661,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingChaseUp_2__pOI: ; jsig III>I
     pop rbp
     ret
 ; jstr 125e961aade413e4f60b 14 32 66 117 105 108 100 105 110 103 32 76 101 102 116
-f_RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO: ; jsig II>I
+f_RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -716,7 +716,7 @@ f_RTSLayer2SelectedLogHelper__m_buildingLeft_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 7e8b07062440bde47361 15 32 66 117 105 108 100 105 110 103 32 82 105 103 104 116
-f_RTSLayer2SelectedLogHelper__m_buildingRight_1__pO: ; jsig II>I
+f_RTSLayer2SelectedLogHelper__m_buildingRight_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

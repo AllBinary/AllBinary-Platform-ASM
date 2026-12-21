@@ -78,7 +78,7 @@ f_TransformInfoCustomUriTransformer__init_2: ; jsig III>I
     push rax
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_getInstance_2__hOO ; jsig III>I
+    call f_jm_getInstance_2__hOO__xAbeClientInformationInterface_TransformInfoInterface ; jsig III>I
     add rsp, 24
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -103,7 +103,7 @@ f_TransformInfoCustomUriTransformer__init_2: ; jsig III>I
     call f_CustomUriResolver__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setURIResolver_1__hO ; jsig II>I
+    call f_jm_setURIResolver_1__hO__xURIResolver ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

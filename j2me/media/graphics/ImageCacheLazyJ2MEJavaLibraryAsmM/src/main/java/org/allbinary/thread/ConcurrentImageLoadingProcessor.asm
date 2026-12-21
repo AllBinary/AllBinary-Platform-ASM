@@ -185,7 +185,7 @@ f_ConcurrentImageLoadingProcessor__m_runTask_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+; jclass ImageCacheRunnable extends ABRunnable
 ; jfield ImageCacheRunnable jouter imageCache
 ; jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
 f_ImageCacheRunnable__clinit: ; jsig >I
@@ -202,7 +202,7 @@ f_ImageCacheRunnable__clinit: ; jsig >I
     jmp .ret
 .L0:
     mov qword [g_ImageCacheRunnable__sinit], 1
-    call f_BaseImageLoadingProcessor__clinit ; jsig >I
+    call f_ABRunnable__clinit ; jsig >I
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -220,14 +220,18 @@ f_ImageCacheRunnable__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ConcurrentImageLoadingProcessor__init_1: ; jsig II>I
+f_ImageCacheRunnable__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
+    push qword [rbp+32]
+    push qword [rbp+24]
+    call f_ImageCacheRunnable__uset_jouter ; jsig II>I
+    add rsp, 16
     mov rax, [rbp+16]
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_BaseImageLoadingProcessor__init_0 ; jsig I>I
+    push qword [rbp+32]
+    call f_ABRunnable__init_0 ; jsig I>I
     add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
@@ -239,12 +243,12 @@ f_ConcurrentImageLoadingProcessor__init_1: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_ConcurrentImageLoadingProcessor__initFields ; jsig I>I
+    push qword [rbp+32]
+    call f_ImageCacheRunnable__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
+    push qword [rbp+32]
     push qword [rbp-8]
-    call f_ConcurrentImageLoadingProcessor__uset_imageCache ; jsig II>I
+    call f_ImageCacheRunnable__uset_imageCache ; jsig II>I
     add rsp, 16
     mov rax, 0
     jmp .ret
@@ -253,20 +257,21 @@ f_ConcurrentImageLoadingProcessor__init_1: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ConcurrentImageLoadingProcessor__new_1: ; jsig I>I
+f_ImageCacheRunnable__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    call f_ConcurrentImageLoadingProcessor__clinit ; jsig >I
-    push jcid_ConcurrentImageLoadingProcessor
-    push jsize_ConcurrentImageLoadingProcessor
+    call f_ImageCacheRunnable__clinit ; jsig >I
+    push jcid_ImageCacheRunnable
+    push jsize_ImageCacheRunnable
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-8], rax
     push qword [rbp-8]
+    push qword [rbp+24]
     push qword [rbp+16]
-    call f_ConcurrentImageLoadingProcessor__init_1 ; jsig II>I
-    add rsp, 16
+    call f_ImageCacheRunnable__init_2 ; jsig III>I
+    add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -284,7 +289,7 @@ f_ConcurrentImageLoadingProcessor__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ConcurrentImageLoadingProcessor__m_run_0: ; jsig I>I
+f_ImageCacheRunnable__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -315,7 +320,7 @@ f_ConcurrentImageLoadingProcessor__m_run_0: ; jsig I>I
     jmp .L1
 .L3:
     push qword [rbp+16]
-    call f_ConcurrentImageLoadingProcessor__uget_imageCache ; jsig I>I
+    call f_ImageCacheRunnable__uget_imageCache ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_waitForLoadNow_0 ; jsig I>I
@@ -330,7 +335,7 @@ f_ConcurrentImageLoadingProcessor__m_run_0: ; jsig I>I
     jmp .L1
 .L4:
     push qword [rbp+16]
-    call f_ConcurrentImageLoadingProcessor__uget_imageCache ; jsig I>I
+    call f_ImageCacheRunnable__uget_imageCache ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_loadImages_0 ; jsig I>I
@@ -345,7 +350,7 @@ f_ConcurrentImageLoadingProcessor__m_run_0: ; jsig I>I
     jmp .L1
 .L5:
     push qword [rbp+16]
-    call f_ConcurrentImageLoadingProcessor__uget_imageCache ; jsig I>I
+    call f_ImageCacheRunnable__uget_imageCache ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_loadRemainingAnimations_0 ; jsig I>I

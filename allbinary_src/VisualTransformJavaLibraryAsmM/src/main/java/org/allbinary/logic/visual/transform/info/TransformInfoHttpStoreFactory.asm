@@ -143,7 +143,7 @@ f_TransformInfoHttpStoreFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoHttpStoreFactory__m_getInstance_3__pOOO: ; jsig IIII>I
+f_TransformInfoHttpStoreFactory__m_getInstance_3__pOOO__xHashMap_HashMap_PageContext: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24

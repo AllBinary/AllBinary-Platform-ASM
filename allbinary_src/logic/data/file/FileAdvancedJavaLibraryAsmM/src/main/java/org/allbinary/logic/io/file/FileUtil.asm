@@ -276,7 +276,7 @@ f_FileUtil__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_write_2__pOO: ; jsig III>I
+f_FileUtil__m_write_2__pOO__xInputStream_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -287,7 +287,7 @@ f_FileUtil__m_write_2__pOO: ; jsig III>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -303,7 +303,7 @@ f_FileUtil__m_write_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xInputStream_AbDataOutputStream ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -322,7 +322,7 @@ f_FileUtil__m_write_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_write_2__pOO: ; jsig III>I
+f_FileUtil__m_write_2__pOO__xInputStream_AbDataOutputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -339,7 +339,7 @@ f_FileUtil__m_write_2__pOO: ; jsig III>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -372,7 +372,7 @@ f_FileUtil__m_write_2__pOO: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -411,7 +411,7 @@ f_FileUtil__m_write_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_write_3__pOOA: ; jsig IIII>I
+f_FileUtil__m_write_3__pOOA__xInputStream_AbDataOutputStream_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -427,7 +427,7 @@ f_FileUtil__m_write_3__pOOA: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xInputStream_AbDataOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -460,7 +460,7 @@ f_FileUtil__m_write_3__pOOA: ; jsig IIII>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -499,7 +499,7 @@ f_FileUtil__m_write_3__pOOA: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_copy_2__pOO: ; jsig III>I
+f_FileUtil__m_copy_2__pOO__xAbFileInputStream_AbDataOutputStream: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -516,7 +516,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_jr_newArray ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_3__hOOA ; jsig IIII>I
+    call f_jm_get_3__hOOA__xAbFileInputStream_AbDataOutputStream_byteA ; jsig IIII>I
     add rsp, 32
     mov [rbp-16], rax
     mov rax, [g_jexc]
@@ -549,7 +549,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -564,7 +564,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbFileInputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -604,7 +604,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr c8a563161bf26a5361fb 7 102 105 120 80 97 116 104
-f_FileUtil__m_fixPath_4__pOOOS: ; jsig IIIII>I
+f_FileUtil__m_fixPath_4__pOOOS__xAbFile_AbPath_AbPath_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -715,7 +715,7 @@ f_FileUtil__m_fixPath_4__pOOOS: ; jsig IIIII>I
     add rsp, 8
     push rax
     push qword [rbp-64]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -808,7 +808,7 @@ f_FileUtil__m_fixPath_4__pOOOS: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_copyToCloud_4__pOOOS: ; jsig IIIII>I
+f_FileUtil__m_copyToCloud_4__pOOOS__xAbFile_AbPath_AbPath_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -827,7 +827,7 @@ f_FileUtil__m_copyToCloud_4__pOOOS: ; jsig IIIII>I
     push qword [rbp-32]
     push 0
     push 0
-    call f_jm_copyToCloud_6__hOOOSZZ ; jsig IIIIIII>I
+    call f_jm_copyToCloud_6__hOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean ; jsig IIIIIII>I
     add rsp, 56
     mov rax, [g_jexc]
     mov rcx, 0
@@ -853,7 +853,7 @@ f_FileUtil__m_copyToCloud_4__pOOOS: ; jsig IIIII>I
 ; jstr 9e674cfa1627b06a19bd 25 69 114 114 111 114 32 67 111 112 121 105 110 103 32 70 105 108 101 32 70 105 108 101 58 32
 ; jstr c64b1e669f1bbdcfc2a0 10 32 116 111 32 99 108 111 117 100 46
 ; jstr b4c5ce942460d27dcb42 11 99 111 112 121 84 111 67 108 111 117 100
-f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
+f_FileUtil__m_copyToCloud_6__pOOOSZZ__xAbFile_AbPath_AbPath_String_boolean_boolean: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -875,7 +875,7 @@ f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_fixPath_4__hOOOS ; jsig IIIII>I
+    call f_jm_fixPath_4__hOOOS__xAbFile_AbPath_AbPath_String ; jsig IIIII>I
     add rsp, 40
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -888,7 +888,7 @@ f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
     jmp .L0
 .L2:
     push qword [rbp-56]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -905,7 +905,7 @@ f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
     push qword [rbp-64]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_copyPrepare_4__hOOZZ ; jsig IIIII>I
+    call f_jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jnot ; jsig I>I
@@ -1060,7 +1060,7 @@ f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-64]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1088,7 +1088,7 @@ f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
     push qword [rbp+64]
     push qword [rbp-88]
     push qword [rbp-80]
-    call f_jm_copy_2__hOO ; jsig III>I
+    call f_jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1259,7 +1259,7 @@ f_FileUtil__m_copyToCloud_6__pOOOSZZ: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_copyToCloud_2__pOO: ; jsig III>I
+f_FileUtil__m_copyToCloud_2__pOO__xAbFile_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -1272,7 +1272,7 @@ f_FileUtil__m_copyToCloud_2__pOO: ; jsig III>I
     push qword [rbp-16]
     push 0
     push 0
-    call f_jm_copyToCloud_4__hOOZZ ; jsig IIIII>I
+    call f_jm_copyToCloud_4__hOOZZ__xAbFile_AbFile_boolean_boolean ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1298,7 +1298,7 @@ f_FileUtil__m_copyToCloud_2__pOO: ; jsig III>I
 ; jstr 9e674cfa1627b06a19bd 25 69 114 114 111 114 32 67 111 112 121 105 110 103 32 70 105 108 101 32 70 105 108 101 58 32
 ; jstr c64b1e669f1bbdcfc2a0 10 32 116 111 32 99 108 111 117 100 46
 ; jstr b4c5ce942460d27dcb42 11 99 111 112 121 84 111 67 108 111 117 100
-f_FileUtil__m_copyToCloud_4__pOOZZ: ; jsig IIIII>I
+f_FileUtil__m_copyToCloud_4__pOOZZ__xAbFile_AbFile_boolean_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -1327,7 +1327,7 @@ f_FileUtil__m_copyToCloud_4__pOOZZ: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_copyPrepare_4__hOOZZ ; jsig IIIII>I
+    call f_jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jnot ; jsig I>I
@@ -1488,7 +1488,7 @@ f_FileUtil__m_copyToCloud_4__pOOZZ: ; jsig IIIII>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -1516,7 +1516,7 @@ f_FileUtil__m_copyToCloud_4__pOOZZ: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-56]
     push qword [rbp-48]
-    call f_jm_copy_2__hOO ; jsig III>I
+    call f_jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1697,7 +1697,7 @@ f_FileUtil__m_copyToCloud_4__pOOZZ: ; jsig IIIII>I
 ; jstr 0230e617b2cc86f1d1ca 17 32 65 110 100 32 73 115 32 78 111 116 32 79 108 100 101 114
 ; jstr c7bbe0bb328261d4d016 28 32 65 110 100 32 78 111 116 32 65 32 73 110 32 79 118 101 114 119 114 105 116 101 32 77 111 100 101
 ; jstr c332f9167eff16271c67 8 99 111 112 121 70 105 108 101
-f_FileUtil__m_copyPrepare_4__pOOZZ: ; jsig IIIII>I
+f_FileUtil__m_copyPrepare_4__pOOZZ__xAbFile_AbFile_boolean_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2261,7 +2261,7 @@ f_FileUtil__m_copyPrepare_4__pOOZZ: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_copyFile_2__pOO: ; jsig III>I
+f_FileUtil__m_copyFile_2__pOO__xAbFile_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2274,7 +2274,7 @@ f_FileUtil__m_copyFile_2__pOO: ; jsig III>I
     push qword [rbp-16]
     push 0
     push 0
-    call f_jm_copyFile_4__hOOZZ ; jsig IIIII>I
+    call f_jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2300,7 +2300,7 @@ f_FileUtil__m_copyFile_2__pOO: ; jsig III>I
 ; jstr da87e646f5f7366befdd 29 69 114 114 111 114 32 67 111 112 121 105 110 103 32 70 105 108 101 32 102 114 111 109 70 105 108 101 58 32
 ; jstr 1103767f1c8dad6f34e3 5 32 116 111 58 32
 ; jstr c332f9167eff16271c67 8 99 111 112 121 70 105 108 101
-f_FileUtil__m_copyFile_4__pOOZZ: ; jsig IIIII>I
+f_FileUtil__m_copyFile_4__pOOZZ__xAbFile_AbFile_boolean_boolean: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -2362,7 +2362,7 @@ f_FileUtil__m_copyFile_4__pOOZZ: ; jsig IIIII>I
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendlong_1__hI ; jsig II>I
+    call f_jm_appendlong_1__hL ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2471,7 +2471,7 @@ f_FileUtil__m_copyFile_4__pOOZZ: ; jsig IIIII>I
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_copyPrepare_4__hOOZZ ; jsig IIIII>I
+    call f_jm_copyPrepare_4__hOOZZ__xAbFile_AbFile_boolean_boolean ; jsig IIIII>I
     add rsp, 40
     push rax
     call f_jnot ; jsig I>I
@@ -2487,7 +2487,7 @@ f_FileUtil__m_copyFile_4__pOOZZ: ; jsig IIIII>I
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-16]
-    call f_jm_getInstanceForAbFile_1__hO ; jsig II>I
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
     add rsp, 16
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -2500,7 +2500,7 @@ f_FileUtil__m_copyFile_4__pOOZZ: ; jsig IIIII>I
     jmp .L0
 .L12:
     push qword [rbp-8]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO ; jsig I>I
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -2515,7 +2515,7 @@ f_FileUtil__m_copyFile_4__pOOZZ: ; jsig IIIII>I
     push qword [rbp+48]
     push qword [rbp-56]
     push qword [rbp-48]
-    call f_jm_copy_2__hOO ; jsig III>I
+    call f_jm_copy_2__hOO__xAbFileInputStream_AbDataOutputStream ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2862,7 +2862,7 @@ f_FileUtil__s_getNewDirectory_1__pO: ; jsig I>I
 ; jstr f3c515471c7ce97c6bba 10 32 83 101 99 116 105 111 110 58 32
 ; jstr 5027a2d515f1faae5905 3 32 45 32
 ; jstr 76b78b5acbbe08d21bf4 26 99 111 112 121 83 111 109 101 70 105 108 101 115 84 111 68 105 114 101 99 116 111 114 121 40 41
-f_FileUtil__m_copyDirectoryPortion_6__pOOZZII: ; jsig IIIIIII>I
+f_FileUtil__m_copyDirectoryPortion_6__pOOZZII__xAbPath_AbPath_boolean_boolean_int_int: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 160
@@ -2879,7 +2879,7 @@ f_FileUtil__m_copyDirectoryPortion_6__pOOZZII: ; jsig IIIIIII>I
     mov rax, [rbp+16]
     mov [rbp-48], rax
     push qword [rbp-8]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -2937,7 +2937,7 @@ f_FileUtil__m_copyDirectoryPortion_6__pOOZZII: ; jsig IIIIIII>I
     push rax
     push qword [rbp-56]
     push 1
-    call f_jm_search_2__hOZ ; jsig III>I
+    call f_jm_search_2__hOZ__xAbFile_boolean ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -3363,7 +3363,7 @@ f_FileUtil__m_copyDirectoryPortion_6__pOOZZII: ; jsig IIIIIII>I
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-160], rax
     mov rax, [g_jexc]
@@ -3380,7 +3380,7 @@ f_FileUtil__m_copyDirectoryPortion_6__pOOZZII: ; jsig IIIIIII>I
     push qword [rbp-160]
     push qword [rbp-24]
     push qword [rbp-32]
-    call f_jm_copyFile_4__hOOZZ ; jsig IIIII>I
+    call f_jm_copyFile_4__hOOZZ__xAbFile_AbFile_boolean_boolean ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3423,7 +3423,7 @@ f_FileUtil__m_copyDirectoryPortion_6__pOOZZII: ; jsig IIIIIII>I
 ; jstr b8c7308b390ea40231c4 34 69 114 114 111 114 32 67 111 112 121 105 110 103 32 68 105 114 101 99 116 111 114 121 32 102 114 111 109 70 105 108 101 58 32
 ; jstr 1103767f1c8dad6f34e3 5 32 116 111 58 32
 ; jstr 7204a4a0a245d2a469cb 13 99 111 112 121 68 105 114 101 99 116 111 114 121
-f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
+f_FileUtil__m_copyDirectory_2__pOO__xAbFile_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -3553,7 +3553,7 @@ f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
 .L8:
 .L2:
     push qword [rbp-8]
-    call f_FileUtil__s_getNewDirectory_1__hO ; jsig I>I
+    call f_FileUtil__s_getNewDirectory_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -3603,7 +3603,7 @@ f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_create_1__hO ; jsig II>I
+    call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
     push rax
     call f_jnot ; jsig I>I
@@ -3644,7 +3644,7 @@ f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
     call f_jm_listFiles_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_FileWrapperUtil__s_wrapFiles_1__hU ; jsig I>I
+    call f_FileWrapperUtil__s_wrapFiles_1__hU__xAnyA ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -3878,7 +3878,7 @@ f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
     call f_AbFile__s_createAbFilePathAndName_2__hSS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_copyFile_2__hOU ; jsig III>I
+    call f_jm_copyFile_2__hOU__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3902,10 +3902,10 @@ f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-64]
     push qword [rbp-40]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_copyDirectory_2__hOU ; jsig III>I
+    call f_jm_copyDirectory_2__hOU__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4145,10 +4145,10 @@ f_FileUtil__m_copyDirectory_2__pOO: ; jsig III>I
 ; jstr 3e7a8ab991995c6dcece 16 67 111 112 105 101 100 32 100 105 114 101 99 116 111 114 121
 ; jstr 4d2c8fb25e7bc701f26d 26 69 114 114 111 114 32 67 111 112 121 105 110 103 32 102 114 111 109 65 98 80 97 116 104 58 32
 ; jstr 1103767f1c8dad6f34e3 5 32 116 111 58 32
-f_FileUtil__m_copy_2__pOO: ; jsig III>I
+f_FileUtil__m_copy_2__pOO__xAbPath_AbPath: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 96
+    sub rsp, 104
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -4336,7 +4336,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
 .L12:
 .L11:
     push qword [rbp-8]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -4349,7 +4349,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     jmp .L0
 .L13:
     push qword [rbp-16]
-    call f_AbFile__s_createAbFileFromAbPath_1__hO ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
@@ -4382,7 +4382,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbFile__s_createAbFileWithChild_2__hOS ; jsig II>I
+    call f_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ; jsig II>I
     add rsp, 16
     mov [rbp-56], rax
     mov rax, [g_jexc]
@@ -4397,7 +4397,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-40]
     push qword [rbp-56]
-    call f_jm_copyFile_2__hOO ; jsig III>I
+    call f_jm_copyFile_2__hOO__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4562,7 +4562,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_copyFile_2__hOO ; jsig III>I
+    call f_jm_copyFile_2__hOO__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4803,7 +4803,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_jm_listFiles_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_FileWrapperUtil__s_wrapFiles_1__hU ; jsig I>I
+    call f_FileWrapperUtil__s_wrapFiles_1__hU__xAnyA ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
@@ -4878,7 +4878,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbFile__s_createAbFileWithChild_2__hOS ; jsig II>I
+    call f_AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String ; jsig II>I
     add rsp, 16
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -4893,7 +4893,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-56]
     push qword [rbp-88]
-    call f_jm_copyFile_2__hOO ; jsig III>I
+    call f_jm_copyFile_2__hOO__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -4917,7 +4917,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-56]
     push qword [rbp-48]
-    call f_jm_copyDirectory_2__hOO ; jsig III>I
+    call f_jm_copyDirectory_2__hOO__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5047,7 +5047,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_copyDirectory_2__hOO ; jsig III>I
+    call f_jm_copyDirectory_2__hOO__xAbFile_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5102,6 +5102,17 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
 .L40:
 .L38:
     mov rax, 1
+    mov [rbp-96], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L67
+    jmp .L0
+.L67:
+    mov rax, [rbp-96]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -5112,15 +5123,15 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L67
+    jz .L68
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L67:
+.L68:
     test rax, rax
-    jz .L68
+    jz .L69
     mov rax, [g_jexc]
-    mov [rbp-96], rax
+    mov [rbp-104], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -5137,27 +5148,9 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L69
+    jz .L70
     call f_StringMaker__new_0 ; jsig >I
     mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L70
-    mov rax, 0
-    jmp .ret
-.L70:
-    push qword [rbp-32]
-    call f_jlit_4d2c8fb25e7bc701f26d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -5169,8 +5162,9 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     jmp .ret
 .L71:
     push qword [rbp-32]
-    push qword [rbp-8]
-    call f_jm_toString_0 ; jsig I>I
+    call f_jlit_4d2c8fb25e7bc701f26d ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -5186,9 +5180,8 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     jmp .ret
 .L72:
     push qword [rbp-32]
-    call f_jlit_1103767f1c8dad6f34e3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -5204,8 +5197,9 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     jmp .ret
 .L73:
     push qword [rbp-32]
-    push qword [rbp-16]
-    call f_jm_toString_0 ; jsig I>I
+    call f_jlit_1103767f1c8dad6f34e3 ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -5220,6 +5214,23 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L74:
+    push qword [rbp-32]
+    push qword [rbp-16]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L75
+    mov rax, 0
+    jmp .ret
+.L75:
     push qword [rbp+32]
     call f_FileUtil__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -5231,23 +5242,9 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     call f_FileUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    push qword [rbp-96]
+    push qword [rbp-104]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L75
-    mov rax, 0
-    jmp .ret
-.L75:
-.L69:
-    push qword [rbp-96]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -5258,7 +5255,10 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L76:
-.L68:
+.L70:
+    push qword [rbp-104]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -5269,6 +5269,17 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L77:
+.L69:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L78
+    mov rax, 0
+    jmp .ret
+.L78:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -5276,7 +5287,7 @@ f_FileUtil__m_copy_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_shouldSkip_2__pOA: ; jsig III>I
+f_FileUtil__m_shouldSkip_2__pOA__xAbFile_StringA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -5482,7 +5493,7 @@ f_FileUtil__m_write_2__pSS: ; jsig III>I
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_write_3__hUII ; jsig IIII>I
+    call f_jm_write_3__hUII__xbyteA_int_int ; jsig IIII>I
     add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5514,7 +5525,7 @@ f_FileUtil__m_write_2__pSS: ; jsig III>I
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-24]
-    call f_jm_close_1__hO ; jsig II>I
+    call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -5553,7 +5564,7 @@ f_FileUtil__m_write_2__pSS: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_FileUtil__m_loadFileAsList_3__pOIA: ; jsig IIII>I
+f_FileUtil__m_loadFileAsList_3__pOIA__xAbFile_int_byteA: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -5568,7 +5579,7 @@ f_FileUtil__m_loadFileAsList_3__pOIA: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
-    call f_jm_loadFileAsList_3__hOIA ; jsig IIII>I
+    call f_jm_loadFileAsList_3__hOIA__xAbFile_int_byteA ; jsig IIII>I
     add rsp, 32
     jmp .ret
     mov rax, 0

@@ -128,7 +128,7 @@ f_UserEmailEventListenerModule__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO: ; jsig II>I
+f_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO__xEmailEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -175,7 +175,7 @@ f_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO: ; jsig II>I
     call f_jm_getEmail_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_offer_1__hO ; jsig II>I
+    call f_jm_offer_1__hO__xEmailInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -196,7 +196,7 @@ f_UserEmailEventListenerModule__m_onEmailSendFailure_1__pO: ; jsig II>I
     ret
 ; jstr 75feff422e1fd2ebc048 30 65 100 100 32 69 109 97 105 108 32 84 111 32 81 117 101 32 70 111 114 32 83 101 110 100 105 110 103 58 32
 ; jstr 129d9d02e78c3248e1c8 18 111 110 69 109 97 105 108 83 101 110 100 82 101 113 117 101 115 116
-f_UserEmailEventListenerModule__m_onEmailSendRequest_1__pO: ; jsig II>I
+f_UserEmailEventListenerModule__m_onEmailSendRequest_1__pO__xEmailEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -292,7 +292,7 @@ f_UserEmailEventListenerModule__m_onEmailSendRequest_1__pO: ; jsig II>I
     call f_jm_getEmail_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_offer_1__hO ; jsig II>I
+    call f_jm_offer_1__hO__xEmailInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

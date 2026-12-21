@@ -204,7 +204,7 @@ f_AuthenticationRequestHelper__init_b_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_WeblisketSession__new_2 ; jsig II>I
+    call f_WeblisketSession__new_b_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AuthenticationRequestHelper__uset_weblisketSession ; jsig II>I
@@ -409,7 +409,7 @@ f_AuthenticationRequestHelper__m_generateNewPassword_0: ; jsig I>I
 f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 72
 .L1:
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_request ; jsig I>I
@@ -607,12 +607,6 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
 .L12:
 .L11:
     mov rax, 0
-    jmp .ret
-.L10:
-.L8:
-    push qword [rbp+16]
-    call f_jm_generateNewPassword_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -623,10 +617,14 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     jz .L13
     jmp .L0
 .L13:
-    push qword [rbp-32]
-    push qword [rbp-40]
-    call f_jm_setPassword_1__hS ; jsig II>I
-    add rsp, 16
+    mov rax, [rbp-40]
+    jmp .ret
+.L10:
+.L8:
+    push qword [rbp+16]
+    call f_jm_generateNewPassword_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -637,9 +635,9 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     jmp .L0
 .L14:
     push qword [rbp-32]
-    call f_jm_toPasswordHashMap_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jm_setPassword_1__hS ; jsig II>I
+    add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -649,12 +647,10 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     jz .L15
     jmp .L0
 .L15:
-    call f_UserEntityFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-8]
-    push qword [rbp-48]
-    call f_jm_update_2__hSO ; jsig III>I
-    add rsp, 24
+    push qword [rbp-32]
+    call f_jm_toPasswordHashMap_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -664,12 +660,27 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     jz .L16
     jmp .L0
 .L16:
+    call f_UserEntityFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jm_update_2__hSO__xString_HashMap ; jsig III>I
+    add rsp, 24
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L17
+    jmp .L0
+.L17:
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_abeClientInformation ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_NewPasswordEmail__new_3 ; jsig III>I
     add rsp, 24
     push rax
@@ -681,9 +692,9 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
     jmp .L0
-.L17:
+.L18:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -697,7 +708,7 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
+    jz .L19
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -725,11 +736,22 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L20
     jmp .L0
+.L20:
 .L19:
-.L18:
     mov rax, 1
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L21
+    jmp .L0
+.L21:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -740,15 +762,15 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L22
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L20:
+.L22:
     test rax, rax
-    jz .L21
+    jz .L23
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -763,7 +785,7 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L24
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -781,7 +803,7 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -790,24 +812,24 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L25
+    mov rax, 0
+    jmp .ret
+.L25:
+.L24:
     mov rax, 0
     jmp .ret
 .L23:
-.L22:
-    mov rax, 0
-    jmp .ret
-.L21:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L26
     mov rax, 0
     jmp .ret
-.L24:
+.L26:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -830,7 +852,7 @@ f_AuthenticationRequestHelper__m_newPassword_0: ; jsig I>I
 f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 88
+    sub rsp, 120
 .L1:
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_request ; jsig I>I
@@ -1018,6 +1040,17 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
 .L11:
 .L10:
     mov rax, 0
+    mov [rbp-48], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-48]
     jmp .ret
 .L9:
     push qword [rbp-24]
@@ -1032,7 +1065,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1046,7 +1079,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1070,30 +1103,11 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
-    jmp .L0
-.L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp+16]
-    call f_AuthenticationRequestHelper__uget_weblisketSession ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getPassword_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L15
     jmp .L0
 .L15:
-    call f_UserEntityFactory__s_getInstance_0 ; jsig >I
+.L14:
+    mov rax, 0
     mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1104,10 +1118,15 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     jz .L16
     jmp .L0
 .L16:
-    push qword [rbp-56]
-    push qword [rbp-8]
-    call f_jm_getUser_1__hS ; jsig II>I
-    add rsp, 16
+    mov rax, [rbp-56]
+    jmp .ret
+.L13:
+    push qword [rbp+16]
+    call f_AuthenticationRequestHelper__uget_weblisketSession ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getPassword_0 ; jsig I>I
+    add rsp, 8
     mov [rbp-64], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1118,11 +1137,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     jz .L17
     jmp .L0
 .L17:
-    push qword [rbp-56]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jm_login_2__hSS ; jsig III>I
-    add rsp, 24
+    call f_UserEntityFactory__s_getInstance_0 ; jsig >I
     mov [rbp-72], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1134,6 +1149,35 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     jmp .L0
 .L18:
     push qword [rbp-72]
+    push qword [rbp-8]
+    call f_jm_getUser_1__hS ; jsig II>I
+    add rsp, 16
+    mov [rbp-80], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
+    jmp .L0
+.L19:
+    push qword [rbp-72]
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_login_2__hSS ; jsig III>I
+    add rsp, 24
+    mov [rbp-88], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L20
+    jmp .L0
+.L20:
+    push qword [rbp-88]
     call f_GLOBALS2__sget_LOGINSUCCESS ; jsig >I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
@@ -1146,7 +1190,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L19
+    jz .L21
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1160,7 +1204,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L20
+    jz .L22
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1184,29 +1228,29 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L21
+    jz .L23
     jmp .L0
-.L21:
-.L20:
+.L23:
+.L22:
     push qword [rbp-40]
     push 0
     call f_jm_toHashMap_1__hN ; jsig II>I
     add rsp, 16
-    mov [rbp-80], rax
+    mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L22
+    jz .L24
     jmp .L0
-.L22:
+.L24:
     call f_UserEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-8]
-    push qword [rbp-80]
-    call f_jm_update_2__hSO ; jsig III>I
+    push qword [rbp-96]
+    call f_jm_update_2__hSO__xString_HashMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1214,14 +1258,14 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L23
+    jz .L25
     jmp .L0
-.L23:
+.L25:
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_abeClientInformation ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     push qword [rbp-24]
     call f_NewPasswordEmail__new_3 ; jsig III>I
     add rsp, 24
@@ -1234,12 +1278,23 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L26
     jmp .L0
-.L24:
+.L26:
     mov rax, 1
+    mov [rbp-104], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    mov rax, [rbp-104]
     jmp .ret
-.L19:
+.L21:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1253,7 +1308,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L28
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1277,11 +1332,22 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L26
+    jz .L29
     jmp .L0
-.L26:
-.L25:
+.L29:
+.L28:
     mov rax, 0
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L30
+    jmp .L0
+.L30:
+    mov rax, [rbp-112]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1292,15 +1358,15 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L31
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L27:
+.L31:
     test rax, rax
-    jz .L28
+    jz .L32
     mov rax, [g_jexc]
-    mov [rbp-88], rax
+    mov [rbp-120], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1315,7 +1381,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L33
     push qword [rbp+16]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1331,7 +1397,7 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-120]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1340,24 +1406,24 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L34
     mov rax, 0
     jmp .ret
-.L30:
-.L29:
+.L34:
+.L33:
     mov rax, 0
     jmp .ret
-.L28:
+.L32:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L35
     mov rax, 0
     jmp .ret
-.L31:
+.L35:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1372,10 +1438,10 @@ f_AuthenticationRequestHelper__m_changePassword_0: ; jsig I>I
 ; jstr f0a5bbdc47bf3fea8a1c 14 32 86 97 108 105 100 32 82 111 108 101 115 58 32
 ; jstr 81a3a6273b89a641a2d0 13 105 115 82 111 108 101 86 97 108 105 100 40 41
 ; jstr 81a3a6273b89a641a2d0 13 105 115 82 111 108 101 86 97 108 105 100 40 41
-f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
+f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO__xString_String_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 96
+    sub rsp, 120
     mov rax, [rbp+32]
     mov [rbp-8], rax
     mov rax, [rbp+24]
@@ -1487,11 +1553,6 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
 .L6:
 .L5:
     mov rax, 0
-    jmp .ret
-.L4:
-    push qword [rbp-24]
-    call f_jm_toArray_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-48], rax
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1502,30 +1563,46 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     jz .L7
     jmp .L0
 .L7:
-    push qword [rbp-48]
-    call f_jr_alen ; jsig I>I
+    mov rax, [rbp-48]
+    jmp .ret
+.L4:
+    push qword [rbp-24]
+    call f_jm_toArray_0 ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, 0
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L8
+    jmp .L0
+.L8:
+    push qword [rbp-56]
+    call f_jr_alen ; jsig I>I
+    add rsp, 8
     mov [rbp-64], rax
-    mov rax, 1
+    mov rax, 0
     mov [rbp-72], rax
-.L9:
-    mov rax, [rbp-72]
+    mov rax, 1
+    mov [rbp-80], rax
+.L10:
+    mov rax, [rbp-80]
     xor eax, 1
     test rax, rax
-    jz .L10
-    mov rax, [rbp-64]
+    jz .L11
+    mov rax, [rbp-72]
     mov rcx, 1
     add rax, rcx
     push rax
     call f_ji ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-.L10:
-    mov qword [rbp-72], 0
-    mov rax, [rbp-64]
-    mov rcx, [rbp-56]
+    mov [rbp-72], rax
+.L11:
+    mov qword [rbp-80], 0
+    mov rax, [rbp-72]
+    mov rcx, [rbp-64]
     cmp rax, rcx
     setl al
     movzx eax, al
@@ -1534,23 +1611,23 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     movzx eax, al
     xor eax, 1
     test rax, rax
-    jz .L11
-    jmp .L8
-.L11:
-    push qword [rbp-48]
-    push qword [rbp-64]
+    jz .L12
+    jmp .L9
+.L12:
+    push qword [rbp-56]
+    push qword [rbp-72]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-80], rax
+    mov [rbp-88], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
-    jmp .L8
-.L12:
+    jz .L13
+    jmp .L9
+.L13:
     push qword [rbp-40]
     call f_jm_getRole_0 ; jsig I>I
     add rsp, 8
@@ -1558,20 +1635,20 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     call f_jm_getBasicUserRole_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
-    call f_jm_equals_1__hO ; jsig II>I
+    push qword [rbp-88]
+    call f_jm_equals_1__hO__xBasicUserRole ; jsig II>I
     add rsp, 16
     test rax, rax
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L14
     push qword [rbp-40]
     push qword [rbp+40]
     call f_AuthenticationRequestHelper__uget_weblisketSession ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_validateSession_1__hO ; jsig II>I
+    call f_jm_validateSession_1__hO__xWeblisketSessionInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1579,9 +1656,9 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
-    jmp .L8
-.L14:
+    jz .L15
+    jmp .L9
+.L15:
     push qword [rbp+40]
     call f_AuthenticationRequestHelper__uget_request ; jsig I>I
     add rsp, 8
@@ -1596,9 +1673,9 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
-    jmp .L8
-.L15:
+    jz .L16
+    jmp .L9
+.L16:
     push qword [rbp+40]
     call f_AuthenticationRequestHelper__uget_request ; jsig I>I
     add rsp, 8
@@ -1613,23 +1690,34 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L16
-    jmp .L8
-.L16:
-    mov rax, 1
-    jmp .ret
-.L13:
+    jz .L17
     jmp .L9
-.L8:
+.L17:
+    mov rax, 1
+    mov [rbp-96], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L17
+    jz .L18
+    jmp .L9
+.L18:
+    mov rax, [rbp-96]
+    jmp .ret
+.L14:
+    jmp .L10
+.L9:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L19
     jmp .L0
-.L17:
+.L19:
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
@@ -1643,45 +1731,9 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L18
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    jmp .L0
-.L19:
-    push qword [rbp-88]
-    call f_jlit_89522df88aaedfc5c70b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L20
-    jmp .L0
-.L20:
-    push qword [rbp-88]
-    push qword [rbp-40]
-    call f_jm_getRole_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-104], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1691,8 +1743,8 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     jz .L21
     jmp .L0
 .L21:
-    push qword [rbp-88]
-    call f_jlit_f0a5bbdc47bf3fea8a1c ; jsig >I
+    push qword [rbp-104]
+    call f_jlit_89522df88aaedfc5c70b ; jsig >I
     push rax
     call f_jr_str ; jsig I>I
     add rsp, 8
@@ -1708,8 +1760,11 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     jz .L22
     jmp .L0
 .L22:
-    push qword [rbp-88]
-    push qword [rbp-24]
+    push qword [rbp-104]
+    push qword [rbp-40]
+    call f_jm_getRole_0 ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1724,11 +1779,44 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     jz .L23
     jmp .L0
 .L23:
+    push qword [rbp-104]
+    call f_jlit_f0a5bbdc47bf3fea8a1c ; jsig >I
+    push rax
+    call f_jr_str ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L24
+    jmp .L0
+.L24:
+    push qword [rbp-104]
+    push qword [rbp-24]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS ; jsig II>I
+    add rsp, 16
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L25
+    jmp .L0
+.L25:
     push qword [rbp+40]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-104]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1746,11 +1834,22 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L24
+    jz .L26
     jmp .L0
-.L24:
-.L18:
+.L26:
+.L20:
     mov rax, 0
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    mov rax, [rbp-112]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1761,15 +1860,15 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L28
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L25:
+.L28:
     test rax, rax
-    jz .L26
+    jz .L29
     mov rax, [g_jexc]
-    mov [rbp-96], rax
+    mov [rbp-120], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1784,7 +1883,7 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L30
     push qword [rbp+40]
     call f_AuthenticationRequestHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1802,7 +1901,7 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-96]
+    push qword [rbp-120]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1811,24 +1910,24 @@ f_AuthenticationRequestHelper__m_isRoleValid_3__pSSO: ; jsig IIII>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L31
     mov rax, 0
     jmp .ret
-.L28:
-.L27:
+.L31:
+.L30:
     mov rax, 0
     jmp .ret
-.L26:
+.L29:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L29
+    jz .L32
     mov rax, 0
     jmp .ret
-.L29:
+.L32:
     mov rax, 0
     jmp .ret
     xor eax, eax

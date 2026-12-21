@@ -150,7 +150,7 @@ f_GeographicMapCellPositionFactory__new_0: ; jsig >I
     ret
 ; jstr a5fc2dbe48e5c0910207 57 67 114 101 97 116 105 110 103 32 71 101 111 103 114 97 112 104 105 99 77 97 112 67 101 108 108 80 111 115 105 116 105 111 110 70 97 99 116 111 114 121 32 102 111 114 32 84 105 108 101 76 97 121 101 114 58 32
 ; jstr 6dbfcb237b50be2e5d1c 56 82 101 117 115 105 110 103 32 71 101 111 103 114 97 112 104 105 99 77 97 112 67 101 108 108 80 111 115 105 116 105 111 110 70 97 99 116 111 114 121 32 102 111 114 32 84 105 108 101 76 97 121 101 114 58 32
-f_GeographicMapCellPositionFactory__m_getInstance_1__pO: ; jsig II>I
+f_GeographicMapCellPositionFactory__m_getInstance_1__pO__xBasicGeographicMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -188,7 +188,7 @@ f_GeographicMapCellPositionFactory__m_getInstance_1__pO: ; jsig II>I
     call f_jm_getDataId_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hU__xInteger ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -276,7 +276,7 @@ f_GeographicMapCellPositionFactory__m_getInstance_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-32]
-    call f_jm_put_2__hUO ; jsig III>I
+    call f_jm_put_2__hUO__xInteger_Any ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

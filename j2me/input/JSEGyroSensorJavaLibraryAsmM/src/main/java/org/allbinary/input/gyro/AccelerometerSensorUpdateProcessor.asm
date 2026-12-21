@@ -199,7 +199,7 @@ f_AccelerometerSensorUpdateProcessor__m_process_0: ; jsig I>I
     push rax
     call f_NoCompleteMotionGestureInputEventListener__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_setCompleteMotionGestureInputEventListener_1__hU ; jsig II>I
+    call f_jm_setCompleteMotionGestureInputEventListener_1__hU__xNoCompleteMotionGestureInputEventListener ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

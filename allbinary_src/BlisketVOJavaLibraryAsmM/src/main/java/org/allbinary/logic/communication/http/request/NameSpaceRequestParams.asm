@@ -280,7 +280,7 @@ f_NameSpaceRequestParams__init_b_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_RequestParams__init_1 ; jsig II>I
+    call f_RequestParams__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -377,7 +377,7 @@ f_NameSpaceRequestParams__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_NameSpaceRequestParams__m_createPackageNode_3__pOSO: ; jsig IIII>I
+f_NameSpaceRequestParams__m_createPackageNode_3__pOSO__xDocument_String_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -496,7 +496,7 @@ f_NameSpaceRequestParams__m_createPackageNode_3__pOSO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-80]
     push qword [rbp-88]
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -510,7 +510,7 @@ f_NameSpaceRequestParams__m_createPackageNode_3__pOSO: ; jsig IIII>I
 .L9:
     push qword [rbp-32]
     push qword [rbp-96]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -546,7 +546,7 @@ f_NameSpaceRequestParams__m_createPackageNode_3__pOSO: ; jsig IIII>I
 ; jstr a885273c8732bd3ba5db 1 91
 ; jstr 1353f65fbc4402d8dce5 2 93 32
 ; jstr 31cd53af663afcaaf51c 22 99 114 101 97 116 101 80 97 99 107 97 103 101 77 117 108 116 105 78 111 100 101
-f_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO: ; jsig IIIII>I
+f_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO__xDocument_NameSpaceRequestParam_String_HashMap: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -739,7 +739,7 @@ f_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO: ; jsig IIIII>I
     push qword [rbp-8]
     push qword [rbp-56]
     push qword [rbp-64]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -756,7 +756,7 @@ f_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO: ; jsig IIIII>I
     call f_DomData__sget_INDEX ; jsig >I
     push rax
     push qword [rbp-48]
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -771,7 +771,7 @@ f_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO: ; jsig IIIII>I
 .L9:
     push qword [rbp-80]
     push qword [rbp-88]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -800,7 +800,7 @@ f_NameSpaceRequestParams__m_createPackageMultiNode_4__pOOSO: ; jsig IIIII>I
 ; jstr 3f2179c0e62520a487a4 11 103 101 116 82 111 111 116 78 111 100 101
 ; jstr 293679c7a9bab60e68da 25 10 85 115 105 110 103 32 69 120 105 115 116 105 110 103 32 82 111 111 116 32 78 111 100 101
 ; jstr 3f2179c0e62520a487a4 11 103 101 116 82 111 111 116 78 111 100 101
-f_NameSpaceRequestParams__m_getRootNode_3__pSOO: ; jsig IIII>I
+f_NameSpaceRequestParams__m_getRootNode_3__pSOO__xString_HashMap_Document: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -911,7 +911,7 @@ f_NameSpaceRequestParams__m_getRootNode_3__pSOO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_createPackageNode_3__hOSO ; jsig IIII>I
+    call f_jm_createPackageNode_3__hOSO__xDocument_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -926,7 +926,7 @@ f_NameSpaceRequestParams__m_getRootNode_3__pSOO: ; jsig IIII>I
 .L4:
     push qword [rbp-24]
     push qword [rbp-40]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -962,7 +962,7 @@ f_NameSpaceRequestParams__m_getRootNode_3__pSOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -1058,7 +1058,7 @@ f_NameSpaceRequestParams__m_getRootNode_3__pSOO: ; jsig IIII>I
 ; jstr 6ced7ea2456668a69918 23 65 100 100 105 110 103 32 97 32 110 101 119 32 80 114 111 112 101 114 116 121 58 32
 ; jstr f83ba479f0a70ee12b70 1 61
 ; jstr f4621a156f57be9e9c93 16 97 100 100 78 101 119 80 114 111 112 101 114 116 105 101 115
-f_NameSpaceRequestParams__m_addNewProperties_3__pOOO: ; jsig IIII>I
+f_NameSpaceRequestParams__m_addNewProperties_3__pOOO__xDocument_Node_HashMap: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -1224,7 +1224,7 @@ f_NameSpaceRequestParams__m_addNewProperties_3__pOOO: ; jsig IIII>I
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getNonNull_1__hO ; jsig II>I
+    call f_jm_getNonNull_1__hO__xString ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -1264,7 +1264,7 @@ f_NameSpaceRequestParams__m_addNewProperties_3__pOOO: ; jsig IIII>I
     test rax, rax
     jz .L11
     push qword [rbp-88]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -1507,7 +1507,7 @@ f_NameSpaceRequestParams__m_addNewProperties_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_ModDomHelper__s_createTextNode_3__hOSS ; jsig III>I
+    call f_ModDomHelper__s_createTextNode_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -1521,7 +1521,7 @@ f_NameSpaceRequestParams__m_addNewProperties_3__pOOO: ; jsig IIII>I
 .L22:
     push qword [rbp-16]
     push qword [rbp-104]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1559,7 +1559,7 @@ f_NameSpaceRequestParams__m_addNewProperties_3__pOOO: ; jsig IIII>I
 ; jstr 17fb06465d8a552b7f89 27 105 115 69 108 101 109 101 110 116 86 97 108 117 101 84 101 120 116 78 111 100 101 69 113 117 97 108
 ; jstr a6fad6b24ecb7c84d999 22 86 97 108 117 101 32 78 111 100 101 32 105 115 32 116 104 101 32 115 97 109 101
 ; jstr 17fb06465d8a552b7f89 27 105 115 69 108 101 109 101 110 116 86 97 108 117 101 84 101 120 116 78 111 100 101 69 113 117 97 108
-f_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO: ; jsig III>I
+f_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO__xHashMap_Node: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1680,7 +1680,7 @@ f_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO: ; jsig III>I
     test rax, rax
     jz .L4
     push qword [rbp-32]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
     mov rax, [g_jexc]
@@ -1768,7 +1768,7 @@ f_NameSpaceRequestParams__m_isElementValueTextNodeEqual_2__pOO: ; jsig III>I
 ; jstr 689fd34e8ef55782ac4f 26 10 67 111 109 112 97 114 105 110 103 32 80 114 111 112 101 114 116 105 101 115 32 111 102 58 32
 ; jstr b873ec085cfd8279e475 6 32 78 111 100 101 115
 ; jstr 77eb10c953bd847559e4 28 105 115 69 108 101 109 101 110 116 86 97 108 117 101 84 101 120 116 78 111 100 101 85 110 105 113 117 101
-f_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO: ; jsig III>I
+f_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO__xHashMap_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -1898,7 +1898,7 @@ f_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-48]
-    call f_jm_isElementValueTextNodeEqual_2__hOO ; jsig III>I
+    call f_jm_isElementValueTextNodeEqual_2__hOO__xHashMap_Node ; jsig III>I
     add rsp, 24
     test rax, rax
     setne al
@@ -1947,7 +1947,7 @@ f_NameSpaceRequestParams__m_isElementValueTextNodeUnique_2__pOO: ; jsig III>I
 ; jstr c5048b1ad8a38642771d 11 97 100 100 67 104 105 108 100 114 101 110
 ; jstr 11d4d331ed67544bdc66 45 10 68 117 112 108 105 99 97 116 101 32 78 111 100 101 32 70 111 117 110 100 58 32 77 111 118 105 110 103 32 116 111 32 110 101 120 116 32 99 104 105 108 100 32 94
 ; jstr 14da2139b83af5bea4de 10 97 100 100 67 104 105 108 100 114 101
-f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
+f_NameSpaceRequestParams__m_addChildren_3__pOOO__xDocument_Node_NameSpaceRequestParam: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
@@ -2193,7 +2193,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-80]
     push qword [rbp-88]
-    call f_jm_isElementValueTextNodeUnique_2__hOO ; jsig III>I
+    call f_jm_isElementValueTextNodeUnique_2__hOO__xHashMap_BasicArrayList ; jsig III>I
     add rsp, 24
     mov [rbp-96], rax
     mov rax, [g_jexc]
@@ -2255,7 +2255,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_jm_createPackageNode_3__hOSO ; jsig IIII>I
+    call f_jm_createPackageNode_3__hOSO__xDocument_String_HashMap ; jsig IIII>I
     add rsp, 32
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -2269,7 +2269,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
 .L17:
     push qword [rbp-32]
     push qword [rbp-104]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2342,7 +2342,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -2427,7 +2427,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-72]
     push qword [rbp-80]
-    call f_jm_createPackageMultiNode_4__hOOSO ; jsig IIIII>I
+    call f_jm_createPackageMultiNode_4__hOOSO__xDocument_NameSpaceRequestParam_String_HashMap ; jsig IIIII>I
     add rsp, 40
     mov [rbp-104], rax
     mov rax, [g_jexc]
@@ -2441,7 +2441,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
 .L26:
     push qword [rbp-32]
     push qword [rbp-104]
-    call f_jm_appendChild_1__hO ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2478,7 +2478,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -2563,7 +2563,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
     push qword [rbp-8]
     push qword [rbp-112]
     push qword [rbp-80]
-    call f_jm_addNewProperties_3__hOOO ; jsig IIII>I
+    call f_jm_addNewProperties_3__hOOO__xDocument_Node_HashMap ; jsig IIII>I
     add rsp, 32
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -2642,7 +2642,7 @@ f_NameSpaceRequestParams__m_addChildren_3__pOOO: ; jsig IIII>I
 ; jstr 860090f82a77129c56d2 15 78 97 109 101 83 112 97 99 101 32 107 101 121 58 32
 ; jstr 06241f176de8f9137b95 8 32 86 97 108 117 101 58 32
 ; jstr 6b701b104012e7b79f9c 12 97 100 100 78 97 109 101 83 112 97 99 101
-f_NameSpaceRequestParams__m_addNameSpace_3__pSSO: ; jsig IIII>I
+f_NameSpaceRequestParams__m_addNameSpace_3__pSSO__xString_String_Document: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 88
@@ -2828,7 +2828,7 @@ f_NameSpaceRequestParams__m_addNameSpace_3__pSSO: ; jsig IIII>I
     push qword [rbp-72]
     push qword [rbp-80]
     push qword [rbp-24]
-    call f_jm_getRootNode_3__hSOO ; jsig IIII>I
+    call f_jm_getRootNode_3__hSOO__xString_HashMap_Document ; jsig IIII>I
     add rsp, 32
     mov [rbp-88], rax
     mov rax, [g_jexc]
@@ -2862,7 +2862,7 @@ f_NameSpaceRequestParams__m_addNameSpace_3__pSSO: ; jsig IIII>I
     push qword [rbp-24]
     push qword [rbp-88]
     push qword [rbp-32]
-    call f_jm_addChildren_3__hOOO ; jsig IIII>I
+    call f_jm_addChildren_3__hOOO__xDocument_Node_NameSpaceRequestParam ; jsig IIII>I
     add rsp, 32
     jmp .ret
 .L12:
@@ -3082,7 +3082,10 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     jmp .L6
 .L11:
     push qword [rbp-72]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-80], rax
     mov rax, [g_jexc]
@@ -3255,7 +3258,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3278,7 +3281,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addNameSpace_3__hOOO ; jsig IIII>I
+    call f_jm_addNameSpace_3__hOOO__xString_String_Document ; jsig IIII>I
     add rsp, 32
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -3304,7 +3307,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     call f_jclass ; jsig I>I
     add rsp, 8
     push rax
-    push jcid_
+    push jcid_JArray
     call f_jisa ; jsig II>B
     add rsp, 16
     test rax, rax
@@ -3417,7 +3420,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3444,7 +3447,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_addNameSpace_3__hOOO ; jsig IIII>I
+    call f_jm_addNameSpace_3__hOOO__xString_String_Document ; jsig IIII>I
     add rsp, 32
     mov [rbp-8], rax
     mov rax, [g_jexc]
@@ -3528,7 +3531,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO ; jsig I>I
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -3557,7 +3560,7 @@ f_NameSpaceRequestParams__m_toHashMap_0: ; jsig I>I
     call f_NameSpaceRequestParamData__sget_DOCUMENT ; jsig >I
     push rax
     push qword [rbp-8]
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSO__xString_Document ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

@@ -103,7 +103,7 @@ f_TiledLayerFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_TiledLayerFactory__m_getInstance_1__pO: ; jsig II>I
+f_TiledLayerFactory__m_getInstance_1__pO__xRaceTrackData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -157,7 +157,7 @@ f_TiledLayerFactory__m_getInstance_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_TiledLayerFactory__m_getMiniInstance_1__pO: ; jsig II>I
+f_TiledLayerFactory__m_getMiniInstance_1__pO__xRaceTrackData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

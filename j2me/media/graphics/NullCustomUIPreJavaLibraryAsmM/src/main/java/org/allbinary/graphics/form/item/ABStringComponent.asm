@@ -164,7 +164,7 @@ f_ABStringComponent__m_getForegroundBasicColor_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ABStringComponent__m_setForegroundBasicColor_1__pO: ; jsig II>I
+f_ABStringComponent__m_setForegroundBasicColor_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -163,10 +163,10 @@ f_GenericInputAutomationWorker__init_4: ; jsig IIIII>I
 .L1:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_GenericProfileCaptureWorkerFactory__s_getInstance_1__hO ; jsig I>I
+    call f_GenericProfileCaptureWorkerFactory__s_getInstance_1__hO__xGenericProfile ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setCaptureWorker_1__hU ; jsig II>I
+    call f_jm_setCaptureWorker_1__hU__xCaptureWorkerInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -180,7 +180,7 @@ f_GenericInputAutomationWorker__init_4: ; jsig IIIII>I
 .L2:
     push qword [rbp+48]
     push qword [rbp-8]
-    call f_jm_setInputAutomationActionInterface_1__hO ; jsig II>I
+    call f_jm_setInputAutomationActionInterface_1__hO__xInputAutomationActionInterface ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -197,7 +197,7 @@ f_GenericInputAutomationWorker__init_4: ; jsig IIIII>I
     call f_ImageComparisonWorker__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setImageComparisonWorker_1__hO ; jsig II>I
+    call f_jm_setImageComparisonWorker_1__hO__xImageComparisonWorker ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -214,7 +214,7 @@ f_GenericInputAutomationWorker__init_4: ; jsig IIIII>I
     call f_MotionRectanglesWorker__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setMotionRectanglesWorker_1__hO ; jsig II>I
+    call f_jm_setMotionRectanglesWorker_1__hO__xMotionRectanglesWorker ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -228,7 +228,7 @@ f_GenericInputAutomationWorker__init_4: ; jsig IIIII>I
 .L5:
     push qword [rbp+48]
     push qword [rbp-16]
-    call f_jm_setGenericProfile_1__hO ; jsig II>I
+    call f_jm_setGenericProfile_1__hO__xGenericProfile ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -604,7 +604,7 @@ f_GenericInputAutomationWorker__m_processDataWorkerResults_0: ; jsig I>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setFrame_1__hO ; jsig II>I
+    call f_jm_setFrame_1__hO__xLong ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1042,7 +1042,7 @@ f_GenericInputAutomationWorker__m_getGenericProfile_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericInputAutomationWorker__m_setGenericProfile_1__pO: ; jsig II>I
+f_GenericInputAutomationWorker__m_setGenericProfile_1__pO__xGenericProfile: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1073,7 +1073,7 @@ f_GenericInputAutomationWorker__m_getFrame_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GenericInputAutomationWorker__m_setFrame_1__pO: ; jsig II>I
+f_GenericInputAutomationWorker__m_setFrame_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

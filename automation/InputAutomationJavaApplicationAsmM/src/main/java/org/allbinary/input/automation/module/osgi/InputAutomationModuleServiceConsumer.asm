@@ -48,7 +48,6 @@ f_InputAutomationModuleServiceConsumer__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-; jstr 19a3e0313bafdc4fca28 37 73 110 112 117 116 65 117 116 111 109 97 116 105 111 110 77 111 100 117 108 101 83 101 114 118 105 99 101 73 110 116 101 114 102 97 99 101
 f_InputAutomationModuleServiceConsumer__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
@@ -56,9 +55,8 @@ f_InputAutomationModuleServiceConsumer__init_1: ; jsig II>I
     mov rax, [rbp+16]
     mov [rbp-8], rax
     push qword [rbp+24]
-    call f_jlit_19a3e0313bafdc4fca28 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push jcid_InputAutomationModuleServiceInterface
+    call f_jr_classObject ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I

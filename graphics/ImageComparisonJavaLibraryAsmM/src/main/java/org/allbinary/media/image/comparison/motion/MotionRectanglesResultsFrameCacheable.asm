@@ -79,7 +79,7 @@ f_MotionRectanglesResultsFrameCacheable__init_2: ; jsig III>I
     add rsp, 16
     push qword [rbp+32]
     push qword [rbp-8]
-    call f_jm_setMotionRectangles_1__hO ; jsig II>I
+    call f_jm_setMotionRectangles_1__hO__xMotionRectangles ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -158,7 +158,7 @@ f_MotionRectanglesResultsFrameCacheable__m_getMotionRectangles_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO: ; jsig II>I
+f_MotionRectanglesResultsFrameCacheable__m_setMotionRectangles_1__pO__xMotionRectangles: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -194,7 +194,10 @@ f_MotionRectanglesResultsFrameCacheable__m_toString_0: ; jsig I>I
 .L0:
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_jr_classNameOf ; jsig I>I
+    call f_Object__m_getClass_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_append_1__hS ; jsig II>I

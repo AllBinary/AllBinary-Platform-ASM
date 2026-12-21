@@ -137,7 +137,7 @@ f_LogoImageFileUtil__new_2: ; jsig II>I
     ret
 ; jstr 0ff2c2928b05618e75a6 24 73 109 97 103 101 32 70 105 108 101 32 78 97 109 101 32 87 97 115 32 78 117 108 108
 ; jstr d0259dc23d1b881f5dc1 46 85 110 97 98 108 101 32 116 111 32 115 97 118 101 32 102 105 108 101 32 116 111 32 110 111 110 32 99 114 101 97 116 97 98 108 101 32 100 105 114 101 99 116 111 114 121
-f_LogoImageFileUtil__m_saveFiles_1__pO: ; jsig II>I
+f_LogoImageFileUtil__m_saveFiles_1__pO__xFileItem: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -265,7 +265,7 @@ f_LogoImageFileUtil__m_saveFiles_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_write_2__hOO ; jsig III>I
+    call f_jm_write_2__hOO__xByteArrayInputStream_AbFile ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

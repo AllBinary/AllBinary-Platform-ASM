@@ -157,7 +157,7 @@ f_AbTransformer__m_getTransformInfoInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbTransformer__m_setInputStream_1__pO: ; jsig II>I
+f_AbTransformer__m_setInputStream_1__pO__xInputStream: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -174,7 +174,7 @@ f_AbTransformer__m_setInputStream_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_AbTransformer__m_setURIResolver_1__pO: ; jsig II>I
+f_AbTransformer__m_setURIResolver_1__pO__xURIResolver: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -245,7 +245,7 @@ f_AbTransformer__m_getStreamSource_0: ; jsig I>I
 f_AbTransformer__m_translate_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -425,6 +425,17 @@ f_AbTransformer__m_translate_1__pS: ; jsig II>I
     push qword [rbp-16]
     call f_jm_process_1__hS ; jsig II>I
     add rsp, 16
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L0
+.L10:
+    mov rax, [rbp-32]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -435,15 +446,15 @@ f_AbTransformer__m_translate_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L10:
+.L11:
     test rax, rax
-    jz .L11
+    jz .L12
     mov rax, [g_jexc]
-    mov [rbp-32], rax
+    mov [rbp-40], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -458,7 +469,7 @@ f_AbTransformer__m_translate_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L12
+    jz .L13
     push qword [rbp+24]
     call f_AbTransformer__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -476,23 +487,9 @@ f_AbTransformer__m_translate_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    push qword [rbp-32]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -503,7 +500,10 @@ f_AbTransformer__m_translate_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L14:
-.L11:
+.L13:
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -514,6 +514,17 @@ f_AbTransformer__m_translate_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L15:
+.L12:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
     mov rax, 0
     jmp .ret
     xor eax, eax

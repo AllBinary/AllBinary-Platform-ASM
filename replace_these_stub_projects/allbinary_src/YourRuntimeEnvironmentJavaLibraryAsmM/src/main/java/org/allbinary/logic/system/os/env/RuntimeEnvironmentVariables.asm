@@ -178,7 +178,7 @@ f_RuntimeEnvironmentVariables__m_getVariable_1__pS: ; jsig II>I
 f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 120
+    sub rsp, 128
 .L1:
     mov rax, 0
     mov [rbp-8], rax
@@ -478,6 +478,17 @@ f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
     jmp .L0
 .L24:
     mov rax, [rbp-16]
+    mov [rbp-120], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L25
+    jmp .L0
+.L25:
+    mov rax, [rbp-120]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -488,15 +499,15 @@ f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L25
+    jz .L26
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L25:
+.L26:
     test rax, rax
-    jz .L26
+    jz .L27
     mov rax, [g_jexc]
-    mov [rbp-120], rax
+    mov [rbp-128], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -511,7 +522,7 @@ f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L27
+    jz .L28
     push qword [rbp+16]
     call f_RuntimeEnvironmentVariables__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -529,23 +540,9 @@ f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-120]
+    push qword [rbp-128]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    mov rax, 0
-    jmp .ret
-.L28:
-.L27:
-    mov rax, 0
-    jmp .ret
-.L26:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -556,6 +553,20 @@ f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L29:
+.L28:
+    mov rax, 0
+    jmp .ret
+.L27:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L30
+    mov rax, 0
+    jmp .ret
+.L30:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -568,7 +579,7 @@ f_RuntimeEnvironmentVariables__m_get_0: ; jsig I>I
 f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     call f_jlit_fd9cb4aee1540859e08b ; jsig >I
     push rax
@@ -577,6 +588,17 @@ f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
     push rax
     call f_System__s_getProperty_1__hS ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -587,15 +609,15 @@ f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -610,7 +632,7 @@ f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push qword [rbp+16]
     call f_RuntimeEnvironmentVariables__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -628,23 +650,9 @@ f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-.L4:
-    mov rax, 0
-    jmp .ret
-.L3:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -655,6 +663,20 @@ f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L6:
+.L5:
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -667,7 +689,7 @@ f_RuntimeEnvironmentVariables__m_getTempDir_0: ; jsig I>I
 f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     call f_jlit_3649a23ff2118decfc80 ; jsig >I
     push rax
@@ -676,6 +698,17 @@ f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
     push rax
     call f_System__s_getProperty_1__hS ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -686,15 +719,15 @@ f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -709,7 +742,7 @@ f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push qword [rbp+16]
     call f_RuntimeEnvironmentVariables__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -727,23 +760,9 @@ f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-.L4:
-    mov rax, 0
-    jmp .ret
-.L3:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -754,6 +773,20 @@ f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L6:
+.L5:
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -766,7 +799,7 @@ f_RuntimeEnvironmentVariables__m_getLibraryPath_0: ; jsig I>I
 f_RuntimeEnvironmentVariables__m_getClassPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     call f_jlit_f71604d53cf336af6717 ; jsig >I
     push rax
@@ -775,6 +808,17 @@ f_RuntimeEnvironmentVariables__m_getClassPath_0: ; jsig I>I
     push rax
     call f_System__s_getProperty_1__hS ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -785,15 +829,15 @@ f_RuntimeEnvironmentVariables__m_getClassPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -808,7 +852,7 @@ f_RuntimeEnvironmentVariables__m_getClassPath_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push qword [rbp+16]
     call f_RuntimeEnvironmentVariables__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -826,23 +870,9 @@ f_RuntimeEnvironmentVariables__m_getClassPath_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-.L4:
-    mov rax, 0
-    jmp .ret
-.L3:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -853,6 +883,20 @@ f_RuntimeEnvironmentVariables__m_getClassPath_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L6:
+.L5:
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -999,7 +1043,7 @@ f_RuntimeEnvironmentVariables__m_updateLibraryPath_1__pS: ; jsig II>I
 f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     call f_jlit_923f9a8f5ca31c75111b ; jsig >I
     push rax
@@ -1008,6 +1052,17 @@ f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
     push rax
     call f_System__s_getProperty_1__hS ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1018,15 +1073,15 @@ f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1041,7 +1096,7 @@ f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push qword [rbp+16]
     call f_RuntimeEnvironmentVariables__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1059,23 +1114,9 @@ f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-.L4:
-    mov rax, 0
-    jmp .ret
-.L3:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1086,6 +1127,20 @@ f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L6:
+.L5:
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1098,7 +1153,7 @@ f_RuntimeEnvironmentVariables__m_getUserHome_0: ; jsig I>I
 f_RuntimeEnvironmentVariables__m_getUserDir_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
 .L1:
     call f_jlit_ddcc83a3418ef2074309 ; jsig >I
     push rax
@@ -1107,6 +1162,17 @@ f_RuntimeEnvironmentVariables__m_getUserDir_0: ; jsig I>I
     push rax
     call f_System__s_getProperty_1__hS ; jsig I>I
     add rsp, 8
+    mov [rbp-8], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L2
+    jmp .L0
+.L2:
+    mov rax, [rbp-8]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1117,15 +1183,15 @@ f_RuntimeEnvironmentVariables__m_getUserDir_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L2
+    jz .L3
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L2:
+.L3:
     test rax, rax
-    jz .L3
+    jz .L4
     mov rax, [g_jexc]
-    mov [rbp-8], rax
+    mov [rbp-16], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1140,7 +1206,7 @@ f_RuntimeEnvironmentVariables__m_getUserDir_0: ; jsig I>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L4
+    jz .L5
     push qword [rbp+16]
     call f_RuntimeEnvironmentVariables__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1158,23 +1224,9 @@ f_RuntimeEnvironmentVariables__m_getUserDir_0: ; jsig I>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-.L4:
-    mov rax, 0
-    jmp .ret
-.L3:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1185,6 +1237,20 @@ f_RuntimeEnvironmentVariables__m_getUserDir_0: ; jsig I>I
     mov rax, 0
     jmp .ret
 .L6:
+.L5:
+    mov rax, 0
+    jmp .ret
+.L4:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L7
+    mov rax, 0
+    jmp .ret
+.L7:
     mov rax, 0
     jmp .ret
     xor eax, eax

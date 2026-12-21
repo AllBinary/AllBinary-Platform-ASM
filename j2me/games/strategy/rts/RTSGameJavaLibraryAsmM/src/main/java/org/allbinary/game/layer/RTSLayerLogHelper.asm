@@ -142,7 +142,7 @@ f_RTSLayerLogHelper__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: ; jsig III>I
+f_RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO__xPathFindingLayerInterface_BasicArrayList: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -157,7 +157,7 @@ f_RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_trackTo_5__pOOIIS: ; jsig IIIIII>I
+f_RTSLayerLogHelper__m_trackTo_5__pOOIIS__xPathFindingLayerInterface_GeographicMapCellPosition_int_int_String: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -178,7 +178,7 @@ f_RTSLayerLogHelper__m_trackTo_5__pOOIIS: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI: ; jsig IIIIIIIII>I
+f_RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI__xPathFindingLayerInterface_int_int_AngleInfo_int_NamedAngle_boolean_int: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -205,7 +205,7 @@ f_RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_doneMoving_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_doneMoving_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -218,7 +218,7 @@ f_RTSLayerLogHelper__m_doneMoving_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_closeEnough_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_closeEnough_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -231,7 +231,7 @@ f_RTSLayerLogHelper__m_closeEnough_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_movingLeft_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_movingLeft_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -244,7 +244,7 @@ f_RTSLayerLogHelper__m_movingLeft_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_movingRight_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_movingRight_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -257,7 +257,7 @@ f_RTSLayerLogHelper__m_movingRight_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_movingUp_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_movingUp_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -270,7 +270,7 @@ f_RTSLayerLogHelper__m_movingUp_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_movingDown_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_movingDown_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -283,7 +283,7 @@ f_RTSLayerLogHelper__m_movingDown_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_currentMoveEnded_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_currentMoveEnded_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -296,7 +296,7 @@ f_RTSLayerLogHelper__m_currentMoveEnded_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_evade_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_evade_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -309,7 +309,7 @@ f_RTSLayerLogHelper__m_evade_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_rotateLeft_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_rotateLeft_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -322,7 +322,7 @@ f_RTSLayerLogHelper__m_rotateLeft_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_rotateRight_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_rotateRight_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -335,7 +335,7 @@ f_RTSLayerLogHelper__m_rotateRight_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_handle_2__pOO: ; jsig III>I
+f_RTSLayerLogHelper__m_handle_2__pOO__xPathFindingLayerInterface_NamedAngle: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -350,7 +350,7 @@ f_RTSLayerLogHelper__m_handle_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_noRotation_1__pO: ; jsig II>I
+f_RTSLayerLogHelper__m_noRotation_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -363,7 +363,7 @@ f_RTSLayerLogHelper__m_noRotation_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RTSLayerLogHelper__m_notOnPath_4__pOOOO: ; jsig IIIII>I
+f_RTSLayerLogHelper__m_notOnPath_4__pOOOO__xPathFindingLayerInterface_GeographicMapCellHistory_GeographicMapCellPosition_BasicArrayList: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

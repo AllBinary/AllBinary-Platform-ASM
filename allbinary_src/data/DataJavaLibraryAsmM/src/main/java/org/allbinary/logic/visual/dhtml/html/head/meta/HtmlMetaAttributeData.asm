@@ -120,7 +120,7 @@ f_HtmlMetaAttributeData__new_2: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_HtmlMetaAttributeData__m_equals_1__pO: ; jsig II>I
+f_HtmlMetaAttributeData__m_equals_1__pO__xHtmlMetaAttributeData: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

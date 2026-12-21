@@ -222,7 +222,7 @@ f_RaceTrackDropCellPositionGenerator__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO: ; jsig II>I
+f_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO__xGeographicMapCellPosition: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -296,7 +296,7 @@ f_RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
+f_RaceTrackDropCellPositionGenerator__m_update_2__pOO__xAllBinaryGameLayerManager_BasicGeographicMap: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 104
@@ -621,7 +621,7 @@ f_RaceTrackDropCellPositionGenerator__m_update_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackDropCellPositionGenerator__m_processTick_1__pO: ; jsig II>I
+f_RaceTrackDropCellPositionGenerator__m_processTick_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -687,7 +687,7 @@ f_RaceTrackDropCellPositionGenerator__m_processTick_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_RaceTrackDropCellPositionGenerator__m_drop_2__pOI: ; jsig III>I
+f_RaceTrackDropCellPositionGenerator__m_drop_2__pOI__xAllBinaryLayerManager_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

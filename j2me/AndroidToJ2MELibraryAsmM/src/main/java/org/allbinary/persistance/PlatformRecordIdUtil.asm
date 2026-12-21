@@ -162,7 +162,7 @@ f_PlatformRecordIdUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformRecordIdUtil__m_getRecordId_2__pOS: ; jsig III>I
+f_PlatformRecordIdUtil__m_getRecordId_2__pOS__xAbeClientInformationInterface_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

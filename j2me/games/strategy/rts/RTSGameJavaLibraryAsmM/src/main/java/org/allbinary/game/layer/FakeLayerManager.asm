@@ -163,7 +163,7 @@ f_FakeLayerManager__m_getGeographicMapInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_FakeLayerManager__m_setGeographicMapInterface_1__pA: ; jsig II>I
+f_FakeLayerManager__m_setGeographicMapInterface_1__pA__xBasicGeographicMapA: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -246,7 +246,7 @@ f_SelectionTool__new_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_setColor_1__pO: ; jsig II>I
+f_SelectionTool__m_setColor_1__pO__xColor: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -283,7 +283,7 @@ f_SelectionTool__m_getPointsInterface_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_setPointsInterface_1__pO: ; jsig II>I
+f_SelectionTool__m_setPointsInterface_1__pO__xPoints: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -342,7 +342,7 @@ f_SelectionTool__m_activate_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_setFulcrumPoint_1__pO: ; jsig II>I
+f_SelectionTool__m_setFulcrumPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -939,7 +939,7 @@ f_SelectionTool__m_getYRect_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_paint_5__pOOOII: ; jsig IIIIII>I
+f_SelectionTool__m_paint_5__pOOOII__xGraphics_Double_IntegerDimension_int_int: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 72
@@ -1088,7 +1088,7 @@ f_SelectionTool__m_paint_5__pOOOII: ; jsig IIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_toDom_1__pO: ; jsig II>I
+f_SelectionTool__m_toDom_1__pO__xCanvasDom: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1115,7 +1115,7 @@ f_SelectionTool__m_removePoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_addPoint_1__pO: ; jsig II>I
+f_SelectionTool__m_addPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1153,7 +1153,7 @@ f_SelectionTool__s_getStaticName_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mouseClicked_3__pOII: ; jsig IIII>I
+f_SelectionTool__m_mouseClicked_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1170,7 +1170,7 @@ f_SelectionTool__m_mouseClicked_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mouseMoved_3__pOII: ; jsig IIII>I
+f_SelectionTool__m_mouseMoved_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1187,7 +1187,7 @@ f_SelectionTool__m_mouseMoved_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mouseEntered_1__pO: ; jsig II>I
+f_SelectionTool__m_mouseEntered_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1200,7 +1200,7 @@ f_SelectionTool__m_mouseEntered_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mouseExited_1__pO: ; jsig II>I
+f_SelectionTool__m_mouseExited_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1213,7 +1213,7 @@ f_SelectionTool__m_mouseExited_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mousePressed_3__pOII: ; jsig IIII>I
+f_SelectionTool__m_mousePressed_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1292,7 +1292,7 @@ f_SelectionTool__m_mousePressed_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mouseReleased_3__pOII: ; jsig IIII>I
+f_SelectionTool__m_mouseReleased_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1381,7 +1381,7 @@ f_SelectionTool__m_mouseReleased_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_mouseDragged_3__pOII: ; jsig IIII>I
+f_SelectionTool__m_mouseDragged_3__pOII__xMouseEvent_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1424,7 +1424,7 @@ f_SelectionTool__m_mouseDragged_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_keyPressed_1__pO: ; jsig II>I
+f_SelectionTool__m_keyPressed_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1459,7 +1459,7 @@ f_SelectionTool__m_keyPressed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_keyReleased_1__pO: ; jsig II>I
+f_SelectionTool__m_keyReleased_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1494,7 +1494,7 @@ f_SelectionTool__m_keyReleased_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_SelectionTool__m_keyTyped_1__pO: ; jsig II>I
+f_SelectionTool__m_keyTyped_1__pO__xAwtKeyEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

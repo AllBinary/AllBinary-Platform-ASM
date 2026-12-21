@@ -204,7 +204,7 @@ f_KeySpecFactory__new_0: ; jsig >I
 f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 56
     mov rax, [rbp+24]
     mov [rbp-8], rax
     mov rax, [rbp+16]
@@ -241,8 +241,19 @@ f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     push qword [rbp-16]
     call f_DESKeySpec__new_1 ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L4
+    jmp .L0
+.L4:
+    mov rax, [rbp-32]
     jmp .ret
-    jmp .L4
+    jmp .L5
 .L3:
     push qword [rbp-24]
     push qword [rbp-8]
@@ -260,17 +271,11 @@ f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp-16]
     call f_DESedeKeySpec__new_1 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    jmp .L6
-.L5:
-    call f_RuntimeException__new_0 ; jsig >I
-    push rax
-    call f_jthrow ; jsig I>I
-    add rsp, 8
+    mov [rbp-40], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -280,8 +285,25 @@ f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     jz .L7
     jmp .L0
 .L7:
+    mov rax, [rbp-40]
+    jmp .ret
+    jmp .L8
 .L6:
-.L4:
+    call f_RuntimeException__new_0 ; jsig >I
+    push rax
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    jmp .L0
+.L9:
+.L8:
+.L5:
     jmp .L0
     jmp .L1
 .L0:
@@ -291,54 +313,18 @@ f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L8
+    jz .L10
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L8:
-    test rax, rax
-    jz .L9
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
 .L10:
-    push qword [rbp-40]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    push qword [rbp-40]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    call f_RuntimeException__new_0 ; jsig >I
-    push rax
-    call f_jthrow ; jsig I>I
-    add rsp, 8
+    mov rax, [g_jexc]
+    mov [rbp-48], rax
+    mov qword [g_jexc], 0
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -349,7 +335,18 @@ f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L12:
-.L9:
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    push qword [rbp-56]
+    call f_jgetf_GET_INSTANCE ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    add rsp, 32
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -360,6 +357,31 @@ f_KeySpecFactory__m_getInstance_2__pSA__xString_byteA: ; jsig III>I
     mov rax, 0
     jmp .ret
 .L13:
+    call f_RuntimeException__new_0 ; jsig >I
+    push rax
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L14
+    mov rax, 0
+    jmp .ret
+.L14:
+.L11:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L15
+    mov rax, 0
+    jmp .ret
+.L15:
     mov rax, 0
     jmp .ret
     xor eax, eax

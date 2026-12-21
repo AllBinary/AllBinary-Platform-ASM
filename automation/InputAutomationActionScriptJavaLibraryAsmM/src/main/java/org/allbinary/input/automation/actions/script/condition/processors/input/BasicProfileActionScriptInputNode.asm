@@ -183,7 +183,7 @@ f_BasicProfileActionScriptInputNode__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_BasicProfileActionScriptInputNode__m_toXmlNode_1__pO: ; jsig II>I
+f_BasicProfileActionScriptInputNode__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16

@@ -320,7 +320,7 @@ f_Initializer__init_1: ; jsig II>I
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hOO ; jsig III>I
+    call f_jm_put_2__hOO__xString_String ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -451,7 +451,7 @@ f_Initializer__init_1: ; jsig II>I
 .L18:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -525,7 +525,7 @@ f_Initializer__init_b_1: ; jsig II>I
     add rsp, 8
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -577,7 +577,7 @@ f_Initializer__new_b_1: ; jsig I>I
     ret
 ; jstr fef0113f41cd4c96c48d 23 85 110 97 98 108 101 32 116 111 32 103 101 116 32 102 111 114 109 32 100 97 116 97
 ; jstr 631308d52060724bc3dd 13 103 101 116 70 111 114 109 68 97 116 97 40 41
-f_Initializer__m_getFormData_1__pO: ; jsig II>I
+f_Initializer__m_getFormData_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1363,7 +1363,7 @@ f_Initializer__m_getFormData_1__pO: ; jsig II>I
 f_Initializer__m_isJdbcDriverValid_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 32
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -1383,6 +1383,17 @@ f_Initializer__m_isJdbcDriverValid_1__pS: ; jsig II>I
     jmp .L0
 .L2:
     mov rax, 1
+    mov [rbp-16], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L3
+    jmp .L0
+.L3:
+    mov rax, [rbp-16]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1393,15 +1404,15 @@ f_Initializer__m_isJdbcDriverValid_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L3
+    jz .L4
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L3:
+.L4:
     test rax, rax
-    jz .L4
+    jz .L5
     mov rax, [g_jexc]
-    mov [rbp-16], rax
+    mov [rbp-24], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1416,35 +1427,9 @@ f_Initializer__m_isJdbcDriverValid_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L5
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp+24]
-    call f_Initializer__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    push qword [rbp-24]
-    call f_jgetf_IS_VALID ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1455,10 +1440,22 @@ f_Initializer__m_isJdbcDriverValid_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L7:
-.L5:
-    mov rax, 0
-    jmp .ret
-.L4:
+    push qword [rbp+24]
+    call f_Initializer__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jgetf_EXCEPTION ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp-32]
+    call f_jgetf_IS_VALID ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
@@ -1469,6 +1466,20 @@ f_Initializer__m_isJdbcDriverValid_1__pS: ; jsig II>I
     mov rax, 0
     jmp .ret
 .L8:
+.L6:
+    mov rax, 0
+    jmp .ret
+.L5:
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L9
+    mov rax, 0
+    jmp .ret
+.L9:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -2270,10 +2281,7 @@ f_Initializer__m_getInvalidInfo_0: ; jsig I>I
     call f_jm_getJdbcDriverValidationInfo_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2533,10 +2541,7 @@ f_Initializer__m_getInvalidInfo_0: ; jsig I>I
     call f_jm_getJdbcDriverValidationInfo_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -2784,10 +2789,7 @@ f_Initializer__m_getInvalidInfo_0: ; jsig I>I
     call f_jm_getJdbcDriverValidationInfo_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3035,10 +3037,7 @@ f_Initializer__m_getInvalidInfo_0: ; jsig I>I
     call f_jm_getJdbcDriverValidationInfo_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3286,10 +3285,7 @@ f_Initializer__m_getInvalidInfo_0: ; jsig I>I
     call f_jm_getJdbcDriverValidationInfo_1__hS ; jsig II>I
     add rsp, 16
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -3525,10 +3521,7 @@ f_Initializer__m_getInvalidInfo_0: ; jsig I>I
     call f_Initializer__u_getJdbcDriverSolutionInfo_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1 ; jsig II>I
+    call f_jm_append_1__hO ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

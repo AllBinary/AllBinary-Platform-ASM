@@ -665,7 +665,7 @@ f_ProfileActionScriptItem__m_init_0: ; jsig I>I
     push qword [rbp+16]
     call f_JPopupMenu__new_0 ; jsig >I
     push rax
-    call f_jm_setJPopupMenu_1__hO ; jsig II>I
+    call f_jm_setJPopupMenu_1__hO__xJPopupMenu ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -744,7 +744,7 @@ f_ProfileActionScriptItem__m_init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-8]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJMenuItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -761,7 +761,7 @@ f_ProfileActionScriptItem__m_init_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hO__xJMenuItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -780,7 +780,7 @@ f_ProfileActionScriptItem__m_init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProfileActionScriptItem__m_process_1__pO: ; jsig II>I
+f_ProfileActionScriptItem__m_process_1__pO__xLong: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -845,7 +845,7 @@ f_ProfileActionScriptItem__m_showDialog_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProfileActionScriptItem__m_actionPerformed_1__pO: ; jsig II>I
+f_ProfileActionScriptItem__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -889,7 +889,7 @@ f_ProfileActionScriptItem__m_actionPerformed_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_ProfileActionScriptItem__m_setJPopupMenu_1__pO: ; jsig II>I
+f_ProfileActionScriptItem__m_setJPopupMenu_1__pO__xJPopupMenu: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

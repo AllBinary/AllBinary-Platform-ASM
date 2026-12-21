@@ -266,7 +266,7 @@ f_HideVirtualKeyboardRunnable__m_run_0: ; jsig I>I
     push qword [rbp-16]
     push qword [rbp-40]
     push 0
-    call f_jm_hideSoftInputFromWindow_2__hOI ; jsig III>I
+    call f_jm_hideSoftInputFromWindow_2__hOI__xIBinder_int ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

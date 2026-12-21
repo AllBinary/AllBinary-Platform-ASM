@@ -162,7 +162,7 @@ f_OrderProcessorUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderProcessorUtil__m_process_2__pSO: ; jsig III>I
+f_OrderProcessorUtil__m_process_2__pSO__xString_Order: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 32

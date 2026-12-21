@@ -103,7 +103,7 @@ f_HealthBarFactory__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_HealthBarFactory__m_getInstance_4__pOOII: ; jsig IIIII>I
+f_HealthBarFactory__m_getInstance_4__pOOII__xAllBinaryLayer_Health_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -157,7 +157,7 @@ f_HealthBarFactory__m_getInstance_4__pOOII: ; jsig IIIII>I
     push qword [rbp-48]
     push qword [rbp-8]
     push qword [rbp-24]
-    call f_jm_getInstanceByLocation_2__hOI ; jsig III>I
+    call f_jm_getInstanceByLocation_2__hOI__xAllBinaryLayer_int ; jsig III>I
     add rsp, 24
     push rax
     push qword [rbp-32]

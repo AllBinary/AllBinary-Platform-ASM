@@ -237,7 +237,7 @@ f_TitleView__init_1: ; jsig II>I
 .L2:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO ; jsig I>I
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
     push rax
     call f_TitleView__uset_title ; jsig II>I
@@ -437,7 +437,7 @@ f_TitleView__init_b_1: ; jsig II>I
 .L1:
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_jm_getFormData_1__hO ; jsig II>I
+    call f_jm_getFormData_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -501,7 +501,7 @@ f_TitleView__m_getTitle_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TitleView__m_getFormData_1__pO: ; jsig II>I
+f_TitleView__m_getFormData_1__pO__xHashMap: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -607,7 +607,7 @@ f_TitleView__m_toHashMap_0: ; jsig I>I
     ret
 ; jstr ae1de9a7781dfb491eeb 19 84 105 116 108 101 86 105 101 119 32 72 97 115 104 77 97 112 58 32
 ; jstr dd783253a05324a0d09e 11 116 111 88 109 108 78 111 100 101 40 41
-f_TitleView__m_toXmlNode_1__pO: ; jsig II>I
+f_TitleView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -683,7 +683,7 @@ f_TitleView__m_toXmlNode_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSO ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSO__xDocument_String_HashMap ; jsig III>I
     add rsp, 24
     jmp .ret
     mov rax, 0

@@ -121,7 +121,7 @@ f_TransformInfoDomNodeView__init_1: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_TransformInfoDomNode__init_1 ; jsig II>I
+    call f_TransformInfoDomNode__init_b_1 ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -185,7 +185,7 @@ f_TransformInfoDomNodeView__init_b_2: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp-8]
     push qword [rbp-16]
-    call f_TransformInfoDomNode__init_2 ; jsig III>I
+    call f_TransformInfoDomNode__init_b_2 ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -248,7 +248,7 @@ f_TransformInfoDomNodeView__init_b_1: ; jsig II>I
     push qword [rbp+24]
     push qword [rbp-8]
     push 0
-    call f_TransformInfoDomNode__init_2 ; jsig III>I
+    call f_TransformInfoDomNode__init_b_2 ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -301,7 +301,7 @@ f_TransformInfoDomNodeView__new_b_1: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TransformInfoDomNodeView__m_toXmlNode_1__pO: ; jsig II>I
+f_TransformInfoDomNodeView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -391,7 +391,7 @@ f_TransformInfoDomNodeView__m_toXmlNode_1__pO: ; jsig II>I
 .L4:
     push qword [rbp-40]
     push qword [rbp-32]
-    call f_jm_setNamedItem_1__hO ; jsig II>I
+    call f_jm_setNamedItem_1__hO__xAttr ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -452,7 +452,7 @@ f_TransformInfoDomNodeView__m_toXmlNode_1__pO: ; jsig II>I
 .L8:
     push qword [rbp-40]
     push qword [rbp-48]
-    call f_jm_setNamedItem_1__hO ; jsig II>I
+    call f_jm_setNamedItem_1__hO__xAttr ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

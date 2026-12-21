@@ -145,7 +145,7 @@ f_StoreFrontOrdersHistoryStatistics__init_1: ; jsig II>I
 .L5:
     push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_getStoreOrders_1__hO ; jsig II>I
+    call f_jm_getStoreOrders_1__hO__xStoreFrontInterface ; jsig II>I
     add rsp, 16
     mov [rbp-24], rax
     mov rax, [g_jexc]
@@ -234,7 +234,7 @@ f_StoreFrontOrdersHistoryStatistics__init_1: ; jsig II>I
     call f_jm_getSubTotal_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMoney ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -253,7 +253,7 @@ f_StoreFrontOrdersHistoryStatistics__init_1: ; jsig II>I
     call f_jm_getShippingCost_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMoney ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -272,7 +272,7 @@ f_StoreFrontOrdersHistoryStatistics__init_1: ; jsig II>I
     call f_jm_getTaxes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMoney ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -291,7 +291,7 @@ f_StoreFrontOrdersHistoryStatistics__init_1: ; jsig II>I
     call f_jm_getTotal_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xMoney ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

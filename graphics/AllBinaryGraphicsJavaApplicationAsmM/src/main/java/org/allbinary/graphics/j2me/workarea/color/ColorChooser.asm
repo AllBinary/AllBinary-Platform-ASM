@@ -139,7 +139,7 @@ f_ColorChooser__m_initComponents_0: ; jsig I>I
     push qword [rbp+16]
     call f_BorderLayout__new_0 ; jsig >I
     push rax
-    call f_ColorChooser__u_setLayout_1__hO ; jsig II>I
+    call f_ColorChooser__u_setLayout_1__hO__xBorderLayout ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -158,7 +158,7 @@ f_ColorChooser__m_initComponents_0: ; jsig I>I
     push rax
     call f_BorderLayout__sget_CENTER ; jsig >I
     push rax
-    call f_ColorChooser__u_add_2__hOU ; jsig III>I
+    call f_ColorChooser__u_add_2__hOS ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0

@@ -103,7 +103,7 @@ f_PlatformImage__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getImage_1__pO: ; jsig II>I
+f_PlatformImage__m_getImage_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -118,7 +118,7 @@ f_PlatformImage__m_getImage_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getSurfaceWidth_2__pOI: ; jsig III>I
+f_PlatformImage__m_getSurfaceWidth_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -135,7 +135,7 @@ f_PlatformImage__m_getSurfaceWidth_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getSurfaceHeight_2__pOI: ; jsig III>I
+f_PlatformImage__m_getSurfaceHeight_2__pOI__xAny_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -152,7 +152,7 @@ f_PlatformImage__m_getSurfaceHeight_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getWidth_2__pOI: ; jsig III>I
+f_PlatformImage__m_getWidth_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -169,7 +169,7 @@ f_PlatformImage__m_getWidth_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getHeight_2__pOI: ; jsig III>I
+f_PlatformImage__m_getHeight_2__pOI__xImage_int: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -186,7 +186,7 @@ f_PlatformImage__m_getHeight_2__pOI: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getGraphics_4__pOIIO: ; jsig IIIII>I
+f_PlatformImage__m_getGraphics_4__pOIIO__xAny_int_int_Image: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -219,7 +219,7 @@ f_PlatformImage__m_getGraphics_4__pOIIO: ; jsig IIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_drawImage_6__pOIIIOO: ; jsig IIIIIII>I
+f_PlatformImage__m_drawImage_6__pOIIIOO__xImage_int_int_int_Graphics_Any: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -242,7 +242,7 @@ f_PlatformImage__m_drawImage_6__pOIIIOO: ; jsig IIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_drawRegion_10__pOIIIIIIIIO: ; jsig IIIIIIIIIII>I
+f_PlatformImage__m_drawRegion_10__pOIIIIIIIIO__xImage_int_int_int_int_int_int_int_int_Graphics: ; jsig IIIIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
@@ -273,7 +273,7 @@ f_PlatformImage__m_drawRegion_10__pOIIIIIIIIO: ; jsig IIIIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getRGB_8__pAIIIIIIO: ; jsig IIIIIIIII>I
+f_PlatformImage__m_getRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -300,7 +300,7 @@ f_PlatformImage__m_getRGB_8__pAIIIIIIO: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_setRGB_8__pAIIIIIIO: ; jsig IIIIIIIII>I
+f_PlatformImage__m_setRGB_8__pAIIIIIIO__xintA_int_int_int_int_int_int_Image: ; jsig IIIIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
@@ -327,7 +327,7 @@ f_PlatformImage__m_setRGB_8__pAIIIIIIO: ; jsig IIIIIIIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_PlatformImage__m_getData_1__pO: ; jsig II>I
+f_PlatformImage__m_getData_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

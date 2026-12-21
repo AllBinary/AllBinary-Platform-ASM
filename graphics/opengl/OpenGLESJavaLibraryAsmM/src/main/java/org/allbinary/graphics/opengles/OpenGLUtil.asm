@@ -307,7 +307,7 @@ f_OpenGLUtil__s_getInstance_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_onSurfaceCreated_1__pO: ; jsig II>I
+f_OpenGLUtil__m_onSurfaceCreated_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -431,7 +431,7 @@ f_OpenGLUtil__m_onSurfaceCreated_1__pO: ; jsig II>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_onSurfaceCreated_2__pOO: ; jsig III>I
+f_OpenGLUtil__m_onSurfaceCreated_2__pOO__xGL10_LoadTextures: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -536,7 +536,7 @@ f_OpenGLUtil__m_onSurfaceCreated_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_onSurfaceChanged_2__pOO: ; jsig III>I
+f_OpenGLUtil__m_onSurfaceChanged_2__pOO__xGL10_OpenGLESGraphics: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -661,7 +661,7 @@ f_OpenGLUtil__m_onSurfaceChanged_2__pOO: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_addImage_1__pO: ; jsig II>I
+f_OpenGLUtil__m_addImage_1__pO__xImage: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -750,7 +750,7 @@ f_OpenGLUtil__m_clear_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_addRunnable_1__pO: ; jsig II>I
+f_OpenGLUtil__m_addRunnable_1__pO__xRunnable: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -937,7 +937,7 @@ f_OpenGLUtil__m_processRunnables_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OpenGLUtil__m_set_1__pO: ; jsig II>I
+f_OpenGLUtil__m_set_1__pO__xGL10: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40

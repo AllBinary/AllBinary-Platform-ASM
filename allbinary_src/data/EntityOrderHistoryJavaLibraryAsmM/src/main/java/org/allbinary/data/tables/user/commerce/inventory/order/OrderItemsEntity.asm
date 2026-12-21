@@ -175,7 +175,7 @@ f_OrderItemsEntity__new_0: ; jsig >I
     ret
 ; jstr c60624e2f2627e7752f7 23 67 111 109 109 97 110 100 32 83 117 99 99 101 115 115 32 65 100 100 101 100 58 32
 ; jstr 3c5a15524b0c048bcad7 16 67 111 109 109 97 110 100 32 70 97 105 108 101 100 58 32
-f_OrderItemsEntity__m_insert_2__pSO: ; jsig III>I
+f_OrderItemsEntity__m_insert_2__pSO__xString_OrderInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 120
@@ -631,7 +631,7 @@ f_OrderItemsEntity__m_insert_2__pSO: ; jsig III>I
     call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hU ; jsig II>I
+    call f_jm_add_1__hU__xString ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -996,7 +996,7 @@ f_OrderItemsEntity__m_insert_2__pSO: ; jsig III>I
 .L58:
     push qword [rbp+32]
     push qword [rbp-24]
-    call f_jm_insert_1__hO ; jsig II>I
+    call f_jm_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1242,7 +1242,7 @@ f_OrderItemsEntity__m_setStatus_3__pSSS: ; jsig IIII>I
     push qword [rbp+40]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_AbSqlBean__m_updateWhere_2__hOO ; jsig III>I
+    call f_AbSqlBean__m_updateWhere_2__hOO__xHashMap_HashMap ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1339,7 +1339,7 @@ f_OrderItemsEntity__m_setStatus_3__pSSS: ; jsig IIII>I
 f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 72
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -1434,6 +1434,17 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     test rax, rax
     jz .L9
     mov rax, 0
+    mov [rbp-56], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L10
+    jmp .L4
+.L10:
+    mov rax, [rbp-56]
     jmp .ret
 .L9:
     jmp .L5
@@ -1444,10 +1455,21 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L10
+    jz .L11
     jmp .L0
-.L10:
+.L11:
     mov rax, 1
+    mov [rbp-64], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L12
+    jmp .L0
+.L12:
+    mov rax, [rbp-64]
     jmp .ret
     jmp .L0
     jmp .L1
@@ -1458,15 +1480,15 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L11
+    jz .L13
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L11:
+.L13:
     test rax, rax
-    jz .L12
+    jz .L14
     mov rax, [g_jexc]
-    mov [rbp-56], rax
+    mov [rbp-72], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1481,7 +1503,7 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L13
+    jz .L15
     push qword [rbp+24]
     call f_OrderItemsEntity__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1499,7 +1521,7 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-72]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1508,24 +1530,24 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L14
+    jz .L16
+    mov rax, 0
+    jmp .ret
+.L16:
+.L15:
     mov rax, 0
     jmp .ret
 .L14:
-.L13:
-    mov rax, 0
-    jmp .ret
-.L12:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L15
+    jz .L17
     mov rax, 0
     jmp .ret
-.L15:
+.L17:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -1537,7 +1559,7 @@ f_OrderItemsEntity__m_isEverythingShipped_1__pS: ; jsig II>I
 f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 104
+    sub rsp, 120
     mov rax, [rbp+16]
     mov [rbp-8], rax
 .L1:
@@ -1583,7 +1605,7 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
 .L4:
     push qword [rbp+24]
     push qword [rbp-24]
-    call f_AbSqlBean__m_getRows_1__hO ; jsig II>I
+    call f_AbSqlBean__m_getRows_1__hO__xHashMap ; jsig II>I
     add rsp, 16
     mov [rbp-32], rax
     mov rax, [g_jexc]
@@ -1874,7 +1896,7 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
 .L24:
     push qword [rbp-16]
     push qword [rbp-96]
-    call f_jm_addItem_1__hO ; jsig II>I
+    call f_jm_addItem_1__hO__xItem ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0
@@ -1897,12 +1919,34 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
     jmp .L0
 .L26:
     mov rax, [rbp-16]
+    mov [rbp-104], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L27
+    jmp .L0
+.L27:
+    mov rax, [rbp-104]
     jmp .ret
-    jmp .L27
+    jmp .L28
 .L8:
     mov rax, 0
+    mov [rbp-112], rax
+    mov rax, [g_jexc]
+    mov rcx, 0
+    cmp rax, rcx
+    setne al
+    movzx eax, al
+    test rax, rax
+    jz .L29
+    jmp .L0
+.L29:
+    mov rax, [rbp-112]
     jmp .ret
-.L27:
+.L28:
     jmp .L0
     jmp .L1
 .L0:
@@ -1912,15 +1956,15 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L28
+    jz .L30
     push jcid_Exception
     call f_jr_catch ; jsig I>B
     add rsp, 8
-.L28:
+.L30:
     test rax, rax
-    jz .L29
+    jz .L31
     mov rax, [g_jexc]
-    mov [rbp-104], rax
+    mov [rbp-120], rax
     mov qword [g_jexc], 0
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
@@ -1935,7 +1979,7 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L30
+    jz .L32
     push qword [rbp+24]
     call f_OrderItemsEntity__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1953,7 +1997,7 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
     call f_jr_str ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-104]
+    push qword [rbp-120]
     call f_jm_put_4__hSOSU ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
@@ -1962,24 +2006,24 @@ f_OrderItemsEntity__m_getBasketReview_1__pS: ; jsig II>I
     setne al
     movzx eax, al
     test rax, rax
-    jz .L31
+    jz .L33
+    mov rax, 0
+    jmp .ret
+.L33:
+.L32:
     mov rax, 0
     jmp .ret
 .L31:
-.L30:
-    mov rax, 0
-    jmp .ret
-.L29:
     mov rax, [g_jexc]
     mov rcx, 0
     cmp rax, rcx
     setne al
     movzx eax, al
     test rax, rax
-    jz .L32
+    jz .L34
     mov rax, 0
     jmp .ret
-.L32:
+.L34:
     mov rax, 0
     jmp .ret
     xor eax, eax
@@ -3780,7 +3824,7 @@ f_OrderItemsEntity__m_dropTable_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_OrderItemsEntity__m_insert_1__pO: ; jsig II>I
+f_OrderItemsEntity__m_insert_1__pO__xBasicArrayList: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3788,7 +3832,7 @@ f_OrderItemsEntity__m_insert_1__pO: ; jsig II>I
     mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp-8]
-    call f_AbSqlBean__m_insert_1__hO ; jsig II>I
+    call f_AbSqlBean__m_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
     mov rax, [g_jexc]
     mov rcx, 0

@@ -268,7 +268,7 @@ f_GeographicMapCellPosition__m_getMidPoint_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_GeographicMapCellPosition__m_setMidPoint_1__pO: ; jsig II>I
+f_GeographicMapCellPosition__m_setMidPoint_1__pO__xGPoint: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

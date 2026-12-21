@@ -134,7 +134,7 @@ f_PropsTileMapPlacementVisitor__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_PropsTileMapPlacementVisitor__m_visit_2__pOA: ; jsig III>I
+f_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 96
@@ -281,7 +281,7 @@ f_PropsTileMapPlacementVisitor__m_visit_2__pOA: ; jsig III>I
     push qword [rbp-16]
     push qword [rbp-64]
     push qword [rbp-80]
-    call f_jm_visit2_4__hAAII ; jsig IIIII>I
+    call f_jm_visit2_4__hAAII__xintAA_intAA_int_int ; jsig IIIII>I
     add rsp, 40
     mov rax, [g_jexc]
     mov rcx, 0
@@ -762,7 +762,7 @@ f_PropsTileMapPlacementVisitor__m_visit_2__pOA: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_PropsTileMapPlacementVisitor__m_visit2_4__pAAII: ; jsig IIIII>I
+f_PropsTileMapPlacementVisitor__m_visit2_4__pAAII__xintAA_intAA_int_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 128

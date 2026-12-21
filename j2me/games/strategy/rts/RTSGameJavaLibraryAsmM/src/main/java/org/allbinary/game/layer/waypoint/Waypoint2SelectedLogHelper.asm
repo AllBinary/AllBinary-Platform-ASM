@@ -356,7 +356,7 @@ f_Waypoint2SelectedLogHelper__s_getInstance_0: ; jsig >I
     pop rbp
     ret
 ; jstr 6990bc01fab63d21c92d 19 115 101 108 101 99 116 101 100 58 32 105 110 105 116 82 97 110 103 101
-f_Waypoint2SelectedLogHelper__m_initRange_3__pOII: ; jsig IIII>I
+f_Waypoint2SelectedLogHelper__m_initRange_3__pOII__xPathFindingLayerInterface_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -490,7 +490,7 @@ f_Waypoint2SelectedLogHelper__m_initRange_3__pOII: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ: ; jsig IIIIIII>I
+f_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int_boolean_boolean: ; jsig IIIIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 56
@@ -726,7 +726,7 @@ f_Waypoint2SelectedLogHelper__m_processPossibleTarget_6__pOOOIZZ: ; jsig IIIIIII
     ret
 ; jstr 1d59479ce7e7f2f7f9ec 24 32 97 110 111 116 104 101 114 84 97 114 103 101 116 68 105 115 116 97 110 99 101 58 32
 ; jstr 79aa14b1ed47695d0ae7 32 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 80 111 115 115 105 98 108 101 84 97 114 103 101 116 50
-f_Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -905,7 +905,7 @@ f_Waypoint2SelectedLogHelper__m_processSetTarget_4__pOOOI: ; jsig IIIII>I
     ret
 ; jstr 1d59479ce7e7f2f7f9ec 24 32 97 110 111 116 104 101 114 84 97 114 103 101 116 68 105 115 116 97 110 99 101 58 32
 ; jstr 513360658da5da421fa8 32 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 80 111 115 115 105 98 108 101 84 97 114 103 101 116 51
-f_Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1086,7 +1086,7 @@ f_Waypoint2SelectedLogHelper__m_processPossibleTargetCloser_4__pOOOI: ; jsig III
 ; jstr d8b47a59299d9700fed2 5 32 97 116 58 32
 ; jstr f0280e0f42f7482baa0c 13 32 105 110 115 116 101 97 100 32 111 102 58 32
 ; jstr 87b115364254cad7d3cf 19 115 101 108 101 99 116 101 100 58 32 115 101 116 84 97 114 103 101 116
-f_Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1301,7 +1301,7 @@ f_Waypoint2SelectedLogHelper__m_setTarget_4__pOOOI: ; jsig IIIII>I
     ret
 ; jstr 1e43b296d4a4da1821e3 16 84 97 114 103 101 116 32 68 101 115 116 114 111 121 101 100
 ; jstr ecbaf5ede832e78c8709 23 115 101 108 101 99 116 101 100 58 32 115 101 116 84 97 114 103 101 116 80 97 116 104
-f_Waypoint2SelectedLogHelper__m_setTargetPath_1__pO: ; jsig II>I
+f_Waypoint2SelectedLogHelper__m_setTargetPath_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -1343,7 +1343,7 @@ f_Waypoint2SelectedLogHelper__m_setTargetPath_1__pO: ; jsig II>I
     ret
 ; jstr 24f5a054247de18c242a 21 32 83 101 116 32 80 97 116 104 32 84 111 32 84 97 114 103 101 116 58 32
 ; jstr ecbaf5ede832e78c8709 23 115 101 108 101 99 116 101 100 58 32 115 101 116 84 97 114 103 101 116 80 97 116 104
-f_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO: ; jsig III>I
+f_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1447,7 +1447,7 @@ f_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO: ; jsig III>I
     call f_jm_getCurrentTargetLayerInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1501,7 +1501,7 @@ f_Waypoint2SelectedLogHelper__m_setTargetPathIgnoreNewPath_2__pOO: ; jsig III>I
 ; jstr fc8878e985afffa937e1 21 32 105 115 84 114 97 99 107 105 110 103 87 97 121 112 111 105 110 116 58 32
 ; jstr 8f371b7b0dc7389c621b 29 32 87 97 121 112 111 105 110 116 79 118 101 114 114 105 100 101 115 65 116 116 97 99 107 105 110 103 58 32
 ; jstr db1459517d5b159e2e86 25 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 87 97 121 112 111 105 110 116
-f_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI: ; jsig IIIII>I
+f_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -1636,7 +1636,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI: ; jsig IIIII>I
     call f_jm_getCurrentTargetLayerInterface_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1758,7 +1758,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypoint_4__pOOOI: ; jsig IIIII>I
 ; jstr ca8e8b4d2f6f9a44e91f 45 32 110 101 120 116 85 110 118 105 115 105 116 101 100 80 97 116 104 71 101 111 103 114 97 112 104 105 99 77 97 112 67 101 108 108 80 111 115 105 116 105 111 110 58 32
 ; jstr b2ce6b6acb631dca139f 10 32 84 114 97 99 107 101 100 58 32
 ; jstr db1459517d5b159e2e86 25 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 87 97 121 112 111 105 110 116
-f_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: ; jsig III>I
+f_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO__xPathFindingLayerInterface_WaypointBehaviorBase: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -1822,7 +1822,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: ; jsig III>I
     call f_jm_getCurrentPathGeographicMapCellPosition_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1864,7 +1864,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: ; jsig III>I
     call f_jm_getNextUnvisitedPathGeographicMapCellPosition_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_toString_1__hU ; jsig II>I
+    call f_jm_toString_1__hU__xGeographicMapCellPosition ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_append_1__hS ; jsig II>I
@@ -1959,7 +1959,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypointTracked_2__pOO: ; jsig III>I
     ret
 ; jstr 98a765be972194cfed34 10 32 86 105 115 105 116 101 100 58 32
 ; jstr db1459517d5b159e2e86 25 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 87 97 121 112 111 105 110 116
-f_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO: ; jsig III>I
+f_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO__xPathFindingLayerInterface_GeographicMapCellPosition: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -2069,7 +2069,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypointTrackedVisit_2__pOO: ; jsig III>I
     pop rbp
     ret
 ; jstr 735be1e9bbb4eb06d1e2 6 116 117 114 110 84 111
-f_Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS: ; jsig III>I
+f_Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS__xPathFindingLayerInterface_String: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -2123,7 +2123,7 @@ f_Waypoint2SelectedLogHelper__m_processWaypointTrackedWithoutProgress_2__pOS: ; 
     pop rbp
     ret
 ; jstr 93a7d514a5c99028fc24 6 119 97 110 100 101 114
-f_Waypoint2SelectedLogHelper__m_wander_1__pO: ; jsig II>I
+f_Waypoint2SelectedLogHelper__m_wander_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2164,7 +2164,7 @@ f_Waypoint2SelectedLogHelper__m_wander_1__pO: ; jsig II>I
     ret
 ; jstr ab05c74f985d60111070 17 32 84 97 114 103 101 116 32 68 101 115 116 114 111 121 101 100
 ; jstr 7757c7e17b8d20e75827 26 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 84 97 114 103 101 116 105 110 103
-f_Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO: ; jsig II>I
+f_Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2220,7 +2220,7 @@ f_Waypoint2SelectedLogHelper__m_targetDestroyed_1__pO: ; jsig II>I
     pop rbp
     ret
 ; jstr 7757c7e17b8d20e75827 26 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 84 97 114 103 101 116 105 110 103
-f_Waypoint2SelectedLogHelper__m_processTargeting_3__pOII: ; jsig IIII>I
+f_Waypoint2SelectedLogHelper__m_processTargeting_3__pOII__xPathFindingLayerInterface_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2402,7 +2402,7 @@ f_Waypoint2SelectedLogHelper__m_processTargeting_3__pOII: ; jsig IIII>I
     ret
 ; jstr a3a9b17d356772a46226 24 32 84 97 114 103 101 116 105 110 103 32 78 111 110 32 87 97 121 112 111 105 110 116 32
 ; jstr 7757c7e17b8d20e75827 26 115 101 108 101 99 116 101 100 58 32 112 114 111 99 101 115 115 84 97 114 103 101 116 105 110 103
-f_Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII: ; jsig IIII>I
+f_Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII__xPathFindingLayerInterface_int_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2583,7 +2583,7 @@ f_Waypoint2SelectedLogHelper__m_processTargetingNonWayPoint_3__pOII: ; jsig IIII
 ; jstr b262db27cbb998cd7d8b 9 32 114 101 109 111 118 101 58 32
 ; jstr 1e5ce4d4b2dc5917db82 10 32 98 101 99 97 117 115 101 58 32
 ; jstr c3fea709a64dee3f0228 24 115 101 108 101 99 116 101 100 58 32 114 101 109 111 118 101 87 97 121 112 111 105 110 116
-f_Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS: ; jsig IIIII>I
+f_Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS__xPathFindingLayerInterface_WaypointBehaviorBase_PathFindingLayerInterface_String: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
@@ -2763,7 +2763,7 @@ f_Waypoint2SelectedLogHelper__m_removeWaypoint_4__pOOOS: ; jsig IIIII>I
     ret
 ; jstr c224e63ad3726758a704 12 32 87 97 121 112 111 105 110 116 115 58 32
 ; jstr c3fea709a64dee3f0228 24 115 101 108 101 99 116 101 100 58 32 114 101 109 111 118 101 87 97 121 112 111 105 110 116
-f_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO: ; jsig IIII>I
+f_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO__xPathFindingLayerInterface_WaypointBehaviorBase_BasicArrayList: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -2913,7 +2913,7 @@ f_Waypoint2SelectedLogHelper__m_removeWaypointList_3__pOOO: ; jsig IIII>I
     ret
 ; jstr 5ba7929ba4e20e6d8ded 26 32 67 108 101 97 114 105 110 103 32 114 101 109 111 118 101 100 32 119 97 121 112 111 105 110 116
 ; jstr c3fea709a64dee3f0228 24 115 101 108 101 99 116 101 100 58 32 114 101 109 111 118 101 87 97 121 112 111 105 110 116
-f_Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO: ; jsig II>I
+f_Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -2970,7 +2970,7 @@ f_Waypoint2SelectedLogHelper__m_removeWaypointClear_1__pO: ; jsig II>I
     ret
 ; jstr cc9d8eb18d3b950d3d2c 15 32 67 108 101 97 114 101 100 32 84 97 114 103 101 116
 ; jstr bd21d82b56f3eb354b37 21 115 101 108 101 99 116 101 100 58 32 99 108 101 97 114 84 97 114 103 101 116
-f_Waypoint2SelectedLogHelper__m_clearTarget_1__pO: ; jsig II>I
+f_Waypoint2SelectedLogHelper__m_clearTarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -3028,7 +3028,7 @@ f_Waypoint2SelectedLogHelper__m_clearTarget_1__pO: ; jsig II>I
 ; jstr 3190689e1bf52d84d237 30 32 65 100 100 105 110 103 32 87 97 121 112 111 105 110 116 32 116 111 32 83 101 108 101 99 116 101 100 58 32
 ; jstr eae96f9ceb51a0d0193f 14 32 87 105 116 104 32 80 97 114 101 110 116 58 32
 ; jstr 4e75f45b62d2ed250d6f 25 115 101 108 101 99 116 101 100 58 32 111 110 87 97 121 112 111 105 110 116 69 118 101 110 116
-f_Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO: ; jsig III>I
+f_Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO__xPathFindingLayerInterface_PathFindingLayerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -3186,7 +3186,7 @@ f_Waypoint2SelectedLogHelper__m_addWaypointFromUser_2__pOO: ; jsig III>I
     ret
 ; jstr 2e3bd32d115a9172e4cb 30 32 45 32 116 97 114 103 101 116 32 109 111 118 101 100 32 115 111 32 114 101 116 97 114 103 101 116 105 110 103
 ; jstr 735be1e9bbb4eb06d1e2 6 116 117 114 110 84 111
-f_Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO: ; jsig II>I
+f_Waypoint2SelectedLogHelper__m_targetMovedSoRetarget_1__pO__xPathFindingLayerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

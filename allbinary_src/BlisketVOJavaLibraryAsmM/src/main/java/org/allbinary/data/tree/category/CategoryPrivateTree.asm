@@ -186,7 +186,7 @@ f_CategoryPrivateTree__new_1: ; jsig I>I
 ; jstr c0fbc819745b042b5465 6 115 97 118 101 40 41
 ; jstr d32ca846902aba3c8e50 3 101 110 100
 ; jstr c0fbc819745b042b5465 6 115 97 118 101 40 41
-f_CategoryPrivateTree__m_save_1__pO: ; jsig II>I
+f_CategoryPrivateTree__m_save_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 24
@@ -290,7 +290,7 @@ f_CategoryPrivateTree__m_save_1__pO: ; jsig II>I
     add rsp, 8
     push rax
     push qword [rbp-16]
-    call f_jm_write_2__hUO ; jsig III>I
+    call f_jm_write_2__hUO__xAbPath_Document ; jsig III>I
     add rsp, 24
     mov rax, [g_jexc]
     mov rcx, 0
@@ -355,7 +355,7 @@ f_CategoryPrivateTree__m_save_1__pO: ; jsig II>I
 ; jstr 6a0b506051629d103a82 25 100 101 108 101 116 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 41
 ; jstr e26a78a9e2efd738266a 27 78 111 116 32 97 32 108 101 97 102 32 117 110 97 98 108 101 32 116 111 32 114 101 109 111 118 101
 ; jstr 6a0b506051629d103a82 25 100 101 108 101 116 101 40 67 97 116 101 103 111 114 121 73 110 116 101 114 102 97 99 101 41
-f_CategoryPrivateTree__m_delete_1__pO: ; jsig II>I
+f_CategoryPrivateTree__m_delete_1__pO__xCategoryInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
@@ -373,7 +373,7 @@ f_CategoryPrivateTree__m_delete_1__pO: ; jsig II>I
     call f_jm_getFilePath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_AbFile__s_createAbFileFromAbPath_1__hU ; jsig I>I
+    call f_AbFile__s_createAbFileFromAbPath_1__hU__xAbPath ; jsig I>I
     add rsp, 8
     mov [rbp-16], rax
     mov rax, [g_jexc]

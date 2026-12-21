@@ -369,7 +369,7 @@ f_GameInputMotionEventProcessorAPI5__m_isValid_1__pI: ; jsig II>I
     pop rbp
     ret
 ; jstr 57f7ae477cd8d6a79843 102 76 111 103 32 116 104 97 116 32 65 110 100 114 111 105 100 32 104 97 115 32 109 111 114 101 32 112 111 105 110 116 101 114 115 32 116 104 97 110 32 73 32 104 97 118 101 32 101 120 112 101 99 116 101 100 32 115 111 32 105 110 99 114 101 97 115 101 32 105 116 32 109 111 116 105 111 110 69 118 101 110 116 46 103 101 116 80 111 105 110 116 101 114 67 111 117 110 116 40 41 58 32
-f_GameInputMotionEventProcessorAPI5__m_process_1__pO: ; jsig II>I
+f_GameInputMotionEventProcessorAPI5__m_process_1__pO__xMotionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
