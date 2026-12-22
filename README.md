@@ -26,3 +26,10 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/SimonTatham_ASM.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/SimonTatham_ASM.png" width="310" alt="Simon Tatham — ASM"></a>
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/JulianHall_ASM.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/JulianHall_ASM.png" width="310" alt="Julian Hall — ASM"></a>
+<!-- /polyglot-cards -->
