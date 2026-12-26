@@ -432,7 +432,7 @@ f_StaticPathGenerator__m_createList_4__pOOOI__xBasicGeographicMap_GeographicMapC
     jz .L9
     jmp .L1
 .L9:
-    call f_PathData__s_getInstance_0 ; jsig >I
+    call f_GeographicMapPathData__s_getInstance_0 ; jsig >I
     push rax
     call f_jgetf_OFFSET ; jsig I>I
     add rsp, 8
