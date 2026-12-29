@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.ag.layer.weapon.mine
+
 ; jclass MineWeaponResources extends BasicGameResources
 ; jfield MineWeaponResources DROP_TEXT_RESOURCE DROP_RESOURCE DROP_ICON_RESOURCE
+; jfref MineWeaponResources DROP_TEXT_RESOURCE:String DROP_RESOURCE:String DROP_ICON_RESOURCE:String
+section .data
+g_MineWeaponResources__sinit: dq 0
+g_MineWeaponResources__sv_instance: dq 0
+section .text
 f_MineWeaponResources__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_MineWeaponResources__clinit ; jsig >I
-    mov rax, [g_MineWeaponResources__sv_instance]
+    push qword [g_MineWeaponResources__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_MineWeaponResources__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_MineWeaponResources__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_MineWeaponResources__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_MineWeaponResources__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,24 +55,59 @@ f_MineWeaponResources__sset_instance: ; jsig I>I
 f_MineWeaponResources__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_MineWeaponResources__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_MineWeaponResources__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_MineWeaponResources__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_BasicGameResources__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_MineWeaponResources__sv_instance]
+    push rax
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
-    mov [g_MineWeaponResources__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -74,61 +120,69 @@ f_MineWeaponResources__clinit: ; jsig >I
 f_MineWeaponResources__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_ea1fb9ef31e9757d4fcd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ea1fb9ef31e9757d4fcd]
+    shr rax, 3
     push rax
     call f_MineWeaponResources__uset_DROP_TEXT_RESOURCE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_6fe5c2e37dd75668b14c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_MineWeaponResources__uset_DROP_RESOURCE ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_19ce9d457f561be93e1e ; jsig >I
+    lea rax, [jlso_6fe5c2e37dd75668b14c]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_MineWeaponResources__uset_DROP_RESOURCE ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+16]
+    lea rax, [jlso_19ce9d457f561be93e1e]
+    shr rax, 3
     push rax
     call f_MineWeaponResources__uset_DROP_ICON_RESOURCE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -138,41 +192,66 @@ f_MineWeaponResources__initFields: ; jsig I>I
 f_MineWeaponResources__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_MineWeaponResources__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_MineWeaponResources__sget_instance ; jsig >I
     push rax
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
     call f_MineWeaponResources__new_0 ; jsig >I
     push rax
     call f_MineWeaponResources__sset_instance ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
-    call f_MineWeaponResources__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L4:
+.L3:
+    push qword [rbp-8]
+    call f_MineWeaponResources__sget_instance ; jsig >I
+    push rax
+    call f_jcast_MineWeaponResources ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -184,98 +263,144 @@ f_MineWeaponResources__s_getInstance_0: ; jsig >I
 f_MineWeaponResources__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_BasicGameResources__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_MineWeaponResources__initFields ; jsig I>I
     add rsp, 8
-    call f_jlit_8af86e22c0921807cb8b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
-    call f_jlit_43ec54a7413ea05217c1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [rbp-16]
-    mov [rbp-24], rax
-    mov rax, [rbp-16]
-    mov [rbp-32], rax
-    mov rax, [rbp-16]
-    mov [rbp-40], rax
-    mov rax, [rbp-16]
-    mov [rbp-48], rax
-    push 5
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
-    push rax
-    mov rax, [rbp-16]
-    mov rcx, [rsp]
-    push rcx
-    push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-24]
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-32]
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-40]
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-48]
-    mov rcx, [rsp]
-    push rcx
-    push 4
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
-    mov [rbp-56], rax
-    push qword [rbp+16]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    lea rax, [jlso_8af86e22c0921807cb8b]
+    shr rax, 3
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_43ec54a7413ea05217c1]
+    shr rax, 3
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-56], rax
     push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push 5
+    call f_jr_newArrayR ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    push 0
+    mov rax, [rbp-24]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 1
+    mov rax, [rbp-32]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 2
+    mov rax, [rbp-40]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 3
+    mov rax, [rbp-48]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 4
+    mov rax, [rbp-56]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    mov rax, [rbp-64]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+16]
+    push qword [rbp-16]
+    push qword [rbp-64]
     call f_BasicGameResources__m_init_2__hSA__xString_StringA ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -285,35 +410,39 @@ f_MineWeaponResources__init_0: ; jsig I>I
 f_MineWeaponResources__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_MineWeaponResources__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_MineWeaponResources
     push jsize_MineWeaponResources
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_MineWeaponResources__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_MineWeaponResources__sinit: dq 0
-g_MineWeaponResources__sv_instance: dq 0
-section .text
 

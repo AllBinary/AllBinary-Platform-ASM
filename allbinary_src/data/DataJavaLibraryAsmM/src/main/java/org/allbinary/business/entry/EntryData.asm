@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.entry
+
 ; jclass EntryData extends Object
 ; jfield EntryData ID ENCRYPTION TIMECREATED LASTMODIFIED DEFAULT SPECIAL ENABLE YES NO
+; jfref EntryData ID:String ENCRYPTION:String TIMECREATED:String LASTMODIFIED:String DEFAULT:String SPECIAL:String ENABLE:String YES:String NO:String
+section .data
+g_EntryData__sinit: dq 0
+g_EntryData__sv_instance: dq 0
+section .text
 f_EntryData__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EntryData__clinit ; jsig >I
-    mov rax, [g_EntryData__sv_instance]
+    push qword [g_EntryData__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_EntryData__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EntryData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EntryData__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EntryData__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_EntryData__sset_instance: ; jsig I>I
 f_EntryData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_EntryData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_EntryData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_EntryData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_EntryData__sv_instance]
+    push rax
     call f_EntryData__new_0 ; jsig >I
-    mov [g_EntryData__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -77,169 +123,171 @@ f_EntryData__clinit: ; jsig >I
 f_EntryData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_ffdae21b9e067f02e3d2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ffdae21b9e067f02e3d2]
+    shr rax, 3
     push rax
     call f_EntryData__uset_ID ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_ad4924ee04346f683c47 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_EntryData__uset_ENCRYPTION ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_9c010eb10e0d1c2fea29 ; jsig >I
+    lea rax, [jlso_ad4924ee04346f683c47]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_EntryData__uset_TIMECREATED ; jsig II>I
+    call f_EntryData__uset_ENCRYPTION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jlit_6351ac06150c5d32ceb6 ; jsig >I
+    lea rax, [jlso_9c010eb10e0d1c2fea29]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_EntryData__uset_LASTMODIFIED ; jsig II>I
+    call f_EntryData__uset_TIMECREATED ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_38836d601748da4b49e2 ; jsig >I
+    lea rax, [jlso_6351ac06150c5d32ceb6]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_EntryData__uset_DEFAULT ; jsig II>I
+    call f_EntryData__uset_LASTMODIFIED ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jlit_ed895394602914bee6a1 ; jsig >I
+    lea rax, [jlso_38836d601748da4b49e2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_EntryData__uset_SPECIAL ; jsig II>I
+    call f_EntryData__uset_DEFAULT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    call f_jlit_d6242d0f0d01b2a5d968 ; jsig >I
+    lea rax, [jlso_ed895394602914bee6a1]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_EntryData__uset_ENABLE ; jsig II>I
+    call f_EntryData__uset_SPECIAL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
-    call f_jlit_b815d7bedc35906cb4ec ; jsig >I
+    lea rax, [jlso_d6242d0f0d01b2a5d968]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_EntryData__uset_YES ; jsig II>I
+    call f_EntryData__uset_ENABLE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
     push qword [rbp+16]
-    call f_jlit_b220809f41379e97c9a9 ; jsig >I
+    lea rax, [jlso_b815d7bedc35906cb4ec]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_EntryData__uset_YES ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp+16]
+    lea rax, [jlso_b220809f41379e97c9a9]
+    shr rax, 3
     push rax
     call f_EntryData__uset_NO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    mov rax, 0
+.L9:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -249,10 +297,20 @@ f_EntryData__initFields: ; jsig I>I
 f_EntryData__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_EntryData__clinit ; jsig >I
-    call f_EntryData__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_EntryData__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -262,23 +320,46 @@ f_EntryData__s_getInstance_0: ; jsig >I
 f_EntryData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_EntryData__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -288,35 +369,39 @@ f_EntryData__init_0: ; jsig I>I
 f_EntryData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_EntryData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_EntryData
     push jsize_EntryData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_EntryData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_EntryData__sinit: dq 0
-g_EntryData__sv_instance: dq 0
-section .text
 

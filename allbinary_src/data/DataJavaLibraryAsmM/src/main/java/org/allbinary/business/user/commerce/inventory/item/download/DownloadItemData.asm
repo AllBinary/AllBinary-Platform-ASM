@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.user.commerce.inventory.item.download
+
 ; jclass DownloadItemData extends Object
+section .data
+g_DownloadItemData__sinit: dq 0
+g_DownloadItemData__sv_NAME: dq 0
+section .text
 f_DownloadItemData__sget_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_NAME]
+    push qword [g_DownloadItemData__sv_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_DownloadItemData__sset_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_DownloadItemData__sset_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_ID: dq 0
+section .text
 f_DownloadItemData__sget_ID: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_ID]
+    push qword [g_DownloadItemData__sv_ID]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_DownloadItemData__sset_ID: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_ID], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_ID]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_DownloadItemData__sset_ID: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_SYSTEM: dq 0
+section .text
 f_DownloadItemData__sget_SYSTEM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_SYSTEM]
+    push qword [g_DownloadItemData__sv_SYSTEM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_DownloadItemData__sset_SYSTEM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_SYSTEM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_SYSTEM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,11 +120,16 @@ f_DownloadItemData__sset_SYSTEM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_PLATFORM: dq 0
+section .text
 f_DownloadItemData__sget_PLATFORM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_PLATFORM]
+    push qword [g_DownloadItemData__sv_PLATFORM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,8 +140,14 @@ f_DownloadItemData__sset_PLATFORM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_PLATFORM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_PLATFORM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -112,11 +155,16 @@ f_DownloadItemData__sset_PLATFORM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_SPECIAL_NAME: dq 0
+section .text
 f_DownloadItemData__sget_SPECIAL_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_SPECIAL_NAME]
+    push qword [g_DownloadItemData__sv_SPECIAL_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,8 +175,14 @@ f_DownloadItemData__sset_SPECIAL_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_SPECIAL_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_SPECIAL_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -136,11 +190,16 @@ f_DownloadItemData__sset_SPECIAL_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VERSION: dq 0
+section .text
 f_DownloadItemData__sget_VERSION: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VERSION]
+    push qword [g_DownloadItemData__sv_VERSION]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -151,8 +210,14 @@ f_DownloadItemData__sset_VERSION: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VERSION], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VERSION]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -160,11 +225,16 @@ f_DownloadItemData__sset_VERSION: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_CHANGES: dq 0
+section .text
 f_DownloadItemData__sget_CHANGES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_CHANGES]
+    push qword [g_DownloadItemData__sv_CHANGES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -175,8 +245,14 @@ f_DownloadItemData__sset_CHANGES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_CHANGES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_CHANGES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -184,11 +260,16 @@ f_DownloadItemData__sset_CHANGES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_LICENSE_FILE: dq 0
+section .text
 f_DownloadItemData__sget_LICENSE_FILE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_LICENSE_FILE]
+    push qword [g_DownloadItemData__sv_LICENSE_FILE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -199,8 +280,14 @@ f_DownloadItemData__sset_LICENSE_FILE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_LICENSE_FILE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_LICENSE_FILE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -208,11 +295,16 @@ f_DownloadItemData__sset_LICENSE_FILE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_FILE: dq 0
+section .text
 f_DownloadItemData__sget_FILE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_FILE]
+    push qword [g_DownloadItemData__sv_FILE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -223,8 +315,14 @@ f_DownloadItemData__sset_FILE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_FILE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_FILE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -232,11 +330,16 @@ f_DownloadItemData__sset_FILE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_EXTRA_FILES: dq 0
+section .text
 f_DownloadItemData__sget_EXTRA_FILES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_EXTRA_FILES]
+    push qword [g_DownloadItemData__sv_EXTRA_FILES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -247,8 +350,14 @@ f_DownloadItemData__sset_EXTRA_FILES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_EXTRA_FILES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_EXTRA_FILES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -256,11 +365,16 @@ f_DownloadItemData__sset_EXTRA_FILES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_SIZE: dq 0
+section .text
 f_DownloadItemData__sget_SIZE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_SIZE]
+    push qword [g_DownloadItemData__sv_SIZE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -271,8 +385,14 @@ f_DownloadItemData__sset_SIZE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_SIZE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_SIZE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -280,11 +400,16 @@ f_DownloadItemData__sset_SIZE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME]
+    push qword [g_DownloadItemData__sv_VALID_TIME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -295,8 +420,14 @@ f_DownloadItemData__sset_VALID_TIME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -304,11 +435,16 @@ f_DownloadItemData__sset_VALID_TIME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME_YEARS: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME_YEARS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME_YEARS]
+    push qword [g_DownloadItemData__sv_VALID_TIME_YEARS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -319,8 +455,14 @@ f_DownloadItemData__sset_VALID_TIME_YEARS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME_YEARS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_YEARS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -328,11 +470,16 @@ f_DownloadItemData__sset_VALID_TIME_YEARS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME_MONTHS: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME_MONTHS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME_MONTHS]
+    push qword [g_DownloadItemData__sv_VALID_TIME_MONTHS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -343,8 +490,14 @@ f_DownloadItemData__sset_VALID_TIME_MONTHS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME_MONTHS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_MONTHS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -352,11 +505,16 @@ f_DownloadItemData__sset_VALID_TIME_MONTHS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME_DAYS: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME_DAYS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME_DAYS]
+    push qword [g_DownloadItemData__sv_VALID_TIME_DAYS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -367,8 +525,14 @@ f_DownloadItemData__sset_VALID_TIME_DAYS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME_DAYS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_DAYS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -376,11 +540,16 @@ f_DownloadItemData__sset_VALID_TIME_DAYS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME_HOURS: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME_HOURS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME_HOURS]
+    push qword [g_DownloadItemData__sv_VALID_TIME_HOURS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -391,8 +560,14 @@ f_DownloadItemData__sset_VALID_TIME_HOURS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME_HOURS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_HOURS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -400,11 +575,16 @@ f_DownloadItemData__sset_VALID_TIME_HOURS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME_MINUTES: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME_MINUTES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME_MINUTES]
+    push qword [g_DownloadItemData__sv_VALID_TIME_MINUTES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -415,8 +595,14 @@ f_DownloadItemData__sset_VALID_TIME_MINUTES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME_MINUTES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_MINUTES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -424,11 +610,16 @@ f_DownloadItemData__sset_VALID_TIME_MINUTES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_VALID_TIME_SECONDS: dq 0
+section .text
 f_DownloadItemData__sget_VALID_TIME_SECONDS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_VALID_TIME_SECONDS]
+    push qword [g_DownloadItemData__sv_VALID_TIME_SECONDS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -439,8 +630,14 @@ f_DownloadItemData__sset_VALID_TIME_SECONDS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_VALID_TIME_SECONDS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_SECONDS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -448,11 +645,16 @@ f_DownloadItemData__sset_VALID_TIME_SECONDS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_DownloadItemData__sv_RETRIES: dq 0
+section .text
 f_DownloadItemData__sget_RETRIES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [g_DownloadItemData__sv_RETRIES]
+    push qword [g_DownloadItemData__sv_RETRIES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -463,8 +665,14 @@ f_DownloadItemData__sset_RETRIES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_DownloadItemData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_DownloadItemData__sv_RETRIES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_DownloadItemData__sv_RETRIES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -494,114 +702,381 @@ f_DownloadItemData__sset_RETRIES: ; jsig I>I
 f_DownloadItemData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_DownloadItemData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_DownloadItemData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_DownloadItemData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_97e8c5eba0693ec39dab ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_NAME], rax
-    call f_jlit_f8966af7e2a7a2f498d0 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_DownloadItemData__sv_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_ID], rax
-    call f_jlit_55e727c5db3167bc90a4 ; jsig >I
+    lea rax, [jlso_97e8c5eba0693ec39dab]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_SYSTEM], rax
-    call f_jlit_ab1571ecb55e01a26640 ; jsig >I
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_DownloadItemData__sv_ID]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_PLATFORM], rax
-    call f_jlit_bf1bafe79bbfde421295 ; jsig >I
+    lea rax, [jlso_f8966af7e2a7a2f498d0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_SPECIAL_NAME], rax
-    call f_jlit_95fb15afefc1018528dc ; jsig >I
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_DownloadItemData__sv_SYSTEM]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_VERSION], rax
-    call f_jlit_4bf4b4c986b8d5ba3d14 ; jsig >I
+    lea rax, [jlso_55e727c5db3167bc90a4]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_CHANGES], rax
-    call f_jlit_8583198fc346b56bf51f ; jsig >I
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_DownloadItemData__sv_PLATFORM]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_LICENSE_FILE], rax
-    call f_jlit_1bbbdb4cf67ec823e707 ; jsig >I
+    lea rax, [jlso_ab1571ecb55e01a26640]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_FILE], rax
-    call f_jlit_084bb2816bcd07706736 ; jsig >I
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    lea rax, [g_DownloadItemData__sv_SPECIAL_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_EXTRA_FILES], rax
-    call f_jlit_7858544337b4f04e2189 ; jsig >I
+    lea rax, [jlso_bf1bafe79bbfde421295]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_SIZE], rax
-    call f_jlit_ddfacad4a16fa4d11381 ; jsig >I
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    lea rax, [g_DownloadItemData__sv_VERSION]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME], rax
-    call f_jlit_e685c2a7415f75a08a66 ; jsig >I
+    lea rax, [jlso_95fb15afefc1018528dc]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME_YEARS], rax
-    call f_jlit_1bd7b18fa4fd65f1ba3e ; jsig >I
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    lea rax, [g_DownloadItemData__sv_CHANGES]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME_MONTHS], rax
-    call f_jlit_0cdc7f0f6f786f4bc772 ; jsig >I
+    lea rax, [jlso_4bf4b4c986b8d5ba3d14]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME_DAYS], rax
-    call f_jlit_8de7103010296d88800f ; jsig >I
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    lea rax, [g_DownloadItemData__sv_LICENSE_FILE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME_HOURS], rax
-    call f_jlit_0ac34027e7a597d1b5f6 ; jsig >I
+    lea rax, [jlso_8583198fc346b56bf51f]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME_MINUTES], rax
-    call f_jlit_3bd926417e6487374af6 ; jsig >I
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    lea rax, [g_DownloadItemData__sv_FILE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_DownloadItemData__sv_VALID_TIME_SECONDS], rax
-    call f_jlit_e106af629b070ba1231a ; jsig >I
+    lea rax, [jlso_1bbbdb4cf67ec823e707]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_DownloadItemData__sv_RETRIES], rax
-    mov rax, 0
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    lea rax, [g_DownloadItemData__sv_EXTRA_FILES]
+    push rax
+    lea rax, [jlso_084bb2816bcd07706736]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    lea rax, [g_DownloadItemData__sv_SIZE]
+    push rax
+    lea rax, [jlso_7858544337b4f04e2189]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME]
+    push rax
+    lea rax, [jlso_ddfacad4a16fa4d11381]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_YEARS]
+    push rax
+    lea rax, [jlso_e685c2a7415f75a08a66]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_MONTHS]
+    push rax
+    lea rax, [jlso_1bd7b18fa4fd65f1ba3e]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_DAYS]
+    push rax
+    lea rax, [jlso_0cdc7f0f6f786f4bc772]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_HOURS]
+    push rax
+    lea rax, [jlso_8de7103010296d88800f]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_MINUTES]
+    push rax
+    lea rax, [jlso_0ac34027e7a597d1b5f6]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+    lea rax, [g_DownloadItemData__sv_VALID_TIME_SECONDS]
+    push rax
+    lea rax, [jlso_3bd926417e6487374af6]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    lea rax, [g_DownloadItemData__sv_RETRIES]
+    push rax
+    lea rax, [jlso_e106af629b070ba1231a]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L22:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -611,7 +1086,18 @@ f_DownloadItemData__clinit: ; jsig >I
 f_DownloadItemData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -621,22 +1107,35 @@ f_DownloadItemData__initFields: ; jsig I>I
 f_DownloadItemData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_DownloadItemData__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -646,53 +1145,39 @@ f_DownloadItemData__init_0: ; jsig I>I
 f_DownloadItemData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_DownloadItemData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_DownloadItemData
     push jsize_DownloadItemData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_DownloadItemData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_DownloadItemData__sinit: dq 0
-g_DownloadItemData__sv_NAME: dq 0
-g_DownloadItemData__sv_ID: dq 0
-g_DownloadItemData__sv_SYSTEM: dq 0
-g_DownloadItemData__sv_PLATFORM: dq 0
-g_DownloadItemData__sv_SPECIAL_NAME: dq 0
-g_DownloadItemData__sv_VERSION: dq 0
-g_DownloadItemData__sv_CHANGES: dq 0
-g_DownloadItemData__sv_LICENSE_FILE: dq 0
-g_DownloadItemData__sv_FILE: dq 0
-g_DownloadItemData__sv_EXTRA_FILES: dq 0
-g_DownloadItemData__sv_SIZE: dq 0
-g_DownloadItemData__sv_VALID_TIME: dq 0
-g_DownloadItemData__sv_VALID_TIME_YEARS: dq 0
-g_DownloadItemData__sv_VALID_TIME_MONTHS: dq 0
-g_DownloadItemData__sv_VALID_TIME_DAYS: dq 0
-g_DownloadItemData__sv_VALID_TIME_HOURS: dq 0
-g_DownloadItemData__sv_VALID_TIME_MINUTES: dq 0
-g_DownloadItemData__sv_VALID_TIME_SECONDS: dq 0
-g_DownloadItemData__sv_RETRIES: dq 0
-section .text
 

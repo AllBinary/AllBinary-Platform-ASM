@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.communication.http.request
+
 ; jclass RequestData extends Object
+section .data
+g_RequestData__sinit: dq 0
+g_RequestData__sv_REQUEST: dq 0
+section .text
 f_RequestData__sget_REQUEST: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [g_RequestData__sv_REQUEST]
+    push qword [g_RequestData__sv_REQUEST]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_RequestData__sset_REQUEST: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_RequestData__sv_REQUEST], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_RequestData__sv_REQUEST]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_RequestData__sset_REQUEST: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_RequestData__sv_PARAMETER: dq 0
+section .text
 f_RequestData__sget_PARAMETER: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [g_RequestData__sv_PARAMETER]
+    push qword [g_RequestData__sv_PARAMETER]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_RequestData__sset_PARAMETER: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_RequestData__sv_PARAMETER], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_RequestData__sv_PARAMETER]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_RequestData__sset_PARAMETER: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_RequestData__sv_VIEWS: dq 0
+section .text
 f_RequestData__sget_VIEWS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [g_RequestData__sv_VIEWS]
+    push qword [g_RequestData__sv_VIEWS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_RequestData__sset_VIEWS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_RequestData__sv_VIEWS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_RequestData__sv_VIEWS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,11 +120,16 @@ f_RequestData__sset_VIEWS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_RequestData__sv_VISITORS: dq 0
+section .text
 f_RequestData__sget_VISITORS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [g_RequestData__sv_VISITORS]
+    push qword [g_RequestData__sv_VISITORS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,8 +140,14 @@ f_RequestData__sset_VISITORS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_RequestData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_RequestData__sv_VISITORS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_RequestData__sv_VISITORS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -119,39 +162,111 @@ f_RequestData__sset_VISITORS: ; jsig I>I
 f_RequestData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_RequestData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_RequestData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_RequestData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_e788ee0670ad293e51bd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_RequestData__sv_REQUEST], rax
-    call f_jlit_6f36dacaddbd30eb7147 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_RequestData__sv_REQUEST]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_RequestData__sv_PARAMETER], rax
-    call f_jlit_ab77a7de3a1b5d7c72bf ; jsig >I
+    lea rax, [jlso_e788ee0670ad293e51bd]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_RequestData__sv_VIEWS], rax
-    call f_jlit_9ac9ac80d054023daa74 ; jsig >I
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_RequestData__sv_PARAMETER]
     push rax
-    call f_jr_str ; jsig I>I
+    lea rax, [jlso_6f36dacaddbd30eb7147]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_RequestData__sv_VISITORS], rax
-    mov rax, 0
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_RequestData__sv_VIEWS]
+    push rax
+    lea rax, [jlso_ab77a7de3a1b5d7c72bf]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_RequestData__sv_VISITORS]
+    push rax
+    lea rax, [jlso_9ac9ac80d054023daa74]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -161,7 +276,18 @@ f_RequestData__clinit: ; jsig >I
 f_RequestData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -171,23 +297,46 @@ f_RequestData__initFields: ; jsig I>I
 f_RequestData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_RequestData__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -197,38 +346,39 @@ f_RequestData__init_0: ; jsig I>I
 f_RequestData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RequestData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RequestData
     push jsize_RequestData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_RequestData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_RequestData__sinit: dq 0
-g_RequestData__sv_REQUEST: dq 0
-g_RequestData__sv_PARAMETER: dq 0
-g_RequestData__sv_VIEWS: dq 0
-g_RequestData__sv_VISITORS: dq 0
-section .text
 

@@ -1,38 +1,60 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2022 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2022 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.image.gui
+
 ; jclass SpriteSplitterImageJPanel extends JPanel implements ImageProcessedVisitor
 ; jfield SpriteSplitterImageJPanel logUtil commonStrings commonSeps imageStrings imageProcessorInput result generateJButton heightReductionTextField increaseHeightTextField increaseWidthTextField jLabel1 jLabel2 jLabel3 jLabel4 jLabel5 jLabel6 jLabel7 jLabel8 jPanel1 jPanel2 spriteTypeJComboBox totalAnimationsJComboBox totalFramesJComboBox widthReductionTextField writeOverOriginalJCheckBox
+; jfref SpriteSplitterImageJPanel logUtil:LogUtil commonStrings:CommonStrings commonSeps:CommonSeps imageStrings:ImageStrings imageProcessorInput:ImageProcessorInput result:BufferedImage generateJButton:JButton heightReductionTextField:JTextField increaseHeightTextField:JTextField increaseWidthTextField:JTextField jLabel1:JLabel jLabel2:JLabel jLabel3:JLabel jLabel4:JLabel jLabel5:JLabel jLabel6:JLabel jLabel7:JLabel jLabel8:JLabel jPanel1:JPanel jPanel2:JPanel spriteTypeJComboBox:JComboBox totalAnimationsJComboBox:JComboBox totalFramesJComboBox:JComboBox widthReductionTextField:JTextField writeOverOriginalJCheckBox:JCheckBox
+section .data
+g_SpriteSplitterImageJPanel__sinit: dq 0
+section .text
 f_SpriteSplitterImageJPanel__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_SpriteSplitterImageJPanel__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_SpriteSplitterImageJPanel__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_SpriteSplitterImageJPanel__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_JPanel__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,67 +64,82 @@ f_SpriteSplitterImageJPanel__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_commonStrings ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_CommonSeps__s_getInstance_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_commonSeps ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     call f_ImageStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_imageStrings ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 0
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -112,43 +149,66 @@ f_SpriteSplitterImageJPanel__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_JPanel__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+24]
-    call f_SpriteSplitterImageJPanel__initFields ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
-    call f_SpriteSplitterImageJPanel__u_initComponents_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+24]
+    call f_SpriteSplitterImageJPanel__initFields ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    call f_SpriteSplitterImageJPanel__u_initComponents_0__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_SpriteSplitterImageJPanel__uset_imageProcessorInput ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -158,28 +218,36 @@ f_SpriteSplitterImageJPanel__init_1: ; jsig II>I
 f_SpriteSplitterImageJPanel__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_SpriteSplitterImageJPanel__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel
     push jsize_SpriteSplitterImageJPanel
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -189,23 +257,35 @@ f_SpriteSplitterImageJPanel__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_start_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -225,52 +305,62 @@ f_SpriteSplitterImageJPanel__m_process_0: ; jsig I>I
 f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
+    sub rsp, 56
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_JCheckBox__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_writeOverOriginalJCheckBox ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_widthReductionTextField ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jLabel5 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_2__new_1 ; jsig I>I
@@ -278,227 +368,212 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jPanel1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp+16]
-    call f_JLabel__new_0 ; jsig >I
-    push rax
-    call f_SpriteSplitterImageJPanel__uset_jLabel4 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
-    call f_SpriteSplitterImageJPanel__uset_jLabel6 ; jsig II>I
+    call f_SpriteSplitterImageJPanel__uset_jLabel4 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
+    push qword [rbp+16]
+    call f_JLabel__new_0 ; jsig >I
+    push rax
+    call f_SpriteSplitterImageJPanel__uset_jLabel6 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_heightReductionTextField ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     call f_JButton__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_generateJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
     push qword [rbp+16]
     call f_JPanel__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jPanel2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jLabel1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
     push qword [rbp+16]
     call f_JComboBox__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_totalFramesJComboBox ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-    mov rax, 70
-    mov [rbp-8], rax
-    mov rax, [rbp-8]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, 1
+    mov rax, 70
+    mov [rbp-16], rax
+    sub rax, 1
+    movsxd rax, eax
+    push rax
+    call f_jr_newArrayR ; jsig I>I
+    add rsp, 8
     mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
     mov rax, 1
     mov [rbp-32], rax
+    mov rax, 1
+    mov [rbp-40], rax
 .L13:
+    cmp qword [rbp-40], 0
+    jnz .L15
     mov rax, [rbp-32]
-    xor eax, 1
-    test rax, rax
-    jz .L14
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
-.L14:
-    mov qword [rbp-32], 0
-    mov rax, [rbp-24]
-    mov rcx, [rbp-8]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L15
-    jmp .L12
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
 .L15:
-    push qword [rbp-16]
-    mov rax, [rbp-24]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
+    mov qword [rbp-40], 0
+    mov rax, [rbp-32]
+    cmp rax, [rbp-16]
+    jl .L16
+    jmp .L14
+.L16:
     push qword [rbp-24]
+    mov rax, [rbp-32]
+    sub rax, 1
+    movsxd rax, eax
+    push rax
+    push qword [rbp-32]
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L12
-.L16:
-    jmp .L13
-.L12:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L17
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
+    jmp .L13
+.L14:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_totalFramesJComboBox ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L18
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L18:
     push qword [rbp+16]
@@ -506,14 +581,15 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jLabel2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L19
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L19:
     push qword [rbp+16]
@@ -521,288 +597,270 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_SpriteSplitterImageJPanel__uset_totalAnimationsJComboBox ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L20
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L20:
-    mov rax, [rbp-8]
-    mov rcx, 1
-    sub rax, rcx
+    mov rax, [rbp-16]
+    sub rax, 1
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jr_newArray ; jsig I>I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L21:
     mov rax, 1
-    mov [rbp-24], rax
+    mov [rbp-40], rax
     mov rax, 1
     mov [rbp-48], rax
-.L23:
-    mov rax, [rbp-48]
-    xor eax, 1
-    test rax, rax
-    jz .L24
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
+.L22:
+    cmp qword [rbp-48], 0
+    jnz .L24
+    mov rax, [rbp-40]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-40], rax
 .L24:
     mov qword [rbp-48], 0
-    mov rax, [rbp-24]
-    mov rcx, [rbp-8]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L25
-    jmp .L22
+    mov rax, [rbp-40]
+    cmp rax, [rbp-16]
+    jl .L25
+    jmp .L23
 .L25:
+    push qword [rbp-32]
+    mov rax, [rbp-40]
+    sub rax, 1
+    movsxd rax, eax
+    push rax
     push qword [rbp-40]
-    mov rax, [rbp-24]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
-    jmp .L22
-.L26:
-    jmp .L23
-.L22:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L27:
+.L26:
+    jmp .L22
+.L23:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-32]
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    mov rax, 0
+    jz .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L28:
+.L27:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jLabel3 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L29
-    mov rax, 0
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L29:
+.L28:
     push qword [rbp+16]
     call f_JComboBox__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_spriteTypeJComboBox ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L30
-    mov rax, 0
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L30:
+.L29:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ; jsig I>I
     add rsp, 8
     push rax
     push 3
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
-    push rax
-    call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_DIRECTIONAL_ANIMATIONS ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    mov [rbp-40], rax
+    push qword [rbp-40]
     push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
     call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_HORIZONTAL_ANIMATIONS ; jsig I>I
+    call f_jgetf_DIRECTIONAL_ANIMATIONS__of_org_dallbinary_dmedia_dimage_dSpriteSplitterUtil ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-40]
     push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
     call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_HORIZONTAL_SPRITE ; jsig I>I
+    call f_jgetf_HORIZONTAL_ANIMATIONS__of_org_dallbinary_dmedia_dimage_dSpriteSplitterUtil ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 2
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    pop rax
+    push qword [rbp-40]
+    push 2
+    call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_HORIZONTAL_SPRITE__of_org_dallbinary_dmedia_dimage_dSpriteSplitterUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    mov rax, [rbp-40]
     push rax
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    mov rax, 0
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L31:
+.L30:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jLabel7 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L32
-    mov rax, 0
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L32:
+.L31:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_increaseWidthTextField ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    mov rax, 0
+    jz .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
+.L32:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_jLabel8 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, 0
+    jz .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
+.L33:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_SpriteSplitterImageJPanel__uset_increaseHeightTextField ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    mov rax, 0
+    jz .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L35:
+.L34:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_ee6dcd8f7de80ff629cf ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ee6dcd8f7de80ff629cf]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L36:
+.L35:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
@@ -813,37 +871,39 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L37:
+.L36:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_widthReductionTextField ; jsig I>I
     add rsp, 8
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ZERO ; jsig I>I
+    call f_jgetf_ZERO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    mov rax, 0
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
+.L37:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_widthReductionTextField ; jsig I>I
     add rsp, 8
@@ -854,94 +914,98 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L39
-    mov rax, 0
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L39:
+.L38:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel5 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_47c5d34a2df240eead5f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_47c5d34a2df240eead5f]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    mov rax, 0
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L40:
+.L39:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel4 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_02759d9da9feb5a0b8bd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_02759d9da9feb5a0b8bd]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L41:
+.L40:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jPanel1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GroupLayout__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    mov rax, 0
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L42:
+.L41:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jPanel1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-40]
     call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L43
-    mov rax, 0
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L43:
-    push qword [rbp-56]
-    push qword [rbp-56]
+.L42:
+    push qword [rbp-40]
+    push qword [rbp-40]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -950,7 +1014,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
+    push qword [rbp-40]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -968,23 +1032,24 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L44
-    mov rax, 0
+    jz .L43
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L44:
-    push qword [rbp-56]
-    push qword [rbp-56]
+.L43:
+    push qword [rbp-40]
+    push qword [rbp-40]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -993,7 +1058,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
+    push qword [rbp-40]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1011,84 +1076,84 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L45
-    mov rax, 0
+    jz .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L45:
+.L44:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel6 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_748b6488f290c04ad9f6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_748b6488f290c04ad9f6]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L46
-    mov rax, 0
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L46:
+.L45:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_heightReductionTextField ; jsig I>I
     add rsp, 8
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ZERO ; jsig I>I
+    call f_jgetf_ZERO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L47
-    mov rax, 0
+    jz .L46
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L47:
+.L46:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_generateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_1bd515f525c215f71533 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1bd515f525c215f71533]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L48
-    mov rax, 0
+    jz .L47
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L48:
+.L47:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_generateJButton ; jsig I>I
     add rsp, 8
@@ -1099,37 +1164,37 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L49
-    mov rax, 0
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L49:
+.L48:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_ea1536b13a383bc11ce4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ea1536b13a383bc11ce4]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L50
-    mov rax, 0
+    jz .L49
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L50:
+.L49:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_totalFramesJComboBox ; jsig I>I
     add rsp, 8
@@ -1137,16 +1202,17 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push 1
     call f_jm_setSelectedIndex_1__hI ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L51
-    mov rax, 0
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L51:
+.L50:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_totalFramesJComboBox ; jsig I>I
     add rsp, 8
@@ -1157,37 +1223,37 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L52
-    mov rax, 0
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L52:
+.L51:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_65752b5d6255ed68c31f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_65752b5d6255ed68c31f]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L53
-    mov rax, 0
+    jz .L52
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L53:
+.L52:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ; jsig I>I
     add rsp, 8
@@ -1195,16 +1261,17 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push 3
     call f_jm_setSelectedIndex_1__hI ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L54
-    mov rax, 0
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L54:
+.L53:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_totalAnimationsJComboBox ; jsig I>I
     add rsp, 8
@@ -1215,37 +1282,37 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L55
-    mov rax, 0
+    jz .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L55:
+.L54:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_16c72c6f6de2addcc5db ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_16c72c6f6de2addcc5db]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L56
-    mov rax, 0
+    jz .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L56:
+.L55:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_spriteTypeJComboBox ; jsig I>I
     add rsp, 8
@@ -1256,52 +1323,58 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L57
-    mov rax, 0
+    jz .L56
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L57:
+.L56:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jPanel2 ; jsig I>I
     add rsp, 8
     push rax
     call f_GroupLayout__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L58
-    mov rax, 0
+    jz .L57
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L58:
+.L57:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jPanel2 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-48]
     call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L59
-    mov rax, 0
+    jz .L58
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L59:
-    push qword [rbp-64]
-    push qword [rbp-64]
+.L58:
+    push qword [rbp-48]
+    push qword [rbp-48]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1315,7 +1388,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jgetf_TRAILING ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-48]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1426,23 +1499,24 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_addGroup_2__hIU ; jsig III>I
+    call f_jm_addGroup_2__hIO ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L60
-    mov rax, 0
+    jz .L59
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L60:
-    push qword [rbp-64]
-    push qword [rbp-64]
+.L59:
+    push qword [rbp-48]
+    push qword [rbp-48]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1451,7 +1525,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-64]
+    push qword [rbp-48]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1462,7 +1536,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    push qword [rbp-64]
+    push qword [rbp-48]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -1531,66 +1605,67 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJComboBox_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L61
-    mov rax, 0
+    jz .L60
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L61:
+.L60:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel7 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_fac35616cdd8e95ba282 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_fac35616cdd8e95ba282]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L62
-    mov rax, 0
+    jz .L61
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L62:
+.L61:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_increaseWidthTextField ; jsig I>I
     add rsp, 8
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ZERO ; jsig I>I
+    call f_jgetf_ZERO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L63
-    mov rax, 0
+    jz .L62
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L63:
+.L62:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_increaseWidthTextField ; jsig I>I
     add rsp, 8
@@ -1601,88 +1676,94 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L64
-    mov rax, 0
+    jz .L63
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L64:
+.L63:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_jLabel8 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_a98d0086dbfe0a23ff87 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a98d0086dbfe0a23ff87]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L65
-    mov rax, 0
+    jz .L64
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L65:
+.L64:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_increaseHeightTextField ; jsig I>I
     add rsp, 8
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ZERO ; jsig I>I
+    call f_jgetf_ZERO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L66
-    mov rax, 0
+    jz .L65
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L66:
+.L65:
     push qword [rbp+16]
     call f_GroupLayout__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L67
-    mov rax, 0
+    jz .L66
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L67:
+.L66:
     push qword [rbp+16]
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L68
-    mov rax, 0
+    jz .L67
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L68:
-    push qword [rbp-72]
-    push qword [rbp-72]
+.L67:
+    push qword [rbp-56]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1691,7 +1772,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1713,17 +1794,17 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1745,11 +1826,11 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1758,7 +1839,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1784,10 +1865,10 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1923,10 +2004,10 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     push 0
@@ -1936,32 +2017,33 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L69
-    mov rax, 0
+    jz .L68
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L69:
-    push qword [rbp-72]
-    push qword [rbp-72]
+.L68:
+    push qword [rbp-56]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1970,7 +2052,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1995,7 +2077,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -2004,7 +2086,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -2052,10 +2134,10 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -2103,10 +2185,10 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2117,7 +2199,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-72]
+    push qword [rbp-56]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -2140,7 +2222,7 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -2164,22 +2246,26 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJPanel_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L70
-    mov rax, 0
+    jz .L69
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L70:
-    mov rax, 0
+.L69:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2189,10 +2275,20 @@ f_SpriteSplitterImageJPanel__m_initComponents_0: ; jsig I>I
 f_SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2202,23 +2298,34 @@ f_SpriteSplitterImageJPanel__m_writeOverOriginalJCheckBoxActionPerformed_1__pO__
 f_SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_jm_process_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2228,27 +2335,38 @@ f_SpriteSplitterImageJPanel__m_generateJButtonActionPerformed_1__pO__xActionEven
 f_SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+24]
     call f_SpriteSplitterImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jgetf_ANIMATIONS_LABELS ; jsig I>I
+    push qword [rbp-24]
+    call f_jgetf_ANIMATIONS_LABELS__of_org_dallbinary_dmedia_dimage_dSpriteSplitterUtil ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
@@ -2261,24 +2379,25 @@ f_SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xAction
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setText_1__hU ; jsig II>I
+    call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+24]
     call f_SpriteSplitterImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jgetf_ANIMATIONS_LABELS ; jsig I>I
+    push qword [rbp-24]
+    call f_jgetf_ANIMATIONS_LABELS__of_org_dallbinary_dmedia_dimage_dSpriteSplitterUtil ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
@@ -2287,28 +2406,29 @@ f_SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xAction
     push rax
     call f_jm_getSelectedIndex_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setText_1__hU ; jsig II>I
+    call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2318,10 +2438,20 @@ f_SpriteSplitterImageJPanel__m_spriteTypeJComboBoxActionPerformed_1__pO__xAction
 f_SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2331,10 +2461,20 @@ f_SpriteSplitterImageJPanel__m_totalAnimationsJComboBoxActionPerformed_1__pO__xA
 f_SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2344,10 +2484,20 @@ f_SpriteSplitterImageJPanel__m_totalFramesJComboBoxActionPerformed_1__pO__xActio
 f_SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2357,10 +2507,20 @@ f_SpriteSplitterImageJPanel__m_widthReductionTextFieldActionPerformed_1__pO__xAc
 f_SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2370,11 +2530,21 @@ f_SpriteSplitterImageJPanel__m_increaseWidthTextFieldActionPerformed_1__pO__xAct
 f_SpriteSplitterImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel__uget_imageProcessorInput ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2384,14 +2554,24 @@ f_SpriteSplitterImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
 f_SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_SpriteSplitterImageJPanel__uset_imageProcessorInput ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2403,13 +2583,20 @@ f_SpriteSplitterImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInpu
 f_SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, [rbp+32]
+    sub rsp, 80
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+24]
+    mov rax, [rbp+32]
     mov [rbp-16], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2418,7 +2605,7 @@ f_SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig 
     call f_SpriteSplitterImageJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_VISIT ; jsig I>I
+    call f_jgetf_VISIT__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+40]
@@ -2426,23 +2613,24 @@ f_SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig 
     call f_SpriteSplitterImageJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_VISIT ; jsig I>I
+    call f_jgetf_VISIT__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+40]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp+40]
+    push qword [rbp-16]
     call f_SpriteSplitterImageJPanel__uset_result ; jsig II>I
     add rsp, 16
     push qword [rbp+40]
@@ -2451,16 +2639,17 @@ f_SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig 
     push rax
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_imageProcessorInput ; jsig I>I
     add rsp, 8
@@ -2468,190 +2657,229 @@ f_SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig 
     call f_jm_getFiles_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
+    push qword [rbp-8]
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_writeOverOriginalJCheckBox ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_isSelected_0 ; jsig I>I
     add rsp, 8
+    test rax, rax
+    sete al
+    movzx eax, al
     push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    push qword [rbp-32]
-    call f_jm_getAbsolutePath_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp-40]
+    call f_jm_getAbsolutePath_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-64]
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_imageStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_PNG_EXTENSION ; jsig I>I
+    call f_jgetf_PNG_EXTENSION__of_org_dallbinary_dmedia_dimage_dImageStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_indexOf_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
+    push qword [rbp-72]
+    lea rax, [rbp-64]
+    push rax
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    push qword [rbp-40]
+    push qword [rbp-64]
     push 0
-    push qword [rbp-48]
+    push qword [rbp-80]
     call f_jm_substring_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_commonSeps ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_UNDERSCORE ; jsig I>I
+    call f_jgetf_UNDERSCORE__of_org_dallbinary_dstring_dCommonSeps ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-16]
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-24]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_imageStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_PNG_EXTENSION ; jsig I>I
+    call f_jgetf_PNG_EXTENSION__of_org_dallbinary_dmedia_dimage_dImageStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp-40]
-    call f_File__new_1 ; jsig I>I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-.L3:
+    push qword [rbp-48]
+    lea rax, [rbp-40]
+    push rax
+    push qword [rbp-64]
+    call f_File__new_1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L9
+.L4:
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+.L9:
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_result ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jcast_RenderedImage ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_imageStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_PNG ; jsig I>I
+    call f_jgetf_PNG__of_org_dallbinary_dmedia_dimage_dImageStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_ImageIO__s_write_3__hOSO__xRenderedImage_String_File ; jsig III>I
     add rsp, 24
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L11:
     push qword [rbp+40]
     call f_SpriteSplitterImageJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    call f_jlit_f7140518dbd0003ebf39 ; jsig >I
+    lea rax, [jlso_f7140518dbd0003ebf39]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_toString_1__hO__xFile ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_921d6e3407d2d836a289 ; jsig >I
+    lea rax, [jlso_921d6e3407d2d836a289]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-56]
-    call f_jm_appendboolean_1__hZ ; jsig II>I
+    call f_jm_appendboolean_1__hZ__xboolean ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -2662,35 +2890,41 @@ f_SpriteSplitterImageJPanel__m_visit_3__pOSI__xBufferedImage_String_int: ; jsig 
     call f_SpriteSplitterImageJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_RUN ; jsig I>I
+    call f_jgetf_RUN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
-    mov rax, 0
+.L12:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_1 extends Thread
 ; jfield SpriteSplitterImageJPanel_1 jouter
+; jfref SpriteSplitterImageJPanel_1 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_1 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_1__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2700,7 +2934,18 @@ f_SpriteSplitterImageJPanel_1__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_1__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2710,43 +2955,50 @@ f_SpriteSplitterImageJPanel_1__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_1__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_Thread__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_1
     push jsize_SpriteSplitterImageJPanel_1
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_Thread__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_1__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_1__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2756,47 +3008,67 @@ f_SpriteSplitterImageJPanel_1__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 96
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-.L2:
-    call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
     mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    call f_SpriteSplitterUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L3
+.L4:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_spriteTypeJComboBox ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSelectedItem_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
+    jz .L5
+    jmp .L3
+.L5:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_totalFramesJComboBox ; jsig I>I
     add rsp, 8
@@ -2804,18 +3076,22 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getSelectedItem_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
+    call f_jcast_String ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_Integer__s_valueOfString_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L1
-.L5:
+    jz .L6
+    jmp .L3
+.L6:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_totalAnimationsJComboBox ; jsig I>I
     add rsp, 8
@@ -2823,18 +3099,22 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getSelectedItem_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
+    call f_jcast_String ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_Integer__s_valueOfString_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L1
-.L6:
+    jz .L7
+    jmp .L3
+.L7:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_widthReductionTextField ; jsig I>I
     add rsp, 8
@@ -2844,16 +3124,17 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L1
-.L7:
+    jz .L8
+    jmp .L3
+.L8:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_heightReductionTextField ; jsig I>I
     add rsp, 8
@@ -2863,16 +3144,17 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L1
-.L8:
+    jz .L9
+    jmp .L3
+.L9:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_increaseWidthTextField ; jsig I>I
     add rsp, 8
@@ -2882,16 +3164,17 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    mov [rbp-88], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    jmp .L1
-.L9:
+    jz .L10
+    jmp .L3
+.L10:
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_increaseHeightTextField ; jsig I>I
     add rsp, 8
@@ -2901,17 +3184,18 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     call f_Integer__s_valueOfString_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    mov [rbp-96], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L1
-.L10:
-    push qword [rbp-16]
+    jz .L11
+    jmp .L3
+.L11:
+    push qword [rbp-40]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_jouter ; jsig I>I
     add rsp, 8
@@ -2919,53 +3203,62 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     call f_jm_getImageProcessorInput_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    push qword [rbp-40]
-    push qword [rbp-48]
     push qword [rbp-56]
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-64]
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    push rax
     push qword [rbp-72]
-    push qword [rbp-24]
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-96]
+    push qword [rbp-48]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_process_9__hUOOIIIISO ; jsig IIIIIIIIII>I
+    call f_jm_process_9__hOIIIIIISO ; jsig IIIIIIIIII>I
     add rsp, 80
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L1
-.L11:
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L3
 .L12:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L13
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    mov rax, [g_jexc]
-    mov [rbp-80], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_1__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -2973,47 +3266,54 @@ f_SpriteSplitterImageJPanel_1__m_run_0: ; jsig I>I
     call f_SpriteSplitterImageJPanel_1__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_RUN ; jsig I>I
+    call f_jgetf_RUN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L13:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L15:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_2 extends JPanel
 ; jfield SpriteSplitterImageJPanel_2 jouter
+; jfref SpriteSplitterImageJPanel_2 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_2 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_2__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3023,7 +3323,18 @@ f_SpriteSplitterImageJPanel_2__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_2__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3033,43 +3344,50 @@ f_SpriteSplitterImageJPanel_2__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_2__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_JPanel__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_2
     push jsize_SpriteSplitterImageJPanel_2
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_2__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_JPanel__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_2__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_2__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3079,30 +3397,46 @@ f_SpriteSplitterImageJPanel_2__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_2__m_paint_1__pO__xGraphics: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_SpriteSplitterImageJPanel_2__uget_result ; jsig I>I
-    add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp-8]
     push qword [rbp+24]
-    call f_SpriteSplitterImageJPanel_2__uget_result ; jsig I>I
+    call f_SpriteSplitterImageJPanel_2__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_result__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setne al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L1
+    push qword [rbp-16]
+    push qword [rbp+24]
+    call f_SpriteSplitterImageJPanel_2__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_result__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig I>I
     add rsp, 8
     push rax
     push 0
     push 0
     push qword [rbp+24]
-    call f_SpriteSplitterImageJPanel_2__uget_result ; jsig I>I
+    call f_SpriteSplitterImageJPanel_2__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_result__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig I>I
     add rsp, 8
     push rax
     push 0
@@ -3110,7 +3444,10 @@ f_SpriteSplitterImageJPanel_2__m_paint_1__pO__xGraphics: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    call f_SpriteSplitterImageJPanel_2__uget_result ; jsig I>I
+    call f_SpriteSplitterImageJPanel_2__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_result__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig I>I
     add rsp, 8
     push rax
     push 0
@@ -3118,33 +3455,49 @@ f_SpriteSplitterImageJPanel_2__m_paint_1__pO__xGraphics: ; jsig II>I
     add rsp, 16
     push rax
     push 0
-    call f_jm_drawImage_6__hUIIIIN ; jsig IIIIIII>I
+    call f_jm_drawImage_6__hOIIIIN ; jsig IIIIIII>I
     add rsp, 56
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_3 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_3 jouter
+; jfref SpriteSplitterImageJPanel_3 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_3 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_3__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3154,7 +3507,18 @@ f_SpriteSplitterImageJPanel_3__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_3__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3164,43 +3528,50 @@ f_SpriteSplitterImageJPanel_3__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_3__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_3
     push jsize_SpriteSplitterImageJPanel_3
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_3__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_3__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_3__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3210,37 +3581,50 @@ f_SpriteSplitterImageJPanel_3__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_3__u_writeOverOriginalJCheckBoxActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_4 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_4 jouter
+; jfref SpriteSplitterImageJPanel_4 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_4 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_4__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3250,7 +3634,18 @@ f_SpriteSplitterImageJPanel_4__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_4__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3260,43 +3655,50 @@ f_SpriteSplitterImageJPanel_4__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_4__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_4
     push jsize_SpriteSplitterImageJPanel_4
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_4__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_4__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_4__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3306,37 +3708,50 @@ f_SpriteSplitterImageJPanel_4__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_4__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_4__u_widthReductionTextFieldActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_5 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_5 jouter
+; jfref SpriteSplitterImageJPanel_5 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_5 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_5__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3346,7 +3761,18 @@ f_SpriteSplitterImageJPanel_5__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_5__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3356,43 +3782,50 @@ f_SpriteSplitterImageJPanel_5__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_5__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_5
     push jsize_SpriteSplitterImageJPanel_5
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_5__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_5__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_5__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3402,37 +3835,50 @@ f_SpriteSplitterImageJPanel_5__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_5__u_generateJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_6 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_6 jouter
+; jfref SpriteSplitterImageJPanel_6 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_6 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_6__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3442,7 +3888,18 @@ f_SpriteSplitterImageJPanel_6__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_6__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3452,43 +3909,50 @@ f_SpriteSplitterImageJPanel_6__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_6__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_6
     push jsize_SpriteSplitterImageJPanel_6
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_6__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_6__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_6__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3498,37 +3962,50 @@ f_SpriteSplitterImageJPanel_6__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_6__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_6__u_totalFramesJComboBoxActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_7 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_7 jouter
+; jfref SpriteSplitterImageJPanel_7 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_7 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_7__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3538,7 +4015,18 @@ f_SpriteSplitterImageJPanel_7__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_7__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3548,43 +4036,50 @@ f_SpriteSplitterImageJPanel_7__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_7__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_7
     push jsize_SpriteSplitterImageJPanel_7
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_7__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_7__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_7__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3594,37 +4089,50 @@ f_SpriteSplitterImageJPanel_7__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_7__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_7__u_totalAnimationsJComboBoxActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_8 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_8 jouter
+; jfref SpriteSplitterImageJPanel_8 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_8 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_8__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3634,7 +4142,18 @@ f_SpriteSplitterImageJPanel_8__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_8__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3644,43 +4163,50 @@ f_SpriteSplitterImageJPanel_8__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_8__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_8
     push jsize_SpriteSplitterImageJPanel_8
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_8__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_8__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_8__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3690,37 +4216,50 @@ f_SpriteSplitterImageJPanel_8__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_8__u_spriteTypeJComboBoxActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass SpriteSplitterImageJPanel_9 extends ActionListener
 ; jfield SpriteSplitterImageJPanel_9 jouter
+; jfref SpriteSplitterImageJPanel_9 jouter:SpriteSplitterImageJPanel
 ; jouter SpriteSplitterImageJPanel_9 SpriteSplitterImageJPanel
 f_SpriteSplitterImageJPanel_9__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3730,7 +4269,18 @@ f_SpriteSplitterImageJPanel_9__clinit: ; jsig >I
 f_SpriteSplitterImageJPanel_9__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3740,43 +4290,50 @@ f_SpriteSplitterImageJPanel_9__initFields: ; jsig I>I
 f_SpriteSplitterImageJPanel_9__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SpriteSplitterImageJPanel_9
     push jsize_SpriteSplitterImageJPanel_9
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SpriteSplitterImageJPanel_9__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_9__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_9__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3786,31 +4343,39 @@ f_SpriteSplitterImageJPanel_9__new_1: ; jsig I>I
 f_SpriteSplitterImageJPanel_9__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_SpriteSplitterImageJPanel_9__u_increaseWidthTextFieldActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dSpriteSplitterImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_SpriteSplitterImageJPanel__sinit: dq 0
-section .text
 

@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.input
+
 ; jclass DirectionalAnalogLocationInputProcessor extends AnalogLocationInputProcessor implements GameKeyEventSourceInterface
 ; jfield DirectionalAnalogLocationInputProcessor logUtil inputProcessorArray gameKeyFactory leftGameKeyEvent rightGameKeyEvent upGameKeyEvent downGameKeyEvent leftTriggerGameKeyEvent rightTriggerGameKeyEvent
+; jfref DirectionalAnalogLocationInputProcessor logUtil:LogUtil inputProcessorArray:GameInputProcessor[] gameKeyFactory:GameKeyFactory leftGameKeyEvent:GameKeyEvent rightGameKeyEvent:GameKeyEvent upGameKeyEvent:GameKeyEvent downGameKeyEvent:GameKeyEvent leftTriggerGameKeyEvent:GameKeyEvent rightTriggerGameKeyEvent:GameKeyEvent
+section .data
+g_DirectionalAnalogLocationInputProcessor__sinit: dq 0
+section .text
 f_DirectionalAnalogLocationInputProcessor__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_DirectionalAnalogLocationInputProcessor__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_DirectionalAnalogLocationInputProcessor__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_DirectionalAnalogLocationInputProcessor__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_AnalogLocationInputProcessor__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,127 +64,146 @@ f_DirectionalAnalogLocationInputProcessor__clinit: ; jsig >I
 f_DirectionalAnalogLocationInputProcessor__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_DirectionalAnalogLocationInputProcessor__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_GameKeyFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_DirectionalAnalogLocationInputProcessor__uset_gameKeyFactory ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp+16]
-    call f_GameKeyEvent__sget_NONE ; jsig >I
-    push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-    mov rax, 0
+    push qword [rbp+16]
+    call f_GameKeyEvent__sget_NONE ; jsig >I
+    push rax
+    call f_DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -172,54 +213,50 @@ f_DirectionalAnalogLocationInputProcessor__initFields: ; jsig I>I
 f_DirectionalAnalogLocationInputProcessor__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_AnalogLocationInputProcessor__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_DirectionalAnalogLocationInputProcessor__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
     push qword [rbp-8]
-    call f_DirectionalAnalogLocationInputProcessor__uset_inputProcessorArray ; jsig II>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
+    jmp .ret
 .L2:
     push qword [rbp+24]
-    call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp+24]
-    push qword [rbp+24]
-    call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_LEFT ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getInstanceForInput_2__hOU ; jsig III>I
-    add rsp, 24
-    push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent ; jsig II>I
+    push qword [rbp-16]
+    call f_DirectionalAnalogLocationInputProcessor__uset_inputProcessorArray ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L1
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L3:
     push qword [rbp+24]
     call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
@@ -229,47 +266,20 @@ f_DirectionalAnalogLocationInputProcessor__init_1: ; jsig II>I
     call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_RIGHT ; jsig I>I
+    call f_jgetf_LEFT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceForInput_2__hOU ; jsig III>I
+    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
     add rsp, 24
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_leftGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    push qword [rbp+24]
-    call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp+24]
-    push qword [rbp+24]
-    call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jgetf_UP ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getInstanceForInput_2__hOU ; jsig III>I
-    add rsp, 24
-    push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    jmp .L1
+    jmp .L4
 .L5:
     push qword [rbp+24]
     call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
@@ -279,22 +289,20 @@ f_DirectionalAnalogLocationInputProcessor__init_1: ; jsig II>I
     call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_DOWN ; jsig I>I
+    call f_jgetf_RIGHT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceForInput_2__hOU ; jsig III>I
+    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
     add rsp, 24
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_rightGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    jmp .L1
+    jmp .L4
 .L6:
     push qword [rbp+24]
     call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
@@ -304,22 +312,20 @@ f_DirectionalAnalogLocationInputProcessor__init_1: ; jsig II>I
     call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_KEY_NUM0 ; jsig I>I
+    call f_jgetf_UP__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceForInput_2__hOU ; jsig III>I
+    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
     add rsp, 24
     push rax
-    call f_DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent ; jsig II>I
+    call f_DirectionalAnalogLocationInputProcessor__uset_upGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    jmp .L1
+    jmp .L4
 .L7:
     push qword [rbp+24]
     call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
@@ -329,92 +335,152 @@ f_DirectionalAnalogLocationInputProcessor__init_1: ; jsig II>I
     call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_KEY_NUM5 ; jsig I>I
+    call f_jgetf_DOWN__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstanceForInput_2__hOU ; jsig III>I
+    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_DirectionalAnalogLocationInputProcessor__uset_downGameKeyEvent ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    jmp .L4
+.L8:
+    push qword [rbp+24]
+    call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_KEY_NUM0__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_DirectionalAnalogLocationInputProcessor__uset_leftTriggerGameKeyEvent ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    jmp .L4
+.L9:
+    push qword [rbp+24]
+    call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp+24]
+    push qword [rbp+24]
+    call f_DirectionalAnalogLocationInputProcessor__uget_gameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_KEY_NUM5__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getInstanceForInput_2__hOO ; jsig III>I
     add rsp, 24
     push rax
     call f_DirectionalAnalogLocationInputProcessor__uset_rightTriggerGameKeyEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L1
-.L8:
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L9:
     test rax, rax
     jz .L10
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    jmp .L4
+.L10:
+    jmp .L4
+    jmp .L3
+.L4:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L11
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
+.L12:
     push qword [rbp+24]
     call f_DirectionalAnalogLocationInputProcessor__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
-    call f_jgetf_EXCEPTION ; jsig I>I
+    push qword [rbp-48]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    push qword [rbp-24]
-    call f_jgetf_CONSTRUCTOR ; jsig I>I
+    push qword [rbp-48]
+    call f_jgetf_CONSTRUCTOR__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-.L10:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L13:
-    mov rax, 0
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L11:
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -424,28 +490,36 @@ f_DirectionalAnalogLocationInputProcessor__init_1: ; jsig II>I
 f_DirectionalAnalogLocationInputProcessor__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_DirectionalAnalogLocationInputProcessor__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_DirectionalAnalogLocationInputProcessor
     push jsize_DirectionalAnalogLocationInputProcessor
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_DirectionalAnalogLocationInputProcessor__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -456,132 +530,124 @@ f_DirectionalAnalogLocationInputProcessor__new_1: ; jsig I>I
 f_DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerManager_AnalogLocationInput: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
-    mov rax, [rbp+24]
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-.L1:
-    mov rax, 0
+    mov rax, [rbp+16]
     mov [rbp-24], rax
-    push qword [rbp-16]
-    call f_jm_getCustomGPoint_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-24]
-    call f_jm_getX_0 ; jsig I>I
-    add rsp, 8
+    call f_jr_lmark ; jsig >I
     mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-24]
-    call f_jm_getY_0 ; jsig I>I
-    add rsp, 8
+.L1:
+    call f_jr_lmark ; jsig >I
     mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    push qword [rbp-16]
-    call f_jm_getLeftTrigger_0 ; jsig I>I
-    add rsp, 8
+    xor eax, eax
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    push qword [rbp-16]
-    call f_jm_getRightTrigger_0 ; jsig I>I
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-56]
+    lea rax, [rbp-48]
+    push rax
+    push qword [rbp-24]
+    call f_jm_getCustomGPoint_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-48]
+    call f_jm_getX_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-48]
+    call f_jm_getY_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    jmp .L2
+.L5:
+    push qword [rbp-24]
+    call f_jm_getLeftTrigger_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    jmp .L0
+    jmp .L2
 .L6:
-    mov rax, [rbp-32]
-    mov rcx, 0
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-24]
+    call f_jm_getRightTrigger_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-88], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    push qword [rbp+32]
-    call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    call f_DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getKey_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp-8]
-    push qword [rbp+32]
-    call f_DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_processAnalog_3__hOOI ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-    jmp .L9
+    jmp .L2
 .L7:
-    mov rax, [rbp-32]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
+    cmp qword [rbp-64], 0
+    jge .L8
+    push qword [rbp+32]
+    call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    call f_DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getKey_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-16]
+    push qword [rbp+32]
+    call f_DirectionalAnalogLocationInputProcessor__uget_leftGameKeyEvent ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    call f_jm_processAnalog_3__hOOI ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
+    jz .L9
+    jmp .L2
+.L9:
+    jmp .L10
+.L8:
+    cmp qword [rbp-64], 0
+    jle .L11
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
@@ -596,78 +662,58 @@ f_DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerMana
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_rightGameKeyEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-64]
     call f_jm_processAnalog_3__hOOI ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L0
-.L11:
-.L10:
-.L9:
-    mov rax, [rbp-40]
-    mov rcx, 0
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    push qword [rbp+32]
-    call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    call f_DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getKey_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp-8]
-    push qword [rbp+32]
-    call f_DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-40]
-    call f_jm_processAnalog_3__hOOI ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    jmp .L0
-.L13:
-    jmp .L14
+    jmp .L2
 .L12:
-    mov rax, [rbp-40]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
+.L11:
+.L10:
+    cmp qword [rbp-72], 0
+    jge .L13
+    push qword [rbp+32]
+    call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    call f_DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getKey_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-16]
+    push qword [rbp+32]
+    call f_DirectionalAnalogLocationInputProcessor__uget_downGameKeyEvent ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-72]
+    call f_jm_processAnalog_3__hOOI ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
+    jz .L14
+    jmp .L2
+.L14:
+    jmp .L15
+.L13:
+    cmp qword [rbp-72], 0
+    jle .L16
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
@@ -682,35 +728,25 @@ f_DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerMana
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_upGameKeyEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-72]
     call f_jm_processAnalog_3__hOOI ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L0
-.L16:
-.L15:
-.L14:
-    mov rax, [rbp-48]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L17
+    jmp .L2
+.L17:
+.L16:
+.L15:
+    cmp qword [rbp-80], 0
+    jle .L18
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
@@ -725,34 +761,24 @@ f_DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerMana
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_leftTriggerGameKeyEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-80]
     call f_jm_processAnalog_3__hOOI ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    jmp .L0
-.L18:
-.L17:
-    mov rax, [rbp-56]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L19
+    jmp .L2
+.L19:
+.L18:
+    cmp qword [rbp-88], 0
+    jle .L20
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
@@ -767,94 +793,109 @@ f_DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerMana
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_rightTriggerGameKeyEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-88]
     call f_jm_processAnalog_3__hOOI ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    jmp .L0
-.L20:
-.L19:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L2
 .L21:
+.L20:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L22
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L22
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L23:
     push qword [rbp+32]
     call f_DirectionalAnalogLocationInputProcessor__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_827c77105f609f8206d3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_827c77105f609f8206d3]
+    shr rax, 3
     push rax
     push qword [rbp+32]
-    push qword [rbp-72]
-    call f_jgetf_PROCESS ; jsig I>I
+    push qword [rbp-56]
+    call f_jgetf_PROCESS__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L24
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L24:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L22:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L25:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -864,16 +905,22 @@ f_DirectionalAnalogLocationInputProcessor__m_process_2__pOO__xAllBinaryLayerMana
 f_DirectionalAnalogLocationInputProcessor__m_getSourceId_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_DirectionalAnalogLocationInputProcessor__sinit: dq 0
-section .text
 

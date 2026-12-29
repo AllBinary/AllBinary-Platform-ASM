@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.system.security.crypt
+
 ; jclass WeakCrypt extends Object
 ; jfield WeakCrypt tsUtil abCrypt
+; jfref WeakCrypt tsUtil:TsUtil abCrypt:AbCrypt
+section .data
+g_WeakCrypt__sinit: dq 0
+g_WeakCrypt__sv_keys: dq 0
+section .text
 f_WeakCrypt__sget_keys: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_WeakCrypt__clinit ; jsig >I
-    mov rax, [g_WeakCrypt__sv_keys]
+    push qword [g_WeakCrypt__sv_keys]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_WeakCrypt__sset_keys: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_WeakCrypt__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_WeakCrypt__sv_keys], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_WeakCrypt__sv_keys]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -41,6 +52,9 @@ f_WeakCrypt__sset_keys: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_WeakCrypt__sv_KEYMAX: dq 0
+section .text
 f_WeakCrypt__sget_KEYMAX: ; jsig >I
     push rbp
     mov rbp, rsp
@@ -56,8 +70,11 @@ f_WeakCrypt__sset_KEYMAX: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_WeakCrypt__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    jne .L0
     mov rax, [rbp+16]
     mov [g_WeakCrypt__sv_KEYMAX], rax
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -91,260 +108,237 @@ f_WeakCrypt__sset_KEYMAX: ; jsig I>I
 f_WeakCrypt__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_WeakCrypt__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_WeakCrypt__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_WeakCrypt__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    push 23
-    call f_jr_newArray ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jlit_884ae974e6fc5453de2c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
     push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_WeakCrypt__sv_keys]
     push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    call f_jlit_cb0c4b6a6ebfe6aeb97c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push 23
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    push 0
+    lea rax, [jlso_884ae974e6fc5453de2c]
+    shr rax, 3
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-16]
     push 1
+    lea rax, [jlso_cb0c4b6a6ebfe6aeb97c]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_621707af5f020854062f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 2
+    lea rax, [jlso_621707af5f020854062f]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_bbb7118df9a5aa5a018b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 3
+    lea rax, [jlso_bbb7118df9a5aa5a018b]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_ddcc4f43456723e36751 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 4
+    lea rax, [jlso_ddcc4f43456723e36751]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_9637d9abb47884c15194 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 5
+    lea rax, [jlso_9637d9abb47884c15194]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_b8c14b5ffe7242ac07ec ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 6
+    lea rax, [jlso_b8c14b5ffe7242ac07ec]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_26c7e06e3a76216d7899 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 7
+    lea rax, [jlso_26c7e06e3a76216d7899]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_2614a16605da14819f5f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 8
+    lea rax, [jlso_2614a16605da14819f5f]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_9009171414d87977a0c5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 9
+    lea rax, [jlso_9009171414d87977a0c5]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_3205918cbdced88fe042 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 10
+    lea rax, [jlso_3205918cbdced88fe042]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_2bc446a6a5122b3c1ac3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 11
+    lea rax, [jlso_2bc446a6a5122b3c1ac3]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_280b62886ee23bde83b4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 12
+    lea rax, [jlso_280b62886ee23bde83b4]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_78fbe3948ab4eccf96d0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 13
+    lea rax, [jlso_78fbe3948ab4eccf96d0]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_32960ead9f04ccc45515 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 14
+    lea rax, [jlso_32960ead9f04ccc45515]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_3d8863feaa4af3afdef6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 15
+    lea rax, [jlso_3d8863feaa4af3afdef6]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_856bf5180c42b7f29040 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 16
+    lea rax, [jlso_856bf5180c42b7f29040]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_4b77195b2a2cded3e101 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 17
+    lea rax, [jlso_4b77195b2a2cded3e101]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_f91c0e50fa67b6e1c9fe ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 18
+    lea rax, [jlso_f91c0e50fa67b6e1c9fe]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_7a8e3d9e477c80cbc4a0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 19
+    lea rax, [jlso_7a8e3d9e477c80cbc4a0]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_c3126ae14ffc8e65a90d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 20
+    lea rax, [jlso_c3126ae14ffc8e65a90d]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_4c557b4c156673739b82 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 21
+    lea rax, [jlso_4c557b4c156673739b82]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_4f86110412619edf497a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 22
+    lea rax, [jlso_4f86110412619edf497a]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    pop rax
-    mov [g_WeakCrypt__sv_keys], rax
+    mov rax, [rbp-16]
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
     call f_WeakCrypt__sget_keys ; jsig >I
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov [g_WeakCrypt__sv_KEYMAX], rax
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -354,25 +348,34 @@ f_WeakCrypt__clinit: ; jsig >I
 f_WeakCrypt__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_TsUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_WeakCrypt__uset_tsUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_KeySpecFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_DES ; jsig I>I
+    call f_jgetf_DES__of_org_dallbinary_dlogic_dsystem_dsecurity_dcrypt_djcehelper_dKeySpecFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_AbCrypt__new_1 ; jsig I>I
@@ -380,17 +383,21 @@ f_WeakCrypt__initFields: ; jsig I>I
     push rax
     call f_WeakCrypt__uset_abCrypt ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -401,113 +408,146 @@ f_WeakCrypt__initFields: ; jsig I>I
 f_WeakCrypt__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_WeakCrypt__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+.L3:
     push qword [rbp+24]
     call f_WeakCrypt__uget_abCrypt ; jsig I>I
     add rsp, 8
     push rax
     call f_WeakCrypt__sget_keys ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_init_1__hU ; jsig II>I
+    call f_jm_init_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L4:
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    jmp .L4
+.L5:
+    jmp .L4
+    jmp .L3
+.L4:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L6
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
-    push qword [rbp-24]
-    call f_jgetf_EXCEPTION ; jsig I>I
+.L7:
+    push qword [rbp-48]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_186157fdacbf30b01d0e ; jsig >I
+    lea rax, [jlso_186157fdacbf30b01d0e]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    push qword [rbp-32]
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
-    mov rax, 0
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L6:
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -517,28 +557,36 @@ f_WeakCrypt__init_1: ; jsig II>I
 f_WeakCrypt__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_WeakCrypt__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WeakCrypt
     push jsize_WeakCrypt
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WeakCrypt__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -550,10 +598,21 @@ f_WeakCrypt__new_1: ; jsig I>I
 f_WeakCrypt__m_encrypt_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+24]
     call f_WeakCrypt__uget_abCrypt ; jsig I>I
     add rsp, 8
@@ -562,97 +621,115 @@ f_WeakCrypt__m_encrypt_1__pS: ; jsig II>I
     call f_WeakCrypt__uget_tsUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
-    call f_jm_getByteArray_1__hS ; jsig II>I
+    push qword [rbp-16]
+    call f_jm_getByteArray_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_encrypt_1__hU__xbyteA ; jsig II>I
+    call f_jm_encrypt_1__hA__xbyteA ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-16]
-    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
-    mov rax, [rbp-24]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-40]
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
 .L4:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
+    call f_jr_excTake ; jsig >I
     mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_jlit_dd73901c2fa68014314d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_dd73901c2fa68014314d]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_a20a03fd57c26623d12d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a20a03fd57c26623d12d]
+    shr rax, 3
     push rax
     push qword [rbp-32]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-    mov rax, 0
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    cmp qword [g_jexc], 0
+    je .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -664,114 +741,141 @@ f_WeakCrypt__m_encrypt_1__pS: ; jsig II>I
 f_WeakCrypt__m_decrypt_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+24]
     call f_WeakCrypt__uget_abCrypt ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
+    push qword [rbp-16]
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_decrypt_1__hU__xbyteA ; jsig II>I
+    call f_jm_decrypt_1__hA__xbyteA ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-16]
-    call f_jr_newString1 ; jsig I>I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
-    mov rax, [rbp-24]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-40]
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L2
 .L4:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
+    call f_jr_excTake ; jsig >I
     mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_jlit_22f660162dab4e66f256 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_22f660162dab4e66f256]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_e7f5efc7fcc17f951af8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e7f5efc7fcc17f951af8]
+    shr rax, 3
     push rax
     push qword [rbp-32]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-    mov rax, 0
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    cmp qword [g_jexc], 0
+    je .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_WeakCrypt__sinit: dq 0
-g_WeakCrypt__sv_keys: dq 0
-g_WeakCrypt__sv_KEYMAX: dq 0
-section .text
 

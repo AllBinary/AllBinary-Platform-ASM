@@ -1,27 +1,32 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2025 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2025 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.data.tree.dom
+
 ; jclass URIResolverStrings extends Object
 ; jfield URIResolverStrings IMPORT_URL ATTEMPT BASE NEW_PATH NOTE URL_GLOBAL REQUIRED_EXTENSION RESOLVE
+; jfref URIResolverStrings IMPORT_URL:String ATTEMPT:String BASE:String NEW_PATH:String NOTE:String URL_GLOBAL:String REQUIRED_EXTENSION:String RESOLVE:String
+section .data
+g_URIResolverStrings__sinit: dq 0
+g_URIResolverStrings__sv_instance: dq 0
+section .text
 f_URIResolverStrings__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_URIResolverStrings__clinit ; jsig >I
-    mov rax, [g_URIResolverStrings__sv_instance]
+    push qword [g_URIResolverStrings__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_URIResolverStrings__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_URIResolverStrings__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_URIResolverStrings__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_URIResolverStrings__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_URIResolverStrings__sset_instance: ; jsig I>I
 f_URIResolverStrings__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_URIResolverStrings__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_URIResolverStrings__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_URIResolverStrings__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_URIResolverStrings__sv_instance]
+    push rax
     call f_URIResolverStrings__new_0 ; jsig >I
-    mov [g_URIResolverStrings__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -76,151 +122,154 @@ f_URIResolverStrings__clinit: ; jsig >I
 f_URIResolverStrings__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_aa572c83b5faa587c9db ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_aa572c83b5faa587c9db]
+    shr rax, 3
     push rax
     call f_URIResolverStrings__uset_IMPORT_URL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_a2a310b2b22306fd8366 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_URIResolverStrings__uset_ATTEMPT ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_813dc56a88f233c6237d ; jsig >I
+    lea rax, [jlso_a2a310b2b22306fd8366]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_URIResolverStrings__uset_BASE ; jsig II>I
+    call f_URIResolverStrings__uset_ATTEMPT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jlit_5c0749498f5a08ca9de7 ; jsig >I
+    lea rax, [jlso_813dc56a88f233c6237d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_URIResolverStrings__uset_NEW_PATH ; jsig II>I
+    call f_URIResolverStrings__uset_BASE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_1ed8ba155e2b75ad2806 ; jsig >I
+    lea rax, [jlso_5c0749498f5a08ca9de7]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_URIResolverStrings__uset_NOTE ; jsig II>I
+    call f_URIResolverStrings__uset_NEW_PATH ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jlit_e51e9e03e1fd119bc6c2 ; jsig >I
+    lea rax, [jlso_1ed8ba155e2b75ad2806]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_URIResolverStrings__uset_URL_GLOBAL ; jsig II>I
+    call f_URIResolverStrings__uset_NOTE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    call f_jlit_59eda9f1c83a7b52def3 ; jsig >I
+    lea rax, [jlso_e51e9e03e1fd119bc6c2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_URIResolverStrings__uset_REQUIRED_EXTENSION ; jsig II>I
+    call f_URIResolverStrings__uset_URL_GLOBAL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
-    call f_jlit_e34470b0a4bd38c9c3fa ; jsig >I
+    lea rax, [jlso_59eda9f1c83a7b52def3]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_URIResolverStrings__uset_REQUIRED_EXTENSION ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp+16]
+    lea rax, [jlso_e34470b0a4bd38c9c3fa]
+    shr rax, 3
     push rax
     call f_URIResolverStrings__uset_RESOLVE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -230,22 +279,35 @@ f_URIResolverStrings__initFields: ; jsig I>I
 f_URIResolverStrings__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_URIResolverStrings__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -255,27 +317,35 @@ f_URIResolverStrings__init_0: ; jsig I>I
 f_URIResolverStrings__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_URIResolverStrings__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_URIResolverStrings
     push jsize_URIResolverStrings
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_URIResolverStrings__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -285,18 +355,24 @@ f_URIResolverStrings__new_0: ; jsig >I
 f_URIResolverStrings__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_URIResolverStrings__clinit ; jsig >I
-    call f_URIResolverStrings__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_URIResolverStrings__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_URIResolverStrings__sinit: dq 0
-g_URIResolverStrings__sv_instance: dq 0
-section .text
 

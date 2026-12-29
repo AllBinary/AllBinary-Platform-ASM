@@ -1,37 +1,58 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.input.automation.module.generic
+
 ; jclass GenericProfileCaptureWorkerFactory extends Object
+section .data
+g_GenericProfileCaptureWorkerFactory__sinit: dq 0
+section .text
 f_GenericProfileCaptureWorkerFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_GenericProfileCaptureWorkerFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_GenericProfileCaptureWorkerFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_GenericProfileCaptureWorkerFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -41,7 +62,18 @@ f_GenericProfileCaptureWorkerFactory__clinit: ; jsig >I
 f_GenericProfileCaptureWorkerFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -51,23 +83,46 @@ f_GenericProfileCaptureWorkerFactory__initFields: ; jsig I>I
 f_GenericProfileCaptureWorkerFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_GenericProfileCaptureWorkerFactory__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -77,27 +132,35 @@ f_GenericProfileCaptureWorkerFactory__init_0: ; jsig I>I
 f_GenericProfileCaptureWorkerFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_GenericProfileCaptureWorkerFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_GenericProfileCaptureWorkerFactory
     push jsize_GenericProfileCaptureWorkerFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_GenericProfileCaptureWorkerFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -108,84 +171,101 @@ f_GenericProfileCaptureWorkerFactory__new_0: ; jsig >I
 f_GenericProfileCaptureWorkerFactory__s_getInstance_1__pO: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 80
     call f_GenericProfileCaptureWorkerFactory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp-8]
-    call f_jm_getGenericProfileDataWorkerTypeVector_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp-16]
-    call f_jm_size_0 ; jsig I>I
+    call f_jm_getGenericProfileDataWorkerTypeVector_0 ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
-    mov [rbp-32], rax
-    mov rax, 1
-    mov [rbp-40], rax
-.L3:
-    mov rax, [rbp-40]
-    xor eax, 1
-    test rax, rax
-    jz .L4
-    mov rax, [rbp-32]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-24]
+    call f_jm_size_0 ; jsig I>I
     add rsp, 8
     mov [rbp-32], rax
-.L4:
-    mov qword [rbp-40], 0
-    mov rax, [rbp-32]
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    jmp .L2
-.L5:
-    push qword [rbp-16]
-    push qword [rbp-32]
-    call f_jm_get_1__hI ; jsig II>I
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
+    jmp .ret
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    xor eax, eax
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L2
-.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
+    mov rax, 1
+    mov [rbp-64], rax
+.L3:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-64], 0
+    jnz .L5
     mov rax, [rbp-48]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-48], rax
+.L5:
+    mov qword [rbp-64], 0
+    mov rax, [rbp-48]
+    cmp rax, [rbp-32]
+    jl .L6
+    jmp .L4
+.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    push qword [rbp-24]
+    push qword [rbp-48]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_GenericProfileDataWorkerType ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-8]
+    mov rax, [rbp-80]
     push rax
     call f_GenericProfileDataWorkerType__sget_SCREEN_CAPTURE ; jsig >I
     mov rcx, rax
@@ -193,16 +273,30 @@ f_GenericProfileCaptureWorkerFactory__s_getInstance_1__pO: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
+    jz .L8
+    push qword [rbp-8]
     call f_ScreenCaptureImagesWorker__new_0 ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L8
-.L7:
-    mov rax, [rbp-48]
+    jmp .L9
+.L8:
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L11
+.L10:
+    push qword [rbp-8]
+    mov rax, [rbp-80]
     push rax
     call f_GenericProfileDataWorkerType__sget_SAVED_CAPTURE ; jsig >I
     mov rcx, rax
@@ -210,57 +304,70 @@ f_GenericProfileCaptureWorkerFactory__s_getInstance_1__pO: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    push qword [rbp-48]
+    jz .L12
+    push qword [rbp-8]
+    push qword [rbp-80]
+    call f_jcast_SavedCaptureGenericProfileDataWorkerType ; jsig I>I
+    add rsp, 8
+    push rax
     call f_SavedCaptureImagesWorker__new_1 ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L9:
-.L8:
-    jmp .L3
-.L2:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-    call f_jlit_842cd9acd1918d528441 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L13
+.L12:
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+.L13:
+.L11:
+.L9:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
+    jmp .L3
+.L4:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_842cd9acd1918d528441]
+    shr rax, 3
     push rax
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
-    mov rax, 0
+.L15:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_GenericProfileCaptureWorkerFactory__sinit: dq 0
-section .text
 

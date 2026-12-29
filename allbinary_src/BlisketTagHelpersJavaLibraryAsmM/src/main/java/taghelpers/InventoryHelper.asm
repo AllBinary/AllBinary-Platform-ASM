@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage taghelpers
+
 ; jclass InventoryHelper extends TagHelper
 ; jfield InventoryHelper logUtil basicItemData weblisketSession response request streetAddress id searchRequest
+; jfref InventoryHelper logUtil:LogUtil basicItemData:BasicItemData weblisketSession:WeblisketSession response:HttpServletResponse request:HttpServletRequest streetAddress:StreetAddress id:String searchRequest:SearchRequest
+section .data
+g_InventoryHelper__sinit: dq 0
+section .text
 f_InventoryHelper__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_InventoryHelper__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_InventoryHelper__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_InventoryHelper__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_TagHelper__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,37 +64,50 @@ f_InventoryHelper__clinit: ; jsig >I
 f_InventoryHelper__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_InventoryHelper__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_BasicItemData__s_getInstance_0 ; jsig >I
     push rax
     call f_InventoryHelper__uset_basicItemData ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -82,123 +117,162 @@ f_InventoryHelper__initFields: ; jsig I>I
 f_InventoryHelper__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, [rbp+24]
+    sub rsp, 72
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_TagHelper__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_InventoryHelper__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+32]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_getResponse_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jcast_HttpServletResponse ; jsig I>I
     add rsp, 8
     push rax
     call f_InventoryHelper__uset_response ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
     push qword [rbp+32]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_getRequest_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jcast_HttpServletRequest ; jsig I>I
     add rsp, 8
     push rax
     call f_InventoryHelper__uset_request ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
     push qword [rbp-8]
-    call f_StoreFrontData__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_NAME ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_get_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp-8]
-    call f_TransformInfoData__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_TEMPLATEFILENAME ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_get_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, [rbp-24]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-16]
+    call f_StoreFrontData__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_NAME__of_org_dallbinary_dbusiness_dcontext_dmodules_dstorefront_dStoreFrontData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_get_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    push qword [rbp-24]
-    call f_StoreFrontFactory__s_getInstance_1__hS ; jsig I>I
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-16]
+    call f_TransformInfoData__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_TEMPLATEFILENAME__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_get_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_String ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
+    cmp qword [rbp-32], 0
+    je .L7
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-32]
+    call f_StoreFrontFactory__s_getInstance_1__hS__xString ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
     call f_AcceptableResponseGenerator__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+32]
@@ -207,71 +281,87 @@ f_InventoryHelper__init_2: ; jsig III>I
     push rax
     call f_jm_get_1__hO ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L9:
     push qword [rbp+32]
     call f_InventoryHelper__uget_request ; jsig I>I
     add rsp, 8
     push rax
     call f_SearchParams__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-    push qword [rbp+32]
-    push qword [rbp-40]
-    push qword [rbp-56]
-    push qword [rbp-32]
-    push qword [rbp-48]
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp+32]
+    push qword [rbp-56]
+    push qword [rbp-72]
+    push qword [rbp-40]
+    push qword [rbp-64]
     push qword [rbp-16]
+    push qword [rbp-24]
     call f_SearchRequest__new_6 ; jsig IIIIII>I
     add rsp, 48
     push rax
     call f_InventoryHelper__uset_searchRequest ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-.L5:
-    push qword [rbp+32]
-    call f_jm_getFormData_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
-    mov rax, 0
+.L11:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L7:
+    push qword [rbp+32]
+    call f_jm_getFormData_0__of_taghelpers_dInventoryHelper ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -281,29 +371,37 @@ f_InventoryHelper__init_2: ; jsig III>I
 f_InventoryHelper__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_InventoryHelper__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_InventoryHelper
     push jsize_InventoryHelper
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_InventoryHelper__init_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -313,6 +411,14 @@ f_InventoryHelper__new_2: ; jsig II>I
 f_InventoryHelper__m_getFormData_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_InventoryHelper__uget_request ; jsig I>I
@@ -322,7 +428,7 @@ f_InventoryHelper__m_getFormData_0: ; jsig I>I
     call f_InventoryHelper__uget_basicItemData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_ID ; jsig I>I
+    call f_jgetf_ID__of_org_dallbinary_dbusiness_duser_dcommerce_dinventory_ditem_dBasicItemData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getParameter_1__hS ; jsig II>I
@@ -330,17 +436,21 @@ f_InventoryHelper__m_getFormData_0: ; jsig I>I
     push rax
     call f_InventoryHelper__uset_id ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -350,140 +460,159 @@ f_InventoryHelper__m_getFormData_0: ; jsig I>I
 ; jstr cdf70ce7fbdeae321ed2 34 83 117 99 99 101 115 115 102 117 108 108 32 73 110 118 101 110 116 111 114 121 32 86 105 101 119 32 83 117 109 109 97 114 121
 ; jstr 062ac7531a3611a3d635 13 118 105 101 119 83 117 109 109 97 114 121 40 41
 ; jstr 66ac2beeb44dd31925a7 22 70 97 105 108 101 100 32 116 111 32 86 105 101 119 32 83 117 109 109 97 114 121
-; jstr 062ac7531a3611a3d635 13 118 105 101 119 83 117 109 109 97 114 121 40 41
 ; jstr 54c396abea489dc90bbc 4 60 98 114 62
 ; jstr 4c99d54b452638f75500 11 69 120 99 101 112 116 105 111 110 58 32
-; jstr 54c396abea489dc90bbc 4 60 98 114 62
 f_InventoryHelper__m_viewSummary_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_InventoryHelper__uget_searchRequest ; jsig I>I
     add rsp, 8
     push rax
     call f_InventoryViewFactory__s_getInstance_1__hO ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_InventoryHelper__uget_id ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getProduct_1__hS ; jsig II>I
+    call f_jm_getProduct_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SQLTAGS ; jsig I>I
+    call f_jgetf_SQLTAGS__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
+    jz .L5
     push qword [rbp+16]
     call f_InventoryHelper__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_cdf70ce7fbdeae321ed2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_cdf70ce7fbdeae321ed2]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_062ac7531a3611a3d635 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_062ac7531a3611a3d635]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-.L4:
-    mov rax, [rbp-16]
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    jmp .L0
+    jmp .L2
 .L6:
-    mov rax, [rbp-24]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L7
+.L5:
+    cmp qword [g_jexc], 0
+    je .L8
+    jmp .L2
+.L8:
 .L7:
-    test rax, rax
-    jz .L8
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_jlit_66ac2beeb44dd31925a7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov rax, [rbp-40]
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L2
+.L9:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L10
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    lea rax, [jlso_66ac2beeb44dd31925a7]
+    shr rax, 3
     mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SQLTAGSERROR ; jsig I>I
+    call f_jgetf_SQLTAGSERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
+    jz .L11
     push qword [rbp+16]
     call f_InventoryHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -492,73 +621,93 @@ f_InventoryHelper__m_viewSummary_0: ; jsig I>I
     call f_InventoryHelper__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_062ac7531a3611a3d635 ; jsig >I
+    lea rax, [jlso_062ac7531a3611a3d635]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
-.L9:
+.L12:
+    jmp .L13
+.L11:
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+.L13:
     push qword [rbp-40]
-    call f_jlit_54c396abea489dc90bbc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_54c396abea489dc90bbc]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_4c99d54b452638f75500 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4c99d54b452638f75500]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-32]
+    push qword [rbp-24]
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_54c396abea489dc90bbc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_54c396abea489dc90bbc]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
+.L15:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
-    mov rax, 0
+.L10:
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -569,26 +718,36 @@ f_InventoryHelper__m_viewSummary_0: ; jsig I>I
 ; jstr d85f590caabb5cf2d996 35 83 117 99 99 101 115 115 102 117 108 32 73 110 118 101 110 116 111 114 121 32 68 121 110 97 109 105 99 32 83 101 97 114 99 104
 ; jstr c46db221f6db205d4f66 25 115 101 97 114 99 104 83 105 110 103 108 101 68 121 110 97 109 105 99 80 97 103 101 40 41
 ; jstr 076ab197a027a3c4ee1d 37 70 97 105 108 101 100 32 116 111 32 115 101 97 114 99 104 32 73 110 118 101 110 116 111 114 121 32 98 121 32 107 101 121 119 111 114 100
-; jstr c46db221f6db205d4f66 25 115 101 97 114 99 104 83 105 110 103 108 101 68 121 110 97 109 105 99 80 97 103 101 40 41
 ; jstr 54c396abea489dc90bbc 4 60 98 114 62
 ; jstr 4c99d54b452638f75500 11 69 120 99 101 112 116 105 111 110 58 32
-; jstr 54c396abea489dc90bbc 4 60 98 114 62
 f_InventoryHelper__m_search_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 64
-.L1:
-    call f_StringUtil__s_getInstance_0 ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
     push qword [rbp+16]
     call f_InventoryHelper__uget_searchRequest ; jsig I>I
     add rsp, 8
@@ -603,189 +762,201 @@ f_InventoryHelper__m_search_0: ; jsig I>I
     call f_InventoryHelper__uget_basicItemData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_KEYWORDS ; jsig I>I
+    call f_jgetf_KEYWORDS__of_org_dallbinary_dbusiness_duser_dcommerce_dinventory_ditem_dBasicItemData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L4
-    push qword [rbp-16]
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-8]
+    cmp qword [rbp-40], 0
+    je .L8
+    push qword [rbp-40]
+    push qword [rbp-32]
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L4:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jne .L6
+.L8:
+    mov eax, 1
+    jmp .L7
+.L6:
+    xor eax, eax
+.L7:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L5
-    call f_jlit_883b6618ba4e9d53a5b2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    lea rax, [jlso_883b6618ba4e9d53a5b2]
+    shr rax, 3
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-    mov rax, [rbp-24]
+    jmp .L2
+.L9:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
+    jmp .L10
 .L5:
+    cmp qword [g_jexc], 0
+    je .L11
+    jmp .L2
+.L11:
+.L10:
     push qword [rbp+16]
     call f_InventoryHelper__uget_searchRequest ; jsig I>I
     add rsp, 8
     push rax
     call f_InventoryViewFactory__s_getInstance_1__hO ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    push qword [rbp-32]
+    jz .L12
+    jmp .L2
+.L12:
+    push qword [rbp-48]
     call f_jm_searchSingleDynamicPage_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
+    jz .L13
+    jmp .L2
+.L13:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SQLTAGS ; jsig I>I
+    call f_jgetf_SQLTAGS__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
+    jz .L14
     push qword [rbp+16]
     call f_InventoryHelper__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_d85f590caabb5cf2d996 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d85f590caabb5cf2d996]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_c46db221f6db205d4f66 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c46db221f6db205d4f66]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L0
-.L10:
-.L9:
-    mov rax, [rbp-40]
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L0
-.L11:
-    mov rax, [rbp-48]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L12:
     test rax, rax
-    jz .L13
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
-    call f_jlit_076ab197a027a3c4ee1d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    jz .L15
+    jmp .L2
+.L15:
+    jmp .L16
+.L14:
+    cmp qword [g_jexc], 0
+    je .L17
+    jmp .L2
+.L17:
+.L16:
+    mov rax, [rbp-56]
     mov [rbp-64], rax
+    cmp qword [g_jexc], 0
+    je .L18
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L18:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L19
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    lea rax, [jlso_076ab197a027a3c4ee1d]
+    shr rax, 3
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SQLTAGSERROR ; jsig I>I
+    call f_jgetf_SQLTAGSERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
+    jz .L20
     push qword [rbp+16]
     call f_InventoryHelper__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -794,80 +965,97 @@ f_InventoryHelper__m_search_0: ; jsig I>I
     call f_InventoryHelper__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_c46db221f6db205d4f66 ; jsig >I
+    lea rax, [jlso_c46db221f6db205d4f66]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
-.L14:
-    push qword [rbp-64]
-    call f_jlit_54c396abea489dc90bbc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+.L21:
+    jmp .L22
+.L20:
+    cmp qword [g_jexc], 0
+    je .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+.L22:
+    push qword [rbp-40]
+    lea rax, [jlso_54c396abea489dc90bbc]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_4c99d54b452638f75500 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4c99d54b452638f75500]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
+    push qword [rbp-24]
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_54c396abea489dc90bbc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_54c396abea489dc90bbc]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L24
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, 0
+.L24:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
-    mov rax, 0
+.L19:
+    cmp qword [g_jexc], 0
+    je .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L25:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_InventoryHelper__sinit: dq 0
-section .text
 

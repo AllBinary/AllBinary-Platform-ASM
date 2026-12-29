@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.input
+
 ; jclass PCKeyFactory extends Object
 ; jfield PCKeyFactory UNKNOWN ENTER _A _B _C _D _E _F _G _H _I _J _K _L _M _N _O _P _Q _R _S _T _U _V _W _X _Y _Z a b c d e f g h i j k l m n o p q r s t u v w x y z ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_UP2 DPAD_DOWN2 DPAD_LEFT2 DPAD_RIGHT2 COMMA SPACE DEL STAR QUESTION PERIOD ESCAPE BACK_SPACE
+; jfref PCKeyFactory UNKNOWN:PCGameKey ENTER:PCGameKey _A:PCGameKey _B:PCGameKey _C:PCGameKey _D:PCGameKey _E:PCGameKey _F:PCGameKey _G:PCGameKey _H:PCGameKey _I:PCGameKey _J:PCGameKey _K:PCGameKey _L:PCGameKey _M:PCGameKey _N:PCGameKey _O:PCGameKey _P:PCGameKey _Q:PCGameKey _R:PCGameKey _S:PCGameKey _T:PCGameKey _U:PCGameKey _V:PCGameKey _W:PCGameKey _X:PCGameKey _Y:PCGameKey _Z:PCGameKey a:PCGameKey b:PCGameKey c:PCGameKey d:PCGameKey e:PCGameKey f:PCGameKey g:PCGameKey h:PCGameKey i:PCGameKey j:PCGameKey k:PCGameKey l:PCGameKey m:PCGameKey n:PCGameKey o:PCGameKey p:PCGameKey q:PCGameKey r:PCGameKey s:PCGameKey t:PCGameKey u:PCGameKey v:PCGameKey w:PCGameKey x:PCGameKey y:PCGameKey z:PCGameKey ZERO:PCGameKey ONE:PCGameKey TWO:PCGameKey THREE:PCGameKey FOUR:PCGameKey FIVE:PCGameKey SIX:PCGameKey SEVEN:PCGameKey EIGHT:PCGameKey NINE:PCGameKey DPAD_UP:PCGameKey DPAD_DOWN:PCGameKey DPAD_LEFT:PCGameKey DPAD_RIGHT:PCGameKey DPAD_UP2:PCGameKey DPAD_DOWN2:PCGameKey DPAD_LEFT2:PCGameKey DPAD_RIGHT2:PCGameKey COMMA:PCGameKey SPACE:PCGameKey DEL:PCGameKey STAR:PCGameKey QUESTION:PCGameKey PERIOD:PCGameKey ESCAPE:PCGameKey BACK_SPACE:PCGameKey
+section .data
+g_PCKeyFactory__sinit: dq 0
+g_PCKeyFactory__sv_SINGLETON: dq 0
+section .text
 f_PCKeyFactory__sget_SINGLETON: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_PCKeyFactory__clinit ; jsig >I
-    mov rax, [g_PCKeyFactory__sv_SINGLETON]
+    push qword [g_PCKeyFactory__sv_SINGLETON]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_PCKeyFactory__sset_SINGLETON: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_PCKeyFactory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_PCKeyFactory__sv_SINGLETON], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_PCKeyFactory__sv_SINGLETON]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_PCKeyFactory__sset_SINGLETON: ; jsig I>I
 f_PCKeyFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_PCKeyFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_PCKeyFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_PCKeyFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_PCKeyFactory__sv_SINGLETON]
+    push rax
     call f_PCKeyFactory__new_0 ; jsig >I
-    mov [g_PCKeyFactory__sv_SINGLETON], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -126,1133 +172,1090 @@ f_PCKeyFactory__clinit: ; jsig >I
 f_PCKeyFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     push 254
-    call f_jlit_455d58c06efb25a1a8dc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_455d58c06efb25a1a8dc]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_UNKNOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     push 13
-    call f_jlit_308ba88919980b4819c0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_308ba88919980b4819c0]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_ENTER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     push 65
-    call f_jlit_d5aafaf745d53f3699f1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d5aafaf745d53f3699f1]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__A ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     push 66
-    call f_jlit_4d75a03f5a52413121b8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4d75a03f5a52413121b8]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__B ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L4:
     push qword [rbp+16]
     push 67
-    call f_jlit_23c755a5feaf1c679d94 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_23c755a5feaf1c679d94]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__C ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+16]
     push 68
-    call f_jlit_3d0ae0e307f938901fb2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3d0ae0e307f938901fb2]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__D ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
     push qword [rbp+16]
     push 69
-    call f_jlit_19e9b241ae6e00c55880 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_19e9b241ae6e00c55880]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__E ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     push 70
-    call f_jlit_8e4f8cdcd7dccbc9654c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8e4f8cdcd7dccbc9654c]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__F ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
     push qword [rbp+16]
     push 71
-    call f_jlit_8d4abc8b4f409bde988c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8d4abc8b4f409bde988c]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__G ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     push 72
-    call f_jlit_01bca6c242a67ab513e2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_01bca6c242a67ab513e2]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__H ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
     push qword [rbp+16]
     push 73
-    call f_jlit_6659f188f42ff9a51680 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_6659f188f42ff9a51680]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__I ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L11:
     push qword [rbp+16]
     push 74
-    call f_jlit_15720a654b727d02f401 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_15720a654b727d02f401]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__J ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
+.L12:
     push qword [rbp+16]
     push 75
-    call f_jlit_79f1f2cb01645d6738fa ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_79f1f2cb01645d6738fa]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__K ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    mov rax, 0
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
+.L13:
     push qword [rbp+16]
     push 76
-    call f_jlit_c613640c4b9a5bb1ecd6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c613640c4b9a5bb1ecd6]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__L ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
+.L14:
     push qword [rbp+16]
     push 77
-    call f_jlit_f0ab60f88e117ae57457 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f0ab60f88e117ae57457]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__M ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L15:
     push qword [rbp+16]
     push 78
-    call f_jlit_e46f50321b8fc9ad0c50 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e46f50321b8fc9ad0c50]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__N ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
+.L16:
     push qword [rbp+16]
     push 79
-    call f_jlit_22035c68a33d6ab2441d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_22035c68a33d6ab2441d]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__O ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
+.L17:
     push qword [rbp+16]
     push 80
-    call f_jlit_972a7c1aa4bee026a3f6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_972a7c1aa4bee026a3f6]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__P ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L17:
+.L18:
     push qword [rbp+16]
     push 81
-    call f_jlit_da4eb5b4ceb3dfda6403 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_da4eb5b4ceb3dfda6403]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__Q ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
+.L19:
     push qword [rbp+16]
     push 82
-    call f_jlit_86736d2b58397750052a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_86736d2b58397750052a]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__R ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L19:
+.L20:
     push qword [rbp+16]
     push 83
-    call f_jlit_56f25ea3b3e30b9bef21 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_56f25ea3b3e30b9bef21]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__S ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L20:
+.L21:
     push qword [rbp+16]
     push 84
-    call f_jlit_d491787bd81ed43cb9e0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d491787bd81ed43cb9e0]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__T ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    mov rax, 0
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L21:
+.L22:
     push qword [rbp+16]
     push 85
-    call f_jlit_08c42adf607deb95c0ba ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_08c42adf607deb95c0ba]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__U ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L22
-    mov rax, 0
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L22:
+.L23:
     push qword [rbp+16]
     push 86
-    call f_jlit_138392f50417c2245974 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_138392f50417c2245974]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__V ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L23
-    mov rax, 0
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L23:
+.L24:
     push qword [rbp+16]
     push 87
-    call f_jlit_81d3ddccd869b2a4ca13 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_81d3ddccd869b2a4ca13]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__W ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L24
-    mov rax, 0
+    jz .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L24:
+.L25:
     push qword [rbp+16]
     push 88
-    call f_jlit_1e160201945908b45576 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1e160201945908b45576]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__X ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L25
-    mov rax, 0
+    jz .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L25:
+.L26:
     push qword [rbp+16]
     push 89
-    call f_jlit_99a22ff80e15a8ca12e3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_99a22ff80e15a8ca12e3]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__Y ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L26
-    mov rax, 0
+    jz .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L26:
+.L27:
     push qword [rbp+16]
     push 90
-    call f_jlit_f7efebb853cfaa469fb4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f7efebb853cfaa469fb4]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset__Z ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    mov rax, 0
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L27:
+.L28:
     push qword [rbp+16]
     push 97
-    call f_jlit_760f753576f2955b0074 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_760f753576f2955b0074]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_a ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    mov rax, 0
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L28:
+.L29:
     push qword [rbp+16]
     push 98
-    call f_jlit_06b4801f99e5b0c1c5f8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_06b4801f99e5b0c1c5f8]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_b ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L29
-    mov rax, 0
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L29:
+.L30:
     push qword [rbp+16]
     push 99
-    call f_jlit_a9cef6b6a7eda10717fd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a9cef6b6a7eda10717fd]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_c ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L30
-    mov rax, 0
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L30:
+.L31:
     push qword [rbp+16]
     push 100
-    call f_jlit_b5b7d0a2b302c16672d3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b5b7d0a2b302c16672d3]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_d ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    mov rax, 0
+    jz .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L31:
+.L32:
     push qword [rbp+16]
     push 101
-    call f_jlit_2015eb238d706eceefc7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_2015eb238d706eceefc7]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_e ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L32
-    mov rax, 0
+    jz .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L32:
+.L33:
     push qword [rbp+16]
     push 102
-    call f_jlit_66c4b0ae797f54277660 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_66c4b0ae797f54277660]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_f ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    mov rax, 0
+    jz .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
+.L34:
     push qword [rbp+16]
     push 103
-    call f_jlit_456e54620c19d81e4efe ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_456e54620c19d81e4efe]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_g ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, 0
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
+.L35:
     push qword [rbp+16]
     push 104
-    call f_jlit_b854533a19e52870cdf9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b854533a19e52870cdf9]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_h ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L35:
+.L36:
     push qword [rbp+16]
     push 105
-    call f_jlit_34e9006f9cc80b3a8888 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_34e9006f9cc80b3a8888]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_i ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L36:
+.L37:
     push qword [rbp+16]
     push 106
-    call f_jlit_0f7ac19e2065f748a2aa ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_0f7ac19e2065f748a2aa]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_j ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    mov rax, 0
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L37:
+.L38:
     push qword [rbp+16]
     push 107
-    call f_jlit_69290f99713a5a0624cd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_69290f99713a5a0624cd]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_k ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    mov rax, 0
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
+.L39:
     push qword [rbp+16]
     push 108
-    call f_jlit_233a918e720c69424cb9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_233a918e720c69424cb9]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_l ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L39
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L39:
+.L40:
     push qword [rbp+16]
     push 109
-    call f_jlit_c877f14f7f45ee4b2afa ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c877f14f7f45ee4b2afa]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_m ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    mov rax, 0
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L40:
+.L41:
     push qword [rbp+16]
     push 110
-    call f_jlit_fdce7d63f1dcee64a61d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_fdce7d63f1dcee64a61d]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_n ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    mov rax, 0
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L41:
+.L42:
     push qword [rbp+16]
     push 111
-    call f_jlit_df4204e2a9a209da31cd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_df4204e2a9a209da31cd]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_o ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    mov rax, 0
+    jz .L43
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L42:
+.L43:
     push qword [rbp+16]
     push 112
-    call f_jlit_2a3c836f7030763db528 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_2a3c836f7030763db528]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_p ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L43
-    mov rax, 0
+    jz .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L43:
+.L44:
     push qword [rbp+16]
     push 113
-    call f_jlit_868d44f957dfd8557633 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_868d44f957dfd8557633]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_q ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L44
-    mov rax, 0
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L44:
+.L45:
     push qword [rbp+16]
     push 114
-    call f_jlit_625befee7ca7b72872b5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_625befee7ca7b72872b5]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_r ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L45
-    mov rax, 0
+    jz .L46
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L45:
+.L46:
     push qword [rbp+16]
     push 115
-    call f_jlit_3ec2a809ce5ffc324b96 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3ec2a809ce5ffc324b96]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_s ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L46
-    mov rax, 0
+    jz .L47
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L46:
+.L47:
     push qword [rbp+16]
     push 116
-    call f_jlit_b739f19b9a1875ba6027 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b739f19b9a1875ba6027]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_t ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L47
-    mov rax, 0
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L47:
+.L48:
     push qword [rbp+16]
     push 117
-    call f_jlit_b83476edb59e41d36b5e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b83476edb59e41d36b5e]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_u ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L48
-    mov rax, 0
+    jz .L49
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L48:
+.L49:
     push qword [rbp+16]
     push 118
-    call f_jlit_423ace4b9696857f1acb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_423ace4b9696857f1acb]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_v ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L49
-    mov rax, 0
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L49:
+.L50:
     push qword [rbp+16]
     push 119
-    call f_jlit_b5d7817e114182faa7b2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b5d7817e114182faa7b2]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_w ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L50
-    mov rax, 0
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L50:
+.L51:
     push qword [rbp+16]
     push 120
     call f_PositionStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_X ; jsig I>I
+    call f_jgetf_X__of_org_dallbinary_dmath_dPositionStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1260,21 +1263,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_x ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L51
-    mov rax, 0
+    jz .L52
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L51:
+.L52:
     push qword [rbp+16]
     push 121
     call f_PositionStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_Y ; jsig I>I
+    call f_jgetf_Y__of_org_dallbinary_dmath_dPositionStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1282,43 +1286,43 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_y ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L52
-    mov rax, 0
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L52:
+.L53:
     push qword [rbp+16]
     push 122
-    call f_jlit_4458292896488237380b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4458292896488237380b]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_z ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L53
-    mov rax, 0
+    jz .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L53:
+.L54:
     push qword [rbp+16]
     push 48
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ZERO ; jsig I>I
+    call f_jgetf_ZERO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1326,21 +1330,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_ZERO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L54
-    mov rax, 0
+    jz .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L54:
+.L55:
     push qword [rbp+16]
     push 49
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ONE ; jsig I>I
+    call f_jgetf_ONE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1348,21 +1353,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_ONE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L55
-    mov rax, 0
+    jz .L56
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L55:
+.L56:
     push qword [rbp+16]
     push 50
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_TWO ; jsig I>I
+    call f_jgetf_TWO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1370,21 +1376,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_TWO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L56
-    mov rax, 0
+    jz .L57
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L56:
+.L57:
     push qword [rbp+16]
     push 51
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_THREE ; jsig I>I
+    call f_jgetf_THREE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1392,21 +1399,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_THREE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L57
-    mov rax, 0
+    jz .L58
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L57:
+.L58:
     push qword [rbp+16]
     push 52
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FOUR ; jsig I>I
+    call f_jgetf_FOUR__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1414,21 +1422,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_FOUR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L58
-    mov rax, 0
+    jz .L59
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L58:
+.L59:
     push qword [rbp+16]
     push 53
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FIVE ; jsig I>I
+    call f_jgetf_FIVE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1436,21 +1445,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_FIVE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L59
-    mov rax, 0
+    jz .L60
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L59:
+.L60:
     push qword [rbp+16]
     push 54
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SIX ; jsig I>I
+    call f_jgetf_SIX__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1458,21 +1468,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_SIX ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L60
-    mov rax, 0
+    jz .L61
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L60:
+.L61:
     push qword [rbp+16]
     push 55
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SEVEN ; jsig I>I
+    call f_jgetf_SEVEN__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1480,21 +1491,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_SEVEN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L61
-    mov rax, 0
+    jz .L62
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L61:
+.L62:
     push qword [rbp+16]
     push 56
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EIGHT ; jsig I>I
+    call f_jgetf_EIGHT__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1502,21 +1514,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_EIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L62
-    mov rax, 0
+    jz .L63
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L62:
+.L63:
     push qword [rbp+16]
     push 57
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NINE ; jsig I>I
+    call f_jgetf_NINE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1524,21 +1537,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_NINE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L63
-    mov rax, 0
+    jz .L64
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L63:
+.L64:
     push qword [rbp+16]
     push 38
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_UP ; jsig I>I
+    call f_jgetf_UP__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1546,21 +1560,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_UP ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L64
-    mov rax, 0
+    jz .L65
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L64:
+.L65:
     push qword [rbp+16]
     push 40
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_DOWN ; jsig I>I
+    call f_jgetf_DOWN__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1568,21 +1583,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_DOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L65
-    mov rax, 0
+    jz .L66
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L65:
+.L66:
     push qword [rbp+16]
     push 37
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_LEFT ; jsig I>I
+    call f_jgetf_LEFT__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1590,21 +1606,22 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_LEFT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L66
-    mov rax, 0
+    jz .L67
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L66:
+.L67:
     push qword [rbp+16]
     push 39
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_RIGHT ; jsig I>I
+    call f_jgetf_RIGHT__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1612,16 +1629,17 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_RIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L67
-    mov rax, 0
+    jz .L68
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L67:
+.L68:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_PCKeyFactory__uget_DPAD_UP ; jsig I>I
@@ -1629,16 +1647,17 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_UP2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L68
-    mov rax, 0
+    jz .L69
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L68:
+.L69:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_PCKeyFactory__uget_DPAD_DOWN ; jsig I>I
@@ -1646,16 +1665,17 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_DOWN2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L69
-    mov rax, 0
+    jz .L70
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L69:
+.L70:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_PCKeyFactory__uget_DPAD_LEFT ; jsig I>I
@@ -1663,16 +1683,17 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_LEFT2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L70
-    mov rax, 0
+    jz .L71
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L70:
+.L71:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_PCKeyFactory__uget_DPAD_RIGHT ; jsig I>I
@@ -1680,87 +1701,85 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_DPAD_RIGHT2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L71
-    mov rax, 0
+    jz .L72
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L71:
+.L72:
     push qword [rbp+16]
     push 44
-    call f_jlit_c0a9d712151c969f9e1d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c0a9d712151c969f9e1d]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_COMMA ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L72
-    mov rax, 0
+    jz .L73
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L72:
+.L73:
     push qword [rbp+16]
     push 32
-    call f_jlit_a47c14b2ad181930177f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a47c14b2ad181930177f]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_SPACE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L73
-    mov rax, 0
+    jz .L74
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L73:
+.L74:
     push qword [rbp+16]
     push 46
-    call f_jlit_d459f8dc5240e4542036 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d459f8dc5240e4542036]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_DEL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L74
-    mov rax, 0
+    jz .L75
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L74:
+.L75:
     push qword [rbp+16]
     push 42
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_STAR ; jsig I>I
+    call f_jgetf_STAR__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1768,43 +1787,43 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_STAR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L75
-    mov rax, 0
+    jz .L76
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L75:
+.L76:
     push qword [rbp+16]
     push 47
-    call f_jlit_1b759226eb6991d1214e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1b759226eb6991d1214e]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_QUESTION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L76
-    mov rax, 0
+    jz .L77
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L76:
+.L77:
     push qword [rbp+16]
     push 46
     call f_CommonSeps__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PERIOD ; jsig I>I
+    call f_jgetf_PERIOD__of_org_dallbinary_dstring_dCommonSeps ; jsig I>I
     add rsp, 8
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
@@ -1812,61 +1831,63 @@ f_PCKeyFactory__initFields: ; jsig I>I
     push rax
     call f_PCKeyFactory__uset_PERIOD ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L77
-    mov rax, 0
+    jz .L78
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L77:
+.L78:
     push qword [rbp+16]
     push 27
-    call f_jlit_e42962fbfad389ae59ff ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e42962fbfad389ae59ff]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_ESCAPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L78
-    mov rax, 0
+    jz .L79
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L78:
+.L79:
     push qword [rbp+16]
     push 8
-    call f_jlit_2a4120a385be8362a116 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_2a4120a385be8362a116]
+    shr rax, 3
     push rax
     call f_PCGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_PCKeyFactory__uset_BACK_SPACE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L79
-    mov rax, 0
+    jz .L80
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L79:
-    mov rax, 0
+.L80:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1876,22 +1897,35 @@ f_PCKeyFactory__initFields: ; jsig I>I
 f_PCKeyFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_PCKeyFactory__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1901,27 +1935,35 @@ f_PCKeyFactory__init_0: ; jsig I>I
 f_PCKeyFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_PCKeyFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_PCKeyFactory
     push jsize_PCKeyFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_PCKeyFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1931,10 +1973,20 @@ f_PCKeyFactory__new_0: ; jsig >I
 f_PCKeyFactory__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_PCKeyFactory__clinit ; jsig >I
-    call f_PCKeyFactory__sget_SINGLETON ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_PCKeyFactory__sget_SINGLETON ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1944,10 +1996,18 @@ f_PCKeyFactory__s_getInstance_0: ; jsig >I
 f_PCKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_ENTER ; jsig I>I
@@ -1957,17 +2017,21 @@ f_PCKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1977,10 +2041,18 @@ f_PCKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DEL ; jsig I>I
@@ -1990,17 +2062,21 @@ f_PCKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2010,10 +2086,18 @@ f_PCKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_BACK_SPACE ; jsig I>I
@@ -2023,17 +2107,21 @@ f_PCKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2043,10 +2131,18 @@ f_PCKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_UP ; jsig I>I
@@ -2054,14 +2150,8 @@ f_PCKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L0
-    mov rax, [rbp-8]
+    je .L4
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_UP2 ; jsig I>I
@@ -2069,23 +2159,28 @@ f_PCKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L0:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jne .L2
+.L4:
+    mov eax, 1
+    jmp .L3
+.L2:
+    xor eax, eax
+.L3:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L1
-    mov rax, 1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2095,10 +2190,18 @@ f_PCKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_DOWN ; jsig I>I
@@ -2106,14 +2209,8 @@ f_PCKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L0
-    mov rax, [rbp-8]
+    je .L4
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_DOWN2 ; jsig I>I
@@ -2121,23 +2218,28 @@ f_PCKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L0:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jne .L2
+.L4:
+    mov eax, 1
+    jmp .L3
+.L2:
+    xor eax, eax
+.L3:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L1
-    mov rax, 1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2147,10 +2249,18 @@ f_PCKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_LEFT ; jsig I>I
@@ -2158,14 +2268,8 @@ f_PCKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L0
-    mov rax, [rbp-8]
+    je .L4
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_LEFT2 ; jsig I>I
@@ -2173,23 +2277,28 @@ f_PCKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L0:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jne .L2
+.L4:
+    mov eax, 1
+    jmp .L3
+.L2:
+    xor eax, eax
+.L3:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L1
-    mov rax, 1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2199,10 +2308,18 @@ f_PCKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_RIGHT ; jsig I>I
@@ -2210,14 +2327,8 @@ f_PCKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L0
-    mov rax, [rbp-8]
+    je .L4
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_DPAD_RIGHT2 ; jsig I>I
@@ -2225,23 +2336,28 @@ f_PCKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L0:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jne .L2
+.L4:
+    mov eax, 1
+    jmp .L3
+.L2:
+    xor eax, eax
+.L3:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L1
-    mov rax, 1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2251,10 +2367,18 @@ f_PCKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
 f_PCKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_PCKeyFactory__uget_ENTER ; jsig I>I
@@ -2264,25 +2388,25 @@ f_PCKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_PCKeyFactory__sinit: dq 0
-g_PCKeyFactory__sv_SINGLETON: dq 0
-section .text
 

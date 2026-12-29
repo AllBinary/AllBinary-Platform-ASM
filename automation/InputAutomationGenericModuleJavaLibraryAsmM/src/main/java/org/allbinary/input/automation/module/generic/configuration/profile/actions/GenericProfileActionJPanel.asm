@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+
 ; jclass GenericProfileActionJPanel extends JPanel
 ; jfield GenericProfileActionJPanel logUtil genericProfileAction genericProfileActionScriptJPanel blankProfileActionScriptJPanel genericProfileActionScriptJScrollPane ifJLabel newAlwaysJButton newColorAtJButton newTimeIntervalJButton
+; jfref GenericProfileActionJPanel logUtil:LogUtil genericProfileAction:GenericProfileAction genericProfileActionScriptJPanel:GenericProfileActionScriptJPanel blankProfileActionScriptJPanel:JPanel genericProfileActionScriptJScrollPane:JScrollPane ifJLabel:JLabel newAlwaysJButton:JButton newColorAtJButton:JButton newTimeIntervalJButton:JButton
+section .data
+g_GenericProfileActionJPanel__sinit: dq 0
+section .text
 f_GenericProfileActionJPanel__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_GenericProfileActionJPanel__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_GenericProfileActionJPanel__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_GenericProfileActionJPanel__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_JPanel__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +64,34 @@ f_GenericProfileActionJPanel__clinit: ; jsig >I
 f_GenericProfileActionJPanel__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_GenericProfileActionJPanel__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,36 +101,60 @@ f_GenericProfileActionJPanel__initFields: ; jsig I>I
 f_GenericProfileActionJPanel__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_JPanel__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+16]
-    call f_jm_initComponents_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp+16]
+    call f_jm_initComponents_0__of_org_dallbinary_dinput_dautomation_dmodule_dgeneric_dconfiguration_dprofile_dactions_dGenericProfileActionJPanel ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -106,27 +164,35 @@ f_GenericProfileActionJPanel__init_0: ; jsig I>I
 f_GenericProfileActionJPanel__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_GenericProfileActionJPanel__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_GenericProfileActionJPanel
     push jsize_GenericProfileActionJPanel
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_GenericProfileActionJPanel__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -138,64 +204,78 @@ f_GenericProfileActionJPanel__new_0: ; jsig >I
 f_GenericProfileActionJPanel__m_updateProfileActionUI_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_removeAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    call f_GenericProfileActionScriptJPanel__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    call f_JTreeInterfaceFactory__s_getInstance_0 ; jsig >I
-    push rax
+    call f_GenericProfileActionScriptJPanel__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_set_1__hO__xGenericProfileActionScriptJPanel ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    push qword [rbp+16]
-    push qword [rbp-8]
-    call f_jm_setGenericProfileActionScriptJPanel_1__hO__xGenericProfileActionScriptJPanel ; jsig II>I
+    call f_JTreeInterfaceFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_jm_set_1__hO__xGenericProfileActionScriptJPanel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
+    push qword [rbp+16]
+    push qword [rbp-16]
+    call f_jm_setGenericProfileActionScriptJPanel_1__hO__xGenericProfileActionScriptJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
     push qword [rbp+16]
     call f_jm_getGenericProfileActionScriptJPanel_0 ; jsig I>I
     add rsp, 8
@@ -207,53 +287,62 @@ f_GenericProfileActionJPanel__m_updateProfileActionUI_0: ; jsig I>I
     call f_jm_getGenericProfileActionScript_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setGenericProfileActionScript_1__hU__xGenericProfileActionScript ; jsig II>I
+    call f_jm_setGenericProfileActionScript_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+16]
     call f_jm_getGenericProfileActionScriptJPanel_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_updateJTree_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getLayout_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_GroupLayout ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
-    push qword [rbp-16]
-    push qword [rbp-16]
+.L7:
+    push qword [rbp-24]
+    push qword [rbp-24]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -282,20 +371,21 @@ f_GenericProfileActionJPanel__m_updateProfileActionUI_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    push qword [rbp-16]
-    push qword [rbp-16]
+.L8:
+    push qword [rbp-24]
+    push qword [rbp-24]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -324,46 +414,47 @@ f_GenericProfileActionJPanel__m_updateProfileActionUI_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_7931f5f58d5a246be0bf ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7931f5f58d5a246be0bf]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_e0e5583dad543c0bbde8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e0e5583dad543c0bbde8]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
-    mov rax, 0
+.L10:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -373,11 +464,21 @@ f_GenericProfileActionJPanel__m_updateProfileActionUI_0: ; jsig I>I
 f_GenericProfileActionJPanel__m_getGenericProfileAction_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_genericProfileAction ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -387,14 +488,24 @@ f_GenericProfileActionJPanel__m_getGenericProfileAction_0: ; jsig I>I
 f_GenericProfileActionJPanel__m_setGenericProfileAction_1__pO__xGenericProfileAction: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GenericProfileActionJPanel__uset_genericProfileAction ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -404,11 +515,21 @@ f_GenericProfileActionJPanel__m_setGenericProfileAction_1__pO__xGenericProfileAc
 f_GenericProfileActionJPanel__m_getGenericProfileActionScriptJPanel_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_genericProfileActionScriptJPanel ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -418,14 +539,24 @@ f_GenericProfileActionJPanel__m_getGenericProfileActionScriptJPanel_0: ; jsig I>
 f_GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO__xGenericProfileActionScriptJPanel: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GenericProfileActionJPanel__uset_genericProfileActionScriptJPanel ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -439,113 +570,108 @@ f_GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO__xGene
 f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_JScrollPane__new_0 ; jsig >I
     push rax
     call f_GenericProfileActionJPanel__uset_genericProfileActionScriptJScrollPane ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_JPanel__new_0 ; jsig >I
     push rax
     call f_GenericProfileActionJPanel__uset_blankProfileActionScriptJPanel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_GenericProfileActionJPanel__uset_ifJLabel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+16]
-    call f_JButton__new_0 ; jsig >I
-    push rax
-    call f_GenericProfileActionJPanel__uset_newColorAtJButton ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
     call f_JButton__new_0 ; jsig >I
     push rax
-    call f_GenericProfileActionJPanel__uset_newTimeIntervalJButton ; jsig II>I
+    call f_GenericProfileActionJPanel__uset_newColorAtJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
     call f_JButton__new_0 ; jsig >I
     push rax
-    call f_GenericProfileActionJPanel__uset_newAlwaysJButton ; jsig II>I
+    call f_GenericProfileActionJPanel__uset_newTimeIntervalJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    push 440
-    push 275
-    call f_Dimension__new_2 ; jsig II>I
-    add rsp, 16
+    call f_JButton__new_0 ; jsig >I
     push rax
-    call f_GenericProfileActionJPanel__u_setMinimumSize_1__hO__xDimension ; jsig II>I
+    call f_GenericProfileActionJPanel__uset_newAlwaysJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
@@ -554,18 +680,38 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_Dimension__new_2 ; jsig II>I
     add rsp, 16
     push rax
-    call f_GenericProfileActionJPanel__u_setPreferredSize_1__hO__xDimension ; jsig II>I
+    call f_GenericProfileActionJPanel__u_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    push qword [rbp+16]
+    push 440
+    push 275
+    call f_Dimension__new_2 ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_GenericProfileActionJPanel__u_setPreferredSize_1__hO__xDimension ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane ; jsig I>I
     add rsp, 8
@@ -577,16 +723,17 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_setPreferredSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel ; jsig I>I
     add rsp, 8
@@ -598,52 +745,58 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-    push qword [rbp+16]
-    call f_GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_GroupLayout__new_1 ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel ; jsig I>I
     add rsp, 8
     push rax
+    call f_GroupLayout__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
+    push qword [rbp+16]
+    call f_GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
     push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-16]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -659,20 +812,21 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    mov rax, 0
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
-    push qword [rbp-8]
-    push qword [rbp-8]
+.L13:
+    push qword [rbp-16]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -688,18 +842,19 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
+.L14:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane ; jsig I>I
     add rsp, 8
@@ -710,58 +865,57 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_setViewportView_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L15:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_ifJLabel ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c8d18f0b6603f2296c21 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c8d18f0b6603f2296c21]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
+.L16:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_newColorAtJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_9c900398925625eb6800 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_9c900398925625eb6800]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
+.L17:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_newColorAtJButton ; jsig I>I
     add rsp, 8
@@ -772,37 +926,37 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L17:
+.L18:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_newTimeIntervalJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c83670e45545a2367cd9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c83670e45545a2367cd9]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
+.L19:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_newTimeIntervalJButton ; jsig I>I
     add rsp, 8
@@ -813,37 +967,37 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L19:
+.L20:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_newAlwaysJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_dc553c9a523be9f8f06f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_dc553c9a523be9f8f06f]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L20:
+.L21:
     push qword [rbp+16]
     call f_GenericProfileActionJPanel__uget_newAlwaysJButton ; jsig I>I
     add rsp, 8
@@ -854,46 +1008,52 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    mov rax, 0
-    jmp .ret
-.L21:
-    push qword [rbp+16]
-    call f_GroupLayout__new_1 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L22
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L22:
     push qword [rbp+16]
-    push qword [rbp-16]
-    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_GroupLayout__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L23:
-    push qword [rbp-16]
-    push qword [rbp-16]
+    push qword [rbp+16]
+    push qword [rbp-24]
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+    push qword [rbp-24]
+    push qword [rbp-24]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -902,7 +1062,7 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -964,7 +1124,7 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -979,20 +1139,21 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L24
-    mov rax, 0
+    jz .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L24:
-    push qword [rbp-16]
-    push qword [rbp-16]
+.L25:
+    push qword [rbp-24]
+    push qword [rbp-24]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1001,11 +1162,11 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -1047,7 +1208,7 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1070,22 +1231,26 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJScrollPane_int_int_short ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L25
-    mov rax, 0
+    jz .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L25:
-    mov rax, 0
+.L26:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1097,36 +1262,40 @@ f_GenericProfileActionJPanel__m_initComponents_0: ; jsig I>I
 f_GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_GenericProfileActionJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_9b4355360d2bb0bbdf94 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_9b4355360d2bb0bbdf94]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_445da22467bd9e32dfc8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_445da22467bd9e32dfc8]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_jm_getGenericProfileAction_0 ; jsig I>I
     add rsp, 8
@@ -1136,32 +1305,40 @@ f_GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO__xAc
     push rax
     call f_TimeIntervalActionScriptCondition__new_0 ; jsig >I
     push rax
+    call f_jcast_ProfileActionScriptConditionInterface ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_addCondition_1__hO__xProfileActionScriptConditionInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+24]
     call f_jm_updateProfileActionUI_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1173,36 +1350,40 @@ f_GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO__xAc
 f_GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_GenericProfileActionJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c5ff119e1560fa1c4fb1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c5ff119e1560fa1c4fb1]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_3a0a4d3b5d6a710e6fd8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3a0a4d3b5d6a710e6fd8]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_jm_getGenericProfileAction_0 ; jsig I>I
     add rsp, 8
@@ -1212,32 +1393,40 @@ f_GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO__xActionEv
     push rax
     call f_AlwaysActionScriptCondition__new_0 ; jsig >I
     push rax
+    call f_jcast_ProfileActionScriptConditionInterface ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_addCondition_1__hO__xProfileActionScriptConditionInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+24]
     call f_jm_updateProfileActionUI_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1249,36 +1438,40 @@ f_GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO__xActionEv
 f_GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_GenericProfileActionJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_2cdf8839c68ca5f7caa4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_2cdf8839c68ca5f7caa4]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_1412d8a5c57ebb2cb23b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1412d8a5c57ebb2cb23b]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_jm_getGenericProfileAction_0 ; jsig I>I
     add rsp, 8
@@ -1288,45 +1481,55 @@ f_GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO__xActionE
     push rax
     call f_ColorAtActionScriptCondition__new_0 ; jsig >I
     push rax
+    call f_jcast_ProfileActionScriptConditionInterface ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_addCondition_1__hO__xProfileActionScriptConditionInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+24]
     call f_jm_updateProfileActionUI_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass GenericProfileActionJPanel_1 extends ActionListener
 ; jfield GenericProfileActionJPanel_1 jouter
+; jfref GenericProfileActionJPanel_1 jouter:GenericProfileActionJPanel
 ; jouter GenericProfileActionJPanel_1 GenericProfileActionJPanel
 f_GenericProfileActionJPanel_1__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -1336,7 +1539,18 @@ f_GenericProfileActionJPanel_1__clinit: ; jsig >I
 f_GenericProfileActionJPanel_1__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1346,43 +1560,50 @@ f_GenericProfileActionJPanel_1__initFields: ; jsig I>I
 f_GenericProfileActionJPanel_1__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_GenericProfileActionJPanel_1
     push jsize_GenericProfileActionJPanel_1
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_GenericProfileActionJPanel_1__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_GenericProfileActionJPanel_1__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_GenericProfileActionJPanel_1__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1392,37 +1613,50 @@ f_GenericProfileActionJPanel_1__new_1: ; jsig I>I
 f_GenericProfileActionJPanel_1__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dinput_dautomation_dmodule_dgeneric_dconfiguration_dprofile_dactions_dGenericProfileActionJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass GenericProfileActionJPanel_2 extends ActionListener
 ; jfield GenericProfileActionJPanel_2 jouter
+; jfref GenericProfileActionJPanel_2 jouter:GenericProfileActionJPanel
 ; jouter GenericProfileActionJPanel_2 GenericProfileActionJPanel
 f_GenericProfileActionJPanel_2__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -1432,7 +1666,18 @@ f_GenericProfileActionJPanel_2__clinit: ; jsig >I
 f_GenericProfileActionJPanel_2__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1442,43 +1687,50 @@ f_GenericProfileActionJPanel_2__initFields: ; jsig I>I
 f_GenericProfileActionJPanel_2__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_GenericProfileActionJPanel_2
     push jsize_GenericProfileActionJPanel_2
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_GenericProfileActionJPanel_2__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_GenericProfileActionJPanel_2__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_GenericProfileActionJPanel_2__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1488,37 +1740,50 @@ f_GenericProfileActionJPanel_2__new_1: ; jsig I>I
 f_GenericProfileActionJPanel_2__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dinput_dautomation_dmodule_dgeneric_dconfiguration_dprofile_dactions_dGenericProfileActionJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass GenericProfileActionJPanel_3 extends ActionListener
 ; jfield GenericProfileActionJPanel_3 jouter
+; jfref GenericProfileActionJPanel_3 jouter:GenericProfileActionJPanel
 ; jouter GenericProfileActionJPanel_3 GenericProfileActionJPanel
 f_GenericProfileActionJPanel_3__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -1528,7 +1793,18 @@ f_GenericProfileActionJPanel_3__clinit: ; jsig >I
 f_GenericProfileActionJPanel_3__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1538,43 +1814,50 @@ f_GenericProfileActionJPanel_3__initFields: ; jsig I>I
 f_GenericProfileActionJPanel_3__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_GenericProfileActionJPanel_3
     push jsize_GenericProfileActionJPanel_3
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_GenericProfileActionJPanel_3__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_GenericProfileActionJPanel_3__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_GenericProfileActionJPanel_3__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1584,31 +1867,39 @@ f_GenericProfileActionJPanel_3__new_1: ; jsig I>I
 f_GenericProfileActionJPanel_3__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dinput_dautomation_dmodule_dgeneric_dconfiguration_dprofile_dactions_dGenericProfileActionJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_GenericProfileActionJPanel__sinit: dq 0
-section .text
 

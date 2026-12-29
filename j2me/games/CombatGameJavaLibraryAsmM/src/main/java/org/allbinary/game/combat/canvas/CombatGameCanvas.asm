@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.combat.canvas
+
 ; jclass CombatGameCanvas extends AllBinaryGameCanvas
+section .data
+g_CombatGameCanvas__sinit: dq 0
+g_CombatGameCanvas__sv_basicLayerProcessor: dq 0
+section .text
 f_CombatGameCanvas__sget_basicLayerProcessor: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_CombatGameCanvas__clinit ; jsig >I
-    mov rax, [g_CombatGameCanvas__sv_basicLayerProcessor]
+    push qword [g_CombatGameCanvas__sv_basicLayerProcessor]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_CombatGameCanvas__sset_basicLayerProcessor: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_CombatGameCanvas__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_CombatGameCanvas__sv_basicLayerProcessor], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_CombatGameCanvas__sv_basicLayerProcessor]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -43,23 +53,58 @@ f_CombatGameCanvas__sset_basicLayerProcessor: ; jsig I>I
 f_CombatGameCanvas__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_CombatGameCanvas__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_CombatGameCanvas__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_CombatGameCanvas__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_AllBinaryGameCanvas__clinit ; jsig >I
-    push 0
-    call f_jr_newArray ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_CombatGameCanvas__sv_basicLayerProcessor], rax
-    mov rax, 0
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_CombatGameCanvas__sv_basicLayerProcessor]
+    push rax
+    push 0
+    call f_jr_newArrayR ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -69,7 +114,18 @@ f_CombatGameCanvas__clinit: ; jsig >I
 f_CombatGameCanvas__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,39 +135,61 @@ f_CombatGameCanvas__initFields: ; jsig I>I
 f_CombatGameCanvas__init_5: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
-    mov rax, [rbp+48]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+40]
+    mov rax, [rbp+48]
     mov [rbp-16], rax
-    mov rax, [rbp+32]
+    mov rax, [rbp+40]
     mov [rbp-24], rax
-    mov rax, [rbp+24]
+    mov rax, [rbp+32]
     mov [rbp-32], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-40], rax
+    mov rax, [rbp+16]
+    mov [rbp-48], rax
     push qword [rbp+56]
-    push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
     push qword [rbp-40]
+    push qword [rbp-48]
     call f_AllBinaryGameCanvas__init_5 ; jsig IIIIII>I
     add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+56]
     call f_CombatGameCanvas__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -121,14 +199,21 @@ f_CombatGameCanvas__init_5: ; jsig IIIIII>I
 f_CombatGameCanvas__new_5: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_CombatGameCanvas__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_CombatGameCanvas
     push jsize_CombatGameCanvas
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+48]
     push qword [rbp+40]
     push qword [rbp+32]
@@ -136,17 +221,18 @@ f_CombatGameCanvas__new_5: ; jsig IIIII>I
     push qword [rbp+16]
     call f_CombatGameCanvas__init_5 ; jsig IIIIII>I
     add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -157,42 +243,53 @@ f_CombatGameCanvas__new_5: ; jsig IIIII>I
 f_CombatGameCanvas__m_CombatGameCanvas_init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_DestroyEventCircularStaticPool__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_jm_init_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     call f_ProgressCanvasFactory__s_getInstance_0 ; jsig >I
     push rax
     push 50
-    call f_jlit_2cd50d7ea3e8d0f3a1ea ; jsig >I
+    lea rax, [jlso_2cd50d7ea3e8d0f3a1ea]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_addNormalPortion_2__hIS ; jsig III>I
+    call f_jm_addNormalPortion_2__hIS__xint_String ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -202,37 +299,49 @@ f_CombatGameCanvas__m_CombatGameCanvas_init_0: ; jsig I>I
 f_CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    call f_jm_CombatGameCanvas_init_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
+    call f_jm_CombatGameCanvas_init_0__of_org_dallbinary_dgame_dcombat_dcanvas_dCombatGameCanvas ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -243,108 +352,125 @@ f_CombatGameCanvas__m_initApp_1__pO__xAbeClientInformationInterface: ; jsig II>I
 f_CombatGameCanvas__m_initConfigurablePortion_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_DestroyedLayerProcessor__s_init_0 ; jsig >I
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    call f_ProgressCanvasFactory__s_getInstance_0 ; jsig >I
-    push rax
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_DestroyedLayerProcessor__s_init_0 ; jsig >I
     push qword [rbp-8]
-    call f_jlit_b0c467b869739d7f8968 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_addNormalPortion_2__hIS ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    call f_Features__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_ProgressCanvasFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    lea rax, [jlso_b0c467b869739d7f8968]
+    shr rax, 3
+    push rax
+    call f_jm_addNormalPortion_2__hIS__xint_String ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    call f_GameFeatureFactory__s_getInstance_0 ; jsig >I
+    call f_Features__s_getInstance_0 ; jsig >I
     mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
-    push qword [rbp-16]
-    push qword [rbp-24]
-    call f_jgetf_DROPPED_ITEMS ; jsig I>I
+    call f_GameFeatureFactory__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_isFeature_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    push qword [rbp-16]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
     push qword [rbp-24]
-    call f_jgetf_DROPPED_ITEMS_FROM_DEATH ; jsig I>I
+    push qword [rbp-32]
+    call f_jgetf_DROPPED_ITEMS__of_org_dallbinary_dgame_dconfiguration_dfeature_dGameFeatureFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isFeature_1__hU ; jsig II>I
+    call f_jm_isFeature_1__hO ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L4:
+    jz .L6
+    push qword [rbp-24]
+    push qword [rbp-32]
+    call f_jgetf_DROPPED_ITEMS_FROM_DEATH__of_org_dallbinary_dgame_dconfiguration_dfeature_dGameFeatureFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_isFeature_1__hO ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L6
+    mov eax, 1
+    jmp .L7
+.L6:
+    xor eax, eax
+.L7:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L5
     push 2
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
     push rax
     call f_CombatGameCanvas__sset_basicLayerProcessor ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L8:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
     push 0
@@ -352,16 +478,17 @@ f_CombatGameCanvas__m_initConfigurablePortion_1__pI: ; jsig II>I
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L9:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
     push 1
@@ -369,34 +496,45 @@ f_CombatGameCanvas__m_initConfigurablePortion_1__pI: ; jsig II>I
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    jmp .L9
+.L10:
+    jmp .L11
 .L5:
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L13
+.L12:
     push 1
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
     push rax
     call f_CombatGameCanvas__sset_basicLayerProcessor ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L14:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
     push 0
@@ -404,18 +542,23 @@ f_CombatGameCanvas__m_initConfigurablePortion_1__pI: ; jsig II>I
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L15:
+.L13:
 .L11:
-.L9:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -426,49 +569,55 @@ f_CombatGameCanvas__m_processPlayingGame_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_AllBinaryGameCanvas__m_processPlayingGame_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, 1
     mov [rbp-16], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L2:
-    mov qword [rbp-16], 0
-    mov rax, [rbp-8]
-    mov rcx, rax
-    sub rcx, 1
-    movsxd rcx, ecx
-    mov [rbp-8], rcx
-    mov rax, rcx
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L3
-    jmp .L1
 .L3:
+    lea rax, [rbp-16]
+    push rax
+    call f_jr_predec ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jge .L5
+    jmp .L4
+.L5:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
@@ -476,30 +625,25 @@ f_CombatGameCanvas__m_processPlayingGame_0: ; jsig I>I
     call f_CombatGameCanvas__uget_gameLayerManager ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_process_1__hU ; jsig II>I
+    call f_jm_process_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-    mov rax, 0
+.L6:
+    jmp .L3
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -510,49 +654,55 @@ f_CombatGameCanvas__m_cleanupGame_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_AllBinaryGameCanvas__m_cleanupGame_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, 1
     mov [rbp-16], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L2:
-    mov qword [rbp-16], 0
-    mov rax, [rbp-8]
-    mov rcx, rax
-    sub rcx, 1
-    movsxd rcx, ecx
-    mov [rbp-8], rcx
-    mov rax, rcx
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L3
-    jmp .L1
 .L3:
+    lea rax, [rbp-16]
+    push rax
+    call f_jr_predec ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jge .L5
+    jmp .L4
+.L5:
     call f_CombatGameCanvas__sget_basicLayerProcessor ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
@@ -561,83 +711,82 @@ f_CombatGameCanvas__m_cleanupGame_0: ; jsig I>I
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
+    jmp .L3
+.L4:
     call f_GroupLayerManagerListener__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     call f_GroupLayerManagerListener__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_log_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
     call f_DestroyedEventHandler__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_removeAllListeners_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     call f_jm_cleanupManager_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
-    mov rax, 0
+.L10:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -647,31 +796,39 @@ f_CombatGameCanvas__m_cleanupGame_0: ; jsig I>I
 f_CombatGameCanvas__m_cleanupManager_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_CombatGameCanvas__uget_gameLayerManager ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_cleanup_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_CombatGameCanvas__sinit: dq 0
-g_CombatGameCanvas__sv_basicLayerProcessor: dq 0
-section .text
 

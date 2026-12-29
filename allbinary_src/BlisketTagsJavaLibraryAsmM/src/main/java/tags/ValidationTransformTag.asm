@@ -1,38 +1,61 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage tags
+
 ; jclass ValidationTransformTag extends TransformTag
 ; jfield ValidationTransformTag logUtil xslFile logic
+; jprim ValidationTransformTag logic
+; jfref ValidationTransformTag logUtil:LogUtil xslFile:String
+section .data
+g_ValidationTransformTag__sinit: dq 0
+section .text
 f_ValidationTransformTag__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_ValidationTransformTag__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_ValidationTransformTag__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_ValidationTransformTag__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_TransformTag__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +65,34 @@ f_ValidationTransformTag__clinit: ; jsig >I
 f_ValidationTransformTag__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_ValidationTransformTag__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,29 +102,52 @@ f_ValidationTransformTag__initFields: ; jsig I>I
 f_ValidationTransformTag__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_ValidatedViewHelperFactory__new_0 ; jsig >I
     push rax
     call f_TransformTag__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_ValidationTransformTag__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+16]
     push 1
     call f_ValidationTransformTag__uset_logic ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -99,27 +157,35 @@ f_ValidationTransformTag__init_0: ; jsig I>I
 f_ValidationTransformTag__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_ValidationTransformTag__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ValidationTransformTag
     push jsize_ValidationTransformTag
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_ValidationTransformTag__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -129,11 +195,18 @@ f_ValidationTransformTag__new_0: ; jsig >I
 f_ValidationTransformTag__m_setXsl_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ValidationTransformTag__uset_xslFile ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
@@ -141,19 +214,23 @@ f_ValidationTransformTag__m_setXsl_1__pS: ; jsig II>I
     call f_ValidationTransformTag__uget_xslFile ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setTemplateFile_1__hS ; jsig II>I
+    call f_jm_setTemplateFile_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -163,14 +240,24 @@ f_ValidationTransformTag__m_setXsl_1__pS: ; jsig II>I
 f_ValidationTransformTag__m_setLogic_1__pZ: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ValidationTransformTag__uset_logic ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -180,109 +267,130 @@ f_ValidationTransformTag__m_setLogic_1__pZ: ; jsig II>I
 f_ValidationTransformTag__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 56
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push 0
     call f_jm_getMethod_2__hSN ; jsig III>I
     add rsp, 24
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-16]
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-40]
     push qword [rbp+16]
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_invoke_2__hUN ; jsig III>I
+    call f_jm_invoke_2__hON ; jsig III>I
     add rsp, 24
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    push qword [rbp-24]
-    call f_jm_booleanValue_0 ; jsig I>I
+    push rax
+    call f_jcast_Boolean ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    jmp .L0
+    jmp .L2
 .L5:
-    mov rax, [rbp-32]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-48]
+    call f_jm_booleanValue_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
 .L6:
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L7
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SQLTAGSERROR ; jsig I>I
+    call f_jgetf_SQLTAGSERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L8
     push qword [rbp+16]
@@ -293,7 +401,7 @@ f_ValidationTransformTag__m_isValid_0: ; jsig I>I
     call f_ValidationTransformTag__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -301,48 +409,64 @@ f_ValidationTransformTag__m_isValid_0: ; jsig I>I
     call f_ValidationTransformTag__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
+    jmp .L10
 .L8:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L7:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, 0
+.L10:
+    push qword [rbp-24]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L7:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -354,105 +478,124 @@ f_ValidationTransformTag__m_isValid_0: ; jsig I>I
 f_ValidationTransformTag__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 56
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_Object__m_getClass_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-8]
-    call f_jlit_b89378461c5431730408 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
+    lea rax, [jlso_b89378461c5431730408]
+    shr rax, 3
     push rax
     push 0
     call f_jm_getMethod_2__hSN ; jsig III>I
     add rsp, 24
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-16]
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-40]
     push qword [rbp+16]
     call f_jm_getHelper_0 ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_invoke_2__hUN ; jsig III>I
+    call f_jm_invoke_2__hON ; jsig III>I
     add rsp, 24
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    mov rax, [rbp-24]
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    jmp .L0
+    jmp .L2
 .L5:
-    mov rax, [rbp-32]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    mov rax, [rbp-48]
+    mov [rbp-56], rax
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L2
 .L6:
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L7
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SQLTAGSERROR ; jsig I>I
+    call f_jgetf_SQLTAGSERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L8
     push qword [rbp+16]
@@ -463,54 +606,68 @@ f_ValidationTransformTag__m_validationInfo_0: ; jsig I>I
     call f_ValidationTransformTag__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
+    jmp .L10
 .L8:
-    push qword [rbp-40]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L7:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, 0
+.L10:
+    push qword [rbp-24]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L7:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -522,159 +679,157 @@ f_ValidationTransformTag__m_validationInfo_0: ; jsig I>I
 ; jstr 90fa06047bc3c9aac1c0 14 10 82 101 113 117 101 115 116 32 85 82 73 58 32
 ; jstr ecfff8c09cc4236ee9ea 11 86 105 101 119 32 70 105 108 101 58 32
 ; jstr e404b69383ecccfd7a35 29 10 76 111 103 105 99 32 105 110 99 108 117 100 101 115 32 98 111 100 121 32 105 102 32 116 114 117 101 61
-; jstr ecfff8c09cc4236ee9ea 11 86 105 101 119 32 70 105 108 101 58 32
 ; jstr 411fe612dde2d54d26e3 16 10 105 115 86 97 108 105 100 40 41 61 102 97 108 115 101
 ; jstr 6001d948d455e7f340a7 26 10 76 111 103 105 99 32 115 107 105 112 115 32 98 111 100 121 32 105 102 32 116 114 117 101 61
 f_ValidationTransformTag__m_doStartTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_JSPTAG ; jsig I>I
+    call f_jgetf_JSPTAG__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L3
-    jmp .L0
-.L3:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L2
+.L4:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_pageContext ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    push qword [rbp-8]
-    call f_jlit_33cf12026e32fd9387ed ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jcast_HttpServletRequest ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    jmp .L0
+    jmp .L2
 .L5:
+    push qword [rbp-32]
+    lea rax, [jlso_33cf12026e32fd9387ed]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    jmp .L2
+.L6:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
     push qword [rbp-8]
-    call f_jlit_8f974c398b9b00ba35e2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L7
-    jmp .L0
+    jmp .L2
 .L7:
+    push qword [rbp-32]
+    lea rax, [jlso_8f974c398b9b00ba35e2]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    jmp .L2
+.L8:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_jm_getObjectFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
     push qword [rbp-8]
-    call f_jlit_90fa06047bc3c9aac1c0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L9
-    jmp .L0
+    jmp .L2
 .L9:
+    push qword [rbp-32]
+    lea rax, [jlso_90fa06047bc3c9aac1c0]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
-    push qword [rbp-16]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    jmp .L2
+.L10:
+    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_getRequestURI_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L0
-.L10:
+    jz .L11
+    jmp .L2
+.L11:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -683,149 +838,145 @@ f_ValidationTransformTag__m_doStartTag_0: ; jsig I>I
     call f_ValidationTransformTag__uget_tagStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_DO_START_TAG ; jsig I>I
+    call f_jgetf_DO_START_TAG__of_tags_dTagStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L0
-.L11:
-.L2:
+    jz .L12
+    jmp .L2
+.L12:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L13
+.L3:
+    cmp qword [g_jexc], 0
+    je .L14
+    jmp .L2
+.L14:
+.L13:
     push qword [rbp+16]
     call f_jm_setHelper_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L0
-.L12:
-    push qword [rbp+16]
-    call f_jm_isValid_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L15
+    jmp .L2
+.L15:
+    push qword [rbp-8]
+    push qword [rbp+16]
+    call f_jm_isValid_0__of_tags_dValidationTransformTag ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L13
+    jz .L16
     push qword [rbp+16]
     call f_TransformTag__m_doStartTag_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L0
-.L14:
+    jz .L17
+    jmp .L2
+.L17:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_JSPTAG ; jsig I>I
+    call f_jgetf_JSPTAG__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
+    jz .L18
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L0
-.L16:
-    push qword [rbp-8]
-    call f_jlit_ecfff8c09cc4236ee9ea ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    jmp .L2
+.L19:
+    push qword [rbp-32]
+    lea rax, [jlso_ecfff8c09cc4236ee9ea]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    jmp .L2
+.L20:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_jm_getObjectFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    jmp .L0
-.L18:
     push qword [rbp-8]
-    call f_jlit_e404b69383ecccfd7a35 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L19
-    jmp .L0
-.L19:
+    jz .L21
+    jmp .L2
+.L21:
+    push qword [rbp-32]
+    lea rax, [jlso_e404b69383ecccfd7a35]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    jmp .L2
+.L22:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logic ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendboolean_1__hZ ; jsig II>I
+    call f_jm_appendboolean_1__hZ__xboolean ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    jmp .L0
-.L20:
+    jz .L23
+    jmp .L2
+.L23:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -834,64 +985,79 @@ f_ValidationTransformTag__m_doStartTag_0: ; jsig I>I
     call f_ValidationTransformTag__uget_tagStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_DO_START_TAG ; jsig I>I
+    call f_jgetf_DO_START_TAG__of_tags_dTagStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    jmp .L0
-.L21:
-.L15:
+    jz .L24
+    jmp .L2
+.L24:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L25
+.L18:
+    cmp qword [g_jexc], 0
+    je .L26
+    jmp .L2
+.L26:
+.L25:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logic ; jsig I>I
     add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
+    jz .L27
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
     mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    jmp .L0
-.L23:
-    mov rax, [rbp-24]
+    cmp qword [g_jexc], 0
+    je .L28
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L28:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L24
-.L22:
+    jmp .L29
+.L27:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    jmp .L0
-.L25:
-    mov rax, [rbp-32]
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L30
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L30:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L24:
-    jmp .L26
-.L13:
+.L29:
+    jmp .L31
+.L16:
+    cmp qword [g_jexc], 0
+    je .L32
+    jmp .L2
+    jmp .L33
+.L32:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_pageContext ; jsig I>I
     add rsp, 8
@@ -900,133 +1066,119 @@ f_ValidationTransformTag__m_doStartTag_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jm_validationInfo_0 ; jsig I>I
+    call f_jm_validationInfo_0__of_tags_dValidationTransformTag ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_print_1__hO ; jsig II>I
+    call f_jm_print_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    jmp .L0
-.L27:
+    jz .L34
+    jmp .L2
+.L34:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_JSPTAG ; jsig I>I
+    call f_jgetf_JSPTAG__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
+    jz .L35
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    jmp .L0
-.L29:
-    push qword [rbp-8]
-    call f_jlit_ecfff8c09cc4236ee9ea ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    jmp .L0
-.L30:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L36
+    jmp .L2
+.L36:
+    push qword [rbp-32]
+    lea rax, [jlso_ecfff8c09cc4236ee9ea]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L37
+    jmp .L2
+.L37:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_jm_getObjectFile_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L31
-    jmp .L0
-.L31:
     push qword [rbp-8]
-    call f_jlit_411fe612dde2d54d26e3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L32
-    jmp .L0
-.L32:
-    push qword [rbp-8]
-    call f_jlit_6001d948d455e7f340a7 ; jsig >I
+    jz .L38
+    jmp .L2
+.L38:
+    push qword [rbp-32]
+    lea rax, [jlso_411fe612dde2d54d26e3]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L33
-    jmp .L0
-.L33:
+    jz .L39
+    jmp .L2
+.L39:
+    push qword [rbp-32]
+    lea rax, [jlso_6001d948d455e7f340a7]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L40
+    jmp .L2
+.L40:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logic ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendboolean_1__hZ ; jsig II>I
+    call f_jm_appendboolean_1__hZ__xboolean ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    jmp .L0
-.L34:
+    jz .L41
+    jmp .L2
+.L41:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1035,155 +1187,202 @@ f_ValidationTransformTag__m_doStartTag_0: ; jsig I>I
     call f_ValidationTransformTag__uget_tagStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_DO_START_TAG ; jsig I>I
+    call f_jgetf_DO_START_TAG__of_tags_dTagStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    jmp .L0
+    jz .L42
+    jmp .L2
+.L42:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L43
 .L35:
-.L28:
+    cmp qword [g_jexc], 0
+    je .L44
+    jmp .L2
+.L44:
+.L43:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logic ; jsig I>I
     add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L36
+    jz .L45
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_SKIP_BODY ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
-    jmp .L0
-.L37:
-    mov rax, [rbp-40]
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L46
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L46:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L38
-.L36:
+    jmp .L47
+.L45:
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_EVAL_BODY_INCLUDE ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L39
-    jmp .L0
-.L39:
-    mov rax, [rbp-48]
-    jmp .ret
-.L38:
-.L26:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L40
-    push jcid_LicensingException
-    call f_jr_catch ; jsig I>B
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L48
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-.L40:
-    test rax, rax
-    jz .L41
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
-    push qword [rbp+16]
-    call f_ValidationTransformTag__uget_pageContext ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU ; jsig II>I
+    jmp .L2
+.L48:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L42
-    mov rax, 0
-    jmp .ret
-.L42:
-    push qword [rbp+16]
-    call f_ValidationTransformTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    jmp .L43
-.L41:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L44
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L44:
-    test rax, rax
-    jz .L45
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
-    push qword [rbp+16]
-    call f_ValidationTransformTag__uget_pageContext ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_AbResponseHandler__s_sendJspTagRedirect_2__hUU ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L46
-    mov rax, 0
-    jmp .ret
-.L46:
-    push qword [rbp+16]
-    call f_ValidationTransformTag__uget_SKIP_BODY ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L45:
-.L43:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L47
-    mov rax, 0
     jmp .ret
 .L47:
-    mov rax, 0
+.L33:
+.L31:
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L49
+    push jcid_LicensingException
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L49
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp+16]
+    call f_ValidationTransformTag__uget_pageContext ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUO ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L50:
+    push qword [rbp+16]
+    call f_ValidationTransformTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L51
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L51:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L52
+.L49:
+    cmp qword [g_jexc], 0
+    je .L53
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L53
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp+16]
+    call f_ValidationTransformTag__uget_pageContext ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_AbResponseHandler__s_sendJspTagRedirect_2__hUO ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L54:
+    push qword [rbp+16]
+    call f_ValidationTransformTag__uget_SKIP_BODY ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L55
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L55:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L53:
+.L52:
+    cmp qword [g_jexc], 0
+    je .L56
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L56:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1195,64 +1394,79 @@ f_ValidationTransformTag__m_doStartTag_0: ; jsig I>I
 f_ValidationTransformTag__m_doEndTag_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_JSPTAG ; jsig I>I
+    call f_jgetf_JSPTAG__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
     push qword [rbp+16]
     call f_ValidationTransformTag__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_61e541a89152665cafd5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_61e541a89152665cafd5]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_e1cd7938c942b1349daf ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e1cd7938c942b1349daf]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+.L3:
     push qword [rbp+16]
     push 1
     call f_ValidationTransformTag__uset_logic ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_TransformTag__m_doEndTag_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_ValidationTransformTag__sinit: dq 0
-section .text
 

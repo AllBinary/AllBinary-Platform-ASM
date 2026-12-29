@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.context.modules.storefront
+
 ; jclass StoreFrontViewFactory extends Object
 ; jfield StoreFrontViewFactory logUtil
+; jfref StoreFrontViewFactory logUtil:LogUtil
+section .data
+g_StoreFrontViewFactory__sinit: dq 0
+section .text
 f_StoreFrontViewFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_StoreFrontViewFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_StoreFrontViewFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_StoreFrontViewFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +64,34 @@ f_StoreFrontViewFactory__clinit: ; jsig >I
 f_StoreFrontViewFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_StoreFrontViewFactory__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,23 +101,46 @@ f_StoreFrontViewFactory__initFields: ; jsig I>I
 f_StoreFrontViewFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_StoreFrontViewFactory__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -93,27 +150,35 @@ f_StoreFrontViewFactory__init_0: ; jsig I>I
 f_StoreFrontViewFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_StoreFrontViewFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_StoreFrontViewFactory
     push jsize_StoreFrontViewFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_StoreFrontViewFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -124,150 +189,202 @@ f_StoreFrontViewFactory__new_0: ; jsig >I
 f_StoreFrontViewFactory__s_getInstance_1__pS: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 64
     call f_StoreFrontViewFactory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
 .L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
     call f_StoreFrontsEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getStoreFrontsEntityInstance_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
-    push qword [rbp-24]
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_getStoreFrontInterface_1__hS ; jsig II>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-48]
+    push qword [rbp-16]
+    call f_jm_getStoreFrontInterface_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_StoreFrontView__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    mov rax, [rbp-32]
-    jmp .ret
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push rax
+    call f_jcast_DomNodeInterface ; jsig I>I
     add rsp, 8
+    mov [rbp-56], rax
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L3
 .L5:
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L6
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, [g_jexc]
+    call f_jr_excTake ; jsig >I
     mov [rbp-40], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FACTORYERROR ; jsig I>I
+    call f_jgetf_FACTORYERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L8
-    push qword [rbp-16]
-    push qword [rbp-48]
-    call f_jgetf_EXCEPTION ; jsig I>I
+    push qword [rbp-24]
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_61ae78c1d503d13961b7 ; jsig >I
+    lea rax, [jlso_61ae78c1d503d13961b7]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
+    push qword [rbp-56]
+    call f_jgetf_GET_INSTANCE__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-40]
-    call f_jm_put_4__hSSSU ; jsig IIIII>I
+    call f_jm_put_4__hSSSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
+    jmp .L10
 .L8:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+.L10:
+    xor eax, eax
+    mov [rbp-64], rax
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
-    mov rax, 0
+.L13:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_StoreFrontViewFactory__sinit: dq 0
-section .text
 

@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage views.admin.storefront
+
 ; jclass AddValidationStoreFrontView extends HttpContextView implements ValidationComponentInterface
 ; jfield AddValidationStoreFrontView logUtil newStoreFrontInterface
+; jfref AddValidationStoreFrontView logUtil:LogUtil newStoreFrontInterface:StoreFrontInterface
+section .data
+g_AddValidationStoreFrontView__sinit: dq 0
+section .text
 f_AddValidationStoreFrontView__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_AddValidationStoreFrontView__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_AddValidationStoreFrontView__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_AddValidationStoreFrontView__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_HttpContextView__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +64,34 @@ f_AddValidationStoreFrontView__clinit: ; jsig >I
 f_AddValidationStoreFrontView__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_AddValidationStoreFrontView__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,26 +101,45 @@ f_AddValidationStoreFrontView__initFields: ; jsig I>I
 f_AddValidationStoreFrontView__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_HttpContextView__init_1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_HttpContextView__init_1 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+24]
     call f_AddValidationStoreFrontView__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_jm_getPageContext_0 ; jsig I>I
@@ -95,36 +148,43 @@ f_AddValidationStoreFrontView__init_1: ; jsig II>I
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_StoreFront__new_1 ; jsig I>I
+    call f_jcast_HttpServletRequest ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_StoreFront__new_b_1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jcast_StoreFrontInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_AddValidationStoreFrontView__uset_newStoreFrontInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
+    jz .L4
     push qword [rbp+24]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
@@ -136,20 +196,34 @@ f_AddValidationStoreFrontView__init_1: ; jsig II>I
     call f_jm_getStoreName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setName_1__hS ; jsig II>I
+    call f_jm_setName_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-.L2:
-    mov rax, 0
+.L5:
+    jmp .L6
+.L4:
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -159,28 +233,36 @@ f_AddValidationStoreFrontView__init_1: ; jsig II>I
 f_AddValidationStoreFrontView__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_AddValidationStoreFrontView__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_AddValidationStoreFrontView
     push jsize_AddValidationStoreFrontView
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -191,27 +273,73 @@ f_AddValidationStoreFrontView__new_1: ; jsig I>I
 f_AddValidationStoreFrontView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-.L1:
-    mov rax, 1
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_Boolean__sget_TRUE ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L4
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov qword [rbp-8], 0
-.L2:
+    jz .L5
+    jmp .L2
+.L5:
+    jmp .L6
+.L4:
+    cmp qword [g_jexc], 0
+    je .L7
+    jmp .L2
+.L7:
+.L6:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
@@ -219,26 +347,45 @@ f_AddValidationStoreFrontView__m_isValid_0: ; jsig I>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_StoreFrontFactory__s_getInstance_1__hS ; jsig I>I
+    call f_StoreFrontFactory__s_getInstance_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L3
-    mov qword [rbp-8], 0
-.L3:
+    jz .L8
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    jmp .L2
+.L9:
+    jmp .L10
+.L8:
+    cmp qword [g_jexc], 0
+    je .L11
+    jmp .L2
+.L11:
+.L10:
+    push qword [rbp-8]
     push qword [rbp+16]
-    call f_jm_getStoreViewsPath_0 ; jsig I>I
+    call f_jm_getStoreViewsPath_0__of_views_dadmin_dstorefront_dAddValidationStoreFrontView ; jsig I>I
     add rsp, 8
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
@@ -249,104 +396,153 @@ f_AddValidationStoreFrontView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_isFile_0 ; jsig I>I
     add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov qword [rbp-8], 0
-.L4:
-    mov rax, [rbp-8]
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    jz .L12
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L6:
     test rax, rax
-    jz .L7
-    mov rax, [g_jexc]
+    jz .L13
+    jmp .L2
+.L13:
+    jmp .L14
+.L12:
+    cmp qword [g_jexc], 0
+    je .L15
+    jmp .L2
+.L15:
+.L14:
+    mov rax, [rbp-32]
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L16:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L17
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L17
+    call f_jr_excTake ; jsig >I
     mov [rbp-24], rax
-    mov qword [g_jexc], 0
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
+    jz .L18
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c123a8d84bcd477d3320 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c123a8d84bcd477d3320]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
-.L8:
-    mov rax, 0
+.L19:
+    jmp .L20
+.L18:
+    cmp qword [g_jexc], 0
+    je .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
+.L21:
+.L20:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L22
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
-    mov rax, 0
+.L22:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    cmp qword [g_jexc], 0
+    je .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -356,53 +552,66 @@ f_AddValidationStoreFrontView__m_isValid_0: ; jsig I>I
 f_AddValidationStoreFrontView__m_getStoreViewsPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_URLGLOBALS__s_getMainPath_0 ; jsig >I
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    push qword [rbp-8]
-    call f_FREEBLISKET_PATH_GLOBALS__s_getInstance_0 ; jsig >I
+    push qword [rbp-16]
+    call f_URLGLOBALS__s_getMainPath_0 ; jsig >I
     push rax
-    call f_jgetf_XSLPATH ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
+    push qword [rbp-16]
+    call f_FREEBLISKET_PATH_GLOBALS__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_XSLPATH__of_org_dallbinary_dglobals_dFREEBLISKET_uPATH_uGLOBALS ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
@@ -410,23 +619,26 @@ f_AddValidationStoreFrontView__m_getStoreViewsPath_0: ; jsig I>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -441,35 +653,51 @@ f_AddValidationStoreFrontView__m_getStoreViewsPath_0: ; jsig I>I
 f_AddValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-.L1:
-    call f_StringMaker__new_0 ; jsig >I
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    push qword [rbp-8]
+    jz .L4
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
@@ -477,18 +705,23 @@ f_AddValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     call f_jm_validationInfo_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU__xString ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L0
+    jz .L5
+    jmp .L2
+.L5:
+    jmp .L6
 .L4:
-.L3:
+    cmp qword [g_jexc], 0
+    je .L7
+    jmp .L2
+.L7:
+.L6:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_newStoreFrontInterface ; jsig I>I
     add rsp, 8
@@ -496,42 +729,44 @@ f_AddValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_StoreFrontFactory__s_getInstance_1__hS ; jsig I>I
+    call f_StoreFrontFactory__s_getInstance_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
-    test rax, rax
-    jz .L5
-    push qword [rbp-8]
-    call f_jlit_01ff03a96b9c4e30c1b3 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-.L5:
+    jz .L8
+    push qword [rbp-32]
+    lea rax, [jlso_01ff03a96b9c4e30c1b3]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    jmp .L2
+.L9:
+    jmp .L10
+.L8:
+    cmp qword [g_jexc], 0
+    je .L11
+    jmp .L2
+.L11:
+.L10:
+    push qword [rbp-8]
     push qword [rbp+16]
-    call f_jm_getStoreViewsPath_0 ; jsig I>I
+    call f_jm_getStoreViewsPath_0__of_views_dadmin_dstorefront_dAddValidationStoreFrontView ; jsig I>I
     add rsp, 8
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
@@ -542,123 +777,151 @@ f_AddValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
     push rax
     call f_jm_isFile_0 ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    push qword [rbp-8]
-    call f_jlit_ca4629d6ce1d95914bb4 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-.L7:
+    jz .L12
+    push qword [rbp-32]
+    lea rax, [jlso_ca4629d6ce1d95914bb4]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    jmp .L2
+.L13:
+    jmp .L14
+.L12:
+    cmp qword [g_jexc], 0
+    je .L15
+    jmp .L2
+.L15:
+.L14:
+    push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-.L10:
+    jmp .L2
+.L16:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L17
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, [g_jexc]
+    jz .L17
+    call f_jr_excTake ; jsig >I
     mov [rbp-24], rax
-    mov qword [g_jexc], 0
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
+    jz .L18
     push qword [rbp+16]
     call f_AddValidationStoreFrontView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_58b2ebb80fbccc5aa005 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_58b2ebb80fbccc5aa005]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
     push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-.L12:
-    call f_jlit_131cb1af1cee80bec676 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L11:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
-    mov rax, 0
+.L19:
+    jmp .L20
+.L18:
+    cmp qword [g_jexc], 0
+    je .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+.L20:
+    lea rax, [jlso_131cb1af1cee80bec676]
+    shr rax, 3
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L22
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L22:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    cmp qword [g_jexc], 0
+    je .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -668,9 +931,18 @@ f_AddValidationStoreFrontView__m_validationInfo_0: ; jsig I>I
 f_AddValidationStoreFrontView__m_toValidationInfoDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -680,12 +952,20 @@ f_AddValidationStoreFrontView__m_toValidationInfoDoc_0: ; jsig I>I
 f_AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -695,13 +975,23 @@ f_AddValidationStoreFrontView__m_toValidationInfoNode_1__pO__xDocument: ; jsig I
 f_AddValidationStoreFrontView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_ValidationOnlyTempUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_jm_view_1__hO ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -711,18 +1001,25 @@ f_AddValidationStoreFrontView__m_view_0: ; jsig I>I
 f_AddValidationStoreFrontView__m_getTransformInfoInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_HttpContextView__m_getTransformInfoInterface_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_AddValidationStoreFrontView__sinit: dq 0
-section .text
 

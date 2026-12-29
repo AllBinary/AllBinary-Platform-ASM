@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage views.business.context.modules.storefront.customizer.includes.globals
+
 ; jclass NewGlobalsValidationView extends GlobalsView implements ValidationComponentInterface
 ; jfield NewGlobalsValidationView logUtil
+; jfref NewGlobalsValidationView logUtil:LogUtil
+section .data
+g_NewGlobalsValidationView__sinit: dq 0
+section .text
 f_NewGlobalsValidationView__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_NewGlobalsValidationView__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_NewGlobalsValidationView__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_NewGlobalsValidationView__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_GlobalsView__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +64,34 @@ f_NewGlobalsValidationView__clinit: ; jsig >I
 f_NewGlobalsValidationView__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_NewGlobalsValidationView__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,27 +101,49 @@ f_NewGlobalsValidationView__initFields: ; jsig I>I
 f_NewGlobalsValidationView__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_GlobalsView__init_1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_GlobalsView__init_1 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+24]
     call f_NewGlobalsValidationView__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -97,28 +153,36 @@ f_NewGlobalsValidationView__init_1: ; jsig II>I
 f_NewGlobalsValidationView__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_NewGlobalsValidationView__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_NewGlobalsValidationView
     push jsize_NewGlobalsValidationView
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_NewGlobalsValidationView__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -128,9 +192,18 @@ f_NewGlobalsValidationView__new_1: ; jsig I>I
 f_NewGlobalsValidationView__m_toXmlDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -141,7 +214,16 @@ f_NewGlobalsValidationView__m_toXmlDoc_0: ; jsig I>I
 f_NewGlobalsValidationView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
     call f_CustomizerUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -150,111 +232,142 @@ f_NewGlobalsValidationView__m_isValid_0: ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
+    call f_jcast_DomNodeInterface ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_insert_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    mov rax, 1
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
-    mov rax, [rbp-8]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    call f_Boolean__sget_TRUE ; jsig >I
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L2
 .L4:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L6
     push qword [rbp+16]
     call f_NewGlobalsValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_3d7dc30b9b4abc2ac07e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3d7dc30b9b4abc2ac07e]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_NewGlobalsValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    jmp .L8
 .L6:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+.L8:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    mov rax, 0
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -267,113 +380,151 @@ f_NewGlobalsValidationView__m_isValid_0: ; jsig I>I
 f_NewGlobalsValidationView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-.L1:
-    call f_StringMaker__new_0 ; jsig >I
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-8]
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
+    call f_jr_lmark ; jsig >I
     mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-32]
+    call f_jm_toString_0 ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
 .L4:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
+    call f_jr_excTake ; jsig >I
     mov [rbp-24], rax
-    mov qword [g_jexc], 0
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L6
     push qword [rbp+16]
     call f_NewGlobalsValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_58b2ebb80fbccc5aa005 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_58b2ebb80fbccc5aa005]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
     push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    jmp .L8
 .L6:
-    call f_jlit_cecfced3ac391c3b7e45 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+.L8:
+    lea rax, [jlso_cecfced3ac391c3b7e45]
+    shr rax, 3
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    mov rax, 0
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -383,9 +534,18 @@ f_NewGlobalsValidationView__m_validationInfo_0: ; jsig I>I
 f_NewGlobalsValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -395,12 +555,20 @@ f_NewGlobalsValidationView__m_toValidationInfoDoc_0: ; jsig I>I
 f_NewGlobalsValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -410,13 +578,23 @@ f_NewGlobalsValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
 f_NewGlobalsValidationView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_ValidationOnlyTempUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_jm_view_1__hO ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -426,18 +604,25 @@ f_NewGlobalsValidationView__m_view_0: ; jsig I>I
 f_NewGlobalsValidationView__m_getTransformInfoInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_GlobalsView__m_getTransformInfoInterface_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_NewGlobalsValidationView__sinit: dq 0
-section .text
 

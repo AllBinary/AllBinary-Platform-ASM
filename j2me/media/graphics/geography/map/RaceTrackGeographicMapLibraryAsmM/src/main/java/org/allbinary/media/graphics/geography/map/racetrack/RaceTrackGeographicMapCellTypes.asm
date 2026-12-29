@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.media.graphics.geography.map.racetrack
+
 ; jclass RaceTrackGeographicMapCellTypes extends Object
 ; jfield RaceTrackGeographicMapCellTypes BOTTOM_LEFT_TURN_ROAD_CELL_TYPE BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE TOP_LEFT_TURN_ROAD_CELL_TYPE TOP_RIGHT_TURN_ROAD_CELL_TYPE HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE VERTICAL_STRAIGHT_ROAD_CELL_TYPE START_LINE_ROAD_CELL_TYPE DEFAULT_FINISH_LINE_ROAD_CELL_TYPE
+; jfref RaceTrackGeographicMapCellTypes BOTTOM_LEFT_TURN_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType TOP_LEFT_TURN_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType TOP_RIGHT_TURN_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType VERTICAL_STRAIGHT_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType START_LINE_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType DEFAULT_FINISH_LINE_ROAD_CELL_TYPE:RaceTrackGeographicMapCellType
+section .data
+g_RaceTrackGeographicMapCellTypes__sinit: dq 0
+g_RaceTrackGeographicMapCellTypes__sv_instance: dq 0
+section .text
 f_RaceTrackGeographicMapCellTypes__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_RaceTrackGeographicMapCellTypes__clinit ; jsig >I
-    mov rax, [g_RaceTrackGeographicMapCellTypes__sv_instance]
+    push qword [g_RaceTrackGeographicMapCellTypes__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_RaceTrackGeographicMapCellTypes__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_RaceTrackGeographicMapCellTypes__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_RaceTrackGeographicMapCellTypes__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_RaceTrackGeographicMapCellTypes__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_RaceTrackGeographicMapCellTypes__sset_instance: ; jsig I>I
 f_RaceTrackGeographicMapCellTypes__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_RaceTrackGeographicMapCellTypes__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_RaceTrackGeographicMapCellTypes__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_RaceTrackGeographicMapCellTypes__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_RaceTrackGeographicMapCellTypes__sv_instance]
+    push rax
     call f_RaceTrackGeographicMapCellTypes__new_0 ; jsig >I
-    mov [g_RaceTrackGeographicMapCellTypes__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -68,7 +114,18 @@ f_RaceTrackGeographicMapCellTypes__clinit: ; jsig >I
 f_RaceTrackGeographicMapCellTypes__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -78,10 +135,20 @@ f_RaceTrackGeographicMapCellTypes__initFields: ; jsig I>I
 f_RaceTrackGeographicMapCellTypes__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_RaceTrackGeographicMapCellTypes__clinit ; jsig >I
-    call f_RaceTrackGeographicMapCellTypes__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_RaceTrackGeographicMapCellTypes__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -99,27 +166,45 @@ f_RaceTrackGeographicMapCellTypes__s_getInstance_0: ; jsig >I
 f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_RaceTrackGeographicMapCellTypes__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+16]
-    call f_jlit_c81d2e8ba8042eedda6d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+16]
+    lea rax, [jlso_c81d2e8ba8042eedda6d]
+    shr rax, 3
     push rax
     push 1
     push 1
@@ -129,21 +214,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_BOTTOM_LEFT_TURN_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp+16]
-    call f_jlit_a3e69a91039ffb6143cf ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+16]
+    lea rax, [jlso_a3e69a91039ffb6143cf]
+    shr rax, 3
     push rax
     push 2
     push 1
@@ -153,21 +237,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_BOTTOM_RIGHT_TURN_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+16]
-    call f_jlit_cba78467ea1a92ee9a38 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp+16]
+    lea rax, [jlso_cba78467ea1a92ee9a38]
+    shr rax, 3
     push rax
     push 3
     push 1
@@ -177,21 +260,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_TOP_LEFT_TURN_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp+16]
-    call f_jlit_0454258f22b6d7412b3c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp+16]
+    lea rax, [jlso_0454258f22b6d7412b3c]
+    shr rax, 3
     push rax
     push 4
     push 1
@@ -201,21 +283,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_TOP_RIGHT_TURN_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-    push qword [rbp+16]
-    call f_jlit_a16d0bad450aaa2341d2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp+16]
+    lea rax, [jlso_a16d0bad450aaa2341d2]
+    shr rax, 3
     push rax
     push 5
     push 1
@@ -225,21 +306,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_HORIZONTAL_STRAIGHT_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    push qword [rbp+16]
-    call f_jlit_127e6aa0915aa7254567 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp+16]
+    lea rax, [jlso_127e6aa0915aa7254567]
+    shr rax, 3
     push rax
     push 6
     push 1
@@ -249,21 +329,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_VERTICAL_STRAIGHT_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp+16]
-    call f_jlit_8afdd4f22607c2a0b911 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp+16]
+    lea rax, [jlso_8afdd4f22607c2a0b911]
+    shr rax, 3
     push rax
     push 7
     push 1
@@ -273,21 +352,20 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_START_LINE_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-    push qword [rbp+16]
-    call f_jlit_5922f1136435ac13ba04 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    push qword [rbp+16]
+    lea rax, [jlso_5922f1136435ac13ba04]
+    shr rax, 3
     push rax
     push 8
     push 1
@@ -297,17 +375,21 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
     push rax
     call f_RaceTrackGeographicMapCellTypes__uset_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    mov rax, 0
+.L10:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -317,35 +399,39 @@ f_RaceTrackGeographicMapCellTypes__init_0: ; jsig I>I
 f_RaceTrackGeographicMapCellTypes__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RaceTrackGeographicMapCellTypes__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RaceTrackGeographicMapCellTypes
     push jsize_RaceTrackGeographicMapCellTypes
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_RaceTrackGeographicMapCellTypes__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_RaceTrackGeographicMapCellTypes__sinit: dq 0
-g_RaceTrackGeographicMapCellTypes__sv_instance: dq 0
-section .text
 

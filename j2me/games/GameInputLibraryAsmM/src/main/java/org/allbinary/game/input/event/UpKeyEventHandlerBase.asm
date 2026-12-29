@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.input.event
+
 ; jclass UpKeyEventHandlerBase extends BasicEventHandler
 ; jfield UpKeyEventHandlerBase list
+; jfref UpKeyEventHandlerBase list:BasicArrayList
+section .data
+g_UpKeyEventHandlerBase__sinit: dq 0
+g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS: dq 0
+section .text
 f_UpKeyEventHandlerBase__sget_TOTAL_LISTENERS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_UpKeyEventHandlerBase__clinit ; jsig >I
-    mov rax, [g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS]
+    push qword [g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_UpKeyEventHandlerBase__sset_TOTAL_LISTENERS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_UpKeyEventHandlerBase__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -41,11 +52,16 @@ f_UpKeyEventHandlerBase__sset_TOTAL_LISTENERS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_UpKeyEventHandlerBase__sv_LISTENER_LABEL: dq 0
+section .text
 f_UpKeyEventHandlerBase__sget_LISTENER_LABEL: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_UpKeyEventHandlerBase__clinit ; jsig >I
-    mov rax, [g_UpKeyEventHandlerBase__sv_LISTENER_LABEL]
+    push qword [g_UpKeyEventHandlerBase__sv_LISTENER_LABEL]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -56,8 +72,14 @@ f_UpKeyEventHandlerBase__sset_LISTENER_LABEL: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_UpKeyEventHandlerBase__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_UpKeyEventHandlerBase__sv_LISTENER_LABEL], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_UpKeyEventHandlerBase__sv_LISTENER_LABEL]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -70,29 +92,75 @@ f_UpKeyEventHandlerBase__sset_LISTENER_LABEL: ; jsig I>I
 f_UpKeyEventHandlerBase__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_UpKeyEventHandlerBase__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_UpKeyEventHandlerBase__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_UpKeyEventHandlerBase__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_BasicEventHandler__clinit ; jsig >I
-    call f_jlit_bbc14ee959cf3f2be84e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS], rax
-    call f_jlit_971e0d5c676f91074a23 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS]
     push rax
-    call f_jr_str ; jsig I>I
+    lea rax, [jlso_bbc14ee959cf3f2be84e]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_UpKeyEventHandlerBase__sv_LISTENER_LABEL], rax
-    mov rax, 0
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_UpKeyEventHandlerBase__sv_LISTENER_LABEL]
+    push rax
+    lea rax, [jlso_971e0d5c676f91074a23]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -102,22 +170,34 @@ f_UpKeyEventHandlerBase__clinit: ; jsig >I
 f_UpKeyEventHandlerBase__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
     call f_UpKeyEventHandlerBase__uset_list ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,23 +207,46 @@ f_UpKeyEventHandlerBase__initFields: ; jsig I>I
 f_UpKeyEventHandlerBase__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_BasicEventHandler__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_UpKeyEventHandlerBase__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -153,27 +256,35 @@ f_UpKeyEventHandlerBase__init_0: ; jsig I>I
 f_UpKeyEventHandlerBase__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_UpKeyEventHandlerBase__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_UpKeyEventHandlerBase
     push jsize_UpKeyEventHandlerBase
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_UpKeyEventHandlerBase__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -183,43 +294,65 @@ f_UpKeyEventHandlerBase__new_0: ; jsig >I
 f_UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_contains_1__hO__xPlayerGameInput ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L0
+    jz .L1
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_add_1__hO__xPlayerGameInput ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -229,36 +362,49 @@ f_UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput: ; jsig II>I
 f_UpKeyEventHandlerBase__m_removeAllListeners_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_BasicEventHandler__m_removeAllListeners_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -268,41 +414,57 @@ f_UpKeyEventHandlerBase__m_removeAllListeners_0: ; jsig I>I
 f_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+24]
     push qword [rbp-8]
-    call f_BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -312,41 +474,86 @@ f_UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInt
 f_UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp+24]
+    call f_UpKeyEventHandlerBase__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-40]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_remove_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -356,91 +563,114 @@ f_UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface: ; jsig
 f_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
-    mov rax, [rbp+16]
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
-    mov rcx, rax
-    sub rcx, 1
-    movsxd rcx, ecx
-    mov [rbp-16], rcx
-    mov rax, rcx
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L2
-    jmp .L0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
 .L2:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    lea rax, [rbp-32]
+    push rax
+    call f_jr_predec ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jge .L4
+    jmp .L3
 .L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+.L5:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_objectArray ; jsig I>I
+    call f_jgetf_objectArray__of_org_dallbinary_dutil_dBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-32]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L3
-.L5:
-    push qword [rbp-32]
+    push rax
+    call f_jcast_PlayerGameInput ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_onUpKeyEvent_1__hO__xInteger ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L3
-.L6:
-    jmp .L3
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L6
 .L7:
+    push qword [rbp-64]
+    push qword [rbp-16]
+    call f_jm_onUpKeyEvent_1__hO__xInteger ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
+    jmp .L6
+.L8:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L6
+    jmp .L5
+.L6:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L9
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    call f_jr_excTake ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -449,55 +679,62 @@ f_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: ; jsig II>I
     call f_UpKeyEventHandlerBase__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
     call f_EventStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FIRE_EVENT ; jsig I>I
+    call f_jgetf_FIRE_EVENT__of_org_dallbinary_dlogic_dutil_devent_dEventStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-56]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
-.L8:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    jmp .L0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L10:
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L9:
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, 0
-    mov [rbp-16], rax
-    mov rax, 0
+    jmp .L2
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    xor eax, eax
+    mov [rbp-24], rax
+    xor eax, eax
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    call f_jr_lmark ; jsig >I
     mov [rbp-48], rax
-.L13:
-    mov rax, [rbp-16]
+.L12:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    mov rax, [rbp-24]
     push rax
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_eventListenerInterfaceList ; jsig I>I
@@ -510,62 +747,72 @@ f_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: ; jsig II>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
+    jnz .L14
+    jmp .L13
+.L14:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
 .L15:
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_eventListenerInterfaceList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
+    push qword [rbp-24]
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L14
-.L16:
-    push qword [rbp+24]
-    push qword [rbp-8]
-    push qword [rbp-48]
-    call f_jm_processForInteger_2__hOO__xInteger_EventListenerInterface ; jsig III>I
+    push rax
+    call f_jcast_EventListenerInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L17
-    jmp .L14
+    jmp .L16
 .L17:
-    jmp .L14
-    jmp .L15
-.L14:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp+24]
+    push qword [rbp-16]
+    push qword [rbp-32]
+    call f_jm_processForInteger_2__hOO__xInteger_EventListenerInterface ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L18
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L16
 .L18:
+    jmp .L16
+    jmp .L15
+.L16:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L19
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L19
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_UpKeyEventHandlerBase__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -574,57 +821,62 @@ f_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: ; jsig II>I
     call f_UpKeyEventHandlerBase__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
     call f_EventStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FIRE_EVENT ; jsig I>I
+    call f_jgetf_FIRE_EVENT__of_org_dallbinary_dlogic_dutil_devent_dEventStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-64]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L20
-    jmp .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L20:
-.L19:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    jmp .L12
-.L21:
-    mov rax, [rbp-16]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    jmp .L13
-.L12:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    mov rax, 0
+.L19:
+    cmp qword [g_jexc], 0
+    je .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    mov rax, [rbp-24]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-24], rax
+    jmp .L12
+.L13:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L22:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -634,28 +886,59 @@ f_UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger: ; jsig II>I
 f_UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    mov rax, [rbp-16]
-    mov [rbp-24], rax
-    push qword [rbp-24]
-    push qword [rbp-8]
-    call f_jm_onUpKeyEvent_1__hO__xInteger ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-24]
+    call f_jcast_UpKeyEventListenerInterface ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-40]
+    push qword [rbp-16]
+    call f_jm_onUpKeyEvent_1__hO__xInteger ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -665,52 +948,65 @@ f_UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInter
 f_UpKeyEventHandlerBase__m_toString_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 80
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_BasicEventHandler__m_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
     push qword [rbp-8]
-    call f_UpKeyEventHandlerBase__sget_TOTAL_LISTENERS ; jsig >I
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
+    push qword [rbp-16]
+    call f_UpKeyEventHandlerBase__sget_TOTAL_LISTENERS ; jsig >I
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
@@ -718,37 +1014,41 @@ f_UpKeyEventHandlerBase__m_toString_0: ; jsig I>I
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    mov rax, 0
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
-.L5:
-    mov rax, [rbp-24]
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    mov rax, [rbp-16]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-.L6:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    xor eax, eax
+    mov [rbp-32], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    mov rax, 1
+    mov [rbp-48], rax
+.L5:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-48], 0
+    jnz .L7
+    mov rax, [rbp-32]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+.L7:
+    mov qword [rbp-48], 0
+    push qword [rbp-8]
+    mov rax, [rbp-32]
     push rax
     push qword [rbp+16]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
@@ -761,81 +1061,90 @@ f_UpKeyEventHandlerBase__m_toString_0: ; jsig I>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L7
-    jmp .L4
-.L7:
+    jnz .L8
+    jmp .L6
+.L8:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
 .L9:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
     push qword [rbp+16]
     call f_UpKeyEventHandlerBase__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
+    push qword [rbp-32]
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L8
-.L10:
-    push qword [rbp-8]
-    call f_UpKeyEventHandlerBase__sget_LISTENER_LABEL ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jcast_EventListenerInterface ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    jmp .L8
+    jmp .L10
 .L11:
+    push qword [rbp-16]
+    call f_UpKeyEventHandlerBase__sget_LISTENER_LABEL ; jsig >I
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
-    push qword [rbp-32]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    jmp .L10
+.L12:
+    push qword [rbp-16]
+    push qword [rbp-72]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L8
-.L12:
-    jmp .L8
-    jmp .L9
-.L8:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L10
 .L13:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L10
+    jmp .L9
+.L10:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L14
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+16]
     call f_UpKeyEventHandlerBase__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -844,7 +1153,7 @@ f_UpKeyEventHandlerBase__m_toString_0: ; jsig I>I
     call f_UpKeyEventHandlerBase__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -852,57 +1161,59 @@ f_UpKeyEventHandlerBase__m_toString_0: ; jsig I>I
     call f_UpKeyEventHandlerBase__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_TOSTRING ; jsig I>I
+    call f_jgetf_TOSTRING__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-64]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    jmp .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L15:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L14:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L4
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L16:
     jmp .L5
-.L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
+.L6:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
     push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_UpKeyEventHandlerBase__sinit: dq 0
-g_UpKeyEventHandlerBase__sv_TOTAL_LISTENERS: dq 0
-g_UpKeyEventHandlerBase__sv_LISTENER_LABEL: dq 0
-section .text
 

@@ -1,38 +1,61 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.category.properties.root.store
+
 ; jclass RootStoreCategoryProperties extends Object implements RootCategoryPropertiesInterface CategoryPropertiesInterface
 ; jfield RootStoreCategoryProperties logUtil pathData fileAbPath abPath category isRealRoot webAppAbPath transformInfoInterface
+; jprim RootStoreCategoryProperties isRealRoot
+; jfref RootStoreCategoryProperties logUtil:LogUtil pathData:AbPathData fileAbPath:AbPath abPath:AbPath category:String webAppAbPath:AbPath transformInfoInterface:TransformInfoInterface
+section .data
+g_RootStoreCategoryProperties__sinit: dq 0
+section .text
 f_RootStoreCategoryProperties__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_RootStoreCategoryProperties__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_RootStoreCategoryProperties__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_RootStoreCategoryProperties__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,37 +65,50 @@ f_RootStoreCategoryProperties__clinit: ; jsig >I
 f_RootStoreCategoryProperties__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_RootStoreCategoryProperties__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_AbPathData__s_getInstance_0 ; jsig >I
     push rax
     call f_RootStoreCategoryProperties__uset_pathData ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -82,27 +118,46 @@ f_RootStoreCategoryProperties__initFields: ; jsig I>I
 f_RootStoreCategoryProperties__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_RootStoreCategoryProperties__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_RootStoreCategoryProperties__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
@@ -110,34 +165,36 @@ f_RootStoreCategoryProperties__init_1: ; jsig II>I
     push rax
     call f_RootStoreCategoryProperties__uset_abPath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
     push qword [rbp+24]
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ROOTCATEGORY ; jsig I>I
+    call f_jgetf_ROOTCATEGORY__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+24]
     push 1
     call f_RootStoreCategoryProperties__uset_isRealRoot ; jsig II>I
@@ -145,30 +202,35 @@ f_RootStoreCategoryProperties__init_1: ; jsig II>I
     push qword [rbp+24]
     call f_jm_initPath_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L5:
     push qword [rbp+24]
     call f_jm_log_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
-    mov rax, 0
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -178,28 +240,36 @@ f_RootStoreCategoryProperties__init_1: ; jsig II>I
 f_RootStoreCategoryProperties__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RootStoreCategoryProperties__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RootStoreCategoryProperties
     push jsize_RootStoreCategoryProperties
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -209,33 +279,52 @@ f_RootStoreCategoryProperties__new_1: ; jsig I>I
 f_RootStoreCategoryProperties__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+32]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+32]
+    push qword [rbp-16]
     call f_RootStoreCategoryProperties__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_RootStoreCategoryProperties__uset_abPath ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
@@ -243,38 +332,40 @@ f_RootStoreCategoryProperties__init_2: ; jsig III>I
     call f_RootStoreCategoryProperties__uget_pathData ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getNameFromPath_1__hS ; jsig II>I
+    call f_jm_getNameFromPath_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__uget_category ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
+    jz .L4
     push qword [rbp+32]
     push 1
     call f_RootStoreCategoryProperties__uset_isRealRoot ; jsig II>I
@@ -282,49 +373,65 @@ f_RootStoreCategoryProperties__init_2: ; jsig III>I
     push qword [rbp+32]
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ROOTCATEGORY ; jsig I>I
+    call f_jgetf_ROOTCATEGORY__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-.L2:
+.L5:
+    jmp .L6
+.L4:
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+.L6:
     push qword [rbp+32]
     call f_jm_initPath_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L8:
     push qword [rbp+32]
     call f_jm_log_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-    mov rax, 0
+.L9:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -334,29 +441,37 @@ f_RootStoreCategoryProperties__init_2: ; jsig III>I
 f_RootStoreCategoryProperties__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RootStoreCategoryProperties__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RootStoreCategoryProperties
     push jsize_RootStoreCategoryProperties
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__init_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -366,50 +481,73 @@ f_RootStoreCategoryProperties__new_2: ; jsig II>I
 f_RootStoreCategoryProperties__init_b_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+24]
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+32]
-    call f_RootStoreCategoryProperties__initFields ; jsig I>I
-    add rsp, 8
-    push qword [rbp+32]
     push qword [rbp-8]
-    call f_RootStoreCategoryProperties__uset_transformInfoInterface ; jsig II>I
-    add rsp, 16
-    push qword [rbp-16]
-    call f_CategoryUtil__s_getNameFromNode_1__hO__xNode ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+32]
+    call f_RootStoreCategoryProperties__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+32]
+    push qword [rbp-16]
+    call f_RootStoreCategoryProperties__uset_transformInfoInterface ; jsig II>I
+    add rsp, 16
     push qword [rbp-24]
+    call f_CategoryUtil__s_getNameFromNode_1__hO__xNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+32]
+    push qword [rbp-32]
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
@@ -417,50 +555,53 @@ f_RootStoreCategoryProperties__init_b_2: ; jsig III>I
     push rax
     call f_RootStoreCategoryProperties__uset_abPath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+32]
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__uget_pathData ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
-    call f_jm_getNameFromPath_1__hS ; jsig II>I
+    push qword [rbp-32]
+    call f_jm_getNameFromPath_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L5:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__uget_category ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
+    jz .L6
     push qword [rbp+32]
     push 1
     call f_RootStoreCategoryProperties__uset_isRealRoot ; jsig II>I
@@ -468,49 +609,65 @@ f_RootStoreCategoryProperties__init_b_2: ; jsig III>I
     push qword [rbp+32]
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ROOTCATEGORY ; jsig I>I
+    call f_jgetf_ROOTCATEGORY__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-.L4:
+.L7:
+    jmp .L8
+.L6:
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+.L8:
     push qword [rbp+32]
     call f_jm_initPath_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L10:
     push qword [rbp+32]
     call f_jm_log_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -520,29 +677,37 @@ f_RootStoreCategoryProperties__init_b_2: ; jsig III>I
 f_RootStoreCategoryProperties__new_b_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RootStoreCategoryProperties__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RootStoreCategoryProperties
     push jsize_RootStoreCategoryProperties
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__init_b_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -552,58 +717,84 @@ f_RootStoreCategoryProperties__new_b_2: ; jsig II>I
 f_RootStoreCategoryProperties__init_c_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+24]
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+32]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+32]
+    push qword [rbp-16]
     call f_RootStoreCategoryProperties__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NAME ; jsig I>I
+    call f_jgetf_NAME__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
     push qword [rbp+32]
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
@@ -611,50 +802,53 @@ f_RootStoreCategoryProperties__init_c_2: ; jsig III>I
     push rax
     call f_RootStoreCategoryProperties__uset_abPath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+32]
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__uget_pathData ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
-    call f_jm_getNameFromPath_1__hS ; jsig II>I
+    push qword [rbp-32]
+    call f_jm_getNameFromPath_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L5:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+32]
     call f_RootStoreCategoryProperties__uget_category ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
+    jz .L6
     push qword [rbp+32]
     push 1
     call f_RootStoreCategoryProperties__uset_isRealRoot ; jsig II>I
@@ -662,49 +856,65 @@ f_RootStoreCategoryProperties__init_c_2: ; jsig III>I
     push qword [rbp+32]
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ROOTCATEGORY ; jsig I>I
+    call f_jgetf_ROOTCATEGORY__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-.L4:
+.L7:
+    jmp .L8
+.L6:
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+.L8:
     push qword [rbp+32]
     call f_jm_initPath_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L10:
     push qword [rbp+32]
     call f_jm_log_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -714,29 +924,37 @@ f_RootStoreCategoryProperties__init_c_2: ; jsig III>I
 f_RootStoreCategoryProperties__new_c_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RootStoreCategoryProperties__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RootStoreCategoryProperties
     push jsize_RootStoreCategoryProperties
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__init_c_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -746,81 +964,120 @@ f_RootStoreCategoryProperties__new_c_2: ; jsig II>I
 f_RootStoreCategoryProperties__m_initPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_transformInfoInterface ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
+    push rax
+    call f_jcast_TransformInfoHttpInterface ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-16]
     call f_jm_getStoreName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_StoreFrontFactory__s_getInstance_1__hS ; jsig I>I
+    call f_StoreFrontFactory__s_getInstance_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    push qword [rbp-16]
+.L2:
+    push qword [rbp-24]
     call f_jm_getCurrentHostNamePath_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_getCategoryPath_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-16]
     call f_jm_getPageContext_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_HttpServletRequest ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+16]
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_getContextPath_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
@@ -828,26 +1085,27 @@ f_RootStoreCategoryProperties__m_initPath_0: ; jsig I>I
     push rax
     call f_RootStoreCategoryProperties__uset_webAppAbPath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L5:
     push qword [rbp+16]
     call f_URLGLOBALS__s_getMainPath_0 ; jsig >I
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
@@ -855,17 +1113,21 @@ f_RootStoreCategoryProperties__m_initPath_0: ; jsig I>I
     push rax
     call f_jm_setRootFilePath_1__hO__xAbPath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
-    mov rax, 0
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -875,11 +1137,21 @@ f_RootStoreCategoryProperties__m_initPath_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_isRealRoot_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_isRealRoot ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -889,9 +1161,18 @@ f_RootStoreCategoryProperties__m_isRealRoot_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_isRoot_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 1
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -901,11 +1182,21 @@ f_RootStoreCategoryProperties__m_isRoot_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_getKey_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -915,14 +1206,24 @@ f_RootStoreCategoryProperties__m_getKey_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_setPath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_RootStoreCategoryProperties__uset_abPath ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -932,14 +1233,24 @@ f_RootStoreCategoryProperties__m_setPath_1__pO__xAbPath: ; jsig II>I
 f_RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_RootStoreCategoryProperties__uset_fileAbPath ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -949,11 +1260,21 @@ f_RootStoreCategoryProperties__m_setRootFilePath_1__pO__xAbPath: ; jsig II>I
 f_RootStoreCategoryProperties__m_getRootFilePath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_fileAbPath ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -963,11 +1284,21 @@ f_RootStoreCategoryProperties__m_getRootFilePath_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_getValue_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_category ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -977,11 +1308,21 @@ f_RootStoreCategoryProperties__m_getValue_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_getWebAppPath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_webAppAbPath ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -991,14 +1332,23 @@ f_RootStoreCategoryProperties__m_getWebAppPath_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_RootStoreCategoryProperties__uget_abPath ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1008,16 +1358,22 @@ f_RootStoreCategoryProperties__m_getPath_1__pO__xCategoryHierarchyInterface: ; j
 f_RootStoreCategoryProperties__m_getFileName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_strOf ; jsig I>I
-    add rsp, 8
-    push rax
     call f_AbPathData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EXTENSION_SEP ; jsig I>I
+    call f_jgetf_EXTENSION_SEP__of_org_dallbinary_dlogic_dio_dpath_dAbPathData ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -1025,13 +1381,14 @@ f_RootStoreCategoryProperties__m_getFileName_0: ; jsig I>I
     push rax
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_UNCRYPTED_EXTENSION ; jsig I>I
+    call f_jgetf_UNCRYPTED_EXTENSION__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1041,14 +1398,24 @@ f_RootStoreCategoryProperties__m_getFileName_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_setValue_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_RootStoreCategoryProperties__uset_category ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1058,9 +1425,19 @@ f_RootStoreCategoryProperties__m_setValue_1__pS: ; jsig II>I
 f_RootStoreCategoryProperties__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 1
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_Boolean__sget_TRUE ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1070,47 +1447,60 @@ f_RootStoreCategoryProperties__m_isValid_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_toHashMap_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_StdUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_createHashMap_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-16]
     call f_CategoryData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NAME ; jsig I>I
+    call f_jgetf_NAME__of_org_dallbinary_dbusiness_dcategory_dCategoryData ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hSO ; jsig III>I
+    call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, [rbp-8]
-    jmp .ret
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1120,39 +1510,52 @@ f_RootStoreCategoryProperties__m_toHashMap_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_toVector_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_1__hO ; jsig II>I
+    call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, [rbp-8]
-    jmp .ret
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1162,9 +1565,18 @@ f_RootStoreCategoryProperties__m_toVector_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_toValidationInfoDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1174,12 +1586,20 @@ f_RootStoreCategoryProperties__m_toValidationInfoDoc_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1189,9 +1609,18 @@ f_RootStoreCategoryProperties__m_toValidationInfoNode_1__pO__xDocument: ; jsig I
 f_RootStoreCategoryProperties__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1205,32 +1634,39 @@ f_RootStoreCategoryProperties__m_validationInfo_0: ; jsig I>I
 f_RootStoreCategoryProperties__m_log_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_CATEGORY ; jsig I>I
+    call f_jgetf_CATEGORY__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    call f_jlit_80d18bb5743f7f7169e5 ; jsig >I
+    lea rax, [jlso_80d18bb5743f7f7169e5]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1240,15 +1676,13 @@ f_RootStoreCategoryProperties__m_log_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_d7955523d77a587ba45d ; jsig >I
+    lea rax, [jlso_d7955523d77a587ba45d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1258,54 +1692,61 @@ f_RootStoreCategoryProperties__m_log_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_4c6f948991c3c020aff5 ; jsig >I
+    lea rax, [jlso_4c6f948991c3c020aff5]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
     call f_RootStoreCategoryProperties__uget_category ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_475e6636f03757e3148f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_475e6636f03757e3148f]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_RootStoreCategoryProperties__sinit: dq 0
-section .text
 

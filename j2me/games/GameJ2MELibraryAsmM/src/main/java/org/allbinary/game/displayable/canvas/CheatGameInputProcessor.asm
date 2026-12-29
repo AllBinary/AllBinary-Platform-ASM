@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.displayable.canvas
+
 ; jclass CheatGameInputProcessor extends PlayerGameInput
 ; jfield CheatGameInputProcessor PROCESS_GAME gameCanvas gameKeyFactory
+; jfref CheatGameInputProcessor PROCESS_GAME:String gameCanvas:AllBinaryGameCanvas gameKeyFactory:GameKeyFactory
+section .data
+g_CheatGameInputProcessor__sinit: dq 0
+g_CheatGameInputProcessor__sv_inputProcessor: dq 0
+section .text
 f_CheatGameInputProcessor__sget_inputProcessor: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_CheatGameInputProcessor__clinit ; jsig >I
-    mov rax, [g_CheatGameInputProcessor__sv_inputProcessor]
+    push qword [g_CheatGameInputProcessor__sv_inputProcessor]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_CheatGameInputProcessor__sset_inputProcessor: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_CheatGameInputProcessor__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_CheatGameInputProcessor__sv_inputProcessor], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_CheatGameInputProcessor__sv_inputProcessor]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_CheatGameInputProcessor__sset_inputProcessor: ; jsig I>I
 f_CheatGameInputProcessor__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_CheatGameInputProcessor__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_CheatGameInputProcessor__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_CheatGameInputProcessor__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_PlayerGameInput__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_CheatGameInputProcessor__sv_inputProcessor]
+    push rax
     call f_SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT ; jsig >I
-    mov [g_CheatGameInputProcessor__sv_inputProcessor], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -69,40 +115,51 @@ f_CheatGameInputProcessor__clinit: ; jsig >I
 f_CheatGameInputProcessor__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_96f132195d071d738a6a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_96f132195d071d738a6a]
+    shr rax, 3
     push rax
     call f_CheatGameInputProcessor__uset_PROCESS_GAME ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_GameKeyFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_CheatGameInputProcessor__uset_gameKeyFactory ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -112,9 +169,16 @@ f_CheatGameInputProcessor__initFields: ; jsig I>I
 f_CheatGameInputProcessor__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
@@ -123,24 +187,39 @@ f_CheatGameInputProcessor__init_1: ; jsig II>I
     push -1
     call f_PlayerGameInput__init_3 ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_CheatGameInputProcessor__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_CheatGameInputProcessor__uset_gameCanvas ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -150,28 +229,36 @@ f_CheatGameInputProcessor__init_1: ; jsig II>I
 f_CheatGameInputProcessor__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_CheatGameInputProcessor__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_CheatGameInputProcessor
     push jsize_CheatGameInputProcessor
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_CheatGameInputProcessor__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -181,118 +268,151 @@ f_CheatGameInputProcessor__new_1: ; jsig I>I
 f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
+    sub rsp, 120
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp+16]
+    call f_CheatGameInputProcessor__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameCanvas ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getLayerManager_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L4
+    jmp .L3
+.L4:
     push qword [rbp+16]
     call f_jm_getGameKeyEventList_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-16]
+    jz .L5
+    jmp .L3
+.L5:
+    push qword [rbp-56]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    mov rax, 0
-    mov [rbp-32], rax
-    mov rax, 1
-    mov [rbp-40], rax
+    jz .L6
+    jmp .L3
 .L6:
-    mov rax, [rbp-40]
-    xor eax, 1
-    test rax, rax
-    jz .L7
-    mov rax, [rbp-32]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-32], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    mov rax, 1
+    mov [rbp-96], rax
 .L7:
-    mov qword [rbp-40], 0
-    mov rax, [rbp-32]
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    jmp .L5
-.L8:
-    push qword [rbp-16]
-    call f_jgetf_objectArray ; jsig I>I
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-96], 0
+    jnz .L9
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L9:
+    mov qword [rbp-96], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L10
+    jmp .L8
+.L10:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-56]
+    call f_jgetf_objectArray__of_org_dallbinary_dutil_dBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-80]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    jmp .L5
-.L9:
-    push qword [rbp-48]
+    jz .L11
+    jmp .L3
+.L11:
+    push qword [rbp-112]
     call f_GameKeyEventUtil__s_getKey_1__hO__xAny ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-120], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L5
-.L10:
-    mov rax, [rbp-56]
+    jz .L12
+    jmp .L3
+.L12:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
     push rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_LEVEL_DOWN ; jsig I>I
+    call f_jgetf_LEVEL_DOWN__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getId_0 ; jsig I>I
@@ -302,34 +422,38 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
+    jz .L13
     call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
     push rax
     call f_jm_strafeLeft_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    jmp .L5
-.L12:
-    jmp .L5
-    jmp .L13
-.L11:
-    mov rax, [rbp-56]
+    jz .L14
+    jmp .L3
+.L14:
+    jmp .L8
+    jmp .L15
+.L13:
+    cmp qword [g_jexc], 0
+    je .L16
+    jmp .L3
+    jmp .L17
+.L16:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
     push rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_LEVEL_UP ; jsig I>I
+    call f_jgetf_LEVEL_UP__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getId_0 ; jsig I>I
@@ -339,108 +463,40 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
+    jz .L18
     call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
     push rax
     call f_jm_strafeRight_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    jmp .L5
-.L15:
-    jmp .L5
-.L14:
-.L13:
-    mov rax, [rbp-56]
-    push rax
-    push qword [rbp+16]
-    call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jgetf_LEFT ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getId_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
-    push rax
-    call f_jm_left_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L5
-.L17:
-    jmp .L5
-    jmp .L18
-.L16:
-    mov rax, [rbp-56]
-    push rax
-    push qword [rbp+16]
-    call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_RIGHT ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getId_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L19
-    call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
-    push rax
-    call f_jm_right_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    jmp .L5
-.L20:
-    jmp .L5
-    jmp .L21
+    jmp .L3
 .L19:
-    mov rax, [rbp-56]
+    jmp .L8
+    jmp .L20
+.L18:
+    cmp qword [g_jexc], 0
+    je .L21
+    jmp .L3
+.L21:
+.L20:
+.L17:
+.L15:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
     push rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_UP ; jsig I>I
+    call f_jgetf_LEFT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getId_0 ; jsig I>I
@@ -450,34 +506,38 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L22
     call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
     push rax
-    call f_jm_up_0 ; jsig I>I
+    call f_jm_left_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    jmp .L5
+    jmp .L3
 .L23:
-    jmp .L5
+    jmp .L8
     jmp .L24
 .L22:
-    mov rax, [rbp-56]
+    cmp qword [g_jexc], 0
+    je .L25
+    jmp .L3
+    jmp .L26
+.L25:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
     push rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_DOWN ; jsig I>I
+    call f_jgetf_RIGHT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getId_0 ; jsig I>I
@@ -487,34 +547,120 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
+    jz .L27
+    call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
+    push rax
+    call f_jm_right_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L28
+    jmp .L3
+.L28:
+    jmp .L8
+    jmp .L29
+.L27:
+    cmp qword [g_jexc], 0
+    je .L30
+    jmp .L3
+    jmp .L31
+.L30:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
+    push rax
+    push qword [rbp+16]
+    call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_UP__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getId_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L25
+    jz .L32
+    call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
+    push rax
+    call f_jm_up_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L33
+    jmp .L3
+.L33:
+    jmp .L8
+    jmp .L34
+.L32:
+    cmp qword [g_jexc], 0
+    je .L35
+    jmp .L3
+    jmp .L36
+.L35:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
+    push rax
+    push qword [rbp+16]
+    call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_DOWN__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getId_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L37
     call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
     push rax
     call f_jm_down_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L26
-    jmp .L5
-.L26:
-    jmp .L5
-    jmp .L27
-.L25:
-    mov rax, [rbp-56]
+    jz .L38
+    jmp .L3
+.L38:
+    jmp .L8
+    jmp .L39
+.L37:
+    cmp qword [g_jexc], 0
+    je .L40
+    jmp .L3
+    jmp .L41
+.L40:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
     push rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_KEY_NUM1 ; jsig I>I
+    call f_jgetf_KEY_NUM1__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getId_0 ; jsig I>I
@@ -524,37 +670,41 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
+    jz .L42
     call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-48]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_jm_special1_2__hOU ; jsig III>I
+    call f_jm_special1_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L29
-    jmp .L5
-.L29:
-    jmp .L5
-    jmp .L30
-.L28:
-    mov rax, [rbp-56]
+    jz .L43
+    jmp .L3
+.L43:
+    jmp .L8
+    jmp .L44
+.L42:
+    cmp qword [g_jexc], 0
+    je .L45
+    jmp .L3
+    jmp .L46
+.L45:
+    push qword [rbp-8]
+    mov rax, [rbp-120]
     push rax
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_gameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_KEY_NUM3 ; jsig I>I
+    call f_jgetf_KEY_NUM3__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getId_0 ; jsig I>I
@@ -564,76 +714,85 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L31
+    jz .L47
     call f_CheatGameInputProcessor__sget_inputProcessor ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-48]
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_jm_special2_2__hOU ; jsig III>I
+    call f_jm_special2_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L32
-    jmp .L5
-.L32:
-    jmp .L5
+    jz .L48
+    jmp .L3
+.L48:
+    jmp .L8
+    jmp .L49
+.L47:
+    cmp qword [g_jexc], 0
+    je .L50
+    jmp .L3
+.L50:
+.L49:
+.L46:
+.L44:
+.L41:
+.L39:
+.L36:
+.L34:
 .L31:
-.L30:
-.L27:
+.L29:
+.L26:
 .L24:
-.L21:
-.L18:
-    jmp .L6
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L33
-    jmp .L0
-.L33:
-    push qword [rbp-16]
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L7
+.L8:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-56]
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    jmp .L0
-.L34:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L35
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L35:
     test rax, rax
-    jz .L36
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
+    jz .L51
+    jmp .L3
+.L51:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L52
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L52
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+16]
     call f_CheatGameInputProcessor__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -642,7 +801,7 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     call f_CheatGameInputProcessor__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -650,42 +809,46 @@ f_CheatGameInputProcessor__m_update_0: ; jsig I>I
     call f_CheatGameInputProcessor__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_UPDATE ; jsig I>I
+    call f_jgetf_UPDATE__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    mov rax, 0
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L37:
-.L36:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
-    mov rax, 0
+.L53:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L52:
+    cmp qword [g_jexc], 0
+    je .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
-    mov rax, 0
+.L54:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_CheatGameInputProcessor__sinit: dq 0
-g_CheatGameInputProcessor__sv_inputProcessor: dq 0
-section .text
 

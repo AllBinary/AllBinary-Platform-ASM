@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.user.commerce.shipping
+
 ; jclass ShippingMethodsData extends Object
+section .data
+g_ShippingMethodsData__sinit: dq 0
+g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES: dq 0
+section .text
 f_ShippingMethodsData__sget_SHIPPINGMETHODSORDERSUMMARIES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES]
+    push qword [g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_ShippingMethodsData__sset_SHIPPINGMETHODSORDERSUMMARIES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY: dq 0
+section .text
 f_ShippingMethodsData__sget_SHIPPINGMETHODORDERSUMMARY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY]
+    push qword [g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_ShippingMethodsData__sset_SHIPPINGMETHODORDERSUMMARY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_SHIPPINGMETHODS: dq 0
+section .text
 f_ShippingMethodsData__sget_SHIPPINGMETHODS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODS]
+    push qword [g_ShippingMethodsData__sv_SHIPPINGMETHODS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_ShippingMethodsData__sset_SHIPPINGMETHODS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_SHIPPINGMETHODS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,11 +120,16 @@ f_ShippingMethodsData__sset_SHIPPINGMETHODS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_NAME: dq 0
+section .text
 f_ShippingMethodsData__sget_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_NAME]
+    push qword [g_ShippingMethodsData__sv_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,8 +140,14 @@ f_ShippingMethodsData__sset_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -112,11 +155,16 @@ f_ShippingMethodsData__sset_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_SHIPPINGCOST: dq 0
+section .text
 f_ShippingMethodsData__sget_SHIPPINGCOST: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_SHIPPINGCOST]
+    push qword [g_ShippingMethodsData__sv_SHIPPINGCOST]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,8 +175,14 @@ f_ShippingMethodsData__sset_SHIPPINGCOST: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_SHIPPINGCOST], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGCOST]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -136,11 +190,16 @@ f_ShippingMethodsData__sset_SHIPPINGCOST: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_TAXRATE: dq 0
+section .text
 f_ShippingMethodsData__sget_TAXRATE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_TAXRATE]
+    push qword [g_ShippingMethodsData__sv_TAXRATE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -151,8 +210,14 @@ f_ShippingMethodsData__sset_TAXRATE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_TAXRATE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_TAXRATE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -160,11 +225,16 @@ f_ShippingMethodsData__sset_TAXRATE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_SUBTOTAL: dq 0
+section .text
 f_ShippingMethodsData__sget_SUBTOTAL: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_SUBTOTAL]
+    push qword [g_ShippingMethodsData__sv_SUBTOTAL]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -175,8 +245,14 @@ f_ShippingMethodsData__sset_SUBTOTAL: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_SUBTOTAL], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_SUBTOTAL]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -184,11 +260,16 @@ f_ShippingMethodsData__sset_SUBTOTAL: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_TAX: dq 0
+section .text
 f_ShippingMethodsData__sget_TAX: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_TAX]
+    push qword [g_ShippingMethodsData__sv_TAX]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -199,8 +280,14 @@ f_ShippingMethodsData__sset_TAX: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_TAX], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_TAX]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -208,11 +295,16 @@ f_ShippingMethodsData__sset_TAX: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ShippingMethodsData__sv_TOTAL: dq 0
+section .text
 f_ShippingMethodsData__sget_TOTAL: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [g_ShippingMethodsData__sv_TOTAL]
+    push qword [g_ShippingMethodsData__sv_TOTAL]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -223,8 +315,14 @@ f_ShippingMethodsData__sset_TOTAL: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ShippingMethodsData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ShippingMethodsData__sv_TOTAL], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ShippingMethodsData__sv_TOTAL]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -244,64 +342,201 @@ f_ShippingMethodsData__sset_TOTAL: ; jsig I>I
 f_ShippingMethodsData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_ShippingMethodsData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_ShippingMethodsData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_ShippingMethodsData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_3c3849e32c222efa87d9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES], rax
-    call f_jlit_2547536bbcd950e46976 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY], rax
-    call f_jlit_7fba79e75e59a122b4ba ; jsig >I
+    lea rax, [jlso_3c3849e32c222efa87d9]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ShippingMethodsData__sv_SHIPPINGMETHODS], rax
-    call f_jlit_ccad2ceb339ac3675ffe ; jsig >I
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_ShippingMethodsData__sv_NAME], rax
-    call f_jlit_294a0cb9973668a5363c ; jsig >I
+    lea rax, [jlso_2547536bbcd950e46976]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ShippingMethodsData__sv_SHIPPINGCOST], rax
-    call f_jlit_bcf009d73c09f2ca1871 ; jsig >I
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGMETHODS]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_ShippingMethodsData__sv_TAXRATE], rax
-    call f_jlit_97232269424cd63dc644 ; jsig >I
+    lea rax, [jlso_7fba79e75e59a122b4ba]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ShippingMethodsData__sv_SUBTOTAL], rax
-    call f_jlit_7dde0c80fc5d2e2d8ad0 ; jsig >I
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_ShippingMethodsData__sv_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_ShippingMethodsData__sv_TAX], rax
-    call f_jlit_3eba0df0b976acce2e4b ; jsig >I
+    lea rax, [jlso_ccad2ceb339ac3675ffe]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ShippingMethodsData__sv_TOTAL], rax
-    mov rax, 0
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    lea rax, [g_ShippingMethodsData__sv_SHIPPINGCOST]
+    push rax
+    lea rax, [jlso_294a0cb9973668a5363c]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    lea rax, [g_ShippingMethodsData__sv_TAXRATE]
+    push rax
+    lea rax, [jlso_bcf009d73c09f2ca1871]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    lea rax, [g_ShippingMethodsData__sv_SUBTOTAL]
+    push rax
+    lea rax, [jlso_97232269424cd63dc644]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    lea rax, [g_ShippingMethodsData__sv_TAX]
+    push rax
+    lea rax, [jlso_7dde0c80fc5d2e2d8ad0]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    lea rax, [g_ShippingMethodsData__sv_TOTAL]
+    push rax
+    lea rax, [jlso_3eba0df0b976acce2e4b]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -311,7 +546,18 @@ f_ShippingMethodsData__clinit: ; jsig >I
 f_ShippingMethodsData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -321,22 +567,35 @@ f_ShippingMethodsData__initFields: ; jsig I>I
 f_ShippingMethodsData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_ShippingMethodsData__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -346,43 +605,39 @@ f_ShippingMethodsData__init_0: ; jsig I>I
 f_ShippingMethodsData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_ShippingMethodsData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ShippingMethodsData
     push jsize_ShippingMethodsData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_ShippingMethodsData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_ShippingMethodsData__sinit: dq 0
-g_ShippingMethodsData__sv_SHIPPINGMETHODSORDERSUMMARIES: dq 0
-g_ShippingMethodsData__sv_SHIPPINGMETHODORDERSUMMARY: dq 0
-g_ShippingMethodsData__sv_SHIPPINGMETHODS: dq 0
-g_ShippingMethodsData__sv_NAME: dq 0
-g_ShippingMethodsData__sv_SHIPPINGCOST: dq 0
-g_ShippingMethodsData__sv_TAXRATE: dq 0
-g_ShippingMethodsData__sv_SUBTOTAL: dq 0
-g_ShippingMethodsData__sv_TAX: dq 0
-g_ShippingMethodsData__sv_TOTAL: dq 0
-section .text
 

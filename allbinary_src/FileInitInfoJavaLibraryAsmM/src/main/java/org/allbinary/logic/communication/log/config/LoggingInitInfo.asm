@@ -1,26 +1,65 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.communication.log.config
+
 ; jclass LoggingInitInfo extends Object
+section .data
+g_LoggingInitInfo__sinit: dq 0
+g_LoggingInitInfo__sv_CLASS_LOCK_OBJECT: dq 0
+section .text
+f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT: ; jsig >I
+    push rbp
+    mov rbp, rsp
+    call f_LoggingInitInfo__clinit ; jsig >I
+    push qword [g_LoggingInitInfo__sv_CLASS_LOCK_OBJECT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+f_LoggingInitInfo__sset_CLASS_LOCK_OBJECT: ; jsig I>I
+    push rbp
+    mov rbp, rsp
+    call f_LoggingInitInfo__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_LoggingInitInfo__sv_CLASS_LOCK_OBJECT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
+    mov rax, [rbp+16]
+    jmp .ret
+    xor eax, eax
+.ret:
+    mov rsp, rbp
+    pop rbp
+    ret
+section .data
+g_LoggingInitInfo__sv_INITFILENAME: dq 0
+section .text
 f_LoggingInitInfo__sget_INITFILENAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [g_LoggingInitInfo__sv_INITFILENAME]
+    push qword [g_LoggingInitInfo__sv_INITFILENAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +70,14 @@ f_LoggingInitInfo__sset_INITFILENAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_LoggingInitInfo__sv_INITFILENAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_LoggingInitInfo__sv_INITFILENAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +85,16 @@ f_LoggingInitInfo__sset_INITFILENAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_LoggingInitInfo__sv_PACKAGE: dq 0
+section .text
 f_LoggingInitInfo__sget_PACKAGE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [g_LoggingInitInfo__sv_PACKAGE]
+    push qword [g_LoggingInitInfo__sv_PACKAGE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +105,14 @@ f_LoggingInitInfo__sset_PACKAGE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_LoggingInitInfo__sv_PACKAGE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_LoggingInitInfo__sv_PACKAGE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +120,16 @@ f_LoggingInitInfo__sset_PACKAGE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_LoggingInitInfo__sv_logConfigInfoList: dq 0
+section .text
 f_LoggingInitInfo__sget_logConfigInfoList: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [g_LoggingInitInfo__sv_logConfigInfoList]
+    push qword [g_LoggingInitInfo__sv_logConfigInfoList]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +140,14 @@ f_LoggingInitInfo__sset_logConfigInfoList: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_LoggingInitInfo__sv_logConfigInfoList], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_LoggingInitInfo__sv_logConfigInfoList]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,6 +155,9 @@ f_LoggingInitInfo__sset_logConfigInfoList: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_LoggingInitInfo__sv_hasRead: dq 0
+section .text
 f_LoggingInitInfo__sget_hasRead: ; jsig >I
     push rbp
     mov rbp, rsp
@@ -103,8 +173,11 @@ f_LoggingInitInfo__sset_hasRead: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_LoggingInitInfo__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    jne .L0
     mov rax, [rbp+16]
     mov [g_LoggingInitInfo__sv_hasRead], rax
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -116,31 +189,100 @@ f_LoggingInitInfo__sset_hasRead: ; jsig I>I
 f_LoggingInitInfo__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_LoggingInitInfo__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_LoggingInitInfo__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_LoggingInitInfo__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_cd9209f701d8b067f3d6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_LoggingInitInfo__sv_INITFILENAME], rax
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_LoggingInitInfo__sv_CLASS_LOCK_OBJECT]
+    push rax
+    call f_Object__new_0 ; jsig >I
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_LoggingInitInfo__sv_INITFILENAME]
+    push rax
+    lea rax, [jlso_cd9209f701d8b067f3d6]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_LoggingInitInfo__sv_PACKAGE]
+    push rax
     call f_PATH_GLOBALS__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_INIT_PATH ; jsig I>I
+    call f_jgetf_INIT_PATH__of_org_dallbinary_dglobals_dPATH_uGLOBALS ; jsig I>I
     add rsp, 8
-    mov [g_LoggingInitInfo__sv_PACKAGE], rax
-    mov qword [g_LoggingInitInfo__sv_logConfigInfoList], 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_LoggingInitInfo__sv_logConfigInfoList]
+    push rax
+    push 0
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
     mov qword [g_LoggingInitInfo__sv_hasRead], 0
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -150,7 +292,18 @@ f_LoggingInitInfo__clinit: ; jsig >I
 f_LoggingInitInfo__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -160,23 +313,46 @@ f_LoggingInitInfo__initFields: ; jsig I>I
 f_LoggingInitInfo__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_LoggingInitInfo__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -186,27 +362,35 @@ f_LoggingInitInfo__init_0: ; jsig I>I
 f_LoggingInitInfo__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_LoggingInitInfo__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_LoggingInitInfo
     push jsize_LoggingInitInfo
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_LoggingInitInfo__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -216,77 +400,132 @@ f_LoggingInitInfo__new_0: ; jsig >I
 f_LoggingInitInfo__s_getDoc_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 64
     call f_LoggingInitInfo__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    call f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT ; jsig >I
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
     call f_LoggingInitInfo__sget_PACKAGE ; jsig >I
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-40]
     push 0
     call f_LoggingInitInfo__uget_INITFILENAME ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    push qword [rbp-16]
+.L3:
+    push qword [rbp-48]
     call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    push qword [rbp-24]
+.L4:
+    push qword [rbp-56]
     call f_AbFileLocalInputStream__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_DomDocumentHelper__s_create_1__hO__xAbFileLocalInputStream ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, [rbp-32]
+.L5:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -296,56 +535,106 @@ f_LoggingInitInfo__s_getDoc_0: ; jsig >I
 f_LoggingInitInfo__s_write_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 40
     call f_LoggingInitInfo__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    call f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT ; jsig >I
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+.L2:
     push 0
     call f_LoggingInitInfo__sset_hasRead ; jsig I>I
     add rsp, 8
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L2:
-    test rax, rax
-    jz .L3
-    mov rax, [g_jexc]
-    mov [rbp-8], rax
-    mov qword [g_jexc], 0
     push qword [rbp-8]
-    call f_jthrow ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L4
-    mov rax, 0
-    jmp .ret
+    jmp .L3
 .L4:
+    jmp .L3
+    jmp .L2
 .L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-40]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L6:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L5:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -355,226 +644,270 @@ f_LoggingInitInfo__s_write_0: ; jsig >I
 f_LoggingInitInfo__s_read_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
+    sub rsp, 136
     call f_LoggingInitInfo__clinit ; jsig >I
-.L1:
-    call f_LoggingInitInfo__s_getDoc_0 ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    call f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT ; jsig >I
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_LoggingInitInfo__s_getDoc_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-48]
     call f_LogConfigsData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NAME ; jsig I>I
+    call f_jgetf_NAME__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dLogConfigsData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getElementsByTagName_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-16]
+    jz .L5
+    jmp .L3
+.L5:
+    push qword [rbp-56]
     push 0
     call f_jm_item_1__hI ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
+    jz .L6
+    jmp .L3
+.L6:
     call f_LogConfigData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NAME ; jsig I>I
+    call f_jgetf_NAME__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dLogConfigData ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-64]
     call f_jm_getChildNodes_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DomSearchHelper__s_getAllNodes_2__hSU ; jsig II>I
+    call f_DomSearchHelper__s_getAllNodes_2__hSO ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
+    jz .L7
+    jmp .L3
+.L7:
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
     call f_LoggingInitInfo__sset_logConfigInfoList ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-    push qword [rbp-32]
+    jz .L8
+    jmp .L3
+.L8:
+    push qword [rbp-72]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-56], rax
+    jz .L9
+    jmp .L3
 .L9:
-    mov rax, [rbp-56]
-    xor eax, 1
-    test rax, rax
-    jz .L10
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    xor eax, eax
+    mov [rbp-96], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    mov rax, 1
+    mov [rbp-112], rax
 .L10:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L11
-    jmp .L8
-.L11:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L8
-.L12:
-    push qword [rbp-64]
-    call f_LogConfig__new_1 ; jsig I>I
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    jmp .L8
+    cmp qword [rbp-112], 0
+    jnz .L12
+    mov rax, [rbp-96]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-96], rax
+.L12:
+    mov qword [rbp-112], 0
+    mov rax, [rbp-96]
+    cmp rax, [rbp-80]
+    jl .L13
+    jmp .L11
 .L13:
-    call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
-    push rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-120], rax
     push qword [rbp-72]
-    call f_jm_add_1__hO__xLogConfig ; jsig II>I
+    push qword [rbp-96]
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_Node ; jsig I>I
+    add rsp, 8
+    mov [rbp-128], rax
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L8
+    jmp .L3
 .L14:
-    jmp .L9
-.L8:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-128]
+    call f_LogConfig__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-136], rax
+    push qword [rbp-136]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    jmp .L0
+    jmp .L3
 .L15:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
+    push rax
+    push qword [rbp-136]
+    call f_jm_add_1__hO__xLogConfig ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L16
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L3
 .L16:
+    push qword [rbp-120]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L10
+.L11:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L17
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L17
-    mov rax, [g_jexc]
-    mov [rbp-80], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-80]
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-40]
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L18
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L18:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L17:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L19:
-    mov rax, 0
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -584,14 +917,62 @@ f_LoggingInitInfo__s_read_0: ; jsig >I
 f_LoggingInitInfo__s_setHasRead_1__pZ: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 32
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [rbp+16]
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT ; jsig >I
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-32]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
     call f_LoggingInitInfo__sset_hasRead ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -602,63 +983,133 @@ f_LoggingInitInfo__s_setHasRead_1__pZ: ; jsig I>I
 f_LoggingInitInfo__s_updateIfNeeded_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 24
     call f_LoggingInitInfo__clinit ; jsig >I
-    call f_LoggingInitInfo__sget_hasRead ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    call f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT ; jsig >I
     push rax
-    call f_jnot ; jsig I>I
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    call f_LoggingInitInfo__s_read_0 ; jsig >I
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_LoggingInitInfo__sget_hasRead ; jsig >I
+    test rax, rax
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L2
+    call f_LoggingInitInfo__s_read_0 ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
     push 1
     call f_LoggingInitInfo__sset_hasRead ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
     call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_jlit_e9bbe760bb86b50cf538 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L5
+    lea rax, [jlso_e9bbe760bb86b50cf538]
+    shr rax, 3
     push rax
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L6:
+    jmp .L7
+.L5:
+    cmp qword [g_jexc], 0
+    je .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+.L7:
+    jmp .L9
 .L2:
-.L0:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+.L9:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -668,44 +1119,83 @@ f_LoggingInitInfo__s_updateIfNeeded_0: ; jsig >I
 f_LoggingInitInfo__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
     mov rax, 1
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    mov rax, [rbp-8]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L3
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L2
 .L3:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L4
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
-    mov rax, 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    xor eax, eax
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -715,14 +1205,62 @@ f_LoggingInitInfo__m_isValid_0: ; jsig I>I
 f_LoggingInitInfo__s_set_1__pO: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 32
     call f_LoggingInitInfo__clinit ; jsig >I
-    mov rax, [rbp+16]
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_LoggingInitInfo__sget_CLASS_LOCK_OBJECT ; jsig >I
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-32]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
     call f_LoggingInitInfo__sset_logConfigInfoList ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -732,21 +1270,32 @@ f_LoggingInitInfo__s_set_1__pO: ; jsig I>I
 f_LoggingInitInfo__s_get_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_LoggingInitInfo__clinit ; jsig >I
-    call f_LoggingInitInfo__s_updateIfNeeded_0 ; jsig >I
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_LoggingInitInfo__s_updateIfNeeded_0 ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -756,145 +1305,177 @@ f_LoggingInitInfo__s_get_0: ; jsig >I
 f_LoggingInitInfo__s_getTypeNameList_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 80
     call f_LoggingInitInfo__clinit ; jsig >I
-    call f_LoggingInitInfo__s_updateIfNeeded_0 ; jsig >I
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    call f_BasicArrayListD__new_0 ; jsig >I
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_LoggingInitInfo__s_updateIfNeeded_0 ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
+    call f_BasicArrayListD__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, 0
     mov [rbp-24], rax
-    mov rax, 1
-    mov [rbp-32], rax
-.L4:
-    mov rax, [rbp-32]
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-.L5:
-    mov qword [rbp-32], 0
-    mov rax, [rbp-24]
-    mov rcx, [rbp-16]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    jmp .L3
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    xor eax, eax
+    mov [rbp-40], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    mov rax, 1
+    mov [rbp-56], rax
+.L4:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-56], 0
+    jnz .L6
+    mov rax, [rbp-40]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-40], rax
 .L6:
+    mov qword [rbp-56], 0
+    mov rax, [rbp-40]
+    cmp rax, [rbp-24]
+    jl .L7
+    jmp .L5
+.L7:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
     call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
     push rax
-    call f_jgetf_objectArray ; jsig I>I
+    call f_jgetf_objectArray__of_org_dallbinary_dutil_dBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L3
-.L7:
-    push qword [rbp-40]
-    call f_jm_getTypeVector_0 ; jsig I>I
+    push rax
+    call f_jcast_LogConfig ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    jmp .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L8:
-    push qword [rbp-40]
-    call f_jm_isEnabled_0 ; jsig I>I
+    push qword [rbp-72]
+    call f_jm_getTypeVector_0 ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
     push qword [rbp-8]
-    push qword [rbp-48]
-    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    jmp .ret
+.L9:
+    push qword [rbp-8]
+    push qword [rbp-72]
+    call f_jm_isEnabled_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L10
-    jmp .L3
-.L10:
-.L9:
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-16]
+    push qword [rbp-80]
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, [rbp-8]
+    jmp .L12
+.L10:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L13:
+.L12:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L4
+.L5:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -904,145 +1485,177 @@ f_LoggingInitInfo__s_getTypeNameList_0: ; jsig >I
 f_LoggingInitInfo__s_getTypeList_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
+    sub rsp, 80
     call f_LoggingInitInfo__clinit ; jsig >I
-    call f_LoggingInitInfo__s_updateIfNeeded_0 ; jsig >I
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    call f_BasicArrayListD__new_0 ; jsig >I
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_LoggingInitInfo__s_updateIfNeeded_0 ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
+    call f_BasicArrayListD__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, 0
     mov [rbp-24], rax
-    mov rax, 1
-    mov [rbp-32], rax
-.L4:
-    mov rax, [rbp-32]
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-.L5:
-    mov qword [rbp-32], 0
-    mov rax, [rbp-24]
-    mov rcx, [rbp-16]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    jmp .L3
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    xor eax, eax
+    mov [rbp-40], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    mov rax, 1
+    mov [rbp-56], rax
+.L4:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-56], 0
+    jnz .L6
+    mov rax, [rbp-40]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-40], rax
 .L6:
+    mov qword [rbp-56], 0
+    mov rax, [rbp-40]
+    cmp rax, [rbp-24]
+    jl .L7
+    jmp .L5
+.L7:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
     call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
     push rax
-    call f_jgetf_objectArray ; jsig I>I
+    call f_jgetf_objectArray__of_org_dallbinary_dutil_dBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L3
-.L7:
-    push qword [rbp-40]
-    call f_jm_getTypeVector_0 ; jsig I>I
+    push rax
+    call f_jcast_LogConfig ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    jmp .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L8:
-    push qword [rbp-40]
-    call f_jm_isEnabled_0 ; jsig I>I
+    push qword [rbp-72]
+    call f_jm_getTypeVector_0 ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
     push qword [rbp-8]
-    push qword [rbp-48]
-    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    jmp .ret
+.L9:
+    push qword [rbp-8]
+    push qword [rbp-72]
+    call f_jm_isEnabled_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L10
-    jmp .L3
-.L10:
-.L9:
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-16]
+    push qword [rbp-80]
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, [rbp-8]
+    jmp .L12
+.L10:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L13:
+.L12:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L4
+.L5:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1052,12 +1665,22 @@ f_LoggingInitInfo__s_getTypeList_0: ; jsig >I
 f_LoggingInitInfo__m_getNumberOfLogConfigs_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_LoggingInitInfo__sget_logConfigInfoList ; jsig >I
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1068,81 +1691,104 @@ f_LoggingInitInfo__m_getNumberOfLogConfigs_0: ; jsig I>I
 f_LoggingInitInfo__m_toString_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-.L1:
-    call f_LoggingInitInfo__s_getDoc_0 ; jsig >I
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-8]
-    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
-    add rsp, 8
+    call f_jr_lmark ; jsig >I
     mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_LoggingInitInfo__s_getDoc_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-32]
+    call f_XmlDocumentHelper__s_toString_1__hO__xDocument ; jsig I>I
     add rsp, 8
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
 .L4:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
+    call f_jr_excTake ; jsig >I
     mov [rbp-24], rax
-    mov qword [g_jexc], 0
-    call f_jlit_af57223e36cdc7bfce5b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_af57223e36cdc7bfce5b]
+    shr rax, 3
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    mov rax, 0
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_LoggingInitInfo__sinit: dq 0
-g_LoggingInitInfo__sv_INITFILENAME: dq 0
-g_LoggingInitInfo__sv_PACKAGE: dq 0
-g_LoggingInitInfo__sv_logConfigInfoList: dq 0
-g_LoggingInitInfo__sv_hasRead: dq 0
-section .text
 

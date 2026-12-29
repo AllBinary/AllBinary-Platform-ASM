@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.authorizenet
+
 ; jclass AuthorizeNetData extends Object
+section .data
+g_AuthorizeNetData__sinit: dq 0
+g_AuthorizeNetData__sv_X_LOGIN: dq 0
+section .text
 f_AuthorizeNetData__sget_X_LOGIN: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_LOGIN]
+    push qword [g_AuthorizeNetData__sv_X_LOGIN]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_AuthorizeNetData__sset_X_LOGIN: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_LOGIN], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_LOGIN]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_AuthorizeNetData__sset_X_LOGIN: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_TRAN_KEY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_TRAN_KEY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_TRAN_KEY]
+    push qword [g_AuthorizeNetData__sv_X_TRAN_KEY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_AuthorizeNetData__sset_X_TRAN_KEY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_TRAN_KEY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_TRAN_KEY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_AuthorizeNetData__sset_X_TRAN_KEY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_VERSION: dq 0
+section .text
 f_AuthorizeNetData__sget_X_VERSION: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_VERSION]
+    push qword [g_AuthorizeNetData__sv_X_VERSION]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_AuthorizeNetData__sset_X_VERSION: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_VERSION], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_VERSION]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,11 +120,16 @@ f_AuthorizeNetData__sset_X_VERSION: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_TEST_REQUEST: dq 0
+section .text
 f_AuthorizeNetData__sget_X_TEST_REQUEST: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_TEST_REQUEST]
+    push qword [g_AuthorizeNetData__sv_X_TEST_REQUEST]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,8 +140,14 @@ f_AuthorizeNetData__sset_X_TEST_REQUEST: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_TEST_REQUEST], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_TEST_REQUEST]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -112,11 +155,16 @@ f_AuthorizeNetData__sset_X_TEST_REQUEST: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_RELAY_RESPONSE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_RELAY_RESPONSE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_RELAY_RESPONSE]
+    push qword [g_AuthorizeNetData__sv_X_RELAY_RESPONSE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,8 +175,14 @@ f_AuthorizeNetData__sset_X_RELAY_RESPONSE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_RELAY_RESPONSE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_RELAY_RESPONSE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -136,11 +190,16 @@ f_AuthorizeNetData__sset_X_RELAY_RESPONSE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW: dq 0
+section .text
 f_AuthorizeNetData__sget_X_DUPLICATE_WINDOW: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW]
+    push qword [g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -151,8 +210,14 @@ f_AuthorizeNetData__sset_X_DUPLICATE_WINDOW: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -160,11 +225,16 @@ f_AuthorizeNetData__sset_X_DUPLICATE_WINDOW: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_FIRST_NAME: dq 0
+section .text
 f_AuthorizeNetData__sget_X_FIRST_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_FIRST_NAME]
+    push qword [g_AuthorizeNetData__sv_X_FIRST_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -175,8 +245,14 @@ f_AuthorizeNetData__sset_X_FIRST_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_FIRST_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_FIRST_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -184,11 +260,16 @@ f_AuthorizeNetData__sset_X_FIRST_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_LAST_NAME: dq 0
+section .text
 f_AuthorizeNetData__sget_X_LAST_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_LAST_NAME]
+    push qword [g_AuthorizeNetData__sv_X_LAST_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -199,8 +280,14 @@ f_AuthorizeNetData__sset_X_LAST_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_LAST_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_LAST_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -208,11 +295,16 @@ f_AuthorizeNetData__sset_X_LAST_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_COMPANY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_COMPANY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_COMPANY]
+    push qword [g_AuthorizeNetData__sv_X_COMPANY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -223,8 +315,14 @@ f_AuthorizeNetData__sset_X_COMPANY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_COMPANY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_COMPANY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -232,11 +330,16 @@ f_AuthorizeNetData__sset_X_COMPANY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_ADDRESS: dq 0
+section .text
 f_AuthorizeNetData__sget_X_ADDRESS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_ADDRESS]
+    push qword [g_AuthorizeNetData__sv_X_ADDRESS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -247,8 +350,14 @@ f_AuthorizeNetData__sset_X_ADDRESS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_ADDRESS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_ADDRESS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -256,11 +365,16 @@ f_AuthorizeNetData__sset_X_ADDRESS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CITY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CITY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CITY]
+    push qword [g_AuthorizeNetData__sv_X_CITY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -271,8 +385,14 @@ f_AuthorizeNetData__sset_X_CITY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CITY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CITY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -280,11 +400,16 @@ f_AuthorizeNetData__sset_X_CITY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_STATE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_STATE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_STATE]
+    push qword [g_AuthorizeNetData__sv_X_STATE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -295,8 +420,14 @@ f_AuthorizeNetData__sset_X_STATE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_STATE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_STATE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -304,11 +435,16 @@ f_AuthorizeNetData__sset_X_STATE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_ZIP: dq 0
+section .text
 f_AuthorizeNetData__sget_X_ZIP: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_ZIP]
+    push qword [g_AuthorizeNetData__sv_X_ZIP]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -319,8 +455,14 @@ f_AuthorizeNetData__sset_X_ZIP: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_ZIP], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_ZIP]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -328,11 +470,16 @@ f_AuthorizeNetData__sset_X_ZIP: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_COUNTRY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_COUNTRY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_COUNTRY]
+    push qword [g_AuthorizeNetData__sv_X_COUNTRY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -343,8 +490,14 @@ f_AuthorizeNetData__sset_X_COUNTRY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_COUNTRY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_COUNTRY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -352,11 +505,16 @@ f_AuthorizeNetData__sset_X_COUNTRY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_PHONE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_PHONE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_PHONE]
+    push qword [g_AuthorizeNetData__sv_X_PHONE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -367,8 +525,14 @@ f_AuthorizeNetData__sset_X_PHONE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_PHONE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_PHONE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -376,11 +540,16 @@ f_AuthorizeNetData__sset_X_PHONE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_FAX: dq 0
+section .text
 f_AuthorizeNetData__sget_X_FAX: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_FAX]
+    push qword [g_AuthorizeNetData__sv_X_FAX]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -391,8 +560,14 @@ f_AuthorizeNetData__sset_X_FAX: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_FAX], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_FAX]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -400,11 +575,16 @@ f_AuthorizeNetData__sset_X_FAX: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CUST_ID: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CUST_ID: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CUST_ID]
+    push qword [g_AuthorizeNetData__sv_X_CUST_ID]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -415,8 +595,14 @@ f_AuthorizeNetData__sset_X_CUST_ID: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CUST_ID], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CUST_ID]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -424,11 +610,16 @@ f_AuthorizeNetData__sset_X_CUST_ID: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CUSTOMER_IP: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CUSTOMER_IP: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CUSTOMER_IP]
+    push qword [g_AuthorizeNetData__sv_X_CUSTOMER_IP]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -439,8 +630,14 @@ f_AuthorizeNetData__sset_X_CUSTOMER_IP: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CUSTOMER_IP], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CUSTOMER_IP]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -448,11 +645,16 @@ f_AuthorizeNetData__sset_X_CUSTOMER_IP: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CUSTOMER_TAX_ID: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID]
+    push qword [g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -463,8 +665,14 @@ f_AuthorizeNetData__sset_X_CUSTOMER_TAX_ID: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -472,11 +680,16 @@ f_AuthorizeNetData__sset_X_CUSTOMER_TAX_ID: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER: dq 0
+section .text
 f_AuthorizeNetData__sget_X_EMAIL_CUSTOMER: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER]
+    push qword [g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -487,8 +700,14 @@ f_AuthorizeNetData__sset_X_EMAIL_CUSTOMER: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -496,11 +715,16 @@ f_AuthorizeNetData__sset_X_EMAIL_CUSTOMER: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_EMAIL: dq 0
+section .text
 f_AuthorizeNetData__sget_X_EMAIL: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_EMAIL]
+    push qword [g_AuthorizeNetData__sv_X_EMAIL]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -511,8 +735,14 @@ f_AuthorizeNetData__sset_X_EMAIL: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_EMAIL], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_EMAIL]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -520,11 +750,16 @@ f_AuthorizeNetData__sset_X_EMAIL: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_EMAIL_MERCHANT: dq 0
+section .text
 f_AuthorizeNetData__sget_X_EMAIL_MERCHANT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_EMAIL_MERCHANT]
+    push qword [g_AuthorizeNetData__sv_X_EMAIL_MERCHANT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -535,8 +770,14 @@ f_AuthorizeNetData__sset_X_EMAIL_MERCHANT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_EMAIL_MERCHANT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_EMAIL_MERCHANT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -544,11 +785,16 @@ f_AuthorizeNetData__sset_X_EMAIL_MERCHANT: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_INVOICE_NUM: dq 0
+section .text
 f_AuthorizeNetData__sget_X_INVOICE_NUM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_INVOICE_NUM]
+    push qword [g_AuthorizeNetData__sv_X_INVOICE_NUM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -559,8 +805,14 @@ f_AuthorizeNetData__sset_X_INVOICE_NUM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_INVOICE_NUM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_INVOICE_NUM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -568,11 +820,16 @@ f_AuthorizeNetData__sset_X_INVOICE_NUM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_DESCRIPTION: dq 0
+section .text
 f_AuthorizeNetData__sget_X_DESCRIPTION: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_DESCRIPTION]
+    push qword [g_AuthorizeNetData__sv_X_DESCRIPTION]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -583,8 +840,14 @@ f_AuthorizeNetData__sset_X_DESCRIPTION: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_DESCRIPTION], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_DESCRIPTION]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -592,11 +855,16 @@ f_AuthorizeNetData__sset_X_DESCRIPTION: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_FIRST_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -607,8 +875,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_FIRST_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -616,11 +890,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_FIRST_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_LAST_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -631,8 +910,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_LAST_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -640,11 +925,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_LAST_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_COMPANY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -655,8 +945,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_COMPANY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -664,11 +960,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_COMPANY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_ADDRESS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -679,8 +980,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_ADDRESS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -688,11 +995,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_ADDRESS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_CITY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_CITY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_CITY]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_CITY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -703,8 +1015,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_CITY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_CITY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_CITY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -712,11 +1030,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_CITY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_STATE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_STATE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_STATE]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_STATE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -727,8 +1050,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_STATE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_STATE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_STATE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -736,11 +1065,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_STATE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_ZIP: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_ZIP: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_ZIP]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_ZIP]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -751,8 +1085,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_ZIP: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_ZIP], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_ZIP]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -760,11 +1100,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_ZIP: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_SHIP_TO_COUNTRY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY]
+    push qword [g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -775,8 +1120,14 @@ f_AuthorizeNetData__sset_X_SHIP_TO_COUNTRY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -784,11 +1135,16 @@ f_AuthorizeNetData__sset_X_SHIP_TO_COUNTRY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_AMOUNT: dq 0
+section .text
 f_AuthorizeNetData__sget_X_AMOUNT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_AMOUNT]
+    push qword [g_AuthorizeNetData__sv_X_AMOUNT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -799,8 +1155,14 @@ f_AuthorizeNetData__sset_X_AMOUNT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_AMOUNT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_AMOUNT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -808,11 +1170,16 @@ f_AuthorizeNetData__sset_X_AMOUNT: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CURRENCY_CODE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CURRENCY_CODE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CURRENCY_CODE]
+    push qword [g_AuthorizeNetData__sv_X_CURRENCY_CODE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -823,8 +1190,14 @@ f_AuthorizeNetData__sset_X_CURRENCY_CODE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CURRENCY_CODE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CURRENCY_CODE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -832,11 +1205,16 @@ f_AuthorizeNetData__sset_X_CURRENCY_CODE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_METHOD: dq 0
+section .text
 f_AuthorizeNetData__sget_X_METHOD: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_METHOD]
+    push qword [g_AuthorizeNetData__sv_X_METHOD]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -847,8 +1225,14 @@ f_AuthorizeNetData__sset_X_METHOD: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_METHOD], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_METHOD]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -856,11 +1240,16 @@ f_AuthorizeNetData__sset_X_METHOD: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_TYPE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_TYPE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_TYPE]
+    push qword [g_AuthorizeNetData__sv_X_TYPE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -871,8 +1260,14 @@ f_AuthorizeNetData__sset_X_TYPE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_TYPE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_TYPE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -880,11 +1275,16 @@ f_AuthorizeNetData__sset_X_TYPE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_RECURRING_BILLING: dq 0
+section .text
 f_AuthorizeNetData__sget_X_RECURRING_BILLING: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_RECURRING_BILLING]
+    push qword [g_AuthorizeNetData__sv_X_RECURRING_BILLING]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -895,8 +1295,14 @@ f_AuthorizeNetData__sset_X_RECURRING_BILLING: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_RECURRING_BILLING], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_RECURRING_BILLING]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -904,11 +1310,16 @@ f_AuthorizeNetData__sset_X_RECURRING_BILLING: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_BANK_ABA_CODE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_BANK_ABA_CODE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_BANK_ABA_CODE]
+    push qword [g_AuthorizeNetData__sv_X_BANK_ABA_CODE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -919,8 +1330,14 @@ f_AuthorizeNetData__sset_X_BANK_ABA_CODE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_BANK_ABA_CODE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ABA_CODE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -928,11 +1345,16 @@ f_AuthorizeNetData__sset_X_BANK_ABA_CODE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_BANK_ACCT_NUM: dq 0
+section .text
 f_AuthorizeNetData__sget_X_BANK_ACCT_NUM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_NUM]
+    push qword [g_AuthorizeNetData__sv_X_BANK_ACCT_NUM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -943,8 +1365,14 @@ f_AuthorizeNetData__sset_X_BANK_ACCT_NUM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_BANK_ACCT_NUM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_NUM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -952,11 +1380,16 @@ f_AuthorizeNetData__sset_X_BANK_ACCT_NUM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_BANK_ACCT_TYPE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE]
+    push qword [g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -967,8 +1400,14 @@ f_AuthorizeNetData__sset_X_BANK_ACCT_TYPE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -976,11 +1415,16 @@ f_AuthorizeNetData__sset_X_BANK_ACCT_TYPE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_BANK_NAME: dq 0
+section .text
 f_AuthorizeNetData__sget_X_BANK_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_BANK_NAME]
+    push qword [g_AuthorizeNetData__sv_X_BANK_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -991,8 +1435,14 @@ f_AuthorizeNetData__sset_X_BANK_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_BANK_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1000,11 +1450,16 @@ f_AuthorizeNetData__sset_X_BANK_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_BANK_ACCT_NAME: dq 0
+section .text
 f_AuthorizeNetData__sget_X_BANK_ACCT_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_NAME]
+    push qword [g_AuthorizeNetData__sv_X_BANK_ACCT_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1015,8 +1470,14 @@ f_AuthorizeNetData__sset_X_BANK_ACCT_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_BANK_ACCT_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1024,11 +1485,16 @@ f_AuthorizeNetData__sset_X_BANK_ACCT_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_ECHECK_TYPE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_ECHECK_TYPE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_ECHECK_TYPE]
+    push qword [g_AuthorizeNetData__sv_X_ECHECK_TYPE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1039,8 +1505,14 @@ f_AuthorizeNetData__sset_X_ECHECK_TYPE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_ECHECK_TYPE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_ECHECK_TYPE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1048,11 +1520,16 @@ f_AuthorizeNetData__sset_X_ECHECK_TYPE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CARD_NUM: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CARD_NUM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CARD_NUM]
+    push qword [g_AuthorizeNetData__sv_X_CARD_NUM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1063,8 +1540,14 @@ f_AuthorizeNetData__sset_X_CARD_NUM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CARD_NUM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CARD_NUM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1072,11 +1555,16 @@ f_AuthorizeNetData__sset_X_CARD_NUM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_EXP_DATE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_EXP_DATE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_EXP_DATE]
+    push qword [g_AuthorizeNetData__sv_X_EXP_DATE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1087,8 +1575,14 @@ f_AuthorizeNetData__sset_X_EXP_DATE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_EXP_DATE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_EXP_DATE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1096,11 +1590,16 @@ f_AuthorizeNetData__sset_X_EXP_DATE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_CARD_CODE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_CARD_CODE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_CARD_CODE]
+    push qword [g_AuthorizeNetData__sv_X_CARD_CODE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1111,8 +1610,14 @@ f_AuthorizeNetData__sset_X_CARD_CODE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_CARD_CODE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_CARD_CODE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1120,11 +1625,16 @@ f_AuthorizeNetData__sset_X_CARD_CODE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_TRANS_ID: dq 0
+section .text
 f_AuthorizeNetData__sget_X_TRANS_ID: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_TRANS_ID]
+    push qword [g_AuthorizeNetData__sv_X_TRANS_ID]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1135,8 +1645,14 @@ f_AuthorizeNetData__sset_X_TRANS_ID: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_TRANS_ID], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_TRANS_ID]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1144,11 +1660,16 @@ f_AuthorizeNetData__sset_X_TRANS_ID: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_AUTH_CODE: dq 0
+section .text
 f_AuthorizeNetData__sget_X_AUTH_CODE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_AUTH_CODE]
+    push qword [g_AuthorizeNetData__sv_X_AUTH_CODE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1159,8 +1680,14 @@ f_AuthorizeNetData__sset_X_AUTH_CODE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_AUTH_CODE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_AUTH_CODE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1168,11 +1695,16 @@ f_AuthorizeNetData__sset_X_AUTH_CODE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_PO_NUM: dq 0
+section .text
 f_AuthorizeNetData__sget_X_PO_NUM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_PO_NUM]
+    push qword [g_AuthorizeNetData__sv_X_PO_NUM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1183,8 +1715,14 @@ f_AuthorizeNetData__sset_X_PO_NUM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_PO_NUM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_PO_NUM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1192,11 +1730,16 @@ f_AuthorizeNetData__sset_X_PO_NUM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_TAX: dq 0
+section .text
 f_AuthorizeNetData__sget_X_TAX: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_TAX]
+    push qword [g_AuthorizeNetData__sv_X_TAX]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1207,8 +1750,14 @@ f_AuthorizeNetData__sset_X_TAX: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_TAX], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_TAX]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1216,11 +1765,16 @@ f_AuthorizeNetData__sset_X_TAX: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_TAX_EXEMPT: dq 0
+section .text
 f_AuthorizeNetData__sget_X_TAX_EXEMPT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_TAX_EXEMPT]
+    push qword [g_AuthorizeNetData__sv_X_TAX_EXEMPT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1231,8 +1785,14 @@ f_AuthorizeNetData__sset_X_TAX_EXEMPT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_TAX_EXEMPT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_TAX_EXEMPT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1240,11 +1800,16 @@ f_AuthorizeNetData__sset_X_TAX_EXEMPT: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_FREIGHT: dq 0
+section .text
 f_AuthorizeNetData__sget_X_FREIGHT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_FREIGHT]
+    push qword [g_AuthorizeNetData__sv_X_FREIGHT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1255,8 +1820,14 @@ f_AuthorizeNetData__sset_X_FREIGHT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_FREIGHT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_FREIGHT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1264,11 +1835,16 @@ f_AuthorizeNetData__sset_X_FREIGHT: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AuthorizeNetData__sv_X_DUTY: dq 0
+section .text
 f_AuthorizeNetData__sget_X_DUTY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [g_AuthorizeNetData__sv_X_DUTY]
+    push qword [g_AuthorizeNetData__sv_X_DUTY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -1279,8 +1855,14 @@ f_AuthorizeNetData__sset_X_DUTY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AuthorizeNetData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AuthorizeNetData__sv_X_DUTY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AuthorizeNetData__sv_X_DUTY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -1344,284 +1926,993 @@ f_AuthorizeNetData__sset_X_DUTY: ; jsig I>I
 f_AuthorizeNetData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_AuthorizeNetData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_AuthorizeNetData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_AuthorizeNetData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_430d42e1e422b412d3cb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_LOGIN], rax
-    call f_jlit_5f22da1e30929327e949 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_AuthorizeNetData__sv_X_LOGIN]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_TRAN_KEY], rax
-    call f_jlit_b745609be47866e26ba0 ; jsig >I
+    lea rax, [jlso_430d42e1e422b412d3cb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_VERSION], rax
-    call f_jlit_19b2bcdf2b35b33aba71 ; jsig >I
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_AuthorizeNetData__sv_X_TRAN_KEY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_TEST_REQUEST], rax
-    call f_jlit_fa8054c8e8c2ead14991 ; jsig >I
+    lea rax, [jlso_5f22da1e30929327e949]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_RELAY_RESPONSE], rax
-    call f_jlit_a2bc96c48d90e1e0da66 ; jsig >I
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_AuthorizeNetData__sv_X_VERSION]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW], rax
-    call f_jlit_5556787c2c808d7d9d72 ; jsig >I
+    lea rax, [jlso_b745609be47866e26ba0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_FIRST_NAME], rax
-    call f_jlit_d7dcc096ef3bc9a3adf7 ; jsig >I
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_AuthorizeNetData__sv_X_TEST_REQUEST]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_LAST_NAME], rax
-    call f_jlit_dcc487107ed39424117c ; jsig >I
+    lea rax, [jlso_19b2bcdf2b35b33aba71]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_COMPANY], rax
-    call f_jlit_dc501babbd00bbc5fe43 ; jsig >I
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    lea rax, [g_AuthorizeNetData__sv_X_RELAY_RESPONSE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_ADDRESS], rax
-    call f_jlit_223b04c36f7cbb8e3a3d ; jsig >I
+    lea rax, [jlso_fa8054c8e8c2ead14991]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CITY], rax
-    call f_jlit_b12af2e289e914ef97cb ; jsig >I
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    lea rax, [g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_STATE], rax
-    call f_jlit_c95f3ffe0045e5917ed0 ; jsig >I
+    lea rax, [jlso_a2bc96c48d90e1e0da66]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_ZIP], rax
-    call f_jlit_b0fb974e2f217f18ea33 ; jsig >I
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    lea rax, [g_AuthorizeNetData__sv_X_FIRST_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_COUNTRY], rax
-    call f_jlit_a993ec05a93a2c60962c ; jsig >I
+    lea rax, [jlso_5556787c2c808d7d9d72]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_PHONE], rax
-    call f_jlit_8e43e4101c9a8ac5ac2e ; jsig >I
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    lea rax, [g_AuthorizeNetData__sv_X_LAST_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_FAX], rax
-    call f_jlit_330aba71d96e2357fe33 ; jsig >I
+    lea rax, [jlso_d7dcc096ef3bc9a3adf7]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CUST_ID], rax
-    call f_jlit_fe4a099813edfba4ba14 ; jsig >I
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    lea rax, [g_AuthorizeNetData__sv_X_COMPANY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CUSTOMER_IP], rax
-    call f_jlit_22c642382d34ab32f6d4 ; jsig >I
+    lea rax, [jlso_dcc487107ed39424117c]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID], rax
-    call f_jlit_7e4d7316a2d06f234eae ; jsig >I
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    lea rax, [g_AuthorizeNetData__sv_X_ADDRESS]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER], rax
-    call f_jlit_d51819d0d509b296c567 ; jsig >I
+    lea rax, [jlso_dc501babbd00bbc5fe43]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_EMAIL], rax
-    call f_jlit_36cea3b42fbb4f8be957 ; jsig >I
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    lea rax, [g_AuthorizeNetData__sv_X_CITY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_EMAIL_MERCHANT], rax
-    call f_jlit_05ed373ae9e7007eef9b ; jsig >I
+    lea rax, [jlso_223b04c36f7cbb8e3a3d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_INVOICE_NUM], rax
-    call f_jlit_15a296150247fdb53aa3 ; jsig >I
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    lea rax, [g_AuthorizeNetData__sv_X_STATE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_DESCRIPTION], rax
-    call f_jlit_b12e786a516920faa9fc ; jsig >I
+    lea rax, [jlso_b12af2e289e914ef97cb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME], rax
-    call f_jlit_9afc1f89c090fda3c938 ; jsig >I
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    lea rax, [g_AuthorizeNetData__sv_X_ZIP]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME], rax
-    call f_jlit_a638a2d046502764babc ; jsig >I
+    lea rax, [jlso_c95f3ffe0045e5917ed0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY], rax
-    call f_jlit_2b45866a1b5f50cac8fd ; jsig >I
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    lea rax, [g_AuthorizeNetData__sv_X_COUNTRY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS], rax
-    call f_jlit_7ce2d833edccc1352d5b ; jsig >I
+    lea rax, [jlso_b0fb974e2f217f18ea33]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_CITY], rax
-    call f_jlit_b4b5a16967ad0f7e233e ; jsig >I
+    test rax, rax
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    lea rax, [g_AuthorizeNetData__sv_X_PHONE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_STATE], rax
-    call f_jlit_0a4186963b46e8a2d2eb ; jsig >I
+    lea rax, [jlso_a993ec05a93a2c60962c]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_ZIP], rax
-    call f_jlit_5dd717c9975e2f22949b ; jsig >I
+    test rax, rax
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    lea rax, [g_AuthorizeNetData__sv_X_FAX]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY], rax
-    call f_jlit_ea2c5d81ed8f34fc4ec1 ; jsig >I
+    lea rax, [jlso_8e43e4101c9a8ac5ac2e]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_AMOUNT], rax
-    call f_jlit_e6bf808a4471acf9afb0 ; jsig >I
+    test rax, rax
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    lea rax, [g_AuthorizeNetData__sv_X_CUST_ID]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CURRENCY_CODE], rax
-    call f_jlit_6558b5436e9e6c97d972 ; jsig >I
+    lea rax, [jlso_330aba71d96e2357fe33]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_METHOD], rax
-    call f_jlit_396f63dd0f92f89ef6ed ; jsig >I
+    test rax, rax
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+    lea rax, [g_AuthorizeNetData__sv_X_CUSTOMER_IP]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_TYPE], rax
-    call f_jlit_fead33fd58fcc655c847 ; jsig >I
+    lea rax, [jlso_fe4a099813edfba4ba14]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_RECURRING_BILLING], rax
-    call f_jlit_a8adb6e39aff8b27013b ; jsig >I
+    test rax, rax
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    lea rax, [g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_BANK_ABA_CODE], rax
-    call f_jlit_e3a077a88178b89a9d63 ; jsig >I
+    lea rax, [jlso_22c642382d34ab32f6d4]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_BANK_ACCT_NUM], rax
-    call f_jlit_3a8938b07936a5b483e7 ; jsig >I
+    test rax, rax
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L22:
+    lea rax, [g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE], rax
-    call f_jlit_d425fa927a0d237580d0 ; jsig >I
+    lea rax, [jlso_7e4d7316a2d06f234eae]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_BANK_NAME], rax
-    call f_jlit_133277d53ca69037f17c ; jsig >I
+    test rax, rax
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    lea rax, [g_AuthorizeNetData__sv_X_EMAIL]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_BANK_ACCT_NAME], rax
-    call f_jlit_1961942ca089e9da5e88 ; jsig >I
+    lea rax, [jlso_d51819d0d509b296c567]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_ECHECK_TYPE], rax
-    call f_jlit_cdc3e27a7cdfcc63e74d ; jsig >I
+    test rax, rax
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+    lea rax, [g_AuthorizeNetData__sv_X_EMAIL_MERCHANT]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CARD_NUM], rax
-    call f_jlit_f9918f04289ebfcd646d ; jsig >I
+    lea rax, [jlso_36cea3b42fbb4f8be957]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_EXP_DATE], rax
-    call f_jlit_b7f3b5cddec8348228af ; jsig >I
+    test rax, rax
+    jz .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L25:
+    lea rax, [g_AuthorizeNetData__sv_X_INVOICE_NUM]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_CARD_CODE], rax
-    call f_jlit_7a28673595b40cb79330 ; jsig >I
+    lea rax, [jlso_05ed373ae9e7007eef9b]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_TRANS_ID], rax
-    call f_jlit_9c1f765750f4c12fb6a1 ; jsig >I
+    test rax, rax
+    jz .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L26:
+    lea rax, [g_AuthorizeNetData__sv_X_DESCRIPTION]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_AUTH_CODE], rax
-    call f_jlit_bb277748598fa7959192 ; jsig >I
+    lea rax, [jlso_15a296150247fdb53aa3]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_PO_NUM], rax
-    call f_jlit_96d423e827ea57a1f9cb ; jsig >I
+    test rax, rax
+    jz .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L27:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_TAX], rax
-    call f_jlit_2b4b7694a08b49e37f5c ; jsig >I
+    lea rax, [jlso_b12e786a516920faa9fc]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_TAX_EXEMPT], rax
-    call f_jlit_568dd0525357e94a77d6 ; jsig >I
+    test rax, rax
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L28:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_FREIGHT], rax
-    call f_jlit_181710d4c5f74ef28ad4 ; jsig >I
+    lea rax, [jlso_9afc1f89c090fda3c938]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AuthorizeNetData__sv_X_DUTY], rax
-    mov rax, 0
+    test rax, rax
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L29:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY]
+    push rax
+    lea rax, [jlso_a638a2d046502764babc]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L30:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS]
+    push rax
+    lea rax, [jlso_2b45866a1b5f50cac8fd]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L31:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_CITY]
+    push rax
+    lea rax, [jlso_7ce2d833edccc1352d5b]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L32:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_STATE]
+    push rax
+    lea rax, [jlso_b4b5a16967ad0f7e233e]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L33:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_ZIP]
+    push rax
+    lea rax, [jlso_0a4186963b46e8a2d2eb]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L34:
+    lea rax, [g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY]
+    push rax
+    lea rax, [jlso_5dd717c9975e2f22949b]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L35:
+    lea rax, [g_AuthorizeNetData__sv_X_AMOUNT]
+    push rax
+    lea rax, [jlso_ea2c5d81ed8f34fc4ec1]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L36:
+    lea rax, [g_AuthorizeNetData__sv_X_CURRENCY_CODE]
+    push rax
+    lea rax, [jlso_e6bf808a4471acf9afb0]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L37:
+    lea rax, [g_AuthorizeNetData__sv_X_METHOD]
+    push rax
+    lea rax, [jlso_6558b5436e9e6c97d972]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L38:
+    lea rax, [g_AuthorizeNetData__sv_X_TYPE]
+    push rax
+    lea rax, [jlso_396f63dd0f92f89ef6ed]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L39:
+    lea rax, [g_AuthorizeNetData__sv_X_RECURRING_BILLING]
+    push rax
+    lea rax, [jlso_fead33fd58fcc655c847]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L40:
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ABA_CODE]
+    push rax
+    lea rax, [jlso_a8adb6e39aff8b27013b]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L41:
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_NUM]
+    push rax
+    lea rax, [jlso_e3a077a88178b89a9d63]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L42:
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE]
+    push rax
+    lea rax, [jlso_3a8938b07936a5b483e7]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L43
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L43:
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_NAME]
+    push rax
+    lea rax, [jlso_d425fa927a0d237580d0]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L44:
+    lea rax, [g_AuthorizeNetData__sv_X_BANK_ACCT_NAME]
+    push rax
+    lea rax, [jlso_133277d53ca69037f17c]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L45:
+    lea rax, [g_AuthorizeNetData__sv_X_ECHECK_TYPE]
+    push rax
+    lea rax, [jlso_1961942ca089e9da5e88]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L46
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L46:
+    lea rax, [g_AuthorizeNetData__sv_X_CARD_NUM]
+    push rax
+    lea rax, [jlso_cdc3e27a7cdfcc63e74d]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L47
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L47:
+    lea rax, [g_AuthorizeNetData__sv_X_EXP_DATE]
+    push rax
+    lea rax, [jlso_f9918f04289ebfcd646d]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L48:
+    lea rax, [g_AuthorizeNetData__sv_X_CARD_CODE]
+    push rax
+    lea rax, [jlso_b7f3b5cddec8348228af]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L49
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L49:
+    lea rax, [g_AuthorizeNetData__sv_X_TRANS_ID]
+    push rax
+    lea rax, [jlso_7a28673595b40cb79330]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L50:
+    lea rax, [g_AuthorizeNetData__sv_X_AUTH_CODE]
+    push rax
+    lea rax, [jlso_9c1f765750f4c12fb6a1]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L51:
+    lea rax, [g_AuthorizeNetData__sv_X_PO_NUM]
+    push rax
+    lea rax, [jlso_bb277748598fa7959192]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L52
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L52:
+    lea rax, [g_AuthorizeNetData__sv_X_TAX]
+    push rax
+    lea rax, [jlso_96d423e827ea57a1f9cb]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L53:
+    lea rax, [g_AuthorizeNetData__sv_X_TAX_EXEMPT]
+    push rax
+    lea rax, [jlso_2b4b7694a08b49e37f5c]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L54:
+    lea rax, [g_AuthorizeNetData__sv_X_FREIGHT]
+    push rax
+    lea rax, [jlso_568dd0525357e94a77d6]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L55:
+    lea rax, [g_AuthorizeNetData__sv_X_DUTY]
+    push rax
+    lea rax, [jlso_181710d4c5f74ef28ad4]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L56
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L56:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1631,7 +2922,18 @@ f_AuthorizeNetData__clinit: ; jsig >I
 f_AuthorizeNetData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1641,23 +2943,46 @@ f_AuthorizeNetData__initFields: ; jsig I>I
 f_AuthorizeNetData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_AuthorizeNetData__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1667,87 +2992,39 @@ f_AuthorizeNetData__init_0: ; jsig I>I
 f_AuthorizeNetData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_AuthorizeNetData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_AuthorizeNetData
     push jsize_AuthorizeNetData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_AuthorizeNetData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_AuthorizeNetData__sinit: dq 0
-g_AuthorizeNetData__sv_X_LOGIN: dq 0
-g_AuthorizeNetData__sv_X_TRAN_KEY: dq 0
-g_AuthorizeNetData__sv_X_VERSION: dq 0
-g_AuthorizeNetData__sv_X_TEST_REQUEST: dq 0
-g_AuthorizeNetData__sv_X_RELAY_RESPONSE: dq 0
-g_AuthorizeNetData__sv_X_DUPLICATE_WINDOW: dq 0
-g_AuthorizeNetData__sv_X_FIRST_NAME: dq 0
-g_AuthorizeNetData__sv_X_LAST_NAME: dq 0
-g_AuthorizeNetData__sv_X_COMPANY: dq 0
-g_AuthorizeNetData__sv_X_ADDRESS: dq 0
-g_AuthorizeNetData__sv_X_CITY: dq 0
-g_AuthorizeNetData__sv_X_STATE: dq 0
-g_AuthorizeNetData__sv_X_ZIP: dq 0
-g_AuthorizeNetData__sv_X_COUNTRY: dq 0
-g_AuthorizeNetData__sv_X_PHONE: dq 0
-g_AuthorizeNetData__sv_X_FAX: dq 0
-g_AuthorizeNetData__sv_X_CUST_ID: dq 0
-g_AuthorizeNetData__sv_X_CUSTOMER_IP: dq 0
-g_AuthorizeNetData__sv_X_CUSTOMER_TAX_ID: dq 0
-g_AuthorizeNetData__sv_X_EMAIL_CUSTOMER: dq 0
-g_AuthorizeNetData__sv_X_EMAIL: dq 0
-g_AuthorizeNetData__sv_X_EMAIL_MERCHANT: dq 0
-g_AuthorizeNetData__sv_X_INVOICE_NUM: dq 0
-g_AuthorizeNetData__sv_X_DESCRIPTION: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_FIRST_NAME: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_LAST_NAME: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_COMPANY: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_ADDRESS: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_CITY: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_STATE: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_ZIP: dq 0
-g_AuthorizeNetData__sv_X_SHIP_TO_COUNTRY: dq 0
-g_AuthorizeNetData__sv_X_AMOUNT: dq 0
-g_AuthorizeNetData__sv_X_CURRENCY_CODE: dq 0
-g_AuthorizeNetData__sv_X_METHOD: dq 0
-g_AuthorizeNetData__sv_X_TYPE: dq 0
-g_AuthorizeNetData__sv_X_RECURRING_BILLING: dq 0
-g_AuthorizeNetData__sv_X_BANK_ABA_CODE: dq 0
-g_AuthorizeNetData__sv_X_BANK_ACCT_NUM: dq 0
-g_AuthorizeNetData__sv_X_BANK_ACCT_TYPE: dq 0
-g_AuthorizeNetData__sv_X_BANK_NAME: dq 0
-g_AuthorizeNetData__sv_X_BANK_ACCT_NAME: dq 0
-g_AuthorizeNetData__sv_X_ECHECK_TYPE: dq 0
-g_AuthorizeNetData__sv_X_CARD_NUM: dq 0
-g_AuthorizeNetData__sv_X_EXP_DATE: dq 0
-g_AuthorizeNetData__sv_X_CARD_CODE: dq 0
-g_AuthorizeNetData__sv_X_TRANS_ID: dq 0
-g_AuthorizeNetData__sv_X_AUTH_CODE: dq 0
-g_AuthorizeNetData__sv_X_PO_NUM: dq 0
-g_AuthorizeNetData__sv_X_TAX: dq 0
-g_AuthorizeNetData__sv_X_TAX_EXEMPT: dq 0
-g_AuthorizeNetData__sv_X_FREIGHT: dq 0
-g_AuthorizeNetData__sv_X_DUTY: dq 0
-section .text
 

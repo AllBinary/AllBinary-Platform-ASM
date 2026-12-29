@@ -1,27 +1,32 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2003 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2003 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.layer
+
 ; jclass RTSGameStrings extends Object
 ; jfield RTSGameStrings DRAG_TO_SPOT NOT_YOURS NEW_UNIT NEW_WAYPOINT BUILDING UPGRADE DOWNGRADE NO_MONEY SPOT_TAKEN BUILDING_COLLISION STRUCTURE_TO_CLOSE MAP_EDGE ROAD_COLLISION SELECT_BUILD_SPOT BUILD_ON_PATH DRAGGABLE
+; jfref RTSGameStrings DRAG_TO_SPOT:String NOT_YOURS:String NEW_UNIT:String NEW_WAYPOINT:String BUILDING:String UPGRADE:String DOWNGRADE:String NO_MONEY:String SPOT_TAKEN:String BUILDING_COLLISION:String STRUCTURE_TO_CLOSE:String MAP_EDGE:String ROAD_COLLISION:String SELECT_BUILD_SPOT:String BUILD_ON_PATH:String DRAGGABLE:String
+section .data
+g_RTSGameStrings__sinit: dq 0
+g_RTSGameStrings__sv_instance: dq 0
+section .text
 f_RTSGameStrings__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_RTSGameStrings__clinit ; jsig >I
-    mov rax, [g_RTSGameStrings__sv_instance]
+    push qword [g_RTSGameStrings__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_RTSGameStrings__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_RTSGameStrings__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_RTSGameStrings__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_RTSGameStrings__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_RTSGameStrings__sset_instance: ; jsig I>I
 f_RTSGameStrings__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_RTSGameStrings__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_RTSGameStrings__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_RTSGameStrings__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_RTSGameStrings__sv_instance]
+    push rax
     call f_RTSGameStrings__new_0 ; jsig >I
-    mov [g_RTSGameStrings__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -84,295 +130,290 @@ f_RTSGameStrings__clinit: ; jsig >I
 f_RTSGameStrings__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_9bbd2e4b5455d8670f62 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_9bbd2e4b5455d8670f62]
+    shr rax, 3
     push rax
     call f_RTSGameStrings__uset_DRAG_TO_SPOT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_9054169aec8669b75173 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_NOT_YOURS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_deee74e383da4ad73cd8 ; jsig >I
+    lea rax, [jlso_9054169aec8669b75173]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_NEW_UNIT ; jsig II>I
+    call f_RTSGameStrings__uset_NOT_YOURS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jlit_105940d9f7930cbf9a16 ; jsig >I
+    lea rax, [jlso_deee74e383da4ad73cd8]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_NEW_WAYPOINT ; jsig II>I
+    call f_RTSGameStrings__uset_NEW_UNIT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_794151274ff973079fed ; jsig >I
+    lea rax, [jlso_105940d9f7930cbf9a16]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_BUILDING ; jsig II>I
+    call f_RTSGameStrings__uset_NEW_WAYPOINT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jlit_dfca00fcab1e439ebf45 ; jsig >I
+    lea rax, [jlso_794151274ff973079fed]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_UPGRADE ; jsig II>I
+    call f_RTSGameStrings__uset_BUILDING ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    call f_jlit_5aaa9baca69d6dfe8982 ; jsig >I
+    lea rax, [jlso_dfca00fcab1e439ebf45]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_DOWNGRADE ; jsig II>I
+    call f_RTSGameStrings__uset_UPGRADE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
-    call f_jlit_c0a4e22948b1eafaa52d ; jsig >I
+    lea rax, [jlso_5aaa9baca69d6dfe8982]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_NO_MONEY ; jsig II>I
+    call f_RTSGameStrings__uset_DOWNGRADE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
     push qword [rbp+16]
-    call f_jlit_1acfbb8dd0b390958d1d ; jsig >I
+    lea rax, [jlso_c0a4e22948b1eafaa52d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_SPOT_TAKEN ; jsig II>I
+    call f_RTSGameStrings__uset_NO_MONEY ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
     push qword [rbp+16]
-    call f_jlit_d53e3106293bb51d5c04 ; jsig >I
+    lea rax, [jlso_1acfbb8dd0b390958d1d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_BUILDING_COLLISION ; jsig II>I
+    call f_RTSGameStrings__uset_SPOT_TAKEN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
     push qword [rbp+16]
-    call f_jlit_81173b9531e53c8b4ed0 ; jsig >I
+    lea rax, [jlso_d53e3106293bb51d5c04]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_STRUCTURE_TO_CLOSE ; jsig II>I
+    call f_RTSGameStrings__uset_BUILDING_COLLISION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
     push qword [rbp+16]
-    call f_jlit_fc5297cfc92e5ac418de ; jsig >I
+    lea rax, [jlso_81173b9531e53c8b4ed0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_MAP_EDGE ; jsig II>I
+    call f_RTSGameStrings__uset_STRUCTURE_TO_CLOSE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
     push qword [rbp+16]
-    call f_jlit_47e2ef312cb96dd87a8e ; jsig >I
+    lea rax, [jlso_fc5297cfc92e5ac418de]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_ROAD_COLLISION ; jsig II>I
+    call f_RTSGameStrings__uset_MAP_EDGE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L12:
     push qword [rbp+16]
-    call f_jlit_f2179b2442fe94f08721 ; jsig >I
+    lea rax, [jlso_47e2ef312cb96dd87a8e]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_SELECT_BUILD_SPOT ; jsig II>I
+    call f_RTSGameStrings__uset_ROAD_COLLISION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L13:
     push qword [rbp+16]
-    call f_jlit_c7a955c25f9f2668c279 ; jsig >I
+    lea rax, [jlso_f2179b2442fe94f08721]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_RTSGameStrings__uset_BUILD_ON_PATH ; jsig II>I
+    call f_RTSGameStrings__uset_SELECT_BUILD_SPOT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
     push qword [rbp+16]
-    call f_jlit_7665f415cb7f358a361f ; jsig >I
+    lea rax, [jlso_c7a955c25f9f2668c279]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_RTSGameStrings__uset_BUILD_ON_PATH ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    push qword [rbp+16]
+    lea rax, [jlso_7665f415cb7f358a361f]
+    shr rax, 3
     push rax
     call f_RTSGameStrings__uset_DRAGGABLE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
-    mov rax, 0
+.L16:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -382,22 +423,35 @@ f_RTSGameStrings__initFields: ; jsig I>I
 f_RTSGameStrings__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_RTSGameStrings__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -407,27 +461,35 @@ f_RTSGameStrings__init_0: ; jsig I>I
 f_RTSGameStrings__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_RTSGameStrings__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_RTSGameStrings
     push jsize_RTSGameStrings
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_RTSGameStrings__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -437,18 +499,24 @@ f_RTSGameStrings__new_0: ; jsig >I
 f_RTSGameStrings__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_RTSGameStrings__clinit ; jsig >I
-    call f_RTSGameStrings__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_RTSGameStrings__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_RTSGameStrings__sinit: dq 0
-g_RTSGameStrings__sv_instance: dq 0
-section .text
 

@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.input
+
 ; jclass PlatformFormInputMappingFactory extends Object
 ; jfield PlatformFormInputMappingFactory logUtil inputToGameKeyMapping
+; jfref PlatformFormInputMappingFactory logUtil:LogUtil inputToGameKeyMapping:InputToGameKeyMapping
+section .data
+g_PlatformFormInputMappingFactory__sinit: dq 0
+g_PlatformFormInputMappingFactory__sv_instance: dq 0
+section .text
 f_PlatformFormInputMappingFactory__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_PlatformFormInputMappingFactory__clinit ; jsig >I
-    mov rax, [g_PlatformFormInputMappingFactory__sv_instance]
+    push qword [g_PlatformFormInputMappingFactory__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_PlatformFormInputMappingFactory__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_PlatformFormInputMappingFactory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_PlatformFormInputMappingFactory__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_PlatformFormInputMappingFactory__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,24 +55,59 @@ f_PlatformFormInputMappingFactory__sset_instance: ; jsig I>I
 f_PlatformFormInputMappingFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_PlatformFormInputMappingFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_PlatformFormInputMappingFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_PlatformFormInputMappingFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_PlatformFormInputMappingFactory__sv_instance]
+    push rax
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
-    mov [g_PlatformFormInputMappingFactory__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -71,37 +117,50 @@ f_PlatformFormInputMappingFactory__clinit: ; jsig >I
 f_PlatformFormInputMappingFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_PlatformFormInputMappingFactory__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_InputToGameKeyMapping__s_getNullInstance_0 ; jsig >I
     push rax
     call f_PlatformFormInputMappingFactory__uset_inputToGameKeyMapping ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -111,22 +170,35 @@ f_PlatformFormInputMappingFactory__initFields: ; jsig I>I
 f_PlatformFormInputMappingFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_PlatformFormInputMappingFactory__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -136,27 +208,35 @@ f_PlatformFormInputMappingFactory__init_0: ; jsig I>I
 f_PlatformFormInputMappingFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_PlatformFormInputMappingFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_PlatformFormInputMappingFactory
     push jsize_PlatformFormInputMappingFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_PlatformFormInputMappingFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -166,41 +246,66 @@ f_PlatformFormInputMappingFactory__new_0: ; jsig >I
 f_PlatformFormInputMappingFactory__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_PlatformFormInputMappingFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_PlatformFormInputMappingFactory__sget_instance ; jsig >I
     push rax
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
     call f_PlatformFormInputMappingFactory__new_0 ; jsig >I
     push rax
     call f_PlatformFormInputMappingFactory__sset_instance ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
-    call f_PlatformFormInputMappingFactory__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L4:
+.L3:
+    push qword [rbp-8]
+    call f_PlatformFormInputMappingFactory__sget_instance ; jsig >I
+    push rax
+    call f_jcast_PlatformFormInputMappingFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -210,8 +315,18 @@ f_PlatformFormInputMappingFactory__s_getInstance_0: ; jsig >I
 f_PlatformFormInputMappingFactory__m_getOrCreate_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_PlatformFormInputMappingFactory__uget_inputToGameKeyMapping ; jsig I>I
     add rsp, 8
@@ -222,219 +337,233 @@ f_PlatformFormInputMappingFactory__m_getOrCreate_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_InputToGameKeyMapping__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L3
-    jmp .L0
-.L3:
-    call f_GameKeyFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_InputToGameKeyMapping__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    jmp .L0
+    jmp .L2
 .L4:
+    call f_GameKeyFactory__s_getInstance_0 ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jgetf_UP ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jgetf_UP ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_add_2__hUU ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    jmp .L0
+    jmp .L2
 .L5:
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jgetf_DOWN ; jsig I>I
+    push qword [rbp-32]
+    push qword [rbp-40]
+    call f_jgetf_UP__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jgetf_DOWN ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_UP__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    jmp .L0
+    jmp .L2
 .L6:
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jgetf_LEFT ; jsig I>I
+    push qword [rbp-32]
+    push qword [rbp-40]
+    call f_jgetf_DOWN__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jgetf_LEFT ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_DOWN__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    jmp .L0
+    jmp .L2
 .L7:
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jgetf_RIGHT ; jsig I>I
+    push qword [rbp-32]
+    push qword [rbp-40]
+    call f_jgetf_LEFT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jgetf_RIGHT ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_LEFT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    jmp .L0
+    jmp .L2
 .L8:
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jgetf_KEY_NUM1 ; jsig I>I
+    push qword [rbp-32]
+    push qword [rbp-40]
+    call f_jgetf_RIGHT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jgetf_GAME_A ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_RIGHT__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_add_2__hUU ; jsig III>I
+    call f_jm_add_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    jmp .L0
+    jmp .L2
 .L9:
-    push qword [rbp+16]
+    push qword [rbp-32]
+    push qword [rbp-40]
+    call f_jgetf_KEY_NUM1__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_GAME_A__of_org_dallbinary_dgame_dinput_dGameKeyFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_add_2__hOO ; jsig III>I
+    add rsp, 24
     push qword [rbp-8]
-    call f_PlatformFormInputMappingFactory__uset_inputToGameKeyMapping ; jsig II>I
-    add rsp, 16
-.L2:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L2
 .L10:
-    test rax, rax
-    jz .L11
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
+    push qword [rbp+16]
+    push qword [rbp-32]
+    call f_PlatformFormInputMappingFactory__uset_inputToGameKeyMapping ; jsig II>I
+    add rsp, 16
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L11
+.L3:
+    cmp qword [g_jexc], 0
+    je .L12
+    jmp .L2
 .L12:
+.L11:
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L13
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
     push qword [rbp+16]
     call f_PlatformFormInputMappingFactory__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    call f_jgetf_EXCEPTION ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    push qword [rbp-32]
-    call f_jgetf_GET_INSTANCE ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_GET_INSTANCE__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L15:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L13:
-.L11:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L16:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_PlatformFormInputMappingFactory__uget_inputToGameKeyMapping ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_PlatformFormInputMappingFactory__sinit: dq 0
-g_PlatformFormInputMappingFactory__sv_instance: dq 0
-section .text
 

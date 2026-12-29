@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.visual.transform.info
+
 ; jclass TransformInfoDomNode extends Object
 ; jfield TransformInfoDomNode logUtil transformInfoInterface mappedName
+; jfref TransformInfoDomNode logUtil:LogUtil transformInfoInterface:TransformInfoInterface mappedName:String
+section .data
+g_TransformInfoDomNode__sinit: dq 0
+section .text
 f_TransformInfoDomNode__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_TransformInfoDomNode__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_TransformInfoDomNode__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_TransformInfoDomNode__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +64,34 @@ f_TransformInfoDomNode__clinit: ; jsig >I
 f_TransformInfoDomNode__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_TransformInfoDomNode__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -71,659 +105,794 @@ f_TransformInfoDomNode__initFields: ; jsig I>I
 ; jstr f85ebee4d205e5cf5ce0 9 32 99 104 105 108 100 114 101 110
 ; jstr f10ba50b3339bc8f7656 45 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 67 111 109 112 111 110 101 110 116 40 78 111 100 101 32 110 111 100 101 41
 ; jstr 409f8ccbec6dffc4ecc6 45 67 111 110 115 116 114 117 99 116 105 110 103 32 80 97 114 116 105 97 108 32 84 114 97 110 115 102 111 114 109 73 110 102 111 32 78 111 100 101 32 70 111 114 58 32
-; jstr 21989ec32a29c9d088c6 6 32 119 105 116 104 32
-; jstr f85ebee4d205e5cf5ce0 9 32 99 104 105 108 100 114 101 110
-; jstr f10ba50b3339bc8f7656 45 84 114 97 110 115 102 111 114 109 73 110 102 111 79 98 106 101 99 116 67 111 110 102 105 103 67 111 109 112 111 110 101 110 116 40 78 111 100 101 32 110 111 100 101 41
 f_TransformInfoDomNode__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 128
-    mov rax, [rbp+16]
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_TransformInfoDomNode__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
+    jz .L3
     push qword [rbp+24]
     call f_TransformInfoDomNode__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_b85696901558335e60eb ; jsig >I
+    lea rax, [jlso_b85696901558335e60eb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getNodeName_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    call f_jlit_a85ce2c83cf0cdfb42f8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a85ce2c83cf0cdfb42f8]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-.L1:
-    call f_TransformInfoData__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
     push qword [rbp-8]
-    call f_jm_getAttributes_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
+    jmp .L5
+.L3:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+.L5:
+    call f_TransformInfoData__s_getInstance_0 ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
     push qword [rbp-16]
-    call f_jgetf_NAME ; jsig I>I
+    call f_jm_getAttributes_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-32]
+    push qword [rbp-24]
+    call f_jgetf_NAME__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getNamedItem_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    push qword [rbp-32]
-    call f_jm_getValue_0 ; jsig I>I
+    push rax
+    call f_jcast_Attr ; jsig I>I
     add rsp, 8
     mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_getChildNodes_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    push qword [rbp-40]
+    call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
     push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-16]
+    call f_jm_getChildNodes_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-8]
+    push qword [rbp-56]
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    cmp rax, rcx
+    cmp rax, 1
     setg al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
+    jz .L12
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-    push qword [rbp-56]
-    call f_jlit_ce4aff7e0833fab2d860 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp-56]
-    call f_jlit_21989ec32a29c9d088c6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L13
-    mov rax, 0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
-    push qword [rbp-56]
+.L14:
+    push qword [rbp-80]
+    lea rax, [jlso_ce4aff7e0833fab2d860]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    push qword [rbp-80]
     push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-80]
+    lea rax, [jlso_21989ec32a29c9d088c6]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    push qword [rbp-80]
+    push qword [rbp-56]
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-    push qword [rbp-56]
-    call f_jlit_f85ebee4d205e5cf5ce0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
+.L18:
+    push qword [rbp-80]
+    lea rax, [jlso_f85ebee4d205e5cf5ce0]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
     push qword [rbp+24]
     call f_TransformInfoDomNode__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_f10ba50b3339bc8f7656 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f10ba50b3339bc8f7656]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, 0
-    jmp .ret
-.L16:
-.L9:
-    push qword [rbp-16]
-    call f_jgetf_OBJECTFILENAME ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
-    add rsp, 16
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
-    jmp .ret
-.L17:
-    push qword [rbp-64]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
-    add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    push qword [rbp-16]
-    call f_jgetf_OBJECTCONFIGFILENAME ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
-    add rsp, 16
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    mov rax, 0
-    jmp .ret
-.L19:
-    push qword [rbp-80]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
-    add rsp, 8
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L20
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L20:
-    push qword [rbp-16]
-    call f_jgetf_TEMPLATEFILENAME ; jsig I>I
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
+    jmp .L21
+.L13:
+    cmp qword [g_jexc], 0
+    je .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    mov rax, 0
-    jmp .ret
-.L21:
-    push qword [rbp-96]
-    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
-    add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    mov rax, 0
     jmp .ret
 .L22:
-    push qword [rbp-16]
-    call f_jgetf_DATAFILENAME ; jsig I>I
+.L21:
+    push qword [rbp-24]
+    call f_jgetf_OBJECTFILENAME__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
     add rsp, 16
-    mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L23:
-    push qword [rbp-112]
+    push qword [rbp-72]
     call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
     add rsp, 8
-    mov [rbp-120], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L24
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L24:
-    push qword [rbp+24]
-    push qword [rbp-40]
-    push qword [rbp-72]
+    push qword [rbp-24]
+    call f_jgetf_OBJECTCONFIGFILENAME__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
+    add rsp, 16
+    mov [rbp-88], rax
     push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L25:
+    push qword [rbp-88]
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L26:
+    push qword [rbp-24]
+    call f_jgetf_TEMPLATEFILENAME__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
+    add rsp, 16
+    mov [rbp-104], rax
     push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L27:
+    push qword [rbp-104]
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L28:
+    push qword [rbp-24]
+    call f_jgetf_DATAFILENAME__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_DomSearchHelper__s_getNode_2__hSO__xString_NodeList ; jsig II>I
+    add rsp, 16
+    mov [rbp-120], rax
     push qword [rbp-120]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L29:
+    push qword [rbp-120]
+    call f_DomNodeHelper__s_getTextNodeValue_1__hO__xNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-128], rax
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L30:
+    push qword [rbp+24]
+    push qword [rbp-48]
+    push qword [rbp-80]
+    push qword [rbp-96]
+    push qword [rbp-112]
+    push qword [rbp-128]
     call f_TransformInfo__new_5 ; jsig IIIII>I
     add rsp, 40
     push rax
+    call f_jcast_TransformInfoInterface ; jsig I>I
+    add rsp, 8
+    push rax
     call f_TransformInfoDomNode__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L25
-    mov rax, 0
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L25:
-    jmp .L26
-.L8:
+.L31:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L32
+.L12:
+    cmp qword [g_jexc], 0
+    je .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L34
+.L33:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
+    jz .L35
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    mov rax, 0
-    jmp .ret
-.L28:
-    push qword [rbp-56]
-    call f_jlit_409f8ccbec6dffc4ecc6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    mov rax, 0
-    jmp .ret
-.L29:
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-    push qword [rbp-56]
-    call f_jlit_21989ec32a29c9d088c6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L31
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L31:
-    push qword [rbp-56]
+.L36:
+    push qword [rbp-72]
+    lea rax, [jlso_409f8ccbec6dffc4ecc6]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L37:
+    push qword [rbp-72]
     push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L38:
+    push qword [rbp-72]
+    lea rax, [jlso_21989ec32a29c9d088c6]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L39:
+    push qword [rbp-72]
+    push qword [rbp-56]
     call f_jm_getLength_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L32
-    mov rax, 0
-    jmp .ret
-.L32:
-    push qword [rbp-56]
-    call f_jlit_f85ebee4d205e5cf5ce0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L33
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
+.L40:
+    push qword [rbp-72]
+    lea rax, [jlso_f85ebee4d205e5cf5ce0]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L41:
     push qword [rbp+24]
     call f_TransformInfoDomNode__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-72]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_f10ba50b3339bc8f7656 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f10ba50b3339bc8f7656]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, 0
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
-.L27:
+.L42:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L43
+.L35:
+    cmp qword [g_jexc], 0
+    je .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L44:
+.L43:
     push qword [rbp+24]
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_TransformInfo__new_1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jcast_TransformInfoInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_TransformInfoDomNode__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    mov rax, 0
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L35:
-.L26:
+.L45:
+.L34:
+.L32:
+    push qword [rbp-32]
     push qword [rbp-24]
-    push qword [rbp-16]
-    call f_jgetf_MAPPED ; jsig I>I
+    call f_jgetf_MAPPED__of_org_dallbinary_dlogic_dvisual_dtransform_dinfo_dTransformInfoData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getNamedItem_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-128], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_Attr ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L46
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L36:
-    mov rax, [rbp-128]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
+.L46:
+    cmp qword [rbp-64], 0
+    je .L47
     push qword [rbp+24]
-    push qword [rbp-128]
+    push qword [rbp-64]
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_TransformInfoDomNode__uset_mappedName ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    mov rax, 0
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
-    jmp .L39
-.L37:
+.L48:
+    jmp .L49
+.L47:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_jm_getTransformInfoInterface_0 ; jsig I>I
@@ -734,18 +903,22 @@ f_TransformInfoDomNode__init_1: ; jsig II>I
     push rax
     call f_TransformInfoDomNode__uset_mappedName ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    mov rax, 0
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L40:
-.L39:
-    mov rax, 0
+.L50:
+.L49:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -755,28 +928,36 @@ f_TransformInfoDomNode__init_1: ; jsig II>I
 f_TransformInfoDomNode__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_TransformInfoDomNode__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_TransformInfoDomNode
     push jsize_TransformInfoDomNode
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_TransformInfoDomNode__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -786,47 +967,70 @@ f_TransformInfoDomNode__new_1: ; jsig I>I
 f_TransformInfoDomNode__init_b_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_TransformInfoDomNode__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_TransformInfoDomNode__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_TransformInfoDomNode__uset_mappedName ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -836,28 +1040,36 @@ f_TransformInfoDomNode__init_b_1: ; jsig II>I
 f_TransformInfoDomNode__new_b_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_TransformInfoDomNode__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_TransformInfoDomNode
     push jsize_TransformInfoDomNode
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_TransformInfoDomNode__init_b_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -867,36 +1079,58 @@ f_TransformInfoDomNode__new_b_1: ; jsig I>I
 f_TransformInfoDomNode__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_TransformInfoDomNode__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+32]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+32]
+    push qword [rbp-16]
     call f_TransformInfoDomNode__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_TransformInfoDomNode__uset_mappedName ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -906,29 +1140,37 @@ f_TransformInfoDomNode__init_2: ; jsig III>I
 f_TransformInfoDomNode__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_TransformInfoDomNode__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_TransformInfoDomNode
     push jsize_TransformInfoDomNode
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_TransformInfoDomNode__init_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -938,49 +1180,72 @@ f_TransformInfoDomNode__new_2: ; jsig II>I
 f_TransformInfoDomNode__init_b_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_TransformInfoDomNode__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+32]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+32]
+    push qword [rbp-16]
     call f_TransformInfo__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_TransformInfoDomNode__uset_transformInfoInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
     push qword [rbp+32]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_TransformInfoDomNode__uset_mappedName ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -990,29 +1255,37 @@ f_TransformInfoDomNode__init_b_2: ; jsig III>I
 f_TransformInfoDomNode__new_b_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_TransformInfoDomNode__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_TransformInfoDomNode
     push jsize_TransformInfoDomNode
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_TransformInfoDomNode__init_b_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1022,11 +1295,21 @@ f_TransformInfoDomNode__new_b_2: ; jsig II>I
 f_TransformInfoDomNode__m_getTransformInfoInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_TransformInfoDomNode__uget_transformInfoInterface ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1036,11 +1319,21 @@ f_TransformInfoDomNode__m_getTransformInfoInterface_0: ; jsig I>I
 f_TransformInfoDomNode__m_getMappedName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_TransformInfoDomNode__uget_mappedName ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1055,143 +1348,161 @@ f_TransformInfoDomNode__m_getMappedName_0: ; jsig I>I
 f_TransformInfoDomNode__m_getReplaceKey_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp-8]
-    call f_jlit_ea3189fdd3f7ca76130b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    push qword [rbp-8]
-    call f_jlit_586959784027fa2932f8 ; jsig >I
+    push qword [rbp-16]
+    lea rax, [jlso_ea3189fdd3f7ca76130b]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    push qword [rbp-8]
-    call f_jlit_4776511f1404c8f45081 ; jsig >I
+    push qword [rbp-16]
+    lea rax, [jlso_586959784027fa2932f8]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
+    push qword [rbp-16]
+    lea rax, [jlso_4776511f1404c8f45081]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
-    call f_jm_toString_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
+    push qword [rbp-16]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
+    jz .L6
     push qword [rbp+16]
     call f_TransformInfoDomNode__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_fc76ab9e8593170934fc ; jsig >I
+    lea rax, [jlso_fc76ab9e8593170934fc]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
-    call f_jlit_7dfd09d5570536464fc8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7dfd09d5570536464fc8]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L7:
+    jmp .L8
 .L6:
-.L5:
-    mov rax, [rbp-16]
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L9:
+.L8:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_TransformInfoDomNode__sinit: dq 0
-section .text
 

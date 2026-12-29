@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.init
+
 ; jclass LicenseInitInfoUtil extends Object
-; jfield LicenseInitInfoUtil logUtil stringUtil INITFILENAME ABOUT PRIVACY_POLICY filePath
+; jfield LicenseInitInfoUtil lockObject logUtil stringUtil INITFILENAME ABOUT PRIVACY_POLICY filePath
+; jfref LicenseInitInfoUtil lockObject:SynchObject logUtil:LogUtil stringUtil:StringUtil INITFILENAME:String ABOUT:String PRIVACY_POLICY:String filePath:String
+section .data
+g_LicenseInitInfoUtil__sinit: dq 0
+g_LicenseInitInfoUtil__sv_instance: dq 0
+section .text
 f_LicenseInitInfoUtil__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_LicenseInitInfoUtil__clinit ; jsig >I
-    mov rax, [g_LicenseInitInfoUtil__sv_instance]
+    push qword [g_LicenseInitInfoUtil__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_LicenseInitInfoUtil__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_LicenseInitInfoUtil__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_LicenseInitInfoUtil__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_LicenseInitInfoUtil__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_LicenseInitInfoUtil__sset_instance: ; jsig I>I
 f_LicenseInitInfoUtil__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_LicenseInitInfoUtil__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_LicenseInitInfoUtil__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_LicenseInitInfoUtil__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_LicenseInitInfoUtil__sv_instance]
+    push rax
     call f_LicenseInitInfoUtil__new_0 ; jsig >I
-    mov [g_LicenseInitInfoUtil__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -71,111 +117,138 @@ f_LicenseInitInfoUtil__clinit: ; jsig >I
 f_LicenseInitInfoUtil__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_SynchObject__new_0 ; jsig >I
+    push rax
+    call f_LicenseInitInfoUtil__uset_lockObject ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_LicenseInitInfoUtil__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L2:
     push qword [rbp+16]
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_LicenseInitInfoUtil__uset_stringUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp+16]
-    call f_jlit_3b95509bd048e3c60add ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_LicenseInitInfoUtil__uset_INITFILENAME ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+16]
-    call f_jlit_5a0e5f9d8f84a8b8cbf1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_LicenseInitInfoUtil__uset_ABOUT ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_bc33e99a05de7855cc6a ; jsig >I
+    lea rax, [jlso_3b95509bd048e3c60add]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_LicenseInitInfoUtil__uset_INITFILENAME ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp+16]
+    lea rax, [jlso_5a0e5f9d8f84a8b8cbf1]
+    shr rax, 3
+    push rax
+    call f_LicenseInitInfoUtil__uset_ABOUT ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp+16]
+    lea rax, [jlso_bc33e99a05de7855cc6a]
+    shr rax, 3
     push rax
     call f_LicenseInitInfoUtil__uset_PRIVACY_POLICY ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L6:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_LicenseInitInfoUtil__uget_stringUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_LicenseInitInfoUtil__uset_filePath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-    mov rax, 0
+.L7:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -185,22 +258,35 @@ f_LicenseInitInfoUtil__initFields: ; jsig I>I
 f_LicenseInitInfoUtil__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_LicenseInitInfoUtil__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -210,27 +296,35 @@ f_LicenseInitInfoUtil__init_0: ; jsig I>I
 f_LicenseInitInfoUtil__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_LicenseInitInfoUtil__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_LicenseInitInfoUtil
     push jsize_LicenseInitInfoUtil
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_LicenseInitInfoUtil__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -240,10 +334,20 @@ f_LicenseInitInfoUtil__new_0: ; jsig >I
 f_LicenseInitInfoUtil__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_LicenseInitInfoUtil__clinit ; jsig >I
-    call f_LicenseInitInfoUtil__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_LicenseInitInfoUtil__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -253,14 +357,53 @@ f_LicenseInitInfoUtil__s_getInstance_0: ; jsig >I
 f_LicenseInitInfoUtil__m_setFilePath_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-32]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_LicenseInitInfoUtil__uset_filePath ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -272,9 +415,43 @@ f_LicenseInitInfoUtil__m_setFilePath_1__pS: ; jsig II>I
 f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
-    mov rax, [rbp+16]
+    sub rsp, 112
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-32]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_filePath ; jsig I>I
     add rsp, 8
@@ -283,24 +460,24 @@ f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     call f_LicenseInitInfoUtil__uget_stringUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L2
     push qword [rbp+24]
     call f_URLGLOBALS__s_getMainPath_0 ; jsig >I
     push rax
     call f_PATH_GLOBALS__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_INIT_PATH ; jsig I>I
+    call f_jgetf_INIT_PATH__of_org_dallbinary_dglobals_dPATH_uGLOBALS ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -308,29 +485,45 @@ f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     push rax
     call f_LicenseInitInfoUtil__uset_filePath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-.L0:
 .L3:
-    call f_TsUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L2
+    jmp .L4
+.L2:
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
 .L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    call f_TsUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    jmp .L7
+.L8:
     call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+24]
@@ -341,196 +534,178 @@ f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getInstance_2__hSS ; jsig III>I
+    call f_jm_getInstance_2__hSS__xString_String ; jsig III>I
     add rsp, 24
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L2
-.L5:
-    push qword [rbp-16]
+    jz .L9
+    jmp .L7
+.L9:
+    push qword [rbp-56]
     push 1
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getLicenseId_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hS ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_getByteArray_1__hU__xString ; jsig II>I
+    call f_jm_getByteArray_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L2
-.L6:
-    push qword [rbp-24]
-    push qword [rbp-32]
+    jz .L10
+    jmp .L7
+.L10:
+    push qword [rbp-64]
+    push qword [rbp-72]
     call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L2
-.L7:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    jmp .L7
+.L11:
+    push qword [rbp-16]
     call f_jm_getNumberOfServers_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L2
-.L8:
-    push qword [rbp-24]
-    push qword [rbp-40]
-    call f_jm_writeInt_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L2
-.L9:
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 0
-    mov [rbp-56], rax
-    mov rax, 1
-    mov [rbp-64], rax
-.L11:
-    mov rax, [rbp-64]
-    xor eax, 1
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    mov rax, [rbp-56]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-56], rax
+    jmp .L7
 .L12:
-    mov qword [rbp-64], 0
-    mov rax, [rbp-56]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
+    push qword [rbp-64]
+    push qword [rbp-80]
+    call f_jm_writeInt_1__hI ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L10
+    jmp .L7
 .L13:
-    push qword [rbp-16]
+    xor eax, eax
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-96], rax
+    xor eax, eax
+    mov [rbp-104], rax
+    mov rax, 1
+    mov [rbp-112], rax
+.L14:
+    cmp qword [rbp-112], 0
+    jnz .L16
+    mov rax, [rbp-104]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-104], rax
+.L16:
+    mov qword [rbp-112], 0
+    mov rax, [rbp-104]
+    cmp rax, [rbp-80]
+    jl .L17
+    jmp .L15
+.L17:
+    push qword [rbp-96]
+    lea rax, [rbp-88]
+    push rax
+    push qword [rbp-56]
     push 3
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
+    push qword [rbp-16]
+    push qword [rbp-104]
+    call f_jm_getServer_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_getByteArray_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
     push qword [rbp-8]
-    push qword [rbp-56]
-    call f_jm_getServer_1__hI ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jm_encrypt_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jm_getByteArray_1__hU__xString ; jsig II>I
-    add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L10
-.L14:
-    push qword [rbp-24]
-    push qword [rbp-48]
+    jz .L18
+    jmp .L7
+.L18:
+    push qword [rbp-64]
+    push qword [rbp-88]
     call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    jmp .L10
-.L15:
-    jmp .L11
-.L10:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L2
-.L16:
-    jmp .L2
-    jmp .L3
-.L2:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L17:
     test rax, rax
-    jz .L18
-    mov rax, [g_jexc]
-    mov [rbp-72], rax
-    mov qword [g_jexc], 0
+    jz .L19
+    jmp .L7
+.L19:
+    jmp .L14
+.L15:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L7
+    jmp .L6
+.L7:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L20
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    call f_jr_excTake ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_3c5a15524b0c048bcad7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3c5a15524b0c048bcad7]
+    shr rax, 3
     push rax
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
@@ -540,24 +715,23 @@ f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    call f_jlit_80d0afcb851477df4064 ; jsig >I
+    lea rax, [jlso_80d0afcb851477df4064]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-72]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-48]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L19:
+.L21:
     call f_FileStreamFactory__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+24]
@@ -568,43 +742,52 @@ f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
     call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hSS ; jsig III>I
+    call f_jm_delete_2__hSS__xString_String ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    mov rax, 0
-    jmp .ret
-.L20:
-    push qword [rbp-72]
-    call f_jthrow ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    mov rax, 0
-    jmp .ret
-.L21:
-.L18:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L22
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L22:
-    mov rax, 0
+    push qword [rbp-48]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L20:
+    cmp qword [g_jexc], 0
+    je .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -614,12 +797,53 @@ f_LicenseInitInfoUtil__m_write_1__pO__xLicenseInitInfo: ; jsig II>I
 f_LicenseInitInfoUtil__m_read_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
     push qword [rbp+16]
+    call f_LicenseInitInfoUtil__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
     push 0
-    call f_jm_readAgain_1__hI ; jsig II>I
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
     jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push qword [rbp+16]
+    push 0
+    call f_jm_readAgain_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -637,14 +861,51 @@ f_LicenseInitInfoUtil__m_read_0: ; jsig I>I
 f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 128
-    mov rax, [rbp+16]
+    sub rsp, 176
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    call f_jlit_68a525982e204dcff349 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    mov rax, [rbp+16]
     mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-32]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    lea rax, [jlso_68a525982e204dcff349]
+    shr rax, 3
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_filePath ; jsig I>I
     add rsp, 8
@@ -653,24 +914,24 @@ f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
     call f_LicenseInitInfoUtil__uget_stringUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L2
     push qword [rbp+24]
     call f_URLGLOBALS__s_getMainPath_0 ; jsig >I
     push rax
     call f_PATH_GLOBALS__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_INIT_PATH ; jsig I>I
+    call f_jgetf_INIT_PATH__of_org_dallbinary_dglobals_dPATH_uGLOBALS ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
@@ -678,26 +939,39 @@ f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
     push rax
     call f_LicenseInitInfoUtil__uset_filePath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-.L0:
 .L3:
+    jmp .L4
+.L2:
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+.L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
+.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_515a00c71bee3bca16d5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_515a00c71bee3bca16d5]
+    shr rax, 3
     push rax
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
@@ -707,30 +981,29 @@ f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    push qword [rbp-16]
+    push qword [rbp-48]
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L2
-.L4:
+    jz .L8
+    jmp .L7
+.L8:
     call f_FileStreamFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L2
-.L5:
-    push qword [rbp-24]
+    jz .L9
+    jmp .L7
+.L9:
+    push qword [rbp-72]
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_filePath ; jsig I>I
     add rsp, 8
@@ -739,425 +1012,267 @@ f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
     call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getFileInputStreamInstance_2__hSS ; jsig III>I
+    call f_jm_getFileInputStreamInstance_2__hSS__xString_String ; jsig III>I
     add rsp, 24
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L2
-.L6:
-    mov rax, [rbp-32]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    push qword [rbp-32]
+    jz .L10
+    jmp .L7
+.L10:
+    cmp qword [rbp-80], 0
+    je .L11
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    push qword [rbp-80]
     call f_AbDataInputStream__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L2
-.L8:
+    jz .L12
+    jmp .L7
+.L12:
     call f_LicenseInitInfo__new_0 ; jsig >I
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    jmp .L2
-.L9:
-    push qword [rbp-40]
+    jz .L13
+    jmp .L7
+.L13:
+    push qword [rbp-96]
     call f_jm_readUTF_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L2
-.L10:
-    push qword [rbp-56]
-    call f_jr_newString1 ; jsig I>I
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-120], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L2
-.L11:
-    push qword [rbp-48]
+    jz .L14
+    jmp .L7
+.L14:
+    push qword [rbp-112]
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-128], rax
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    jmp .L7
+.L15:
+    push qword [rbp-104]
     push 1
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-128]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setLicenseId_1__hU__xString ; jsig II>I
+    call f_jm_setLicenseId_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    jmp .L2
-.L12:
-    push qword [rbp-40]
+    jz .L16
+    jmp .L7
+.L16:
+    push qword [rbp-96]
     call f_jm_readInt_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-136], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    jmp .L2
-.L13:
+    jz .L17
+    jmp .L7
+.L17:
     call f_StringMaker__new_0 ; jsig >I
     push rax
     call f_CommonLabels__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NEXT ; jsig I>I
+    call f_jgetf_NEXT__of_org_dallbinary_dstring_dCommonLabels ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_d6bc89abdd3d3554e601 ; jsig >I
+    lea rax, [jlso_d6bc89abdd3d3554e601]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    jmp .L2
-.L14:
-    mov rax, 0
-    mov [rbp-88], rax
-    mov rax, 0
-    mov [rbp-96], rax
-    mov rax, 1
-    mov [rbp-104], rax
-.L16:
-    mov rax, [rbp-104]
-    xor eax, 1
-    test rax, rax
-    jz .L17
-    mov rax, [rbp-96]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    mov [rbp-144], rax
+    push qword [rbp-144]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-96], rax
-.L17:
-    mov qword [rbp-104], 0
-    mov rax, [rbp-96]
-    mov rcx, [rbp-72]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L18
-    jmp .L15
+    jmp .L7
 .L18:
-    push qword [rbp-40]
+    xor eax, eax
+    mov [rbp-152], rax
+    push qword [rbp-152]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-160], rax
+    xor eax, eax
+    mov [rbp-168], rax
+    mov rax, 1
+    mov [rbp-176], rax
+.L19:
+    cmp qword [rbp-176], 0
+    jnz .L21
+    mov rax, [rbp-168]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-168], rax
+.L21:
+    mov qword [rbp-176], 0
+    mov rax, [rbp-168]
+    cmp rax, [rbp-136]
+    jl .L22
+    jmp .L20
+.L22:
+    push qword [rbp-120]
+    lea rax, [rbp-112]
+    push rax
+    push qword [rbp-96]
     call f_jm_readUTF_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    jmp .L15
-.L19:
-    push qword [rbp-56]
-    call f_jr_newString1 ; jsig I>I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L20
-    jmp .L15
-.L20:
-    push qword [rbp-48]
+    jz .L23
+    jmp .L7
+.L23:
+    push qword [rbp-160]
+    lea rax, [rbp-152]
+    push rax
+    push qword [rbp-112]
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L24
+    jmp .L7
+.L24:
+    push qword [rbp-104]
     push 3
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-152]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-96]
-    call f_jm_setServer_2__hUI__xString_int ; jsig III>I
+    push qword [rbp-168]
+    call f_jm_setServer_2__hSI__xString_int ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    jmp .L15
-.L21:
+    jz .L25
+    jmp .L7
+.L25:
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
-    push qword [rbp-48]
-    push qword [rbp-96]
-    call f_jm_getServer_1__hI ; jsig II>I
+    push qword [rbp-144]
+    push qword [rbp-104]
+    push qword [rbp-168]
+    call f_jm_getServer_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    push qword [rbp-16]
+    push qword [rbp-48]
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    jmp .L15
-.L22:
-    jmp .L16
-.L15:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    jmp .L2
-.L23:
-    mov rax, [rbp-48]
-    mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    jmp .L2
-.L24:
-    mov rax, [rbp-112]
-    jmp .ret
-    jmp .L25
-.L7:
-    call f_jlit_1ba1bdd1342d840dd996 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp+24]
-    call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_Exception__new_1 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L26
-    jmp .L2
+    jmp .L7
 .L26:
-.L25:
-    jmp .L2
-    jmp .L3
-.L2:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    jmp .L19
+.L20:
+    mov rax, [rbp-104]
+    mov [rbp-168], rax
+    cmp qword [g_jexc], 0
+    je .L27
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L7
 .L27:
-    test rax, rax
-    jz .L28
-    mov rax, [g_jexc]
-    mov [rbp-120], rax
-    mov qword [g_jexc], 0
-.L30:
-    push qword [rbp+24]
-    call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_3c5a15524b0c048bcad7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_concat ; jsig II>I
+    push qword [rbp-8]
+    push qword [rbp-168]
+    call f_jr_fret ; jsig II>I
     add rsp, 16
-    push rax
-    push qword [rbp+24]
-    push qword [rbp-16]
-    push qword [rbp-120]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L31
-    jmp .L29
-.L31:
-    jmp .L29
-    jmp .L30
-.L29:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L32
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L32:
-    test rax, rax
-    jz .L33
-    mov rax, [g_jexc]
-    mov [rbp-128], rax
-    mov qword [g_jexc], 0
-    push qword [rbp+24]
-    call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_52c1980cd95d49b87c97 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_concat ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp+24]
-    call f_jlit_d117b04a996ec5042ceb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-128]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    mov rax, 0
     jmp .ret
-.L34:
-.L33:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L35
-    mov rax, 0
-    jmp .ret
-.L35:
-    call f_jlit_7415e5e78629010f1c64 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    jmp .L28
+.L11:
+    lea rax, [jlso_1ba1bdd1342d840dd996]
+    shr rax, 3
     push rax
     push qword [rbp+24]
     call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
@@ -1171,28 +1286,180 @@ f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L29
+    jmp .L7
+.L29:
+.L28:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L7
+    jmp .L6
+.L7:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L30
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L30
+    call f_jr_excTake ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+.L31:
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    lea rax, [jlso_3c5a15524b0c048bcad7]
+    shr rax, 3
+    push rax
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+24]
+    push qword [rbp-48]
+    push qword [rbp-64]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    add rsp, 40
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L33
+    jmp .L32
+.L33:
+    jmp .L32
+    jmp .L31
+.L32:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L34
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L34
+    call f_jr_excTake ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    lea rax, [jlso_52c1980cd95d49b87c97]
+    shr rax, 3
+    push rax
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp+24]
+    lea rax, [jlso_d117b04a996ec5042ceb]
+    shr rax, 3
+    push rax
+    push qword [rbp-80]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    add rsp, 40
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L35:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L34:
+    cmp qword [g_jexc], 0
+    je .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L36:
-.L28:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    lea rax, [jlso_7415e5e78629010f1c64]
+    shr rax, 3
+    push rax
+    push qword [rbp+24]
+    call f_LicenseInitInfoUtil__uget_INITFILENAME ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_concat ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_Exception__new_1 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L37
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L37:
-    mov rax, 0
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L30:
+    cmp qword [g_jexc], 0
+    je .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L38:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1202,19 +1469,25 @@ f_LicenseInitInfoUtil__m_readAgain_1__pI: ; jsig II>I
 f_LicenseInitInfoUtil__m_getFilePath_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_LicenseInitInfoUtil__uget_filePath ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_LicenseInitInfoUtil__sinit: dq 0
-g_LicenseInitInfoUtil__sv_instance: dq 0
-section .text
 

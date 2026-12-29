@@ -1,38 +1,61 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.configuration
+
 ; jclass LoadGameForm extends CommandForm
 ; jfield LoadGameForm meUtil areChoices
+; jprim LoadGameForm areChoices
+; jfref LoadGameForm meUtil:MIDPUtil
+section .data
+g_LoadGameForm__sinit: dq 0
+section .text
 f_LoadGameForm__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_LoadGameForm__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_LoadGameForm__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_LoadGameForm__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_CommandForm__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,22 +65,34 @@ f_LoadGameForm__clinit: ; jsig >I
 f_LoadGameForm__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_MIDPUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_LoadGameForm__uset_meUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,35 +102,54 @@ f_LoadGameForm__initFields: ; jsig I>I
 f_LoadGameForm__init_4: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+40]
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+32]
+    mov rax, [rbp+40]
     mov [rbp-16], rax
-    mov rax, [rbp+24]
+    mov rax, [rbp+32]
     mov [rbp-24], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-32], rax
+    mov rax, [rbp+16]
+    mov [rbp-40], rax
     push qword [rbp+48]
-    push qword [rbp-8]
     push qword [rbp-16]
     push qword [rbp-24]
     push qword [rbp-32]
+    push qword [rbp-40]
     call f_CommandForm__init_4 ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+48]
     call f_LoadGameForm__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+48]
     call f_LoadGameForm__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -104,7 +158,7 @@ f_LoadGameForm__init_4: ; jsig IIIII>I
     call f_LoadGameForm__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_START ; jsig I>I
+    call f_jgetf_START__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+48]
@@ -112,49 +166,55 @@ f_LoadGameForm__init_4: ; jsig IIIII>I
     call f_LoadGameForm__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_CONSTRUCTOR ; jsig I>I
+    call f_jgetf_CONSTRUCTOR__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
     push qword [rbp+48]
     call f_jm_update_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+48]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp+48]
+    push qword [rbp-16]
     call f_jm_initCommands_1__hO__xCommandListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 0
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -164,31 +224,39 @@ f_LoadGameForm__init_4: ; jsig IIIII>I
 f_LoadGameForm__new_4: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_LoadGameForm__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_LoadGameForm
     push jsize_LoadGameForm
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+40]
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_LoadGameForm__init_4 ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -198,100 +266,119 @@ f_LoadGameForm__new_4: ; jsig IIII>I
 f_LoadGameForm__m_initCommands_1__pO__xCommandListener: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_GameCommandsFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp+24]
-    call f_jm_removeAllCommands_0 ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_GameCommandsFactory__s_getInstance_0 ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+24]
-    push qword [rbp-16]
-    call f_jgetf_LOAD_FILE ; jsig I>I
+    call f_jm_removeAllCommands_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_addCommand_1__hU ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+24]
-    push qword [rbp-16]
-    call f_jgetf_DELETE_FILE ; jsig I>I
+    push qword [rbp-24]
+    call f_jgetf_LOAD_FILE__of_org_dallbinary_dgame_dcommands_dGameCommandsFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addCommand_1__hU ; jsig II>I
+    call f_jm_addCommand_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+24]
-    push qword [rbp-16]
-    call f_jgetf_CLOSE_AND_SHOW_GAME_CANVAS ; jsig I>I
+    push qword [rbp-24]
+    call f_jgetf_DELETE_FILE__of_org_dallbinary_dgame_dcommands_dGameCommandsFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_addCommand_1__hU ; jsig II>I
+    call f_jm_addCommand_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+24]
-    push qword [rbp-8]
-    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
+    push qword [rbp-24]
+    call f_jgetf_CLOSE_AND_SHOW_GAME_CANVAS__of_org_dallbinary_dgame_dcommands_dGameCommandsFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_addCommand_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, 0
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_jm_setCommandListener_1__hO__xCommandListener ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -303,87 +390,105 @@ f_LoadGameForm__m_initCommands_1__pO__xCommandListener: ; jsig II>I
 f_LoadGameForm__m_update_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_GamePersistanceSingleton__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getIds_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_jm_deleteAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
     push qword [rbp-8]
-    call f_jm_size_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    push qword [rbp+16]
     push qword [rbp-8]
-    call f_jlit_42f6c435eac3d83b28b8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_size_0 ; jsig I>I
     add rsp, 8
+    test rax, rax
+    setg al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L3
+    push qword [rbp+16]
+    push qword [rbp-16]
+    lea rax, [jlso_42f6c435eac3d83b28b8]
+    shr rax, 3
     push rax
     call f_Choice__sget_EXCLUSIVE ; jsig >I
     push rax
-    call f_jm_add_3__hOSI__xBasicArrayList_String_int ; jsig IIII>I
+    call f_jm_add_3__hOSI__xBasicArrayList_String_int__of_org_dallbinary_dgame_dconfiguration_dLoadGameForm ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L4:
     push qword [rbp+16]
     push 1
     call f_LoadGameForm__uset_areChoices ; jsig II>I
     add rsp, 16
-    jmp .L4
-.L2:
+    jmp .L5
+.L3:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L7
+.L6:
     push qword [rbp+16]
     call f_LoadGameForm__uget_meUtil ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_a009317d0f116041d994 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a009317d0f116041d994]
+    shr rax, 3
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_LcduiItem__sget_PLAIN ; jsig >I
@@ -393,35 +498,41 @@ f_LoadGameForm__m_update_0: ; jsig I>I
     push rax
     call f_jm_appendItem_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L8:
     push qword [rbp+16]
     push 0
     call f_LoadGameForm__uset_areChoices ; jsig II>I
     add rsp, 16
-.L4:
+.L7:
+.L5:
     push qword [rbp+16]
     call f_CommandForm__m_update_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
-    mov rax, 0
+.L9:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -431,77 +542,103 @@ f_LoadGameForm__m_update_0: ; jsig I>I
 f_LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+32]
-    mov [rbp-8], rax
-    mov rax, [rbp+24]
-    mov [rbp-16], rax
-    mov rax, [rbp+16]
-    mov [rbp-24], rax
-    push qword [rbp+40]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    push qword [rbp-24]
-    call f_jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp-8]
-    call f_jm_size_0 ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    push qword [rbp+40]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    push qword [rbp-32]
+    call f_jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int__of_org_dallbinary_dgame_dconfiguration_dLoadGameForm ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-32]
+    push qword [rbp-8]
     push 0
-    push 1
-    call f_jm_setSelectedIndex_2__hIZ ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_size_0 ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setg al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-40]
+    push 0
+    push 1
+    call f_jm_setSelectedIndex_2__hIZ__xint_boolean ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L3:
+    jmp .L4
 .L2:
-.L1:
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+.L4:
     push qword [rbp+40]
     call f_LoadGameForm__uget_meUtil ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+40]
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_appendItem_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 0
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -513,25 +650,34 @@ f_LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int: ; jsig IIII>I
 f_LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
-    mov rax, [rbp+32]
+    sub rsp, 112
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+24]
+    mov rax, [rbp+32]
     mov [rbp-16], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-24], rax
-    call f_jlit_082eb3b1e4186e6b5491 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    mov rax, [rbp+16]
     mov [rbp-32], rax
-    call f_jlit_e6285e891209f61d877c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_082eb3b1e4186e6b5491]
+    shr rax, 3
     mov [rbp-40], rax
-    push qword [rbp-16]
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_e6285e891209f61d877c]
+    shr rax, 3
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-24]
+    push qword [rbp-32]
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getArrayInstance_0 ; jsig I>I
@@ -541,145 +687,152 @@ f_LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: ; jsig III
     push rax
     call f_ChoiceGroup__new_4 ; jsig IIII>I
     add rsp, 32
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp-8]
-    call f_jm_size_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, 0
-    mov [rbp-64], rax
-    mov rax, 1
-    mov [rbp-72], rax
-.L3:
-    mov rax, [rbp-72]
-    xor eax, 1
-    test rax, rax
-    jz .L4
-    mov rax, [rbp-64]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-16]
+    call f_jm_size_0 ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
-.L4:
-    mov qword [rbp-72], 0
-    mov rax, [rbp-64]
-    mov rcx, [rbp-56]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    jmp .L2
-.L5:
     push qword [rbp-8]
-    call f_jgetf_objectArray ; jsig I>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    mov rax, 1
+    mov [rbp-96], rax
+.L3:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-96], 0
+    jnz .L5
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L5:
+    mov qword [rbp-96], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L6
+    jmp .L4
+.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-16]
+    call f_jgetf_objectArray__of_org_dallbinary_dutil_dBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
+    push qword [rbp-80]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L2
-.L6:
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
     push qword [rbp+40]
     call f_LoadGameForm__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-80]
+    push qword [rbp-112]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+40]
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L2
-.L7:
-    push qword [rbp-48]
-    push qword [rbp-80]
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-56]
+    push qword [rbp-112]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_NullImage__sget_NULL_IMAGE ; jsig >I
     push rax
-    call f_jm_append_2__hSU ; jsig III>I
+    call f_jm_append_2__hSO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L2
-.L8:
-    jmp .L3
-.L2:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
-    mov rax, [rbp-48]
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+.L4:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -689,40 +842,67 @@ f_LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int: ; jsig III
 f_LoadGameForm__m_getSelectedId_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_LoadGameForm__uget_areChoices ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    push qword [rbp+16]
-    push 0
-    call f_jm_get_1__hI ; jsig II>I
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp-8]
-    call f_jm_getSelectedIndex_0 ; jsig I>I
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp+16]
+    push 0
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_ChoiceGroup ; jsig I>I
     add rsp, 8
-    jmp .ret
-    jmp .L2
-.L0:
-    mov rax, -1
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    mov rax, 0
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jm_getSelectedIndex_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L3
+.L1:
+    push qword [rbp-8]
+    push -1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -732,36 +912,53 @@ f_LoadGameForm__m_getSelectedId_0: ; jsig I>I
 f_LoadGameForm__m_getSelectedText_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_LoadGameForm__uget_areChoices ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    push qword [rbp+16]
-    push 0
-    call f_jm_get_1__hI ; jsig II>I
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp+16]
+    push 0
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_ChoiceGroup ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    push qword [rbp-8]
-    push qword [rbp-8]
+.L2:
+    push qword [rbp-24]
+    push qword [rbp-24]
     call f_jm_getSelectedIndex_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getString_1__hI ; jsig II>I
+    call f_jm_getString_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
     call f_Integer__s_valueOfString_1 ; jsig I>I
@@ -769,32 +966,39 @@ f_LoadGameForm__m_getSelectedText_0: ; jsig I>I
     push rax
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L3
-.L0:
-    mov rax, -1
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
-    mov rax, 0
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L4
+.L1:
+    push qword [rbp-8]
+    push -1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_LoadGameForm__sinit: dq 0
-section .text
 

@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.string
+
 ; jclass CommonStrings extends Object
 ; jfield CommonStrings EMPTY CREATE_IMAGE PLEASE_WAIT PLEASE_WAIT_FOR_SERVER PERIODS LOADING CONSTRUCTOR START END EXCEPTION EXCEPTION_LABEL CLEANUP INIT CLOSE UP DOWN LEFT RIGHT DIRECTION_NAME CREATE REMOVE UPDATE DELETE delete LOAD SAVE ADD DROP INSERT VISIT START_METHOD_NAME END_METHOD_NAME GET PROCESS GET_INSTANCE GET_LIST RUN START_RUNNABLE RUNNING END_RUNNABLE DISABLE ENABLE SUCCESS FAILURE NOT_IMPLEMENTED UNKNOWN ON_EVENT IS_VALID TOSTRING ADD_LISTENER REMOVE_LISTENER SIZE
+; jfref CommonStrings EMPTY:String CREATE_IMAGE:String PLEASE_WAIT:String PLEASE_WAIT_FOR_SERVER:String PERIODS:String LOADING:String CONSTRUCTOR:String START:String END:String EXCEPTION:String EXCEPTION_LABEL:String CLEANUP:String INIT:String CLOSE:String UP:String DOWN:String LEFT:String RIGHT:String DIRECTION_NAME:String[] CREATE:String REMOVE:String UPDATE:String DELETE:String delete:String LOAD:String SAVE:String ADD:String DROP:String INSERT:String VISIT:String START_METHOD_NAME:String END_METHOD_NAME:String GET:String PROCESS:String GET_INSTANCE:String GET_LIST:String RUN:String START_RUNNABLE:String RUNNING:String END_RUNNABLE:String DISABLE:String ENABLE:String SUCCESS:String FAILURE:String NOT_IMPLEMENTED:String UNKNOWN:String ON_EVENT:String IS_VALID:String TOSTRING:String ADD_LISTENER:String REMOVE_LISTENER:String SIZE:String
+section .data
+g_CommonStrings__sinit: dq 0
+g_CommonStrings__sv_instance: dq 0
+section .text
 f_CommonStrings__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_CommonStrings__clinit ; jsig >I
-    mov rax, [g_CommonStrings__sv_instance]
+    push qword [g_CommonStrings__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_CommonStrings__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_CommonStrings__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_CommonStrings__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_CommonStrings__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_CommonStrings__sset_instance: ; jsig I>I
 f_CommonStrings__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_CommonStrings__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_CommonStrings__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_CommonStrings__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_CommonStrings__sv_instance]
+    push rax
     call f_CommonStrings__new_0 ; jsig >I
-    mov [g_CommonStrings__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -118,583 +164,559 @@ f_CommonStrings__clinit: ; jsig >I
 f_CommonStrings__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_e17d8a419d2c1e18c946 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e17d8a419d2c1e18c946]
+    shr rax, 3
     push rax
     call f_CommonStrings__uset_EMPTY ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_8669453ad58809dfca2a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_CommonStrings__uset_CREATE_IMAGE ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_6798c4f445927c6a4952 ; jsig >I
+    lea rax, [jlso_8669453ad58809dfca2a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_PLEASE_WAIT ; jsig II>I
+    call f_CommonStrings__uset_CREATE_IMAGE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jlit_8c1cb012ad2ba4e032df ; jsig >I
+    lea rax, [jlso_6798c4f445927c6a4952]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_PLEASE_WAIT_FOR_SERVER ; jsig II>I
+    call f_CommonStrings__uset_PLEASE_WAIT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_bbd46efbf2cfadb74667 ; jsig >I
+    lea rax, [jlso_8c1cb012ad2ba4e032df]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_PERIODS ; jsig II>I
+    call f_CommonStrings__uset_PLEASE_WAIT_FOR_SERVER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jlit_811931b28b65423d5ef6 ; jsig >I
+    lea rax, [jlso_bbd46efbf2cfadb74667]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_LOADING ; jsig II>I
+    call f_CommonStrings__uset_PERIODS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    call f_jlit_e5f7f030b3a923cf0455 ; jsig >I
+    lea rax, [jlso_811931b28b65423d5ef6]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_CONSTRUCTOR ; jsig II>I
+    call f_CommonStrings__uset_LOADING ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
-    call f_jlit_687440108dd24b2aa4bb ; jsig >I
+    lea rax, [jlso_e5f7f030b3a923cf0455]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_START ; jsig II>I
+    call f_CommonStrings__uset_CONSTRUCTOR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
     push qword [rbp+16]
-    call f_jlit_ccffabd5d910bdf3882a ; jsig >I
+    lea rax, [jlso_687440108dd24b2aa4bb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_END ; jsig II>I
+    call f_CommonStrings__uset_START ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
     push qword [rbp+16]
-    call f_jlit_82eed2f6a2917b2822bf ; jsig >I
+    lea rax, [jlso_ccffabd5d910bdf3882a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_EXCEPTION ; jsig II>I
+    call f_CommonStrings__uset_END ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
     push qword [rbp+16]
-    call f_jlit_4c99d54b452638f75500 ; jsig >I
+    lea rax, [jlso_82eed2f6a2917b2822bf]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_EXCEPTION_LABEL ; jsig II>I
+    call f_CommonStrings__uset_EXCEPTION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
     push qword [rbp+16]
-    call f_jlit_f10750e0dc13af27f00a ; jsig >I
+    lea rax, [jlso_4c99d54b452638f75500]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_CLEANUP ; jsig II>I
+    call f_CommonStrings__uset_EXCEPTION_LABEL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
     push qword [rbp+16]
-    call f_jlit_88005600f875d48abf8a ; jsig >I
+    lea rax, [jlso_f10750e0dc13af27f00a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_INIT ; jsig II>I
+    call f_CommonStrings__uset_CLEANUP ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L12:
     push qword [rbp+16]
-    call f_jlit_6c30ea9f4eafea9b6c8d ; jsig >I
+    lea rax, [jlso_88005600f875d48abf8a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_CLOSE ; jsig II>I
+    call f_CommonStrings__uset_INIT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L13:
     push qword [rbp+16]
-    call f_jlit_14b2cc837d46a5627c1e ; jsig >I
+    lea rax, [jlso_6c30ea9f4eafea9b6c8d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_UP ; jsig II>I
+    call f_CommonStrings__uset_CLOSE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
     push qword [rbp+16]
-    call f_jlit_dab3fd97860f11da61cf ; jsig >I
+    lea rax, [jlso_14b2cc837d46a5627c1e]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_DOWN ; jsig II>I
+    call f_CommonStrings__uset_UP ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L15:
     push qword [rbp+16]
-    call f_jlit_954ccbc84c160cdd28a1 ; jsig >I
+    lea rax, [jlso_dab3fd97860f11da61cf]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_LEFT ; jsig II>I
+    call f_CommonStrings__uset_DOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L16:
     push qword [rbp+16]
-    call f_jlit_7a4c2f23eec4928791a8 ; jsig >I
+    lea rax, [jlso_954ccbc84c160cdd28a1]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_RIGHT ; jsig II>I
+    call f_CommonStrings__uset_LEFT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L17
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
     push qword [rbp+16]
-    push 4
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7a4c2f23eec4928791a8]
+    shr rax, 3
     push rax
-    push qword [rbp+16]
-    call f_CommonStrings__uget_DOWN ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push qword [rbp+16]
-    call f_CommonStrings__uget_LEFT ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push qword [rbp+16]
-    call f_CommonStrings__uget_RIGHT ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push qword [rbp+16]
-    call f_CommonStrings__uget_UP ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
-    push rax
-    call f_CommonStrings__uset_DIRECTION_NAME ; jsig II>I
+    call f_CommonStrings__uset_RIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L18
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L18:
     push qword [rbp+16]
-    call f_jlit_1a74a86b468ebe0e2837 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push 4
+    call f_jr_newArrayR ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    push 0
+    push qword [rbp+16]
+    call f_CommonStrings__uget_DOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_CommonStrings__uset_CREATE ; jsig II>I
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-16]
+    push 1
+    push qword [rbp+16]
+    call f_CommonStrings__uget_LEFT ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-16]
+    push 2
+    push qword [rbp+16]
+    call f_CommonStrings__uget_RIGHT ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-16]
+    push 3
+    push qword [rbp+16]
+    call f_CommonStrings__uget_UP ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    mov rax, [rbp-16]
+    push rax
+    call f_CommonStrings__uset_DIRECTION_NAME ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L19
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L19:
     push qword [rbp+16]
-    call f_jlit_e9a4157a6256a29e1349 ; jsig >I
+    lea rax, [jlso_1a74a86b468ebe0e2837]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_REMOVE ; jsig II>I
+    call f_CommonStrings__uset_CREATE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L20
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L20:
     push qword [rbp+16]
-    call f_jlit_f3a3e591d8002187e14f ; jsig >I
+    lea rax, [jlso_e9a4157a6256a29e1349]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_UPDATE ; jsig II>I
+    call f_CommonStrings__uset_REMOVE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L21:
     push qword [rbp+16]
-    call f_jlit_c4e50c49ffe8a0dad2db ; jsig >I
+    lea rax, [jlso_f3a3e591d8002187e14f]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_DELETE ; jsig II>I
+    call f_CommonStrings__uset_UPDATE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L22
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L22:
     push qword [rbp+16]
-    call f_jlit_1b85f341c1c5e1dca5c2 ; jsig >I
+    lea rax, [jlso_c4e50c49ffe8a0dad2db]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_delete ; jsig II>I
+    call f_CommonStrings__uset_DELETE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L23:
     push qword [rbp+16]
-    call f_jlit_58a4f298f80dc5e43cf9 ; jsig >I
+    lea rax, [jlso_1b85f341c1c5e1dca5c2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_LOAD ; jsig II>I
+    call f_CommonStrings__uset_delete ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L24
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L24:
     push qword [rbp+16]
-    call f_jlit_bb189c8585f8a4e47338 ; jsig >I
+    lea rax, [jlso_58a4f298f80dc5e43cf9]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_SAVE ; jsig II>I
+    call f_CommonStrings__uset_LOAD ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L25
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L25:
     push qword [rbp+16]
-    call f_jlit_916842c75e45df1f4b22 ; jsig >I
+    lea rax, [jlso_bb189c8585f8a4e47338]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_ADD ; jsig II>I
+    call f_CommonStrings__uset_SAVE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L26:
     push qword [rbp+16]
-    call f_jlit_fa8e4829e1811a54a742 ; jsig >I
+    lea rax, [jlso_916842c75e45df1f4b22]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_DROP ; jsig II>I
+    call f_CommonStrings__uset_ADD ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L27
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L27:
     push qword [rbp+16]
-    call f_jlit_cd5d6ae991ab922fcc26 ; jsig >I
+    lea rax, [jlso_fa8e4829e1811a54a742]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_INSERT ; jsig II>I
+    call f_CommonStrings__uset_DROP ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L28
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L28:
     push qword [rbp+16]
-    call f_jlit_e246c779473efd5bce5b ; jsig >I
+    lea rax, [jlso_cd5d6ae991ab922fcc26]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_CommonStrings__uset_INSERT ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L29:
+    push qword [rbp+16]
+    lea rax, [jlso_e246c779473efd5bce5b]
+    shr rax, 3
     push rax
     call f_CommonStrings__uset_VISIT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L29
-    mov rax, 0
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L29:
+.L30:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_CommonStrings__uget_START ; jsig I>I
@@ -702,395 +724,378 @@ f_CommonStrings__initFields: ; jsig I>I
     push rax
     call f_CommonStrings__uset_START_METHOD_NAME ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-    push qword [rbp+16]
-    call f_jlit_d32ca846902aba3c8e50 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_CommonStrings__uset_END_METHOD_NAME ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L31
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L31:
     push qword [rbp+16]
-    call f_jlit_532969f5ef47f582c080 ; jsig >I
+    lea rax, [jlso_d32ca846902aba3c8e50]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_GET ; jsig II>I
+    call f_CommonStrings__uset_END_METHOD_NAME ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L32
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L32:
     push qword [rbp+16]
-    call f_jlit_2f87bba8eb4a1e523cce ; jsig >I
+    lea rax, [jlso_532969f5ef47f582c080]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_PROCESS ; jsig II>I
+    call f_CommonStrings__uset_GET ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L33
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L33:
     push qword [rbp+16]
-    call f_jlit_a1d7c9f42119517b5bbf ; jsig >I
+    lea rax, [jlso_2f87bba8eb4a1e523cce]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_GET_INSTANCE ; jsig II>I
+    call f_CommonStrings__uset_PROCESS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L34
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L34:
     push qword [rbp+16]
-    call f_jlit_3d5c8d90a6d3918e77ce ; jsig >I
+    lea rax, [jlso_a1d7c9f42119517b5bbf]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_GET_LIST ; jsig II>I
+    call f_CommonStrings__uset_GET_INSTANCE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L35
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L35:
     push qword [rbp+16]
-    call f_jlit_d972d20c69bbc75d6990 ; jsig >I
+    lea rax, [jlso_3d5c8d90a6d3918e77ce]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_RUN ; jsig II>I
+    call f_CommonStrings__uset_GET_LIST ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L36
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L36:
     push qword [rbp+16]
-    call f_jlit_7d944a86abf0cb13f8ac ; jsig >I
+    lea rax, [jlso_d972d20c69bbc75d6990]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_START_RUNNABLE ; jsig II>I
+    call f_CommonStrings__uset_RUN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L37
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L37:
     push qword [rbp+16]
-    call f_jlit_16cf09a265d0284748e2 ; jsig >I
+    lea rax, [jlso_7d944a86abf0cb13f8ac]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_RUNNING ; jsig II>I
+    call f_CommonStrings__uset_START_RUNNABLE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L38
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L38:
     push qword [rbp+16]
-    call f_jlit_a2f512d2cbf70e045dfc ; jsig >I
+    lea rax, [jlso_16cf09a265d0284748e2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_END_RUNNABLE ; jsig II>I
+    call f_CommonStrings__uset_RUNNING ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L39
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L39:
     push qword [rbp+16]
-    call f_jlit_72fe33ea64ceecc7ccbc ; jsig >I
+    lea rax, [jlso_a2f512d2cbf70e045dfc]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_DISABLE ; jsig II>I
+    call f_CommonStrings__uset_END_RUNNABLE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L40
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L40:
     push qword [rbp+16]
-    call f_jlit_421dc7d8cc27ff5ccfa3 ; jsig >I
+    lea rax, [jlso_72fe33ea64ceecc7ccbc]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_ENABLE ; jsig II>I
+    call f_CommonStrings__uset_DISABLE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L41
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L41:
     push qword [rbp+16]
-    call f_jlit_bc539b8e66d560858f29 ; jsig >I
+    lea rax, [jlso_421dc7d8cc27ff5ccfa3]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_SUCCESS ; jsig II>I
+    call f_CommonStrings__uset_ENABLE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L42
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L42:
     push qword [rbp+16]
-    call f_jlit_8a0c600466181d87e632 ; jsig >I
+    lea rax, [jlso_bc539b8e66d560858f29]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_FAILURE ; jsig II>I
+    call f_CommonStrings__uset_SUCCESS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L43
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L43:
     push qword [rbp+16]
-    call f_jlit_f473ced12f7fec6b5f41 ; jsig >I
+    lea rax, [jlso_8a0c600466181d87e632]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_NOT_IMPLEMENTED ; jsig II>I
+    call f_CommonStrings__uset_FAILURE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L44
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L44:
     push qword [rbp+16]
-    call f_jlit_8a5344634db4594cf18f ; jsig >I
+    lea rax, [jlso_f473ced12f7fec6b5f41]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_UNKNOWN ; jsig II>I
+    call f_CommonStrings__uset_NOT_IMPLEMENTED ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L45
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L45:
     push qword [rbp+16]
-    call f_jlit_83f7c317d3bd9cbfc46a ; jsig >I
+    lea rax, [jlso_8a5344634db4594cf18f]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_ON_EVENT ; jsig II>I
+    call f_CommonStrings__uset_UNKNOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L46
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L46:
     push qword [rbp+16]
-    call f_jlit_ff5f718e0195a0b00034 ; jsig >I
+    lea rax, [jlso_83f7c317d3bd9cbfc46a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_IS_VALID ; jsig II>I
+    call f_CommonStrings__uset_ON_EVENT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L47
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L47:
     push qword [rbp+16]
-    call f_jlit_61900689fe60f887402e ; jsig >I
+    lea rax, [jlso_ff5f718e0195a0b00034]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_TOSTRING ; jsig II>I
+    call f_CommonStrings__uset_IS_VALID ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L48
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L48:
     push qword [rbp+16]
-    call f_jlit_13d74f821b4c55e3b434 ; jsig >I
+    lea rax, [jlso_61900689fe60f887402e]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_ADD_LISTENER ; jsig II>I
+    call f_CommonStrings__uset_TOSTRING ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L49
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L49:
     push qword [rbp+16]
-    call f_jlit_1ada091aa22383c0ed3c ; jsig >I
+    lea rax, [jlso_13d74f821b4c55e3b434]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_CommonStrings__uset_REMOVE_LISTENER ; jsig II>I
+    call f_CommonStrings__uset_ADD_LISTENER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L50
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L50:
     push qword [rbp+16]
-    call f_jlit_cd2e518297ad37c32e1d ; jsig >I
+    lea rax, [jlso_1ada091aa22383c0ed3c]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_CommonStrings__uset_REMOVE_LISTENER ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L51:
+    push qword [rbp+16]
+    lea rax, [jlso_cd2e518297ad37c32e1d]
+    shr rax, 3
     push rax
     call f_CommonStrings__uset_SIZE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L51
-    mov rax, 0
+    jz .L52
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L51:
-    mov rax, 0
+.L52:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1100,22 +1105,35 @@ f_CommonStrings__initFields: ; jsig I>I
 f_CommonStrings__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_CommonStrings__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1125,27 +1143,35 @@ f_CommonStrings__init_0: ; jsig I>I
 f_CommonStrings__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_CommonStrings__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_CommonStrings
     push jsize_CommonStrings
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_CommonStrings__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1155,18 +1181,24 @@ f_CommonStrings__new_0: ; jsig >I
 f_CommonStrings__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_CommonStrings__clinit ; jsig >I
-    call f_CommonStrings__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_CommonStrings__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_CommonStrings__sinit: dq 0
-g_CommonStrings__sv_instance: dq 0
-section .text
 

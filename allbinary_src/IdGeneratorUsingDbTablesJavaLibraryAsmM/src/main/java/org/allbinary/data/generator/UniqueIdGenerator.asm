@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.data.generator
+
 ; jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
-; jfield UniqueIdGenerator logUtil idGeneratorEntity name
+; jfield UniqueIdGenerator lockObject logUtil idGeneratorEntity name
+; jfref UniqueIdGenerator lockObject:Any logUtil:LogUtil idGeneratorEntity:IdGeneratorEntity name:String
+section .data
+g_UniqueIdGenerator__sinit: dq 0
+g_UniqueIdGenerator__sv_EXT: dq 0
+section .text
 f_UniqueIdGenerator__sget_EXT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_UniqueIdGenerator__clinit ; jsig >I
-    mov rax, [g_UniqueIdGenerator__sv_EXT]
+    push qword [g_UniqueIdGenerator__sv_EXT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_UniqueIdGenerator__sset_EXT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_UniqueIdGenerator__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_UniqueIdGenerator__sv_EXT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_UniqueIdGenerator__sv_EXT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -45,24 +56,57 @@ f_UniqueIdGenerator__sset_EXT: ; jsig I>I
 f_UniqueIdGenerator__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_UniqueIdGenerator__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_UniqueIdGenerator__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_UniqueIdGenerator__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_e26bbe9e29e314c02c78 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_UniqueIdGenerator__sv_EXT], rax
-    mov rax, 0
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_UniqueIdGenerator__sv_EXT]
+    push rax
+    lea rax, [jlso_e26bbe9e29e314c02c78]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -72,22 +116,50 @@ f_UniqueIdGenerator__clinit: ; jsig >I
 f_UniqueIdGenerator__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_Object__new_0 ; jsig >I
+    push rax
+    call f_UniqueIdGenerator__uset_lockObject ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_UniqueIdGenerator__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -97,38 +169,65 @@ f_UniqueIdGenerator__initFields: ; jsig I>I
 f_UniqueIdGenerator__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_UniqueIdGenerator__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+16]
     call f_IdGeneratorEntityFactory__s_getInstance_0 ; jsig >I
     push rax
+    call f_jcast_IdGeneratorEntity ; jsig I>I
+    add rsp, 8
+    push rax
     call f_UniqueIdGenerator__uset_idGeneratorEntity ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -138,27 +237,35 @@ f_UniqueIdGenerator__init_0: ; jsig I>I
 f_UniqueIdGenerator__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_UniqueIdGenerator__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_UniqueIdGenerator
     push jsize_UniqueIdGenerator
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_UniqueIdGenerator__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -169,39 +276,49 @@ f_UniqueIdGenerator__new_0: ; jsig >I
 f_UniqueIdGenerator__m_initialize_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-.L1:
-    call f_BasicArrayListD__new_0 ; jsig >I
+    mov rax, [rbp+16]
     mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp-16]
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-40]
     push qword [rbp+24]
     call f_UniqueIdGenerator__uget_name ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-16]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_Long__s_valueOf_1__hI ; jsig I>I
     add rsp, 8
     push rax
@@ -210,116 +327,140 @@ f_UniqueIdGenerator__m_initialize_1__pI: ; jsig II>I
     push rax
     call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
+    jz .L5
+    jmp .L2
+.L5:
     push qword [rbp+24]
     call f_UniqueIdGenerator__uget_idGeneratorEntity ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-40]
     call f_jm_insert_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L2
 .L6:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L7
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_IDLOGGING ; jsig I>I
+    call f_jgetf_IDLOGGING__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
     call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
     push qword [rbp+24]
     call f_UniqueIdGenerator__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    call f_jgetf_EXCEPTION ; jsig I>I
+    push qword [rbp-48]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_1eae30236159109e74f1 ; jsig >I
+    lea rax, [jlso_1eae30236159109e74f1]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L11
 .L8:
-.L7:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L12:
 .L11:
-    mov rax, 0
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L7:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -329,16 +470,55 @@ f_UniqueIdGenerator__m_initialize_1__pI: ; jsig II>I
 f_UniqueIdGenerator__m_setFile_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+32]
-    push qword [rbp-16]
+    call f_UniqueIdGenerator__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-40]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    push qword [rbp+32]
+    push qword [rbp-24]
     call f_UniqueIdGenerator__uset_name ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -350,8 +530,45 @@ f_UniqueIdGenerator__m_setFile_2__pSS: ; jsig III>I
 f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp+16]
+    call f_UniqueIdGenerator__uget_lockObject ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_unnull ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
+    push qword [rbp-24]
+    call f_jr_lock ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
     push qword [rbp+16]
     call f_UniqueIdGenerator__uget_idGeneratorEntity ; jsig I>I
     add rsp, 8
@@ -360,38 +577,37 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     call f_UniqueIdGenerator__uget_name ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hS ; jsig II>I
+    call f_jm_get_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-48]
     call f_jm_longValue_0 ; jsig I>I
     add rsp, 8
-    push rax
-    push 1
-    call f_jladd ; jsig II>I
-    add rsp, 16
+    add rax, 1
     push rax
     call f_Long__s_valueOf_1__hL ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
+    jz .L5
+    jmp .L3
+.L5:
     push qword [rbp+16]
     call f_UniqueIdGenerator__uget_idGeneratorEntity ; jsig I>I
     add rsp, 8
@@ -400,131 +616,165 @@ f_UniqueIdGenerator__m_getNext_0: ; jsig I>I
     call f_UniqueIdGenerator__uget_name ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-56]
     call f_jm_update_2__hSO__xString_Long ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
     push qword [rbp-8]
-    call f_jm_toString_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    mov rax, [rbp-24]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L6
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L3
 .L6:
+    push qword [rbp-48]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L3
+.L7:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L8
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
+    jz .L8
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_IDLOGGING ; jsig I>I
+    call f_jgetf_IDLOGGING__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L9
-    mov rax, 0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
     push qword [rbp+16]
     call f_UniqueIdGenerator__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jgetf_EXCEPTION ; jsig I>I
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_ea16df8e8d94d0166aba ; jsig >I
+    lea rax, [jlso_ea16df8e8d94d0166aba]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L8:
-    call f_jlit_af57223e36cdc7bfce5b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L7:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, 0
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L12
+.L9:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+.L12:
+    lea rax, [jlso_af57223e36cdc7bfce5b]
+    shr rax, 3
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_UniqueIdGenerator__sinit: dq 0
-g_UniqueIdGenerator__sv_EXT: dq 0
-section .text
 

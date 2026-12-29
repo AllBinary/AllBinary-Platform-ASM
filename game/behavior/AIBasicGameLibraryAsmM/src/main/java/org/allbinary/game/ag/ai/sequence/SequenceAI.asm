@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.ag.ai.sequence
+
 ; jclass SequenceAI extends ArrayAI
 ; jfield SequenceAI index
+; jprim SequenceAI index
+section .data
+g_SequenceAI__sinit: dq 0
+g_SequenceAI__sv_SEQUENCE_AI: dq 0
+section .text
 f_SequenceAI__sget_SEQUENCE_AI: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SequenceAI__clinit ; jsig >I
-    mov rax, [g_SequenceAI__sv_SEQUENCE_AI]
+    push qword [g_SequenceAI__sv_SEQUENCE_AI]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_SequenceAI__sset_SEQUENCE_AI: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SequenceAI__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SequenceAI__sv_SEQUENCE_AI], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SequenceAI__sv_SEQUENCE_AI]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -45,24 +56,57 @@ f_SequenceAI__sset_SEQUENCE_AI: ; jsig I>I
 f_SequenceAI__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_SequenceAI__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_SequenceAI__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_SequenceAI__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_ArrayAI__clinit ; jsig >I
-    call f_jlit_8df516a130dff7ac2443 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SequenceAI__sv_SEQUENCE_AI], rax
-    mov rax, 0
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_SequenceAI__sv_SEQUENCE_AI]
+    push rax
+    lea rax, [jlso_8df516a130dff7ac2443]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -72,7 +116,18 @@ f_SequenceAI__clinit: ; jsig >I
 f_SequenceAI__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -82,33 +137,55 @@ f_SequenceAI__initFields: ; jsig I>I
 f_SequenceAI__init_3: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+32]
-    mov [rbp-8], rax
-    mov rax, [rbp+24]
-    mov [rbp-16], rax
-    mov rax, [rbp+16]
-    mov [rbp-24], rax
-    push qword [rbp+40]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    push qword [rbp-24]
-    call f_ArrayAI__init_3 ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    push qword [rbp+40]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    push qword [rbp-32]
+    call f_ArrayAI__init_3 ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+40]
     call f_SequenceAI__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -118,30 +195,38 @@ f_SequenceAI__init_3: ; jsig IIII>I
 f_SequenceAI__new_3: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_SequenceAI__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SequenceAI
     push jsize_SequenceAI
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_SequenceAI__init_3 ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -151,9 +236,16 @@ f_SequenceAI__new_3: ; jsig III>I
 f_SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_jm_getArtificialIntelligenceInterface_0 ; jsig I>I
     add rsp, 8
@@ -165,20 +257,24 @@ f_SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_processAI_1__hO__xAllBinaryLayerManager ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -188,34 +284,46 @@ f_SequenceAI__m_processAI_1__pO__xAllBinaryLayerManager: ; jsig II>I
 f_SequenceAI__m_next_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_SequenceAI__uget_index ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
     push rax
     call f_SequenceAI__uset_index ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+16]
     call f_jm_getSelectedArtificialIntelligenceInterface_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getId_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -225,28 +333,63 @@ f_SequenceAI__m_next_0: ; jsig I>I
     cmp rax, rcx
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, [rbp-8]
-    mov [rbp-16], rax
-    push qword [rbp-16]
-    call f_jm_transition_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L2
-    mov rax, 0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-16]
+    call f_jcast_ArtificialIntelligenceTransitionInterface ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L3:
+    push qword [rbp-32]
+    call f_jm_transition_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L5
 .L2:
-.L1:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -256,11 +399,21 @@ f_SequenceAI__m_next_0: ; jsig I>I
 f_SequenceAI__m_getIndex_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SequenceAI__uget_index ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -270,14 +423,24 @@ f_SequenceAI__m_getIndex_0: ; jsig I>I
 f_SequenceAI__m_setIndex_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_SequenceAI__uset_index ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -287,6 +450,15 @@ f_SequenceAI__m_setIndex_1__pI: ; jsig II>I
 f_SequenceAI__m_getSelectedArtificialIntelligenceInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_jm_getArtificialIntelligenceInterface_0 ; jsig I>I
     add rsp, 8
@@ -297,8 +469,9 @@ f_SequenceAI__m_getSelectedArtificialIntelligenceInterface_0: ; jsig I>I
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -308,9 +481,19 @@ f_SequenceAI__m_getSelectedArtificialIntelligenceInterface_0: ; jsig I>I
 f_SequenceAI__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    call f_SequenceAI__sget_SEQUENCE_AI ; jsig >I
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_SequenceAI__sget_SEQUENCE_AI ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -321,55 +504,66 @@ f_SequenceAI__m_getName_0: ; jsig I>I
 f_SequenceAI__m_toString_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ArrayAI__m_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
     push qword [rbp-8]
-    call f_jlit_32b3643e564ba2402b4c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
+    push qword [rbp-16]
+    lea rax, [jlso_32b3643e564ba2402b4c]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-16]
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -379,31 +573,30 @@ f_SequenceAI__m_toString_0: ; jsig I>I
     call f_jm_toString_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_SequenceAI__sinit: dq 0
-g_SequenceAI__sv_SEQUENCE_AI: dq 0
-section .text
 

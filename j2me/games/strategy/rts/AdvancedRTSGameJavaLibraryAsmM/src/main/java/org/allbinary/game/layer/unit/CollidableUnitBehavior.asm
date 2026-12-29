@@ -1,38 +1,60 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2006 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2006 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.layer.unit
+
 ; jclass CollidableUnitBehavior extends CollidableRTSBehavior
 ; jfield CollidableUnitBehavior layerPartialCellPositionsUtil simpleSteeringVisitor
+; jfref CollidableUnitBehavior layerPartialCellPositionsUtil:LayerPartialCellPositionsUtil simpleSteeringVisitor:CollidableUnitBehavior_SimpleSteeringVisitor
+section .data
+g_CollidableUnitBehavior__sinit: dq 0
+section .text
 f_CollidableUnitBehavior__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_CollidableUnitBehavior__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_CollidableUnitBehavior__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_CollidableUnitBehavior__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_CollidableRTSBehavior__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,39 +64,52 @@ f_CollidableUnitBehavior__clinit: ; jsig >I
 f_CollidableUnitBehavior__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LayerPartialCellPositionsUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_CollidableUnitBehavior__uset_layerPartialCellPositionsUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     push qword [rbp+16]
-    call f_SimpleSteeringVisitor__new_1 ; jsig I>I
+    call f_CollidableUnitBehavior_SimpleSteeringVisitor__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_CollidableUnitBehavior__uset_simpleSteeringVisitor ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -84,27 +119,49 @@ f_CollidableUnitBehavior__initFields: ; jsig I>I
 f_CollidableUnitBehavior__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_CollidableRTSBehavior__init_1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_CollidableRTSBehavior__init_1 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+24]
     call f_CollidableUnitBehavior__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -114,28 +171,36 @@ f_CollidableUnitBehavior__init_1: ; jsig II>I
 f_CollidableUnitBehavior__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_CollidableUnitBehavior__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_CollidableUnitBehavior
     push jsize_CollidableUnitBehavior
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_CollidableUnitBehavior__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -145,29 +210,54 @@ f_CollidableUnitBehavior__new_1: ; jsig I>I
 f_CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    push qword [rbp+32]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-16]
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
     mov [rbp-24], rax
+    push qword [rbp+32]
+    push qword [rbp-16]
     push qword [rbp-24]
+    call f_jm_chase_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer__of_org_dallbinary_dgame_dlayer_dunit_dCollidableUnitBehavior ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-24]
+    call f_jcast_AdvancedRTSGameLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -177,28 +267,45 @@ f_CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_Collid
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
+    jz .L3
     push qword [rbp+32]
-    push qword [rbp-8]
-    push qword [rbp-24]
+    push qword [rbp-16]
+    push qword [rbp-32]
+    call f_jcast_UnitLayer ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_collideUnit_2__hOO__xCollidableCompositeLayer_UnitLayer ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-.L1:
-    mov rax, 0
+.L4:
+    jmp .L5
+.L3:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -209,174 +316,191 @@ f_CollidableUnitBehavior__m_collideNone_2__pOO__xCollidableCompositeLayer_Collid
 f_CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    mov rax, [rbp-8]
-    mov [rbp-24], rax
-    mov rax, [rbp-16]
-    mov [rbp-32], rax
-    push qword [rbp-32]
-    call f_jm_getRotationAnimationInterface_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getAngleInfoP_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp-16]
+    call f_jcast_UnitLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp-24]
+    call f_jcast_UnitLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-40]
     call f_jm_getRotationAnimationInterface_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getAngleInfoP_0 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
     push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-32]
+    call f_jm_getRotationAnimationInterface_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getAngleInfoP_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-56]
     call f_jm_getAngle_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_getAngle_0 ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    movsxd rax, eax
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, [rbp-56]
-    mov rcx, 90
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L3
-    mov rax, [rbp-56]
-    mov rcx, 270
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L3:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 1
+.L5:
+    cmp qword [rbp-64], 90
+    jl .L7
+    cmp qword [rbp-64], 270
+    jle .L6
+.L7:
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L5
-.L4:
-    mov rax, [rbp-56]
-    mov rcx, 90
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L6
-    mov rax, [rbp-56]
-    mov rcx, 270
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    jmp .L8
 .L6:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    push qword [rbp-24]
+    cmp qword [rbp-64], 90
+    jge .L10
+    cmp qword [rbp-64], 270
+    jg .L9
+.L10:
+    push qword [rbp-32]
     call f_jm_getGameKeyEventList_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameKeyEventFactory__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_Canvas__sget_RIGHT ; jsig >I
     push rax
-    call f_jm_getInstanceForKey_2__hOU ; jsig III>I
+    call f_jm_getInstanceForKey_2__hOI__xUnitLayer_int ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_add_1__hU__xGameKeyEvent ; jsig II>I
+    call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-    mov rax, 0
-    jmp .ret
-.L7:
-.L5:
-    call f_jlit_af57223e36cdc7bfce5b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+.L8:
+    lea rax, [jlso_af57223e36cdc7bfce5b]
+    shr rax, 3
     push rax
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
-    mov rax, 0
+.L12:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -386,14 +510,38 @@ f_CollidableUnitBehavior__m_steer_2__pOO__xCollidableCompositeLayer_CollidableCo
 f_CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCompositeLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
-    mov rax, [rbp+24]
+    sub rsp, 56
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-    mov rax, [rbp-16]
+    mov rax, [rbp+16]
     mov [rbp-24], rax
     push qword [rbp-24]
+    call f_jcast_AdvancedRTSGameLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jm_getType_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -403,104 +551,166 @@ f_CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCo
     cmp rax, rcx
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    push qword [rbp+32]
-    call f_CollidableUnitBehavior__uget_simpleSteeringVisitor ; jsig I>I
-    add rsp, 8
     push rax
-    call f_jm_getList_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_contains_1__hO__xCollidableCompositeLayer ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    push qword [rbp+32]
-    call f_CollidableUnitBehavior__uget_simpleSteeringVisitor ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getList_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_add_1__hO__xCollidableCompositeLayer ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    mov rax, 0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-8]
+    push qword [rbp+32]
+    call f_CollidableUnitBehavior__uget_simpleSteeringVisitor ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getList_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_contains_1__hO__xCollidableCompositeLayer ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L3
+    push qword [rbp+32]
+    call f_CollidableUnitBehavior__uget_simpleSteeringVisitor ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getList_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_add_1__hO__xCollidableCompositeLayer ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-.L1:
-    mov rax, [rbp-8]
-    mov [rbp-32], rax
-    push qword [rbp-32]
+.L4:
+    jmp .L5
+.L3:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+.L5:
+    push qword [rbp-16]
+    call f_jcast_UnitLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-48]
     call f_jm_getUnitWaypointBehavior_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSteeringVisitorList_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    push qword [rbp-40]
+.L8:
+    push qword [rbp-8]
+    push qword [rbp-56]
     push qword [rbp+32]
     call f_CollidableUnitBehavior__uget_simpleSteeringVisitor ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L4
-    push qword [rbp-40]
+    jz .L9
+    push qword [rbp-56]
     push qword [rbp+32]
     call f_CollidableUnitBehavior__uget_simpleSteeringVisitor ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-.L4:
-.L0:
-    mov rax, 0
+.L10:
+    jmp .L11
+.L9:
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+.L11:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L13
+.L2:
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+.L13:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -510,815 +720,1026 @@ f_CollidableUnitBehavior__m_chase_2__pOO__xCollidableCompositeLayer_CollidableCo
 f_CollidableUnitBehavior__m_collideUnit_2__pOO__xCollidableCompositeLayer_UnitLayer: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 104
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    mov rax, [rbp-8]
-    mov [rbp-24], rax
-    call f_UnitLayer__s_getPartialpositionlist_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 112
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp-24]
-    call f_jgetf_allBinaryGameLayerManagerP ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp-16]
+    call f_jcast_UnitLayer ; jsig I>I
     add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_UnitLayer__s_getPartialpositionlist_0 ; jsig >I
     mov [rbp-40], rax
     push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-32]
+    call f_jgetf_allBinaryGameLayerManagerP__of_org_dallbinary_dgame_dlayer_dspecial_dCollidableDestroyableDamageableLayer ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jcast_GeographicMapCompositeInterface ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-48]
     call f_jm_getGeographicMapInterface_0 ; jsig I>I
     add rsp, 8
     push rax
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    mov rax, [rbp-48]
     mov [rbp-56], rax
-    call f_DropCellPositionHistory__s_getInstance_0 ; jsig >I
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    call f_TiledLayerUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
     push qword [rbp-56]
-    call f_jm_getAllBinaryTiledLayer_0 ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
+    mov rax, [rbp-56]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    call f_DropCellPositionHistory__s_getInstance_0 ; jsig >I
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_getXP_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_getXP_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
     push qword [rbp-8]
-    call f_jm_getX2_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_getXP_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L5:
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_TiledLayerUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
     push qword [rbp-8]
-    call f_jm_getWidth_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-64]
+    call f_jm_getAllBinaryTiledLayer_0 ; jsig I>I
     add rsp, 8
     mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    jge .L9
+    push qword [rbp-16]
+    call f_jm_getX2_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    jle .L9
+    mov eax, 1
+    jmp .L10
+.L9:
+    xor eax, eax
+.L10:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L8
+    push qword [rbp-16]
+    call f_jm_getWidth_0 ; jsig I>I
+    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-96], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
     push qword [rbp+32]
     call f_CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
-    push qword [rbp-8]
-    mov rax, 0
-    mov rcx, [rbp-88]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    push qword [rbp-64]
+    push qword [rbp-16]
+    xor eax, eax
+    sub rax, [rbp-96]
+    movsxd rax, eax
     push rax
     push 0
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ; jsig IIIIII>I
     add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    push qword [rbp-64]
-    push qword [rbp-32]
+.L12:
+    push qword [rbp-8]
+    push qword [rbp-72]
+    push qword [rbp-40]
     call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L9
-    push qword [rbp-16]
+    jz .L13
+    push qword [rbp-24]
     call f_jm_getXP_0 ; jsig I>I
     add rsp, 8
-    mov rcx, [rbp-88]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
+    sub rax, [rbp-96]
+    movsxd rax, eax
+    mov [rbp-104], rax
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    push qword [rbp-16]
     call f_jm_getYP_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp-72]
-    push qword [rbp-80]
-    push qword [rbp-96]
+    mov [rbp-112], rax
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    lea rax, [rbp-104]
+    push rax
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-104]
+    push qword [rbp-16]
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp-72]
-    push qword [rbp-80]
-    push qword [rbp-104]
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    lea rax, [rbp-112]
+    push rax
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-112]
+    push qword [rbp-16]
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp-8]
-    push qword [rbp-96]
-    push qword [rbp-104]
-    push qword [rbp-8]
-    call f_jm_getZP_0 ; jsig I>I
-    add rsp, 8
     push rax
-    call f_jm_setPosition_3__hIII ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-.L9:
-    push qword [rbp+32]
-    call f_CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    push qword [rbp-16]
-    push qword [rbp-88]
-    push 0
-    push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ; jsig IIIIII>I
-    add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-    push qword [rbp-64]
-    push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
+    call f_jasg ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    push qword [rbp-16]
-    call f_jm_getXP_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rbp-88]
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L17
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
     push qword [rbp-16]
-    call f_jm_getYP_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    push qword [rbp-72]
-    push qword [rbp-80]
-    push qword [rbp-96]
-    push qword [rbp-16]
-    call f_jm_getWidth_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    mov rax, 0
-    jmp .ret
-.L19:
-    push qword [rbp-72]
-    push qword [rbp-80]
     push qword [rbp-104]
-    push qword [rbp-16]
-    call f_jm_getHeight_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    mov rax, 0
-    jmp .ret
-.L20:
-    push qword [rbp-16]
-    push qword [rbp-96]
-    push qword [rbp-104]
+    push qword [rbp-112]
     push qword [rbp-16]
     call f_jm_getZP_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setPosition_3__hIII ; jsig IIII>I
+    call f_jm_setPosition_3__hIII__xint_int_int ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    jmp .L19
+.L13:
+    cmp qword [g_jexc], 0
+    je .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+.L19:
+    push qword [rbp+32]
+    call f_CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    push qword [rbp-24]
+    push qword [rbp-96]
+    push 0
+    push qword [rbp-40]
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ; jsig IIIIII>I
+    add rsp, 48
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L21:
-.L16:
-.L6:
     push qword [rbp-8]
-    call f_jm_getYP_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_getYP_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setl al
-    movzx eax, al
+    push qword [rbp-72]
+    push qword [rbp-40]
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L22
+    push qword [rbp-24]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    add rax, [rbp-96]
+    movsxd rax, eax
+    mov [rbp-104], rax
     push qword [rbp-8]
-    call f_jm_getY2_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_getYP_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L22:
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L23
     push qword [rbp-8]
-    call f_jm_getHeight_0 ; jsig I>I
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-24]
+    call f_jm_getYP_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    mov [rbp-112], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L24
-    mov rax, 0
-    jmp .ret
-.L24:
-    push qword [rbp+32]
-    call f_CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
     push qword [rbp-8]
     push 0
-    mov rax, 0
-    mov rcx, [rbp-88]
-    sub rax, rcx
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+    lea rax, [rbp-104]
     push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-104]
+    push qword [rbp-24]
+    call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ; jsig IIIIII>I
-    add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L25
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L25:
-    push qword [rbp-64]
-    push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
-    add rsp, 16
+    lea rax, [rbp-112]
     push rax
-    call f_jnot ; jsig I>I
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-112]
+    push qword [rbp-24]
+    call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
     push qword [rbp-8]
-    call f_jm_getXP_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L27:
-    push qword [rbp-16]
-    call f_jm_getYP_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rbp-88]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    mov rax, 0
-    jmp .ret
-.L28:
-    push qword [rbp-72]
-    push qword [rbp-80]
-    push qword [rbp-96]
-    push qword [rbp-8]
-    call f_jm_getWidth_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    mov rax, 0
-    jmp .ret
-.L29:
-    push qword [rbp-72]
-    push qword [rbp-80]
+.L26:
+    push qword [rbp-24]
     push qword [rbp-104]
-    push qword [rbp-8]
-    call f_jm_getHeight_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-    push qword [rbp-8]
-    push qword [rbp-96]
-    push qword [rbp-104]
-    push qword [rbp-8]
+    push qword [rbp-112]
+    push qword [rbp-24]
     call f_jm_getZP_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setPosition_3__hIII ; jsig IIII>I
+    call f_jm_setPosition_3__hIII__xint_int_int ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    mov rax, 0
+    jz .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L27:
+    jmp .L28
+.L22:
+    cmp qword [g_jexc], 0
+    je .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L29:
+.L28:
+    jmp .L30
+.L8:
+    cmp qword [g_jexc], 0
+    je .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L31:
-.L26:
+.L30:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    jge .L33
+    push qword [rbp-16]
+    call f_jm_getY2_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-24]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    jle .L33
+    mov eax, 1
+    jmp .L34
+.L33:
+    xor eax, eax
+.L34:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L32
+    push qword [rbp-16]
+    call f_jm_getHeight_0 ; jsig I>I
+    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-96], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L35:
     push qword [rbp+32]
     call f_CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     push qword [rbp-16]
     push 0
-    push qword [rbp-88]
-    push qword [rbp-32]
-    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ; jsig IIIIII>I
-    add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L32
-    mov rax, 0
-    jmp .ret
-.L32:
-    push qword [rbp-64]
-    push qword [rbp-32]
-    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
-    add rsp, 16
+    xor eax, eax
+    sub rax, [rbp-96]
+    movsxd rax, eax
     push rax
-    call f_jnot ; jsig I>I
+    push qword [rbp-40]
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_CollidableCompositeLayer_int_int_BasicArrayList ; jsig IIIIII>I
+    add rsp, 48
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L36:
+    push qword [rbp-8]
+    push qword [rbp-72]
+    push qword [rbp-40]
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L33
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L37
     push qword [rbp-16]
     call f_jm_getXP_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-104], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, 0
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
-    push qword [rbp-16]
+.L38:
+    push qword [rbp-24]
     call f_jm_getYP_0 ; jsig I>I
     add rsp, 8
-    mov rcx, [rbp-88]
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, [rbp-96]
+    movsxd rax, eax
+    mov [rbp-112], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L35
-    mov rax, 0
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L35:
-    push qword [rbp-72]
+.L39:
+    lea rax, [rbp-104]
+    push rax
     push qword [rbp-80]
-    push qword [rbp-96]
+    push qword [rbp-88]
+    push qword [rbp-104]
     push qword [rbp-16]
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L36:
-    push qword [rbp-72]
+.L40:
+    lea rax, [rbp-112]
+    push rax
     push qword [rbp-80]
-    push qword [rbp-104]
+    push qword [rbp-88]
+    push qword [rbp-112]
     push qword [rbp-16]
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
     add rsp, 32
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    mov rax, 0
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L37:
+.L41:
     push qword [rbp-16]
-    push qword [rbp-96]
     push qword [rbp-104]
+    push qword [rbp-112]
     push qword [rbp-16]
     call f_jm_getZP_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setPosition_3__hIII ; jsig IIII>I
+    call f_jm_setPosition_3__hIII__xint_int_int ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    mov rax, 0
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
-.L33:
-.L23:
-    mov rax, 0
+.L42:
+    jmp .L43
+.L37:
+    cmp qword [g_jexc], 0
+    je .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L44:
+.L43:
+    push qword [rbp+32]
+    call f_CollidableUnitBehavior__uget_layerPartialCellPositionsUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
+    push qword [rbp-24]
+    push 0
+    push qword [rbp-96]
+    push qword [rbp-40]
+    call f_jm_getAllDXY_5__hOOIIO__xBasicGeographicMap_UnitLayer_int_int_BasicArrayList ; jsig IIIIII>I
+    add rsp, 48
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L45:
+    push qword [rbp-8]
+    push qword [rbp-72]
+    push qword [rbp-40]
+    call f_jm_anyCellPositionWithDrop_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L46
+    push qword [rbp-24]
+    call f_jm_getXP_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-104], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L47
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L47:
+    push qword [rbp-24]
+    call f_jm_getYP_0 ; jsig I>I
+    add rsp, 8
+    add rax, [rbp-96]
+    movsxd rax, eax
+    mov [rbp-112], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L48:
+    lea rax, [rbp-104]
+    push rax
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-104]
+    push qword [rbp-24]
+    call f_jm_getWidth_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L49
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L49:
+    lea rax, [rbp-112]
+    push rax
+    push qword [rbp-80]
+    push qword [rbp-88]
+    push qword [rbp-112]
+    push qword [rbp-24]
+    call f_jm_getHeight_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L50:
+    push qword [rbp-24]
+    push qword [rbp-104]
+    push qword [rbp-112]
+    push qword [rbp-24]
+    call f_jm_getZP_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_setPosition_3__hIII__xint_int_int ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L51:
+    jmp .L52
+.L46:
+    cmp qword [g_jexc], 0
+    je .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L53:
+.L52:
+    jmp .L54
+.L32:
+    cmp qword [g_jexc], 0
+    je .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L55:
+.L54:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-; jclass SimpleSteeringVisitor extends SteeringVisitor
-; jfield SimpleSteeringVisitor jouter
-; jouter SimpleSteeringVisitor CollidableUnitBehavior
-f_SimpleSteeringVisitor__clinit: ; jsig >I
+
+; jclass CollidableUnitBehavior_SimpleSteeringVisitor extends SteeringVisitor
+; jfield CollidableUnitBehavior_SimpleSteeringVisitor jouter
+; jfref CollidableUnitBehavior_SimpleSteeringVisitor jouter:CollidableUnitBehavior
+; jouter CollidableUnitBehavior_SimpleSteeringVisitor CollidableUnitBehavior
+section .data
+g_CollidableUnitBehavior_SimpleSteeringVisitor__sinit: dq 0
+section .text
+f_CollidableUnitBehavior_SimpleSteeringVisitor__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_SimpleSteeringVisitor__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_CollidableUnitBehavior_SimpleSteeringVisitor__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
-    mov qword [g_SimpleSteeringVisitor__sinit], 1
+    mov qword [g_CollidableUnitBehavior_SimpleSteeringVisitor__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_SteeringVisitor__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleSteeringVisitor__initFields: ; jsig I>I
+f_CollidableUnitBehavior_SimpleSteeringVisitor__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleSteeringVisitor__init_1: ; jsig II>I
+f_CollidableUnitBehavior_SimpleSteeringVisitor__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+24]
     push qword [rbp+16]
-    call f_SimpleSteeringVisitor__uset_jouter ; jsig II>I
+    call f_CollidableUnitBehavior_SimpleSteeringVisitor__uset_jouter ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
     call f_SteeringVisitor__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+24]
-    call f_SimpleSteeringVisitor__initFields ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp+24]
+    call f_CollidableUnitBehavior_SimpleSteeringVisitor__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-f_SimpleSteeringVisitor__new_1: ; jsig I>I
+f_CollidableUnitBehavior_SimpleSteeringVisitor__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    call f_SimpleSteeringVisitor__clinit ; jsig >I
-    push jcid_SimpleSteeringVisitor
-    push jsize_SimpleSteeringVisitor
-    call f_jnew ; jsig II>I
-    add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
-    push qword [rbp+16]
-    call f_SimpleSteeringVisitor__init_1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    call f_CollidableUnitBehavior_SimpleSteeringVisitor__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-8]
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push jcid_CollidableUnitBehavior_SimpleSteeringVisitor
+    push jsize_CollidableUnitBehavior_SimpleSteeringVisitor
+    call f_jnew ; jsig II>I
+    add rsp, 16
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    push qword [rbp+16]
+    call f_CollidableUnitBehavior_SimpleSteeringVisitor__init_1 ; jsig II>I
+    add rsp, 16
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1326,228 +1747,282 @@ f_SimpleSteeringVisitor__new_1: ; jsig I>I
     pop rbp
     ret
 ; jstr e246c779473efd5bce5b 5 118 105 115 105 116
-f_SimpleSteeringVisitor__m_visit_1__pO__xAny: ; jsig II>I
+f_CollidableUnitBehavior_SimpleSteeringVisitor__m_visit_1__pO__xAny: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 80
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-.L2:
-    mov rax, [rbp-8]
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
     mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-16]
+    call f_jcast_CollidableCompositeLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     setg al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
+    jz .L5
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp+24]
     call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_get_1__hI ; jsig II>I
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    push qword [rbp+24]
-    call f_SimpleSteeringVisitor__uget_jouter ; jsig I>I
-    add rsp, 8
     push rax
-    push qword [rbp-24]
-    push qword [rbp-32]
-    call f_jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer ; jsig III>I
-    add rsp, 24
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L1
-.L5:
-    mov rax, [rbp-40]
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jcast_CollidableCompositeLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
+    jmp .L3
+.L6:
+    push qword [rbp+24]
+    call f_CollidableUnitBehavior_SimpleSteeringVisitor__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    push qword [rbp-64]
+    call f_jm_steer_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer__of_org_dallbinary_dgame_dlayer_dunit_dCollidableUnitBehavior ; jsig III>I
+    add rsp, 24
+    mov [rbp-72], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    jmp .L3
+.L7:
+    cmp qword [rbp-72], 0
+    jz .L8
     push qword [rbp+24]
     call f_jm_getList_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L1
-.L7:
-    call f_NullUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L1
-.L8:
-    mov rax, [rbp-48]
-    jmp .ret
-.L6:
-    call f_BooleanFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_TRUE ; jsig I>I
-    add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L9
-    jmp .L1
+    jmp .L3
 .L9:
-    mov rax, [rbp-56]
-    jmp .ret
-.L3:
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L1
-.L10:
-    mov rax, [rbp-64]
-    jmp .ret
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L11:
-    test rax, rax
-    jz .L12
-    mov rax, [g_jexc]
-    mov [rbp-72], rax
-    mov qword [g_jexc], 0
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
     mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp-16]
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L3
+.L10:
+    push qword [rbp-8]
     push qword [rbp-80]
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    call f_BooleanFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_TRUE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L3
+.L11:
+    push qword [rbp-8]
+    push qword [rbp-80]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L12
+.L5:
+    cmp qword [g_jexc], 0
+    je .L13
+    jmp .L3
+.L13:
+.L12:
+    call f_NullUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L3
+.L14:
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L15
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-24]
+    push qword [rbp-56]
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_e246c779473efd5bce5b ; jsig >I
+    lea rax, [jlso_e246c779473efd5bce5b]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-72]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-40]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L17:
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
+    mov [rbp-64], rax
+    cmp qword [g_jexc], 0
+    je .L18
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
+.L18:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L15:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_CollidableUnitBehavior__sinit: dq 0
-g_SimpleSteeringVisitor__sinit: dq 0
-section .text
 

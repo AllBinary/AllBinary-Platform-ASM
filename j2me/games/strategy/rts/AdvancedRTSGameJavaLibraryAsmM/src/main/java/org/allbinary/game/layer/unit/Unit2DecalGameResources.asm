@@ -1,26 +1,30 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2006 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2006 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.layer.unit
+
 ; jclass Unit2DecalGameResources extends BasicGameResources
+section .data
+g_Unit2DecalGameResources__sinit: dq 0
+g_Unit2DecalGameResources__sv_instance: dq 0
+section .text
 f_Unit2DecalGameResources__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_Unit2DecalGameResources__clinit ; jsig >I
-    mov rax, [g_Unit2DecalGameResources__sv_instance]
+    push qword [g_Unit2DecalGameResources__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_Unit2DecalGameResources__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_Unit2DecalGameResources__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_Unit2DecalGameResources__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_Unit2DecalGameResources__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -43,24 +53,59 @@ f_Unit2DecalGameResources__sset_instance: ; jsig I>I
 f_Unit2DecalGameResources__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_Unit2DecalGameResources__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_Unit2DecalGameResources__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_Unit2DecalGameResources__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_BasicGameResources__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_Unit2DecalGameResources__sv_instance]
+    push rax
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
-    mov [g_Unit2DecalGameResources__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -70,7 +115,18 @@ f_Unit2DecalGameResources__clinit: ; jsig >I
 f_Unit2DecalGameResources__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -80,41 +136,66 @@ f_Unit2DecalGameResources__initFields: ; jsig I>I
 f_Unit2DecalGameResources__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_Unit2DecalGameResources__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_Unit2DecalGameResources__sget_instance ; jsig >I
     push rax
     call f_NullUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NULL_OBJECT ; jsig I>I
+    call f_jgetf_NULL_OBJECT__of_org_dallbinary_dlogic_dNullUtil ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
     call f_Unit2DecalGameResources__new_0 ; jsig >I
     push rax
     call f_Unit2DecalGameResources__sset_instance ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
+    jmp .L3
 .L1:
-.L0:
-    call f_Unit2DecalGameResources__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L4:
+.L3:
+    push qword [rbp-8]
+    call f_Unit2DecalGameResources__sget_instance ; jsig >I
+    push rax
+    call f_jcast_Unit2DecalGameResources ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -126,98 +207,144 @@ f_Unit2DecalGameResources__s_getInstance_0: ; jsig >I
 f_Unit2DecalGameResources__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_BasicGameResources__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_Unit2DecalGameResources__initFields ; jsig I>I
     add rsp, 8
-    call f_jlit_646c0bb0651da4e04035 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
-    call f_jlit_6797191c24ff7e0f8bdd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [rbp-16]
-    mov [rbp-24], rax
-    mov rax, [rbp-16]
-    mov [rbp-32], rax
-    mov rax, [rbp-16]
-    mov [rbp-40], rax
-    mov rax, [rbp-16]
-    mov [rbp-48], rax
-    push 5
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
-    push rax
-    mov rax, [rbp-16]
-    mov rcx, [rsp]
-    push rcx
-    push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-24]
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-32]
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-40]
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [rbp-48]
-    mov rcx, [rsp]
-    push rcx
-    push 4
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
-    mov [rbp-56], rax
-    push qword [rbp+16]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    lea rax, [jlso_646c0bb0651da4e04035]
+    shr rax, 3
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_6797191c24ff7e0f8bdd]
+    shr rax, 3
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov rax, [rbp-24]
+    mov [rbp-56], rax
     push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push 5
+    call f_jr_newArrayR ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    push 0
+    mov rax, [rbp-24]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 1
+    mov rax, [rbp-32]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 2
+    mov rax, [rbp-40]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 3
+    mov rax, [rbp-48]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    push qword [rbp-64]
+    push 4
+    mov rax, [rbp-56]
+    push rax
+    call f_jr_elementSet ; jsig III>I
+    add rsp, 24
+    mov rax, [rbp-64]
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+16]
+    push qword [rbp-16]
+    push qword [rbp-64]
     call f_BasicGameResources__m_init_2__hSA__xString_StringA ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -227,27 +354,35 @@ f_Unit2DecalGameResources__init_0: ; jsig I>I
 f_Unit2DecalGameResources__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_Unit2DecalGameResources__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_Unit2DecalGameResources
     push jsize_Unit2DecalGameResources
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_Unit2DecalGameResources__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -257,27 +392,38 @@ f_Unit2DecalGameResources__new_0: ; jsig >I
 f_Unit2DecalGameResources__m_append_2__pSS: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    push qword [rbp+32]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_BasicGameResources__m_append_2__hSS ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp+32]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_BasicGameResources__m_append_2__hSS__xString_String ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -287,38 +433,64 @@ f_Unit2DecalGameResources__m_append_2__pSS: ; jsig III>I
 f_Unit2DecalGameResources__m_getString_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_AndroidUtil__s_isAndroid_0 ; jsig >I
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
+    push qword [rbp-8]
     call f_GameGraphicsResourceUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_GraphicsFeatureFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS ; jsig I>I
+    call f_jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS__of_org_dallbinary_dgame_dconfiguration_dfeature_dGraphicsFeatureFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getStringForFeature_1__hU ; jsig II>I
+    call f_jm_getStringForFeature_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_fret ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
+    jmp .L2
+.L1:
+    cmp qword [g_jexc], 0
+    je .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L4
+.L3:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_BasicGameResources__m_getString_0 ; jsig I>I
     add rsp, 8
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L4:
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_Unit2DecalGameResources__sinit: dq 0
-g_Unit2DecalGameResources__sv_instance: dq 0
-section .text
 

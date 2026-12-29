@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.animation
+
 ; jclass VectorAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
 ; jfield VectorAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
+; jfref VectorAnimationInterfaceFactory currentPoints:int[][][] basicColor:BasicColor animationBehaviorFactory:AnimationBehaviorFactory
+section .data
+g_VectorAnimationInterfaceFactory__sinit: dq 0
+section .text
 f_VectorAnimationInterfaceFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_VectorAnimationInterfaceFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_VectorAnimationInterfaceFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_VectorAnimationInterfaceFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,25 +64,37 @@ f_VectorAnimationInterfaceFactory__clinit: ; jsig >I
 f_VectorAnimationInterfaceFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_BasicColorFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_WHITE ; jsig I>I
+    call f_jgetf_WHITE__of_org_dallbinary_dgraphics_dcolor_dBasicColorFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_VectorAnimationInterfaceFactory__uset_basicColor ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -70,52 +104,75 @@ f_VectorAnimationInterfaceFactory__initFields: ; jsig I>I
 f_VectorAnimationInterfaceFactory__init_3: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+32]
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+24]
+    mov rax, [rbp+32]
     mov [rbp-16], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
     push qword [rbp+40]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+40]
-    call f_VectorAnimationInterfaceFactory__initFields ; jsig I>I
-    add rsp, 8
-    push qword [rbp+40]
     push qword [rbp-8]
-    call f_VectorAnimationInterfaceFactory__uset_currentPoints ; jsig II>I
-    add rsp, 16
-    push qword [rbp+40]
-    push qword [rbp-16]
-    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+40]
+    call f_VectorAnimationInterfaceFactory__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+40]
+    push qword [rbp-16]
+    call f_VectorAnimationInterfaceFactory__uset_currentPoints ; jsig II>I
+    add rsp, 16
+    push qword [rbp+40]
     push qword [rbp-24]
+    call f_jm_setBasicColorP_1__hO__xBasicColor ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+40]
+    push qword [rbp-32]
     call f_VectorAnimationInterfaceFactory__uset_animationBehaviorFactory ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -125,30 +182,38 @@ f_VectorAnimationInterfaceFactory__init_3: ; jsig IIII>I
 f_VectorAnimationInterfaceFactory__new_3: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_VectorAnimationInterfaceFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_VectorAnimationInterfaceFactory
     push jsize_VectorAnimationInterfaceFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_VectorAnimationInterfaceFactory__init_3 ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -158,9 +223,17 @@ f_VectorAnimationInterfaceFactory__new_3: ; jsig III>I
 f_VectorAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_VectorAnimationInterfaceFactory__uget_currentPoints ; jsig I>I
     add rsp, 8
@@ -178,8 +251,9 @@ f_VectorAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
     push rax
     call f_VectorAnimation__new_3 ; jsig III>I
     add rsp, 24
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -189,14 +263,24 @@ f_VectorAnimationInterfaceFactory__m_getInstance_1__pI: ; jsig II>I
 f_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_VectorAnimationInterfaceFactory__uset_basicColor ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -206,11 +290,21 @@ f_VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO__xBasicColor: ; jsig I
 f_VectorAnimationInterfaceFactory__m_getBasicColorP_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_VectorAnimationInterfaceFactory__uget_basicColor ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -220,17 +314,24 @@ f_VectorAnimationInterfaceFactory__m_getBasicColorP_0: ; jsig I>I
 f_VectorAnimationInterfaceFactory__m_setInitialScale_1__pO__xScaleProperties: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_VectorAnimationInterfaceFactory__sinit: dq 0
-section .text
 

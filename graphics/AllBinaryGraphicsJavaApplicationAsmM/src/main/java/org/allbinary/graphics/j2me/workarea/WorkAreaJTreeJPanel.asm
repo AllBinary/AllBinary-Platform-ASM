@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.graphics.j2me.workarea
+
 ; jclass WorkAreaJTreeJPanel extends JPanel
 ; jfield WorkAreaJTreeJPanel logUtil commonStrings rootTreeNode workAreaJTree highlightedBasicArrayList copyJMenuItem deleteJMenuItem itemJPopupMenu itemJScrollPane1 rotateJMenuItem workAreaPropertiesJPanel
+; jfref WorkAreaJTreeJPanel logUtil:LogUtil commonStrings:CommonStrings rootTreeNode:DefaultMutableTreeNode workAreaJTree:JTree highlightedBasicArrayList:BasicArrayList copyJMenuItem:JMenuItem deleteJMenuItem:JMenuItem itemJPopupMenu:JPopupMenu itemJScrollPane1:JScrollPane rotateJMenuItem:JMenuItem workAreaPropertiesJPanel:JPanel
+section .data
+g_WorkAreaJTreeJPanel__sinit: dq 0
+section .text
 f_WorkAreaJTreeJPanel__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_WorkAreaJTreeJPanel__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_WorkAreaJTreeJPanel__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_WorkAreaJTreeJPanel__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_JPanel__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,37 +64,50 @@ f_WorkAreaJTreeJPanel__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_WorkAreaJTreeJPanel__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_WorkAreaJTreeJPanel__uset_commonStrings ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -82,100 +117,127 @@ f_WorkAreaJTreeJPanel__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_JPanel__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+24]
-    call f_WorkAreaJTreeJPanel__initFields ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
-    call f_jm_initComponents_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+24]
+    call f_WorkAreaJTreeJPanel__initFields ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    call f_jm_initComponents_0__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_DefaultMutableTreeNode__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_WorkAreaJTreeJPanel__uset_rootTreeNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_removeAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L5:
     push qword [rbp+24]
     call f_jm_updateTree_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L6:
     push qword [rbp+24]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
     call f_WorkAreaJTreeJPanel__uset_highlightedBasicArrayList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-    mov rax, 0
+.L7:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -185,28 +247,36 @@ f_WorkAreaJTreeJPanel__init_1: ; jsig II>I
 f_WorkAreaJTreeJPanel__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_WorkAreaJTreeJPanel__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel
     push jsize_WorkAreaJTreeJPanel
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -216,27 +286,38 @@ f_WorkAreaJTreeJPanel__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_rootTreeNode ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_add_1__hO__xMutableTreeNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -246,6 +327,14 @@ f_WorkAreaJTreeJPanel__m_add_1__pO__xMutableTreeNode: ; jsig II>I
 f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_rootTreeNode ; jsig I>I
@@ -256,16 +345,17 @@ f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
     push rax
     call f_WorkAreaJTreeJPanel__uset_workAreaJTree ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
@@ -276,32 +366,34 @@ f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
     push rax
     call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_removeAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ; jsig I>I
     add rsp, 8
@@ -312,17 +404,21 @@ f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 0
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -332,52 +428,51 @@ f_WorkAreaJTreeJPanel__m_updateTree_0: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
-    mov [rbp-24], rax
-    mov rax, 1
-    mov [rbp-32], rax
-.L3:
-    mov rax, [rbp-32]
-    xor eax, 1
-    test rax, rax
-    jz .L4
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
-.L4:
-    mov qword [rbp-32], 0
-    mov rax, [rbp-24]
-    push rax
     push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    cmp qword [rbp-16], 0
+    je .L2
+    xor eax, eax
+    mov [rbp-32], rax
+    mov rax, 1
+    mov [rbp-40], rax
+.L3:
+    cmp qword [rbp-40], 0
+    jnz .L5
+    mov rax, [rbp-32]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+.L5:
+    mov qword [rbp-40], 0
+    push qword [rbp-8]
+    mov rax, [rbp-32]
+    push rax
+    push qword [rbp-16]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -385,18 +480,17 @@ f_WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA: ; jsig II>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    jmp .L2
-.L5:
-    push qword [rbp-16]
-    push qword [rbp+24]
-    push qword [rbp-8]
+    jnz .L6
+    jmp .L4
+.L6:
     push qword [rbp-24]
+    push qword [rbp+24]
+    push qword [rbp-16]
+    push qword [rbp-32]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
@@ -405,31 +499,32 @@ f_WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA: ; jsig II>I
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L2
-.L6:
-    jmp .L3
-.L2:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-.L1:
-    mov rax, [rbp-16]
+    jmp .L3
+.L4:
+    cmp qword [g_jexc], 0
+    je .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L8:
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -439,73 +534,83 @@ f_WorkAreaJTreeJPanel__m_getNode_1__pA__xTreePathA: ; jsig II>I
 f_WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    push qword [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    cmp qword [rbp-16], 0
+    je .L1
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-16]
     call f_jm_getPath_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    push qword [rbp-16]
-    push qword [rbp-16]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    cmp qword [rbp-32], 0
+    je .L3
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-32]
+    push qword [rbp-32]
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_DefaultMutableTreeNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
-    mov rax, [rbp-24]
-    jmp .ret
-.L2:
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -517,34 +622,40 @@ f_WorkAreaJTreeJPanel__m_getNode_1__pO__xTreePath: ; jsig II>I
 f_WorkAreaJTreeJPanel__m_deselectAll_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_highlightedBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_2257b428471ae8efeffb ; jsig >I
+    lea rax, [jlso_2257b428471ae8efeffb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
@@ -552,74 +663,77 @@ f_WorkAreaJTreeJPanel__m_deselectAll_0: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp+16]
-    call f_jlit_de242840509fb6453f50 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_de242840509fb6453f50]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    mov rax, 0
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
-.L3:
-    mov rax, [rbp-24]
-    xor eax, 1
-    test rax, rax
-    jz .L4
-    mov rax, [rbp-16]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-.L4:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
-    mov rcx, [rbp-8]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    jmp .L2
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    xor eax, eax
+    mov [rbp-32], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    mov rax, 1
+    mov [rbp-48], rax
+.L3:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-48], 0
+    jnz .L5
+    mov rax, [rbp-32]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
 .L5:
+    mov qword [rbp-48], 0
+    mov rax, [rbp-32]
+    cmp rax, [rbp-16]
+    jl .L6
+    jmp .L4
+.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_highlightedBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
+    push qword [rbp-32]
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_DefaultMutableTreeNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L2
-.L6:
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
     call f_MyGraphicItemEventService__sget_DESELECT ; jsig >I
     push rax
-    push qword [rbp-32]
+    push qword [rbp-64]
     call f_MyGraphicItemEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -628,44 +742,46 @@ f_WorkAreaJTreeJPanel__m_deselectAll_0: ; jsig I>I
     push rax
     call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L2
-.L7:
-    jmp .L3
-.L2:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+.L4:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_highlightedBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -675,29 +791,37 @@ f_WorkAreaJTreeJPanel__m_deselectAll_0: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_highlightedBasicArrayList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_add_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     call f_MyGraphicItemEventService__sget_SELECT ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MyGraphicItemEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -706,17 +830,21 @@ f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsi
     push rax
     call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -726,12 +854,19 @@ f_WorkAreaJTreeJPanel__m_selectGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsi
 f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     call f_MyGraphicItemEventService__sget_DELETE ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MyGraphicItemEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -740,17 +875,21 @@ f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsi
     push rax
     call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -760,12 +899,19 @@ f_WorkAreaJTreeJPanel__m_removeGraphicItem_1__pO__xDefaultMutableTreeNode: ; jsi
 f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     call f_MyCanvasEventService__sget_DELETE ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MyCanvasEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -774,17 +920,21 @@ f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode: ; jsig II>
     push rax
     call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -794,35 +944,39 @@ f_WorkAreaJTreeJPanel__m_removeCanvas_1__pO__xDefaultMutableTreeNode: ; jsig II>
 f_WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
-    add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
+    add rsp, 16
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-16]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    cmp qword [rbp-24], 0
+    je .L2
+    push qword [rbp-8]
+    push qword [rbp-24]
     call f_jm_getUserObject_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -830,74 +984,97 @@ f_WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath: ; jsig II>I
     add rsp, 8
     push rax
     push jcid_CanvasTreeLabel
-    call f_jisa ; jsig II>B
+    call f_jisa ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    push qword [rbp+24]
-    push qword [rbp-16]
-    call f_jm_removeCanvas_1__hO__xDefaultMutableTreeNode ; jsig II>I
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    jmp .L4
-.L2:
     push qword [rbp+24]
-    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_jm_removeCanvas_1__hO__xDefaultMutableTreeNode ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    jmp .L5
+.L3:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L7
+.L6:
+    push qword [rbp+24]
+    push qword [rbp-24]
     call f_jm_removeGraphicItem_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L8:
+.L7:
 .L5:
-.L4:
-.L1:
-    push qword [rbp-16]
+.L2:
+    push qword [rbp-24]
     call f_jm_getParent_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_DefaultMutableTreeNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L9:
+    push qword [rbp-32]
     push qword [rbp-24]
-    push qword [rbp-16]
     call f_jm_remove_1__hO__xDefaultMutableTreeNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L10:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -907,78 +1084,96 @@ f_WorkAreaJTreeJPanel__m_remove_1__pO__xTreePath: ; jsig II>I
 f_WorkAreaJTreeJPanel__m_copy_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSelectionPath_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_copy_1__hO__xTreePath ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jm_updateTree_0 ; jsig I>I
+    push qword [rbp-16]
+    call f_jm_copy_1__hO__xTreePath__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jm_expand_0 ; jsig I>I
+    call f_jm_updateTree_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jm_repaint_0 ; jsig I>I
+    call f_jm_expand_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, 0
+    push qword [rbp+16]
+    call f_jm_repaint_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -988,35 +1183,39 @@ f_WorkAreaJTreeJPanel__m_copy_0: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
-    add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
+    add rsp, 16
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-16]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    cmp qword [rbp-24], 0
+    je .L2
+    push qword [rbp-8]
+    push qword [rbp-24]
     call f_jm_getUserObject_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1024,16 +1223,16 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath: ; jsig II>I
     add rsp, 8
     push rax
     push jcid_CanvasTreeLabel
-    call f_jisa ; jsig II>B
+    call f_jisa ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
+    jz .L3
     call f_MyCanvasEventService__sget_DUPLICATE ; jsig >I
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_MyCanvasEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -1042,21 +1241,31 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath: ; jsig II>I
     push rax
     call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L4:
+    jmp .L5
 .L3:
-    jmp .L4
-.L2:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L7
+.L6:
     call f_MyGraphicItemEventService__sget_DUPLICATE ; jsig >I
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_MyGraphicItemEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -1065,19 +1274,24 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath: ; jsig II>I
     push rax
     call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L8:
+.L7:
 .L5:
-.L4:
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1087,37 +1301,41 @@ f_WorkAreaJTreeJPanel__m_copy_1__pO__xTreePath: ; jsig II>I
 f_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    push qword [rbp+32]
-    push qword [rbp-8]
-    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
-    add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-24]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp+32]
+    push qword [rbp-16]
+    call f_jm_getNode_1__hO__xTreePath ; jsig II>I
+    add rsp, 16
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-24]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    cmp qword [rbp-32], 0
+    je .L2
+    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jm_getUserObject_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1125,17 +1343,17 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double: ; jsig III>I
     add rsp, 8
     push rax
     push jcid_CanvasTreeLabel
-    call f_jisa ; jsig II>B
+    call f_jisa ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
+    jz .L3
     call f_MyCanvasEventService__sget_ROTATE ; jsig >I
     push rax
-    push qword [rbp-16]
     push qword [rbp-24]
+    push qword [rbp-32]
     call f_MyCanvasEventSource__new_3 ; jsig III>I
     add rsp, 24
     push rax
@@ -1144,22 +1362,32 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double: ; jsig III>I
     push rax
     call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L4:
+    jmp .L5
 .L3:
-    jmp .L4
-.L2:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L7
+.L6:
     call f_MyGraphicItemEventService__sget_ROTATE ; jsig >I
     push rax
-    push qword [rbp-16]
     push qword [rbp-24]
+    push qword [rbp-32]
     call f_MyGraphicItemEventSource__new_3 ; jsig III>I
     add rsp, 24
     push rax
@@ -1168,19 +1396,24 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double: ; jsig III>I
     push rax
     call f_MyGraphicItemEventService__s_fire_1__hO__xMyGraphicItemEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L8:
+.L7:
 .L5:
-.L4:
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1190,11 +1423,21 @@ f_WorkAreaJTreeJPanel__m_rotate_2__pOD__xTreePath_double: ; jsig III>I
 f_WorkAreaJTreeJPanel__m_getRootTreeNode_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_rootTreeNode ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1204,6 +1447,14 @@ f_WorkAreaJTreeJPanel__m_getRootTreeNode_0: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_expand_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
@@ -1211,16 +1462,17 @@ f_WorkAreaJTreeJPanel__m_expand_0: ; jsig I>I
     push 0
     call f_jm_expandRow_1__hI ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
@@ -1228,17 +1480,21 @@ f_WorkAreaJTreeJPanel__m_expand_0: ; jsig I>I
     push 1
     call f_jm_expandRow_1__hI ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1248,27 +1504,38 @@ f_WorkAreaJTreeJPanel__m_expand_0: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_expandPath_1__hO__xTreePath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1281,96 +1548,110 @@ f_WorkAreaJTreeJPanel__m_expand_1__pO__xTreePath: ; jsig II>I
 f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_JPopupMenu__new_0 ; jsig >I
     push rax
     call f_WorkAreaJTreeJPanel__uset_itemJPopupMenu ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_JMenuItem__new_0 ; jsig >I
-    push rax
-    call f_WorkAreaJTreeJPanel__uset_deleteJMenuItem ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
     call f_JMenuItem__new_0 ; jsig >I
     push rax
-    call f_WorkAreaJTreeJPanel__uset_copyJMenuItem ; jsig II>I
+    call f_WorkAreaJTreeJPanel__uset_deleteJMenuItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
     call f_JMenuItem__new_0 ; jsig >I
     push rax
-    call f_WorkAreaJTreeJPanel__uset_rotateJMenuItem ; jsig II>I
+    call f_WorkAreaJTreeJPanel__uset_copyJMenuItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
+    push qword [rbp+16]
+    call f_JMenuItem__new_0 ; jsig >I
+    push rax
+    call f_WorkAreaJTreeJPanel__uset_rotateJMenuItem ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
     push qword [rbp+16]
     call f_JScrollPane__new_0 ; jsig >I
     push rax
     call f_WorkAreaJTreeJPanel__uset_itemJScrollPane1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+16]
     call f_JPanel__new_0 ; jsig >I
     push rax
     call f_WorkAreaJTreeJPanel__uset_workAreaPropertiesJPanel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
     add rsp, 8
@@ -1381,37 +1662,37 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addPopupMenuListener_1__hO__xPopupMenuListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_deleteJMenuItem ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c4e50c49ffe8a0dad2db ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c4e50c49ffe8a0dad2db]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_deleteJMenuItem ; jsig I>I
     add rsp, 8
@@ -1422,16 +1703,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
     add rsp, 8
@@ -1442,37 +1724,37 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_copyJMenuItem ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_7884f1e38461ef5171d5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7884f1e38461ef5171d5]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L11:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_copyJMenuItem ; jsig I>I
     add rsp, 8
@@ -1483,16 +1765,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
+.L12:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
     add rsp, 8
@@ -1503,37 +1786,37 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    mov rax, 0
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
+.L13:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_rotateJMenuItem ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_880b74fc215613d04075 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_880b74fc215613d04075]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
+.L14:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_rotateJMenuItem ; jsig I>I
     add rsp, 8
@@ -1544,16 +1827,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L15:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
     add rsp, 8
@@ -1564,16 +1848,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
+.L16:
     push qword [rbp+16]
     push 1
     push 1
@@ -1582,16 +1867,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_WorkAreaJTreeJPanel__u_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
+.L17:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ; jsig I>I
     add rsp, 8
@@ -1602,16 +1888,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addMouseListener_1__hO__xMouseAdapter ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L17:
+.L18:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_workAreaPropertiesJPanel ; jsig I>I
     add rsp, 8
@@ -1623,16 +1910,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_setLayout_1__hO__xGridLayout ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
+.L19:
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_itemJScrollPane1 ; jsig I>I
     add rsp, 8
@@ -1643,16 +1931,17 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_setViewportView_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L19:
+.L20:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel__uget_itemJScrollPane1 ; jsig I>I
@@ -1660,17 +1949,21 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_WorkAreaJTreeJPanel__u_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L20:
-    mov rax, 0
+.L21:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1681,95 +1974,107 @@ f_WorkAreaJTreeJPanel__m_initComponents_0: ; jsig I>I
 f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSelectionPath_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp+24]
-    push qword [rbp-16]
-    push 45
-    call f_jm_rotate_2__hOI__xTreePath_int ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
+    push qword [rbp+24]
+    push qword [rbp-40]
+    mov rax, 45
+    cvtsi2sd xmm0, rax
+    movq rax, xmm0
+    push rax
+    call f_jm_rotate_2__hOD__xTreePath_double ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L2
+.L4:
     push qword [rbp+24]
     call f_jm_updateTree_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
+    jz .L5
+    jmp .L2
+.L5:
     push qword [rbp+24]
     call f_jm_expand_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
+    jz .L6
+    jmp .L2
+.L6:
     push qword [rbp+24]
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L2
 .L7:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L8
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1778,40 +2083,43 @@ f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig 
     call f_WorkAreaJTreeJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_d21f32edd7cc2b72a9ed ; jsig >I
+    lea rax, [jlso_d21f32edd7cc2b72a9ed]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L8:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1822,64 +2130,78 @@ f_WorkAreaJTreeJPanel__m_rotateJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig 
 f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
-    mov rax, [rbp+16]
+    sub rsp, 96
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSelectionPaths_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    push qword [rbp+24]
-    push qword [rbp-16]
-    call f_jm_getNode_1__hA__xTreePathA ; jsig II>I
-    add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    jmp .L0
+    jmp .L2
 .L3:
-    push qword [rbp-24]
-    call f_jm_size_0 ; jsig I>I
+    push qword [rbp+24]
+    push qword [rbp-40]
+    call f_jm_getNode_1__hA__xTreePathA ; jsig II>I
+    add rsp, 16
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
+    jmp .L2
+.L4:
     push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jm_size_0 ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    setg al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getModifiers_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jgetf_BUTTON3_MASK ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     and rax, rcx
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jgetf_BUTTON3_MASK ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -1887,32 +2209,35 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    mov [rbp-32], rax
+    jz .L6
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
+    xor eax, eax
+    mov [rbp-64], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
     mov rax, 1
-    mov [rbp-40], rax
+    mov [rbp-80], rax
 .L7:
-    mov rax, [rbp-40]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-32]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-.L8:
-    mov qword [rbp-40], 0
-    mov rax, [rbp-32]
+    cmp qword [rbp-80], 0
+    jnz .L9
+    mov rax, [rbp-64]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-64], rax
+.L9:
+    mov qword [rbp-80], 0
+    push qword [rbp-8]
+    mov rax, [rbp-64]
     push rax
-    push qword [rbp-16]
+    push qword [rbp-40]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -1920,29 +2245,35 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     cmp rax, rcx
     setl al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
-.L9:
-    push qword [rbp-24]
-    push qword [rbp-32]
-    call f_jm_get_1__hI ; jsig II>I
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L10
-    jmp .L6
+    jnz .L10
+    jmp .L8
 .L10:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
     push qword [rbp-48]
+    push qword [rbp-64]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_DefaultMutableTreeNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    jmp .L2
+.L11:
+    push qword [rbp-8]
+    push qword [rbp-96]
     call f_jm_getUserObject_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1950,88 +2281,98 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     add rsp, 8
     push rax
     push jcid_CanvasTreeLabel
-    call f_jisa ; jsig II>B
+    call f_jisa ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp+24]
-    call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_jm_getX_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_jm_getY_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_show_3__hOII ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L12
-    jmp .L6
-.L12:
-    jmp .L13
-.L11:
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getX_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getY_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_show_3__hOII ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    jmp .L6
-.L14:
-.L13:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    jmp .L0
-.L15:
-.L5:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    jmp .L2
+.L13:
+    jmp .L14
+.L12:
+    cmp qword [g_jexc], 0
+    je .L15
+    jmp .L2
+    jmp .L16
+.L15:
+    push qword [rbp+24]
+    call f_WorkAreaJTreeJPanel__uget_itemJPopupMenu ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_jm_getX_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-16]
+    call f_jm_getY_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_show_3__hOII ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L17
+    jmp .L2
+.L17:
+.L16:
+.L14:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L7
+.L8:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L18
+    jmp .L2
+.L18:
+    jmp .L19
+.L6:
+    cmp qword [g_jexc], 0
+    je .L20
+    jmp .L2
+.L20:
+.L19:
+    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_getModifiers_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jgetf_BUTTON1_MASK ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     and rax, rcx
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jgetf_BUTTON1_MASK ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -2039,44 +2380,45 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
+    jz .L21
     push qword [rbp+24]
     call f_jm_deselectAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
-    mov rax, 0
-    mov [rbp-32], rax
-    mov rax, 1
-    mov [rbp-56], rax
-.L19:
-    mov rax, [rbp-56]
-    xor eax, 1
-    test rax, rax
-    jz .L20
-    mov rax, [rbp-32]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-.L20:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-32]
+    test rax, rax
+    jz .L22
+    jmp .L2
+.L22:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
+    xor eax, eax
+    mov [rbp-64], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    mov rax, 1
+    mov [rbp-80], rax
+.L23:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-80], 0
+    jnz .L25
+    mov rax, [rbp-64]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-64], rax
+.L25:
+    mov qword [rbp-80], 0
+    push qword [rbp-8]
+    mov rax, [rbp-64]
     push rax
-    push qword [rbp-16]
+    push qword [rbp-40]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -2084,29 +2426,35 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     cmp rax, rcx
     setl al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L21
-    jmp .L18
-.L21:
-    push qword [rbp-24]
-    push qword [rbp-32]
-    call f_jm_get_1__hI ; jsig II>I
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L22
-    jmp .L18
-.L22:
+    jnz .L26
+    jmp .L24
+.L26:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
     push qword [rbp-48]
+    push qword [rbp-64]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_DefaultMutableTreeNode ; jsig I>I
+    add rsp, 8
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L27
+    jmp .L2
+.L27:
+    push qword [rbp-8]
+    push qword [rbp-96]
     call f_jm_getUserObject_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2114,16 +2462,16 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     add rsp, 8
     push rax
     push jcid_CanvasTreeLabel
-    call f_jisa ; jsig II>B
+    call f_jisa ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
+    jz .L28
     call f_MyCanvasEventService__sget_SELECT ; jsig >I
     push rax
-    push qword [rbp-48]
+    push qword [rbp-96]
     call f_MyCanvasEventSource__new_2 ; jsig II>I
     add rsp, 16
     push rax
@@ -2132,63 +2480,83 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     push rax
     call f_MyCanvasEventService__s_fire_1__hO__xMyCanvasEvent ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    jmp .L18
-.L24:
-    jmp .L25
-.L23:
-    push qword [rbp+24]
-    push qword [rbp-48]
-    call f_jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    jmp .L18
-.L26:
-.L25:
-    jmp .L19
-.L18:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    jmp .L0
-.L27:
-.L16:
-.L4:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L28:
     test rax, rax
     jz .L29
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
+    jmp .L2
+.L29:
+    jmp .L30
+.L28:
+    cmp qword [g_jexc], 0
+    je .L31
+    jmp .L2
+    jmp .L32
+.L31:
+    push qword [rbp+24]
+    push qword [rbp-96]
+    call f_jm_selectGraphicItem_1__hO__xDefaultMutableTreeNode ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L33
+    jmp .L2
+.L33:
+.L32:
+.L30:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L23
+.L24:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L34
+    jmp .L2
+.L34:
+    jmp .L35
+.L21:
+    cmp qword [g_jexc], 0
+    je .L36
+    jmp .L2
+.L36:
+.L35:
+    jmp .L37
+.L5:
+    cmp qword [g_jexc], 0
+    je .L38
+    jmp .L2
+.L38:
+.L37:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L39
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L39
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2197,40 +2565,43 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
     call f_WorkAreaJTreeJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_f6371a9fad3929fddce1 ; jsig >I
+    lea rax, [jlso_f6371a9fad3929fddce1]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L30
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L30:
-.L29:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L31
-    mov rax, 0
+.L40:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L39:
+    cmp qword [g_jexc], 0
+    je .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L31:
-    mov rax, 0
+.L41:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2240,10 +2611,20 @@ f_WorkAreaJTreeJPanel__m_workAreaJTreeMousePressed_1__pO__xMouseEvent: ; jsig II
 f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2253,10 +2634,20 @@ f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeInvisible_1__pO__xPopu
 f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2267,41 +2658,50 @@ f_WorkAreaJTreeJPanel__m_itemJPopupMenuPopupMenuWillBecomeVisible_1__pO__xPopupM
 f_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+16]
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
     push qword [rbp+24]
-    call f_jm_copy_0 ; jsig I>I
+    call f_jm_copy_0__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L2
 .L3:
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L4
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2310,40 +2710,43 @@ f_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II
     call f_WorkAreaJTreeJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_65043e2f20db1a557f5e ; jsig >I
+    lea rax, [jlso_65043e2f20db1a557f5e]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2354,47 +2757,62 @@ f_WorkAreaJTreeJPanel__m_copyJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II
 f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 48
-    mov rax, [rbp+16]
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_workAreaJTree ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSelectionPaths_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    mov rax, 0
-    mov [rbp-24], rax
-    mov rax, 1
-    mov [rbp-32], rax
-.L4:
-    mov rax, [rbp-32]
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-.L5:
-    mov qword [rbp-32], 0
-    mov rax, [rbp-24]
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    xor eax, eax
+    mov [rbp-56], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    mov rax, 1
+    mov [rbp-72], rax
+.L4:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-72], 0
+    jnz .L6
+    mov rax, [rbp-56]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-56], rax
+.L6:
+    mov qword [rbp-72], 0
+    push qword [rbp-8]
+    mov rax, [rbp-56]
     push rax
-    push qword [rbp-16]
+    push qword [rbp-40]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -2402,107 +2820,107 @@ f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig 
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    jmp .L3
-.L6:
-    push qword [rbp-16]
-    push qword [rbp-24]
+    jnz .L7
+    jmp .L5
+.L7:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-40]
+    push qword [rbp-56]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L3
-.L7:
-    push qword [rbp+24]
-    push qword [rbp-40]
-    call f_jm_remove_1__hO__xTreePath ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    jmp .L3
+    jmp .L2
 .L8:
+    push qword [rbp+24]
+    push qword [rbp-88]
+    call f_jm_remove_1__hO__xTreePath ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    jmp .L2
+.L9:
     push qword [rbp+24]
     call f_jm_updateTree_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    jmp .L3
-.L9:
+    jz .L10
+    jmp .L2
+.L10:
     push qword [rbp+24]
     call f_jm_expand_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L3
-.L10:
+    jz .L11
+    jmp .L2
+.L11:
     push qword [rbp+24]
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L3
-.L11:
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    jmp .L0
+    jmp .L2
 .L12:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-80]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
+    jmp .L4
+.L5:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L13
+    jmp .L2
 .L13:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L14
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, [g_jexc]
-    mov [rbp-48], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_WorkAreaJTreeJPanel__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2511,40 +2929,43 @@ f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig 
     call f_WorkAreaJTreeJPanel__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_5bc92084566b86f7cdd0 ; jsig >I
+    lea rax, [jlso_5bc92084566b86f7cdd0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-48]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L15:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L14:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L16:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2554,23 +2975,35 @@ f_WorkAreaJTreeJPanel__m_deleteJMenuItemMousePressed_1__pO__xMouseEvent: ; jsig 
 f_WorkAreaJTreeJPanel__m_workAreaPropertiesJPanelMousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass WorkAreaJTreeJPanel_1 extends MouseAdapter
 ; jfield WorkAreaJTreeJPanel_1 jouter
+; jfref WorkAreaJTreeJPanel_1 jouter:WorkAreaJTreeJPanel
 ; jouter WorkAreaJTreeJPanel_1 WorkAreaJTreeJPanel
 f_WorkAreaJTreeJPanel_1__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2580,7 +3013,18 @@ f_WorkAreaJTreeJPanel_1__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel_1__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2590,43 +3034,50 @@ f_WorkAreaJTreeJPanel_1__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel_1__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_MouseAdapter__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel_1
     push jsize_WorkAreaJTreeJPanel_1
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel_1__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MouseAdapter__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_1__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_1__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2636,37 +3087,50 @@ f_WorkAreaJTreeJPanel_1__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel_1__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_1__u_workAreaJTreeMousePressed_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass WorkAreaJTreeJPanel_2 extends PopupMenuListener
 ; jfield WorkAreaJTreeJPanel_2 jouter
+; jfref WorkAreaJTreeJPanel_2 jouter:WorkAreaJTreeJPanel
 ; jouter WorkAreaJTreeJPanel_2 WorkAreaJTreeJPanel
 f_WorkAreaJTreeJPanel_2__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2676,7 +3140,18 @@ f_WorkAreaJTreeJPanel_2__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel_2__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2686,43 +3161,50 @@ f_WorkAreaJTreeJPanel_2__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel_2__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_PopupMenuListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel_2
     push jsize_WorkAreaJTreeJPanel_2
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel_2__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_PopupMenuListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_2__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_2__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2732,10 +3214,20 @@ f_WorkAreaJTreeJPanel_2__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, 0
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2745,24 +3237,35 @@ f_WorkAreaJTreeJPanel_2__m_popupMenuCanceled_1__pO__xPopupMenuEvent: ; jsig II>I
 f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeInvisible_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2772,37 +3275,50 @@ f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeInvisible_1__pO__xPopupMenuEvent: 
 f_WorkAreaJTreeJPanel_2__m_popupMenuWillBecomeVisible_1__pO__xPopupMenuEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_2__u_itemJPopupMenuPopupMenuWillBecomeVisible_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass WorkAreaJTreeJPanel_3 extends MouseAdapter
 ; jfield WorkAreaJTreeJPanel_3 jouter
+; jfref WorkAreaJTreeJPanel_3 jouter:WorkAreaJTreeJPanel
 ; jouter WorkAreaJTreeJPanel_3 WorkAreaJTreeJPanel
 f_WorkAreaJTreeJPanel_3__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2812,7 +3328,18 @@ f_WorkAreaJTreeJPanel_3__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel_3__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2822,43 +3349,50 @@ f_WorkAreaJTreeJPanel_3__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel_3__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_MouseAdapter__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel_3
     push jsize_WorkAreaJTreeJPanel_3
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel_3__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MouseAdapter__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_3__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_3__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2868,37 +3402,50 @@ f_WorkAreaJTreeJPanel_3__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel_3__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_3__u_deleteJMenuItemMousePressed_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass WorkAreaJTreeJPanel_4 extends MouseAdapter
 ; jfield WorkAreaJTreeJPanel_4 jouter
+; jfref WorkAreaJTreeJPanel_4 jouter:WorkAreaJTreeJPanel
 ; jouter WorkAreaJTreeJPanel_4 WorkAreaJTreeJPanel
 f_WorkAreaJTreeJPanel_4__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2908,7 +3455,18 @@ f_WorkAreaJTreeJPanel_4__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel_4__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2918,43 +3476,50 @@ f_WorkAreaJTreeJPanel_4__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel_4__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_MouseAdapter__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel_4
     push jsize_WorkAreaJTreeJPanel_4
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel_4__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MouseAdapter__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_4__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_4__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2964,37 +3529,50 @@ f_WorkAreaJTreeJPanel_4__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel_4__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_4__u_copyJMenuItemMousePressed_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass WorkAreaJTreeJPanel_5 extends MouseAdapter
 ; jfield WorkAreaJTreeJPanel_5 jouter
+; jfref WorkAreaJTreeJPanel_5 jouter:WorkAreaJTreeJPanel
 ; jouter WorkAreaJTreeJPanel_5 WorkAreaJTreeJPanel
 f_WorkAreaJTreeJPanel_5__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3004,7 +3582,18 @@ f_WorkAreaJTreeJPanel_5__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel_5__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3014,43 +3603,50 @@ f_WorkAreaJTreeJPanel_5__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel_5__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_MouseAdapter__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel_5
     push jsize_WorkAreaJTreeJPanel_5
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel_5__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MouseAdapter__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_5__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_5__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3060,37 +3656,50 @@ f_WorkAreaJTreeJPanel_5__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel_5__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_5__u_rotateJMenuItemMousePressed_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass WorkAreaJTreeJPanel_6 extends MouseAdapter
 ; jfield WorkAreaJTreeJPanel_6 jouter
+; jfref WorkAreaJTreeJPanel_6 jouter:WorkAreaJTreeJPanel
 ; jouter WorkAreaJTreeJPanel_6 WorkAreaJTreeJPanel
 f_WorkAreaJTreeJPanel_6__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3100,7 +3709,18 @@ f_WorkAreaJTreeJPanel_6__clinit: ; jsig >I
 f_WorkAreaJTreeJPanel_6__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3110,43 +3730,50 @@ f_WorkAreaJTreeJPanel_6__initFields: ; jsig I>I
 f_WorkAreaJTreeJPanel_6__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_MouseAdapter__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_WorkAreaJTreeJPanel_6
     push jsize_WorkAreaJTreeJPanel_6
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_WorkAreaJTreeJPanel_6__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_MouseAdapter__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_6__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_6__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3156,31 +3783,39 @@ f_WorkAreaJTreeJPanel_6__new_1: ; jsig I>I
 f_WorkAreaJTreeJPanel_6__m_mousePressed_1__pO__xMouseEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hU__xMouseEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_WorkAreaJTreeJPanel_6__u_workAreaPropertiesJPanelMousePressed_1__hO__xMouseEvent__of_org_dallbinary_dgraphics_dj2me_dworkarea_dWorkAreaJTreeJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_WorkAreaJTreeJPanel__sinit: dq 0
-section .text
 

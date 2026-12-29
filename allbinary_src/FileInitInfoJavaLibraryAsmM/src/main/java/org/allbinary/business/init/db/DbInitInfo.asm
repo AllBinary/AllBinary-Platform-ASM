@@ -1,38 +1,61 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2011 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.business.init.db
+
 ; jclass DbInitInfo extends DbConnectionInfo
 ; jfield DbInitInfo commonStrings directory httpData GET_URL PACKAGE initFileName hasRead
+; jprim DbInitInfo hasRead
+; jfref DbInitInfo commonStrings:CommonStrings directory:Directory httpData:HttpData GET_URL:String PACKAGE:String initFileName:String
+section .data
+g_DbInitInfo__sinit: dq 0
+section .text
 f_DbInitInfo__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_DbInitInfo__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_DbInitInfo__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_DbInitInfo__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_DbConnectionInfo__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -43,102 +66,117 @@ f_DbInitInfo__clinit: ; jsig >I
 f_DbInitInfo__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_DbInitInfo__uset_commonStrings ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_Directory__s_getInstance_0 ; jsig >I
     push rax
     call f_DbInitInfo__uset_directory ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_HttpData__s_getInstance_0 ; jsig >I
     push rax
     call f_DbInitInfo__uset_httpData ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+16]
-    call f_jlit_394837f868976292a592 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_DbInitInfo__uset_GET_URL ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
+    lea rax, [jlso_394837f868976292a592]
+    shr rax, 3
+    push rax
+    call f_DbInitInfo__uset_GET_URL ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp+16]
     call f_FREEBLISKET_PATH_GLOBALS__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_DBINITPATH ; jsig I>I
+    call f_jgetf_DBINITPATH__of_org_dallbinary_dglobals_dFREEBLISKET_uPATH_uGLOBALS ; jsig I>I
     add rsp, 8
     push rax
     call f_DbInitInfo__uset_PACKAGE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+16]
     push 0
     call f_DbInitInfo__uset_hasRead ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-    mov rax, 0
+.L6:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -148,68 +186,88 @@ f_DbInitInfo__initFields: ; jsig I>I
 f_DbInitInfo__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_DbConnectionInfo__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_DbInitInfo__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+32]
     push qword [rbp-8]
-    call f_DbInitInfo__uset_initFileName ; jsig II>I
-    add rsp, 16
-    mov rax, [rbp-16]
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    push qword [rbp+32]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    jmp .L3
-.L1:
     push qword [rbp+32]
-    push 1
-    call f_jm_setHasRead_1__hZ ; jsig II>I
+    push qword [rbp-16]
+    call f_DbInitInfo__uset_initFileName ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    cmp qword [rbp-24], 0
+    jz .L3
+    push qword [rbp+32]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
+    jmp .L5
 .L3:
-    mov rax, 0
+    push qword [rbp+32]
+    push 1
+    call f_jm_setHasRead_1__hZ__xboolean ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -219,29 +277,37 @@ f_DbInitInfo__init_2: ; jsig III>I
 f_DbInitInfo__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_DbInitInfo__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_DbInitInfo
     push jsize_DbInitInfo
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_DbInitInfo__init_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -251,43 +317,55 @@ f_DbInitInfo__new_2: ; jsig II>I
 f_DbInitInfo__m_getUrl_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getUrl_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADER ; jsig I>I
+    call f_jgetf_PRELOADER__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
+    jz .L2
     push qword [rbp+16]
     call f_DbInitInfo__uget_httpData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_URL_LABEL ; jsig I>I
+    call f_jgetf_URL_LABEL__of_org_dallbinary_dlogic_dcommunication_dhttp_dHttpData ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -298,20 +376,32 @@ f_DbInitInfo__m_getUrl_0: ; jsig I>I
     push rax
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L3:
+    jmp .L4
 .L2:
-.L1:
-    mov rax, [rbp-8]
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L5:
+.L4:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -323,7 +413,14 @@ f_DbInitInfo__m_getUrl_0: ; jsig I>I
 f_DbInitInfo__m_write_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 104
+    sub rsp, 128
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -335,39 +432,44 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_DbInitInfo__uget_directory ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_create_1__hO__xAbPath ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -383,59 +485,72 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     push rax
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
 .L4:
-    push qword [rbp-16]
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-24]
     call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L3
-.L5:
-    push qword [rbp-24]
-    call f_jm_createNewFile_0 ; jsig I>I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    jmp .L3
+    jmp .L5
 .L6:
-    call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-24]
-    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
-    add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-48]
+    call f_jm_createNewFile_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    jmp .L3
+    jmp .L5
 .L7:
+    call f_DataOutputStreamFactory__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-48]
+    call f_jm_getInstanceForAbFile_1__hO__xAbFile ; jsig II>I
+    add rsp, 16
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    jmp .L5
+.L8:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
 .L9:
+.L11:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
     push 1
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -444,21 +559,22 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getJdbcDriver_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hU ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L8
-.L10:
+    jz .L13
+    jmp .L12
+.L13:
     push 2
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -467,21 +583,22 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hS ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L8
-.L11:
+    jz .L14
+    jmp .L12
+.L14:
     push 3
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -490,21 +607,22 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getUserName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hO ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    jmp .L8
-.L12:
+    jz .L15
+    jmp .L12
+.L15:
     push 4
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -513,21 +631,22 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getPassword_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hO ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    jmp .L8
-.L13:
+    jz .L16
+    jmp .L12
+.L16:
     push 5
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -536,21 +655,22 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getSchema_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hO ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L8
-.L14:
+    jz .L17
+    jmp .L12
+.L17:
     push 6
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -559,21 +679,22 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getServer_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hO ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-120], rax
+    push qword [rbp-120]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    jmp .L8
-.L15:
+    jz .L18
+    jmp .L12
+.L18:
     push 7
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
@@ -582,215 +703,212 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     call f_jm_getPort_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_encrypt_1__hO ; jsig II>I
+    call f_jm_encrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getBytes_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L8
-.L16:
-    push qword [rbp-32]
-    push qword [rbp-40]
-    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    mov [rbp-128], rax
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_writeUTF_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L8
-.L17:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_writeUTF_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    jmp .L8
-.L18:
-    push qword [rbp-32]
-    push qword [rbp-56]
-    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_writeUTF_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L19
-    jmp .L8
+    jmp .L12
 .L19:
-    push qword [rbp-32]
-    push qword [rbp-64]
-    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_writeUTF_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    jmp .L8
-.L20:
-    push qword [rbp-32]
-    push qword [rbp-72]
-    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_writeUTF_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    jmp .L8
-.L21:
-    push qword [rbp-32]
+    push qword [rbp-56]
     push qword [rbp-80]
     call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L22
-    jmp .L8
-.L22:
-    push qword [rbp-32]
+    jz .L20
+    jmp .L12
+.L20:
+    push qword [rbp-56]
     push qword [rbp-88]
     call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_writeUTF_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L21
+    jmp .L12
+.L21:
+    push qword [rbp-56]
+    push qword [rbp-96]
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_writeUTF_1__hS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    jmp .L12
+.L22:
+    push qword [rbp-56]
+    push qword [rbp-104]
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_writeUTF_1__hS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    jmp .L8
+    jmp .L12
 .L23:
+    push qword [rbp-56]
+    push qword [rbp-112]
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_writeUTF_1__hS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L24
+    jmp .L12
+.L24:
+    push qword [rbp-56]
+    push qword [rbp-120]
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_writeUTF_1__hS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L25
+    jmp .L12
+.L25:
+    push qword [rbp-56]
+    push qword [rbp-128]
+    call f_DatabaseEncoder__s_encode_1__hA__xbyteA ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_writeUTF_1__hS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L26
+    jmp .L12
+.L26:
     push qword [rbp+16]
     push 0
     call f_DbInitInfo__uset_hasRead ; jsig II>I
     add rsp, 16
-    jmp .L8
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L12
+    jmp .L11
+.L12:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L10
     jmp .L9
-.L8:
-    mov rax, [g_jexc]
-    mov [rbp-96], rax
-    mov qword [g_jexc], 0
+.L10:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    call f_jr_excTake ; jsig >I
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-32]
+    push qword [rbp-56]
     call f_jm_close_1__hO__xAbDataOutputStream ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    jmp .L3
-.L24:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    mov rax, [rbp-96]
-    mov [g_jexc], rax
-.L25:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    jmp .L3
-.L26:
-    jmp .L3
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L27
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L5
 .L27:
+    push qword [rbp-72]
+    call f_jr_excSet ; jsig I>I
+    add rsp, 8
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L28
+    jmp .L5
+.L28:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L5
+    jmp .L4
+.L5:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L29
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    mov rax, [g_jexc]
-    mov [rbp-104], rax
-    mov qword [g_jexc], 0
+    jz .L29
+    call f_jr_excTake ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADERERROR ; jsig I>I
+    call f_jgetf_PRELOADERERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    call f_jlit_964d30853f30929a79a9 ; jsig >I
+    jz .L30
+    lea rax, [jlso_964d30853f30929a79a9]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -798,37 +916,50 @@ f_DbInitInfo__m_write_0: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp+16]
-    call f_jlit_80d0afcb851477df4064 ; jsig >I
+    lea rax, [jlso_80d0afcb851477df4064]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-104]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    push qword [rbp-40]
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
-.L29:
-.L28:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L31
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L31:
-    mov rax, 0
+    jmp .L32
+.L30:
+    cmp qword [g_jexc], 0
+    je .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L33:
+.L32:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L29:
+    cmp qword [g_jexc], 0
+    je .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L34:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -840,7 +971,14 @@ f_DbInitInfo__m_write_0: ; jsig I>I
 f_DbInitInfo__m_load_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 112
+    sub rsp, 144
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -856,415 +994,462 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     push rax
     call f_AbPath__new_2 ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-.L2:
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-16]
     call f_AbFile__s_createAbFileFromAbPath_1__hO__xAbPath ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
-    push qword [rbp-16]
-    call f_jm_isFile_0 ; jsig I>I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    push qword [rbp-16]
-    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
+    jmp .L3
+.L4:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jm_isFile_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L5
-    jmp .L1
-.L5:
-    push qword [rbp-24]
-    call f_AbDataInputStream__new_1 ; jsig I>I
-    add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L1
-.L6:
-.L8:
-    push qword [rbp-32]
-    call f_jm_readUTF_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_newString1 ; jsig I>I
-    add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L7
-.L9:
-    push qword [rbp-32]
-    call f_jm_readUTF_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_newString1 ; jsig I>I
-    add rsp, 8
+    call f_jr_lmark ; jsig >I
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L7
-.L10:
-    push qword [rbp-32]
-    call f_jm_readUTF_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_newString1 ; jsig I>I
+    push qword [rbp-40]
+    call f_AbFileInputStream__s_createFromAbFile_1__hO__xAbFile ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L7
-.L11:
-    push qword [rbp-32]
-    call f_jm_readUTF_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_newString1 ; jsig I>I
+    jz .L6
+    jmp .L3
+.L6:
+    push qword [rbp-56]
+    call f_AbDataInputStream__new_1 ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    jmp .L3
+.L7:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+.L8:
+.L10:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-64]
+    call f_jm_readUTF_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    jmp .L7
+    jmp .L11
 .L12:
-    push qword [rbp-32]
+    push qword [rbp-64]
     call f_jm_readUTF_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_newString1 ; jsig I>I
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L7
+    jmp .L11
 .L13:
-    push qword [rbp-32]
+    push qword [rbp-64]
     call f_jm_readUTF_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_newString1 ; jsig I>I
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L7
+    jmp .L11
 .L14:
-    push qword [rbp-32]
+    push qword [rbp-64]
     call f_jm_readUTF_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_DatabaseEncoder__s_decode_1__hS ; jsig I>I
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_newString1 ; jsig I>I
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    jmp .L7
+    jmp .L11
 .L15:
+    push qword [rbp-64]
+    call f_jm_readUTF_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-120], rax
+    push qword [rbp-120]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    jmp .L11
+.L16:
+    push qword [rbp-64]
+    call f_jm_readUTF_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-128], rax
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L17
+    jmp .L11
+.L17:
+    push qword [rbp-64]
+    call f_jm_readUTF_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_DatabaseEncoder__s_decode_1__hS__xString ; jsig I>I
+    add rsp, 8
+    push rax
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    mov [rbp-136], rax
+    push qword [rbp-136]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L18
+    jmp .L11
+.L18:
     push qword [rbp+16]
     push 1
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-88]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setJdbcDriver_1__hU__xString ; jsig II>I
+    call f_jm_setJdbcDriver_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    jmp .L7
-.L16:
+    jz .L19
+    jmp .L11
+.L19:
     push qword [rbp+16]
     push 2
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-96]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setName_1__hU__xString ; jsig II>I
+    call f_jm_setName_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    jmp .L7
-.L17:
+    jz .L20
+    jmp .L11
+.L20:
     push qword [rbp+16]
     push 3
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-104]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setUserName_1__hU__xString ; jsig II>I
+    call f_jm_setUserName_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    jmp .L7
-.L18:
+    jz .L21
+    jmp .L11
+.L21:
     push qword [rbp+16]
     push 4
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-112]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPassword_1__hU__xString ; jsig II>I
+    call f_jm_setPassword_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    jmp .L7
-.L19:
+    jz .L22
+    jmp .L11
+.L22:
     push qword [rbp+16]
     push 5
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-72]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-120]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setSchema_1__hU__xString ; jsig II>I
+    call f_jm_setSchema_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    jmp .L7
-.L20:
+    jz .L23
+    jmp .L11
+.L23:
     push qword [rbp+16]
     push 6
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-80]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-128]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setServer_1__hU__xString ; jsig II>I
+    call f_jm_setServer_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    jmp .L7
-.L21:
+    jz .L24
+    jmp .L11
+.L24:
     push qword [rbp+16]
     push 7
     call f_WeakCrypt__new_1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
-    call f_jm_decrypt_1__hS ; jsig II>I
+    push qword [rbp-136]
+    call f_jm_decrypt_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setPort_1__hU__xString ; jsig II>I
+    call f_jm_setPort_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    jmp .L7
-.L22:
-    call f_StringUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    jmp .L7
-.L23:
-    jmp .L7
-    jmp .L8
-.L7:
-    mov rax, [g_jexc]
-    mov [rbp-104], rax
-    mov qword [g_jexc], 0
-    call f_StreamUtil__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-32]
-    call f_jm_close_1__hO__xAbDataInputStream ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    jmp .L1
-.L24:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L25
-    mov rax, [rbp-104]
-    mov [g_jexc], rax
+    jmp .L11
 .L25:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-144], rax
+    push qword [rbp-144]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
-    jmp .L1
+    jmp .L11
 .L26:
-    jmp .L27
-.L4:
+    push qword [rbp-80]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L11
+    jmp .L10
+.L11:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L9
+    jmp .L8
+.L9:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    call f_jr_excTake ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_StreamUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-64]
+    call f_jm_close_1__hO__xAbDataInputStream ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L27
+    jmp .L3
+.L27:
+    push qword [rbp-80]
+    call f_jr_excSet ; jsig I>I
+    add rsp, 8
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L28
+    jmp .L3
+.L28:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L29
+.L5:
+    cmp qword [g_jexc], 0
+    je .L30
+    jmp .L3
+    jmp .L31
+.L30:
     push qword [rbp+16]
     push 0
     call f_DbInitInfo__uset_hasRead ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADER ; jsig I>I
+    call f_jgetf_PRELOADER__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    call f_jlit_9a5737b524e6242916d2 ; jsig >I
+    jz .L32
+    lea rax, [jlso_9a5737b524e6242916d2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1276,61 +1461,70 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_DbInitInfo__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_LOAD ; jsig I>I
+    call f_jgetf_LOAD__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    jmp .L1
-.L29:
-.L28:
-.L27:
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L30:
     test rax, rax
-    jz .L31
-    mov rax, [g_jexc]
-    mov [rbp-112], rax
-    mov qword [g_jexc], 0
+    jz .L33
+    jmp .L3
+.L33:
+    jmp .L34
+.L32:
+    cmp qword [g_jexc], 0
+    je .L35
+    jmp .L3
+.L35:
+.L34:
+.L31:
+.L29:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L36
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L36
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADERERROR ; jsig I>I
+    call f_jgetf_PRELOADERERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L32
-    call f_jlit_e121ab220ea8d5def9c3 ; jsig >I
+    jz .L37
+    lea rax, [jlso_e121ab220ea8d5def9c3]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1342,35 +1536,50 @@ f_DbInitInfo__m_load_0: ; jsig I>I
     call f_DbInitInfo__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_LOAD ; jsig I>I
+    call f_jgetf_LOAD__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-112]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    push qword [rbp-32]
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    mov rax, 0
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
-.L32:
-.L31:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    mov rax, 0
+.L38:
+    jmp .L39
+.L37:
+    cmp qword [g_jexc], 0
+    je .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
-    mov rax, 0
+.L40:
+.L39:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L36:
+    cmp qword [g_jexc], 0
+    je .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L41:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1380,14 +1589,24 @@ f_DbInitInfo__m_load_0: ; jsig I>I
 f_DbInitInfo__m_setHasRead_1__pZ: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_DbInitInfo__uset_hasRead ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1398,108 +1617,132 @@ f_DbInitInfo__m_setHasRead_1__pZ: ; jsig II>I
 f_DbInitInfo__m_updateIfNeeded_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbInitInfo__uget_hasRead ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L2
+    jz .L3
     push qword [rbp+16]
     push 1
     call f_DbInitInfo__uset_hasRead ; jsig II>I
     add rsp, 16
     push qword [rbp+16]
-    call f_jm_load_0 ; jsig I>I
+    call f_jm_load_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-.L2:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
+    jmp .L2
 .L4:
+.L3:
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-8], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADERERROR ; jsig I>I
+    call f_jgetf_PRELOADERERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L6
     push qword [rbp+16]
     call f_DbInitInfo__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_7baea45d7bb818178987 ; jsig >I
+    lea rax, [jlso_7baea45d7bb818178987]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    push qword [rbp-24]
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    jmp .L8
 .L6:
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L9:
 .L8:
-    mov rax, 0
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L5:
+    cmp qword [g_jexc], 0
+    je .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1511,37 +1754,45 @@ f_DbInitInfo__m_updateIfNeeded_0: ; jsig I>I
 f_DbInitInfo__m_getName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADER ; jsig I>I
+    call f_jgetf_PRELOADER__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    call f_jlit_5e76f9640107b2bb2487 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    jz .L2
+    lea rax, [jlso_5e76f9640107b2bb2487]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getName_0 ; jsig I>I
@@ -1551,29 +1802,40 @@ f_DbInitInfo__m_getName_0: ; jsig I>I
     add rsp, 16
     push rax
     push qword [rbp+16]
-    call f_jlit_1c4cb3ad35faf02678d1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1c4cb3ad35faf02678d1]
+    shr rax, 3
     push rax
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L3:
+    jmp .L4
 .L2:
-.L1:
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+.L4:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getName_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1585,72 +1847,88 @@ f_DbInitInfo__m_getName_0: ; jsig I>I
 f_DbInitInfo__m_getUserName_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_PRELOADER ; jsig I>I
+    call f_jgetf_PRELOADER__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    call f_jlit_5e76f9640107b2bb2487 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    jz .L2
+    lea rax, [jlso_5e76f9640107b2bb2487]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getUserName_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_strOf ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
-    call f_jlit_cc5ca0dde1d66cd5f352 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_cc5ca0dde1d66cd5f352]
+    shr rax, 3
     push rax
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L3:
+    jmp .L4
 .L2:
-.L1:
+    cmp qword [g_jexc], 0
+    je .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+.L4:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getUserName_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1660,24 +1938,35 @@ f_DbInitInfo__m_getUserName_0: ; jsig I>I
 f_DbInitInfo__m_getPassword_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getPassword_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1687,24 +1976,35 @@ f_DbInitInfo__m_getPassword_0: ; jsig I>I
 f_DbInitInfo__m_getSchema_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getSchema_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1714,24 +2014,35 @@ f_DbInitInfo__m_getSchema_0: ; jsig I>I
 f_DbInitInfo__m_getServer_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getServer_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1741,31 +2052,39 @@ f_DbInitInfo__m_getServer_0: ; jsig I>I
 f_DbInitInfo__m_getPort_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    call f_jm_updateIfNeeded_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    call f_jm_updateIfNeeded_0__of_org_dallbinary_dbusiness_dinit_ddb_dDbInitInfo ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DbConnectionInfo__m_getPort_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_DbInitInfo__sinit: dq 0
-section .text
 

@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.servlet
+
 ; jclass ImageServlet extends HttpServlet
 ; jfield ImageServlet logUtil commonStrings
+; jfref ImageServlet logUtil:LogUtil commonStrings:CommonStrings
+section .data
+g_ImageServlet__sinit: dq 0
+section .text
 f_ImageServlet__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_ImageServlet__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_ImageServlet__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_ImageServlet__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_HttpServlet__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,37 +64,50 @@ f_ImageServlet__clinit: ; jsig >I
 f_ImageServlet__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_ImageServlet__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_ImageServlet__uset_commonStrings ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -82,22 +117,35 @@ f_ImageServlet__initFields: ; jsig I>I
 f_ImageServlet__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_HttpServlet__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_ImageServlet__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -107,27 +155,35 @@ f_ImageServlet__init_0: ; jsig I>I
 f_ImageServlet__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_ImageServlet__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ImageServlet
     push jsize_ImageServlet
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_ImageServlet__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -139,173 +195,194 @@ f_ImageServlet__new_0: ; jsig >I
 f_ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
-    mov rax, [rbp+24]
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-    mov rax, 0
+    mov rax, [rbp+16]
     mov [rbp-24], rax
+    xor eax, eax
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
 .L1:
+.L3:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     call f_BlisketServletUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_init_1__hO__xHttpServletRequest ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    jmp .L4
+.L5:
+    push qword [rbp-16]
     call f_jm_getRequestURI_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
+    jz .L6
+    jmp .L4
+.L6:
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
-    push qword [rbp-32]
+    push qword [rbp-64]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_AbFile__s_createAbFile_1__hS ; jsig I>I
+    call f_AbFile__s_createAbFile_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
+    jz .L7
+    jmp .L4
+.L7:
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
     call f_CloudStreamUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-40]
+    push qword [rbp-72]
     call f_jm_getFileLocal_1__hO__xAbFile ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
+    jz .L8
+    jmp .L4
+.L8:
     push 8000
     call f_ByteArrayOutputStream__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
+    jz .L9
+    jmp .L4
+.L9:
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-24]
-    push qword [rbp-48]
+    push qword [rbp-32]
+    push qword [rbp-80]
     push 16384
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getByteArray_3__hOOA__xInputStream_ByteArrayOutputStream_byteA ; jsig IIII>I
     add rsp, 32
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    push qword [rbp-16]
-    call f_jlit_8e56bb046200aa7f8a3c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    jmp .L4
+.L10:
+    push qword [rbp-24]
+    lea rax, [jlso_8e56bb046200aa7f8a3c]
+    shr rax, 3
     push rax
     call f_jm_setContentType_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-    push qword [rbp-16]
+    jz .L11
+    jmp .L4
+.L11:
+    push qword [rbp-24]
     call f_jm_getOutputStream_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-88]
     call f_jm_write_1__hA__xbyteA ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L10:
     test rax, rax
-    jz .L11
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
+    jz .L12
+    jmp .L4
+.L12:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L4
+    jmp .L3
+.L4:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L13
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    call f_jr_excTake ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
+    jz .L14
     push qword [rbp+32]
     call f_ImageServlet__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -314,101 +391,126 @@ f_ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse
     call f_ImageServlet__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    call f_jlit_d391f95661861f72b58c ; jsig >I
+    lea rax, [jlso_d391f95661861f72b58c]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-56]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
+    jz .L15
+    jmp .L2
+.L15:
+    jmp .L16
+.L14:
+    cmp qword [g_jexc], 0
+    je .L17
+    jmp .L2
+.L17:
+.L16:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L13:
-.L12:
-.L11:
-    mov rax, [g_jexc]
-    mov [rbp-72], rax
-    mov qword [g_jexc], 0
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    call f_jr_excTake ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     call f_StreamUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_getOutputStream_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_close_1__hU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-    call f_StreamUtil__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-24]
-    call f_jm_close_1__hO__xInputStream ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    push qword [rbp-8]
+    call f_StreamUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-32]
+    call f_jm_close_1__hO__xInputStream ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L15
-    push qword [rbp-16]
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L19
+    push qword [rbp-24]
     call f_HttpServletResponse__sget_SC_NOT_FOUND ; jsig >I
     push rax
     call f_jm_sendError_1__hU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
-.L15:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, [rbp-72]
-    mov [g_jexc], rax
-.L17:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
+.L20:
+    jmp .L21
+.L19:
+    cmp qword [g_jexc], 0
+    je .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
-    mov rax, 0
+.L22:
+.L21:
+    push qword [rbp-56]
+    call f_jr_excSet ; jsig I>I
+    add rsp, 8
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -418,27 +520,38 @@ f_ImageServlet__m_processRequest_2__pOO__xHttpServletRequest_HttpServletResponse
 f_ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    push qword [rbp+32]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp+32]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -448,27 +561,38 @@ f_ImageServlet__m_doGet_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig 
 f_ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    push qword [rbp+32]
-    push qword [rbp-8]
-    push qword [rbp-16]
-    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    push qword [rbp+32]
+    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_jm_processRequest_2__hOO__xHttpServletRequest_HttpServletResponse ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -479,19 +603,24 @@ f_ImageServlet__m_doPost_2__pOO__xHttpServletRequest_HttpServletResponse: ; jsig
 f_ImageServlet__m_getServletInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    call f_jlit_3fafc906cce7ada7108c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    lea rax, [jlso_3fafc906cce7ada7108c]
+    shr rax, 3
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_ImageServlet__sinit: dq 0
-section .text
 

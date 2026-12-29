@@ -1,38 +1,61 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.graphics.form.item.validation
+
 ; jclass NumberTextFieldItemValidator extends ValidatorBase
 ; jfield NumberTextFieldItemValidator textFieldItem min max maxChars
+; jprim NumberTextFieldItemValidator min max maxChars
+; jfref NumberTextFieldItemValidator textFieldItem:ABTextFieldItem
+section .data
+g_NumberTextFieldItemValidator__sinit: dq 0
+section .text
 f_NumberTextFieldItemValidator__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_NumberTextFieldItemValidator__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_NumberTextFieldItemValidator__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_NumberTextFieldItemValidator__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_ValidatorBase__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,7 +65,18 @@ f_NumberTextFieldItemValidator__clinit: ; jsig >I
 f_NumberTextFieldItemValidator__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -52,48 +86,70 @@ f_NumberTextFieldItemValidator__initFields: ; jsig I>I
 f_NumberTextFieldItemValidator__init_4: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+40]
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+32]
+    mov rax, [rbp+40]
     mov [rbp-16], rax
-    mov rax, [rbp+24]
+    mov rax, [rbp+32]
     mov [rbp-24], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-32], rax
+    mov rax, [rbp+16]
+    mov [rbp-40], rax
     push qword [rbp+48]
     call f_ValidatorBase__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+48]
     call f_NumberTextFieldItemValidator__initFields ; jsig I>I
     add rsp, 8
-    push qword [rbp+48]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+48]
+    push qword [rbp-16]
     call f_NumberTextFieldItemValidator__uset_textFieldItem ; jsig II>I
     add rsp, 16
     push qword [rbp+48]
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_NumberTextFieldItemValidator__uset_min ; jsig II>I
     add rsp, 16
     push qword [rbp+48]
-    push qword [rbp-32]
+    push qword [rbp-40]
     call f_NumberTextFieldItemValidator__uset_max ; jsig II>I
     add rsp, 16
     push qword [rbp+48]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_NumberTextFieldItemValidator__uset_maxChars ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,31 +159,39 @@ f_NumberTextFieldItemValidator__init_4: ; jsig IIIII>I
 f_NumberTextFieldItemValidator__new_4: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_NumberTextFieldItemValidator__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_NumberTextFieldItemValidator
     push jsize_NumberTextFieldItemValidator
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+40]
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__init_4 ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -137,15 +201,24 @@ f_NumberTextFieldItemValidator__new_4: ; jsig IIII>I
 f_NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_TRUE ; jsig I>I
+    call f_jgetf_TRUE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -155,12 +228,21 @@ f_NumberTextFieldItemValidator__m_isNumberValid_1__pO__xInteger: ; jsig II>I
 f_NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_BasicArrayListD__new_0 ; jsig >I
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    call f_BasicArrayListD__new_0 ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -170,64 +252,74 @@ f_NumberTextFieldItemValidator__m_toNumberVector_1__pO__xInteger: ; jsig II>I
 f_NumberTextFieldItemValidator__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    call f_BooleanFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_TRUE ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 56
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_BooleanFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_TRUE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_textFieldItem ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp-16]
-    call f_jm_length_0 ; jsig I>I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    mov rax, [rbp-24]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-32]
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, [rbp-24]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    cmp qword [rbp-40], 0
+    jle .L5
+    mov rax, [rbp-40]
     push rax
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_maxChars ; jsig I>I
@@ -235,18 +327,20 @@ f_NumberTextFieldItemValidator__m_isValid_0: ; jsig I>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L3:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jge .L5
+    mov eax, 1
+    jmp .L6
+.L5:
+    xor eax, eax
+.L6:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L4
-.L6:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+.L7:
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_textFieldItem ; jsig I>I
     add rsp, 8
@@ -256,90 +350,96 @@ f_NumberTextFieldItemValidator__m_isValid_0: ; jsig I>I
     push rax
     call f_Integer__s_parseInt_1__hS ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L5
-.L7:
-    jmp .L5
-    jmp .L6
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    push jcid_NumberFormatException
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L8:
     test rax, rax
     jz .L9
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    call f_BooleanFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_FALSE ; jsig I>I
+    jmp .L8
+.L9:
+    jmp .L8
+    jmp .L7
+.L8:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    cmp qword [g_jexc], 0
+    je .L10
+    push jcid_NumberFormatException
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-.L9:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    jmp .L12
-.L4:
-    mov rax, [rbp-24]
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
+    call f_jr_excTake ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-24]
+    lea rax, [rbp-16]
+    push rax
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FALSE ; jsig I>I
+    call f_jgetf_FALSE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L11:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L10:
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    jmp .L13
+.L4:
+    cmp qword [rbp-40], 1
+    jge .L14
+    push qword [rbp-24]
+    lea rax, [rbp-16]
+    push rax
+    call f_BooleanFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_FALSE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    jmp .L16
 .L14:
-    jmp .L15
-.L13:
-    mov rax, [rbp-24]
+    push qword [rbp-8]
+    mov rax, [rbp-40]
     push rax
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_maxChars ; jsig I>I
@@ -349,32 +449,39 @@ f_NumberTextFieldItemValidator__m_isValid_0: ; jsig I>I
     cmp rax, rcx
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FALSE ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L17
-    mov rax, 0
+    push qword [rbp-24]
+    lea rax, [rbp-16]
+    push rax
+    call f_BooleanFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_FALSE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L18:
 .L17:
 .L16:
-.L15:
-.L12:
-    mov rax, [rbp-8]
-    jmp .ret
-    mov rax, 0
+.L13:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -389,126 +496,148 @@ f_NumberTextFieldItemValidator__m_isValid_0: ; jsig I>I
 f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_textFieldItem ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp-16]
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
     mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
+    push qword [rbp-24]
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_textFieldItem ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getLabel_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp-32]
+    jz .L4
+    push qword [rbp-8]
     push 0
-    push qword [rbp-32]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-40]
+    push 0
+    push qword [rbp-40]
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 2
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 2
+    movsxd rax, eax
     push rax
     call f_jm_substring_2__hII ; jsig III>I
     add rsp, 24
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-    call f_SmallIntegerSingletonFactory__s_getInstance_0 ; jsig >I
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    call f_StringMaker__new_0 ; jsig >I
+    call f_SmallIntegerSingletonFactory__s_getInstance_0 ; jsig >I
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    mov rax, [rbp-24]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, [rbp-24]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-8]
+    cmp qword [rbp-32], 0
+    jle .L9
+    mov rax, [rbp-32]
     push rax
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_maxChars ; jsig I>I
@@ -516,19 +645,23 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L7:
-    test rax, rax
-    setne al
-    movzx eax, al
+    jge .L9
+    mov eax, 1
+    jmp .L10
+.L9:
+    xor eax, eax
+.L10:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L8
-.L10:
-    push qword [rbp-48]
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+.L11:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-56]
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_textFieldItem ; jsig I>I
     add rsp, 8
@@ -539,19 +672,21 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     call f_Integer__s_parseInt_1__hS ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_createInstance_1__hI ; jsig II>I
+    call f_jm_createInstance_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L9
-.L11:
-    push qword [rbp-64]
+    jz .L13
+    jmp .L12
+.L13:
+    push qword [rbp-8]
+    push qword [rbp-88]
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -563,40 +698,36 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     cmp rax, rcx
     setg al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    push qword [rbp-56]
+    jz .L14
+    push qword [rbp-64]
     push 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hII ; jsig III>I
+    call f_jm_delete_2__hII__xint_int ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    jmp .L9
-.L13:
     push qword [rbp-8]
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    jmp .L12
+.L15:
+    push qword [rbp-16]
+    push qword [rbp-64]
+    push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_e3ef3641264f1e98a588 ; jsig >I
+    lea rax, [jlso_e3ef3641264f1e98a588]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -604,18 +735,22 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     push rax
     call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L9
+    jz .L16
+    jmp .L12
+.L16:
+    jmp .L17
 .L14:
-    jmp .L15
-.L12:
-    push qword [rbp-64]
+    cmp qword [g_jexc], 0
+    je .L18
+    jmp .L12
+    jmp .L19
+.L18:
+    push qword [rbp-8]
+    push qword [rbp-88]
     call f_jm_intValue_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -627,107 +762,36 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     cmp rax, rcx
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    push qword [rbp-56]
-    push 0
-    push qword [rbp-56]
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
     push rax
-    call f_jm_delete_2__hII ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L9
-.L17:
-    push qword [rbp-8]
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jlit_ccc2d326d778ac324adb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_add_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    jmp .L9
-.L18:
-.L16:
-.L15:
-    jmp .L9
-    jmp .L10
-.L9:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    push jcid_NumberFormatException
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L19:
     test rax, rax
     jz .L20
-    mov rax, [g_jexc]
-    mov [rbp-72], rax
-    mov qword [g_jexc], 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     push 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hII ; jsig III>I
+    call f_jm_delete_2__hII__xint_int ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    mov rax, 0
-    jmp .ret
+    jmp .L12
 .L21:
-    push qword [rbp-8]
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-16]
+    push qword [rbp-64]
+    push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_f47854d31b128d0610c4 ; jsig >I
+    lea rax, [jlso_ccc2d326d778ac324adb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -735,69 +799,75 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     push rax
     call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L22
-    mov rax, 0
-    jmp .ret
+    jmp .L12
 .L22:
+    jmp .L23
 .L20:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    mov rax, 0
-    jmp .ret
+    cmp qword [g_jexc], 0
+    je .L24
+    jmp .L12
+.L24:
 .L23:
-    jmp .L24
-.L8:
-    mov rax, [rbp-24]
-    mov rcx, 1
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+.L19:
+.L17:
+    push qword [rbp-80]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L12
+    jmp .L11
+.L12:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L25
+    push jcid_NumberFormatException
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L25
-    push qword [rbp-56]
+    call f_jr_excTake ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-64]
     push 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hII ; jsig III>I
+    call f_jm_delete_2__hII__xint_int ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L26:
-    push qword [rbp-8]
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-16]
+    push qword [rbp-64]
+    push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_62085dc0c57cfd5ca3e7 ; jsig >I
+    lea rax, [jlso_f47854d31b128d0610c4]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -805,19 +875,84 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     push rax
     call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L27
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L27:
-    jmp .L28
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
 .L25:
-    mov rax, [rbp-24]
+    cmp qword [g_jexc], 0
+    je .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L28:
+    jmp .L29
+.L8:
+    cmp qword [rbp-32], 1
+    jge .L30
+    push qword [rbp-64]
+    push 0
+    push qword [rbp-64]
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_delete_2__hII__xint_int ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L31:
+    push qword [rbp-16]
+    push qword [rbp-64]
+    push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    lea rax, [jlso_62085dc0c57cfd5ca3e7]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_add_1__hS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L32:
+    jmp .L33
+.L30:
+    push qword [rbp-8]
+    mov rax, [rbp-32]
     push rax
     push qword [rbp+16]
     call f_NumberTextFieldItemValidator__uget_maxChars ; jsig I>I
@@ -827,41 +962,40 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     cmp rax, rcx
     setg al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    push qword [rbp-56]
+    jz .L34
+    push qword [rbp-64]
     push 0
-    push qword [rbp-56]
+    push qword [rbp-64]
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hII ; jsig III>I
+    call f_jm_delete_2__hII__xint_int ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    mov rax, 0
-    jmp .ret
-.L30:
     push qword [rbp-8]
-    push qword [rbp-56]
-    push qword [rbp-40]
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L35:
+    push qword [rbp-16]
+    push qword [rbp-64]
+    push qword [rbp-48]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_caa7f0213eb4903f5fb5 ; jsig >I
+    lea rax, [jlso_caa7f0213eb4903f5fb5]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
@@ -869,29 +1003,28 @@ f_NumberTextFieldItemValidator__m_toList_0: ; jsig I>I
     push rax
     call f_jm_add_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L31:
+.L36:
+.L34:
+.L33:
 .L29:
-.L28:
-.L24:
-    mov rax, [rbp-8]
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_NumberTextFieldItemValidator__sinit: dq 0
-section .text
 

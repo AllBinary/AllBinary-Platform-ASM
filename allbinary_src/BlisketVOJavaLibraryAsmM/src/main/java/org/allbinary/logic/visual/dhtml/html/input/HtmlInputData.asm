@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.visual.dhtml.html.input
+
 ; jclass HtmlInputData extends Object
 ; jfield HtmlInputData TEXT RADIO CHECKBOX HIDDEN IMAGE PASSWORD RESET SUBMIT TYPES
+; jfref HtmlInputData TEXT:String RADIO:String CHECKBOX:String HIDDEN:String IMAGE:String PASSWORD:String RESET:String SUBMIT:String TYPES:String[]
+section .data
+g_HtmlInputData__sinit: dq 0
+g_HtmlInputData__sv_instance: dq 0
+section .text
 f_HtmlInputData__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_HtmlInputData__clinit ; jsig >I
-    mov rax, [g_HtmlInputData__sv_instance]
+    push qword [g_HtmlInputData__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_HtmlInputData__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_HtmlInputData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_HtmlInputData__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_HtmlInputData__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_HtmlInputData__sset_instance: ; jsig I>I
 f_HtmlInputData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_HtmlInputData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_HtmlInputData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_HtmlInputData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_HtmlInputData__sv_instance]
+    push rax
     call f_HtmlInputData__new_0 ; jsig >I
-    mov [g_HtmlInputData__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -76,251 +122,246 @@ f_HtmlInputData__clinit: ; jsig >I
 f_HtmlInputData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_a238cf967b73e6beb560 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a238cf967b73e6beb560]
+    shr rax, 3
     push rax
     call f_HtmlInputData__uset_TEXT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_c46fd8b5e8abb63a4b94 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_RADIO ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_4620d725842dd31d6cd0 ; jsig >I
+    lea rax, [jlso_c46fd8b5e8abb63a4b94]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_CHECKBOX ; jsig II>I
+    call f_HtmlInputData__uset_RADIO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jlit_ae1547b2a71419568b1f ; jsig >I
+    lea rax, [jlso_4620d725842dd31d6cd0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_HIDDEN ; jsig II>I
+    call f_HtmlInputData__uset_CHECKBOX ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_c18d1f72f97940070a96 ; jsig >I
+    lea rax, [jlso_ae1547b2a71419568b1f]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_IMAGE ; jsig II>I
+    call f_HtmlInputData__uset_HIDDEN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jlit_2bf3023f1259b0c2f607 ; jsig >I
+    lea rax, [jlso_c18d1f72f97940070a96]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_PASSWORD ; jsig II>I
+    call f_HtmlInputData__uset_IMAGE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    call f_jlit_dca5ae607f070854afe4 ; jsig >I
+    lea rax, [jlso_2bf3023f1259b0c2f607]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_RESET ; jsig II>I
+    call f_HtmlInputData__uset_PASSWORD ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
-    call f_jlit_429827e1fcd70400a66c ; jsig >I
+    lea rax, [jlso_dca5ae607f070854afe4]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_HtmlInputData__uset_SUBMIT ; jsig II>I
+    call f_HtmlInputData__uset_RESET ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
     push qword [rbp+16]
-    push 9
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_429827e1fcd70400a66c]
+    shr rax, 3
     push rax
+    call f_HtmlInputData__uset_SUBMIT ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp+16]
+    push 9
+    call f_jr_newArrayR ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    push 0
     push qword [rbp+16]
     call f_HtmlInputData__uget_TEXT ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 0
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 1
     push qword [rbp+16]
     call f_HtmlInputData__uget_RADIO ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 1
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 2
     push qword [rbp+16]
     call f_HtmlInputData__uget_CHECKBOX ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 2
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 3
     push qword [rbp+16]
     call f_HtmlInputData__uget_HIDDEN ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 4
     push qword [rbp+16]
     call f_HtmlInputData__uget_IMAGE ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 4
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 5
     push qword [rbp+16]
     call f_HtmlInputData__uget_PASSWORD ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 5
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 6
     push qword [rbp+16]
     call f_HtmlInputData__uget_RADIO ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 6
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 7
     push qword [rbp+16]
     call f_HtmlInputData__uget_RESET ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 7
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
+    push qword [rbp-16]
+    push 8
     push qword [rbp+16]
     call f_HtmlInputData__uget_SUBMIT ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 8
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    pop rax
+    mov rax, [rbp-16]
     push rax
     call f_HtmlInputData__uset_TYPES ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-    mov rax, 0
+.L9:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -330,22 +371,35 @@ f_HtmlInputData__initFields: ; jsig I>I
 f_HtmlInputData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_HtmlInputData__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -355,27 +409,35 @@ f_HtmlInputData__init_0: ; jsig I>I
 f_HtmlInputData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_HtmlInputData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_HtmlInputData
     push jsize_HtmlInputData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_HtmlInputData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -385,18 +447,24 @@ f_HtmlInputData__new_0: ; jsig >I
 f_HtmlInputData__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_HtmlInputData__clinit ; jsig >I
-    call f_HtmlInputData__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_HtmlInputData__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_HtmlInputData__sinit: dq 0
-g_HtmlInputData__sv_instance: dq 0
-section .text
 

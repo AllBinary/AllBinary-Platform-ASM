@@ -1,13 +1,20 @@
-section .text
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game
+
 ; jclass BasicGameInfoFactory extends Object
 ; jfield BasicGameInfoFactory currentReleaseIndex currentDestroyIndex total
+; jprim BasicGameInfoFactory currentReleaseIndex currentDestroyIndex total
+section .data
+g_BasicGameInfoFactory__sinit: dq 0
+g_BasicGameInfoFactory__sv_SINGLETON: dq 0
+section .text
 f_BasicGameInfoFactory__sget_SINGLETON: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_BasicGameInfoFactory__clinit ; jsig >I
-    mov rax, [g_BasicGameInfoFactory__sv_SINGLETON]
+    push qword [g_BasicGameInfoFactory__sv_SINGLETON]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -18,8 +25,14 @@ f_BasicGameInfoFactory__sset_SINGLETON: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_BasicGameInfoFactory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_BasicGameInfoFactory__sv_SINGLETON], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_BasicGameInfoFactory__sv_SINGLETON]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -30,21 +43,56 @@ f_BasicGameInfoFactory__sset_SINGLETON: ; jsig I>I
 f_BasicGameInfoFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_BasicGameInfoFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_BasicGameInfoFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_BasicGameInfoFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_BasicGameInfoFactory__sv_SINGLETON]
+    push rax
     call f_BasicGameInfoFactory__new_0 ; jsig >I
-    mov [g_BasicGameInfoFactory__sv_SINGLETON], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -54,7 +102,18 @@ f_BasicGameInfoFactory__clinit: ; jsig >I
 f_BasicGameInfoFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -64,10 +123,20 @@ f_BasicGameInfoFactory__initFields: ; jsig I>I
 f_BasicGameInfoFactory__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_BasicGameInfoFactory__clinit ; jsig >I
-    call f_BasicGameInfoFactory__sget_SINGLETON ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_BasicGameInfoFactory__sget_SINGLETON ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -77,23 +146,46 @@ f_BasicGameInfoFactory__s_getInstance_0: ; jsig >I
 f_BasicGameInfoFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_BasicGameInfoFactory__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,27 +195,35 @@ f_BasicGameInfoFactory__init_0: ; jsig I>I
 f_BasicGameInfoFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_BasicGameInfoFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_BasicGameInfoFactory
     push jsize_BasicGameInfoFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_BasicGameInfoFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -133,9 +233,16 @@ f_BasicGameInfoFactory__new_0: ; jsig >I
 f_BasicGameInfoFactory__m_init_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     push 0
     call f_BasicGameInfoFactory__uset_currentReleaseIndex ; jsig II>I
@@ -145,10 +252,13 @@ f_BasicGameInfoFactory__m_init_1__pI: ; jsig II>I
     call f_BasicGameInfoFactory__uset_currentDestroyIndex ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_BasicGameInfoFactory__uset_total ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -158,6 +268,15 @@ f_BasicGameInfoFactory__m_init_1__pI: ; jsig II>I
 f_BasicGameInfoFactory__m_isPeaked_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_BasicGameInfoFactory__uget_currentDestroyIndex ; jsig I>I
     add rsp, 8
@@ -170,19 +289,28 @@ f_BasicGameInfoFactory__m_isPeaked_0: ; jsig I>I
     cmp rax, rcx
     setge al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
-    mov rax, 0
-    jmp .ret
+    jmp .L2
 .L1:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -192,6 +320,15 @@ f_BasicGameInfoFactory__m_isPeaked_0: ; jsig I>I
 f_BasicGameInfoFactory__m_howManyLeft_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_BasicGameInfoFactory__uget_total ; jsig I>I
     add rsp, 8
@@ -202,19 +339,14 @@ f_BasicGameInfoFactory__m_howManyLeft_0: ; jsig I>I
     mov rcx, rax
     pop rax
     sub rax, rcx
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    mov rax, 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_BasicGameInfoFactory__sinit: dq 0
-g_BasicGameInfoFactory__sv_SINGLETON: dq 0
-section .text
 

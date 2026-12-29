@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+
 ; jclass ImageActionScriptOutputData extends Object
+section .data
+g_ImageActionScriptOutputData__sinit: dq 0
+g_ImageActionScriptOutputData__sv_NAME: dq 0
+section .text
 f_ImageActionScriptOutputData__sget_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [g_ImageActionScriptOutputData__sv_NAME]
+    push qword [g_ImageActionScriptOutputData__sv_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_ImageActionScriptOutputData__sset_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ImageActionScriptOutputData__sv_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ImageActionScriptOutputData__sv_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_ImageActionScriptOutputData__sset_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ImageActionScriptOutputData__sv_SAVE: dq 0
+section .text
 f_ImageActionScriptOutputData__sget_SAVE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [g_ImageActionScriptOutputData__sv_SAVE]
+    push qword [g_ImageActionScriptOutputData__sv_SAVE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_ImageActionScriptOutputData__sset_SAVE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ImageActionScriptOutputData__sv_SAVE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ImageActionScriptOutputData__sv_SAVE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_ImageActionScriptOutputData__sset_SAVE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ImageActionScriptOutputData__sv_DISPLAY: dq 0
+section .text
 f_ImageActionScriptOutputData__sget_DISPLAY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [g_ImageActionScriptOutputData__sv_DISPLAY]
+    push qword [g_ImageActionScriptOutputData__sv_DISPLAY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_ImageActionScriptOutputData__sset_DISPLAY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ImageActionScriptOutputData__sv_DISPLAY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ImageActionScriptOutputData__sv_DISPLAY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,11 +120,16 @@ f_ImageActionScriptOutputData__sset_DISPLAY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ImageActionScriptOutputData__sv_TYPE: dq 0
+section .text
 f_ImageActionScriptOutputData__sget_TYPE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [g_ImageActionScriptOutputData__sv_TYPE]
+    push qword [g_ImageActionScriptOutputData__sv_TYPE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,8 +140,14 @@ f_ImageActionScriptOutputData__sset_TYPE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ImageActionScriptOutputData__sv_TYPE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ImageActionScriptOutputData__sv_TYPE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -112,11 +155,16 @@ f_ImageActionScriptOutputData__sset_TYPE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_ImageActionScriptOutputData__sv_TYPES: dq 0
+section .text
 f_ImageActionScriptOutputData__sget_TYPES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [g_ImageActionScriptOutputData__sv_TYPES]
+    push qword [g_ImageActionScriptOutputData__sv_TYPES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,8 +175,14 @@ f_ImageActionScriptOutputData__sset_TYPES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_ImageActionScriptOutputData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_ImageActionScriptOutputData__sv_TYPES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_ImageActionScriptOutputData__sv_TYPES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -144,44 +198,129 @@ f_ImageActionScriptOutputData__sset_TYPES: ; jsig I>I
 f_ImageActionScriptOutputData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_ImageActionScriptOutputData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_ImageActionScriptOutputData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_ImageActionScriptOutputData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_69b2cb8c8ca20952d2e2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ImageActionScriptOutputData__sv_NAME], rax
-    call f_jlit_4792b1d72eb6acb8a83d ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_ImageActionScriptOutputData__sv_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_ImageActionScriptOutputData__sv_SAVE], rax
-    call f_jlit_f3eff8c7782101dd7336 ; jsig >I
+    lea rax, [jlso_69b2cb8c8ca20952d2e2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ImageActionScriptOutputData__sv_DISPLAY], rax
-    call f_jlit_6029f7953ad5c2558246 ; jsig >I
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_ImageActionScriptOutputData__sv_SAVE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_ImageActionScriptOutputData__sv_TYPE], rax
-    call f_jlit_80e688c64acf1d7dc5fe ; jsig >I
+    lea rax, [jlso_4792b1d72eb6acb8a83d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_ImageActionScriptOutputData__sv_TYPES], rax
-    mov rax, 0
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_ImageActionScriptOutputData__sv_DISPLAY]
+    push rax
+    lea rax, [jlso_f3eff8c7782101dd7336]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_ImageActionScriptOutputData__sv_TYPE]
+    push rax
+    lea rax, [jlso_6029f7953ad5c2558246]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    lea rax, [g_ImageActionScriptOutputData__sv_TYPES]
+    push rax
+    lea rax, [jlso_80e688c64acf1d7dc5fe]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -191,7 +330,18 @@ f_ImageActionScriptOutputData__clinit: ; jsig >I
 f_ImageActionScriptOutputData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -201,23 +351,46 @@ f_ImageActionScriptOutputData__initFields: ; jsig I>I
 f_ImageActionScriptOutputData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_ImageActionScriptOutputData__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -227,39 +400,39 @@ f_ImageActionScriptOutputData__init_0: ; jsig I>I
 f_ImageActionScriptOutputData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_ImageActionScriptOutputData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ImageActionScriptOutputData
     push jsize_ImageActionScriptOutputData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_ImageActionScriptOutputData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_ImageActionScriptOutputData__sinit: dq 0
-g_ImageActionScriptOutputData__sv_NAME: dq 0
-g_ImageActionScriptOutputData__sv_SAVE: dq 0
-g_ImageActionScriptOutputData__sv_DISPLAY: dq 0
-g_ImageActionScriptOutputData__sv_TYPE: dq 0
-g_ImageActionScriptOutputData__sv_TYPES: dq 0
-section .text
 

@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.io.file.directory
+
 ; jclass Directory extends Object
+section .data
+g_Directory__sinit: dq 0
+g_Directory__sv_instance: dq 0
+section .text
 f_Directory__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_Directory__clinit ; jsig >I
-    mov rax, [g_Directory__sv_instance]
+    push qword [g_Directory__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_Directory__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_Directory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_Directory__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_Directory__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -43,21 +53,56 @@ f_Directory__sset_instance: ; jsig I>I
 f_Directory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_Directory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_Directory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_Directory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_Directory__sv_instance]
+    push rax
     call f_Directory__new_0 ; jsig >I
-    mov [g_Directory__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -67,7 +112,18 @@ f_Directory__clinit: ; jsig >I
 f_Directory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -77,10 +133,20 @@ f_Directory__initFields: ; jsig I>I
 f_Directory__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_Directory__clinit ; jsig >I
-    call f_Directory__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_Directory__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -90,23 +156,46 @@ f_Directory__s_getInstance_0: ; jsig >I
 f_Directory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_Directory__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -116,27 +205,35 @@ f_Directory__init_0: ; jsig I>I
 f_Directory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_Directory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_Directory
     push jsize_Directory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_Directory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -146,18 +243,27 @@ f_Directory__new_0: ; jsig >I
 f_Directory__m_create_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    push qword [rbp+24]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp-8]
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_jm_toFileSystemString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_create_1__hS ; jsig II>I
+    call f_jm_create_1__hS__xString__of_org_dallbinary_dlogic_dio_dfile_ddirectory_dDirectory ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -167,27 +273,38 @@ f_Directory__m_create_1__pO__xAbPath: ; jsig II>I
 f_Directory__m_remove_1__pO__xAbPath: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toFileSystemString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_remove_1__hS ; jsig II>I
+    call f_jm_remove_1__hS__xString__of_org_dallbinary_dlogic_dio_dfile_ddirectory_dDirectory ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -197,166 +314,203 @@ f_Directory__m_remove_1__pO__xAbPath: ; jsig II>I
 ; jstr 389fe8166e8cfe6c1eb3 22 67 114 101 97 116 105 110 103 32 68 105 114 101 99 116 111 114 105 101 115 58 32
 ; jstr 5063fe67fa58a8c706bd 6 99 114 101 97 116 101
 ; jstr 6428901c6a56c21b7f96 28 69 114 114 111 114 32 67 114 101 97 116 105 110 103 32 68 105 114 101 99 116 111 114 105 101 115 58 32
-; jstr 5063fe67fa58a8c706bd 6 99 114 101 97 116 101
 f_Directory__m_create_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 40
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     call f_FileFactory__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-8]
-    call f_jm_getInstance_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
     push qword [rbp-16]
-    call f_jm_isDirectory_0 ; jsig I>I
+    call f_jm_getInstance_1__hS__xString ; jsig II>I
+    add rsp, 16
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L3
-    call f_jlit_389fe8166e8cfe6c1eb3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
+    jmp .L2
+.L3:
     push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jm_isDirectory_0 ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L4
+    lea rax, [jlso_389fe8166e8cfe6c1eb3]
+    shr rax, 3
+    push rax
+    push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    call f_jlit_5063fe67fa58a8c706bd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_5063fe67fa58a8c706bd]
+    shr rax, 3
     push rax
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    push qword [rbp-16]
-    call f_jm_mkdirs_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    mov rax, 0
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
+    jmp .L2
+.L5:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jm_mkdirs_0 ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L6
-    jmp .L0
-.L6:
-    mov rax, [rbp-24]
-    jmp .ret
-.L5:
-.L3:
-    mov rax, 1
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    mov rax, [rbp-32]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L8:
-    test rax, rax
-    jz .L9
-    mov rax, [g_jexc]
-    mov [rbp-40], rax
-    mov qword [g_jexc], 0
-    call f_jlit_6428901c6a56c21b7f96 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
+    xor eax, eax
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L7
     push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L7:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L8
+.L6:
+    cmp qword [g_jexc], 0
+    je .L9
+    jmp .L2
+.L9:
+.L8:
+    jmp .L10
+.L4:
+    cmp qword [g_jexc], 0
+    je .L11
+    jmp .L2
+.L11:
+.L10:
+    mov rax, 1
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L12:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L13
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_6428901c6a56c21b7f96]
+    shr rax, 3
+    push rax
+    push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
-    call f_jlit_5063fe67fa58a8c706bd ; jsig >I
+    lea rax, [jlso_5063fe67fa58a8c706bd]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-40]
-    call f_PreLogUtil__s_putOE_4__hSOSU ; jsig IIII>I
+    push qword [rbp-32]
+    call f_PreLogUtil__s_putOE_4__hSOSO ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
-    mov rax, 0
+.L14:
+    xor eax, eax
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
+.L15:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
-    mov rax, 0
+.L13:
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -372,61 +526,69 @@ f_Directory__m_create_1__pS: ; jsig II>I
 f_Directory__m_remove_1__pS: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_FileFactory__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-8]
-    call f_jm_getInstance_1__hS ; jsig II>I
-    add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_FileFactory__s_getInstance_0 ; jsig >I
+    push rax
     push qword [rbp-16]
-    call f_jm_isDirectory_0 ; jsig I>I
+    call f_jm_getInstance_1__hS__xString ; jsig II>I
+    add rsp, 16
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
     jz .L1
-    push qword [rbp-16]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jm_isDirectory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push qword [rbp-24]
     call f_jm_list_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_jlit_0ec428036d62f354b5b9 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L3
+    lea rax, [jlso_0ec428036d62f354b5b9]
+    shr rax, 3
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_c71fb164e68923a1ac30 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c71fb164e68923a1ac30]
+    shr rax, 3
     push rax
     call f_jr_concat ; jsig II>I
     add rsp, 16
@@ -436,67 +598,91 @@ f_Directory__m_remove_1__pS: ; jsig II>I
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L4:
+    jmp .L5
 .L3:
-    jmp .L4
-.L2:
-    push qword [rbp-16]
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L7
+.L6:
+    push qword [rbp-8]
+    push qword [rbp-24]
     call f_jm_delete_0 ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    call f_jlit_584513f879540e96ce9b ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L8
+    lea rax, [jlso_584513f879540e96ce9b]
+    shr rax, 3
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_5af46406ba1dd48207f0 ; jsig >I
+    lea rax, [jlso_5af46406ba1dd48207f0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jlit_4c644a517cef73f971df ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4c644a517cef73f971df]
+    shr rax, 3
     push rax
     call f_PreLogUtil__s_put_3__hSSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-.L5:
-.L4:
-    jmp .L7
-.L1:
-    call f_jlit_e9849fa22213664febb2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    jmp .L10
+.L8:
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+.L10:
+.L7:
+.L5:
+    jmp .L12
+.L2:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L14
+.L13:
+    lea rax, [jlso_e9849fa22213664febb2]
+    shr rax, 3
+    push rax
+    push qword [rbp-16]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -505,18 +691,23 @@ f_Directory__m_remove_1__pS: ; jsig II>I
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
-.L7:
-    mov rax, 0
+.L15:
+.L14:
+.L12:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -526,19 +717,28 @@ f_Directory__m_remove_1__pS: ; jsig II>I
 f_Directory__m_search_2__pOO__xFileFilter_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-    push qword [rbp+32]
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp-8]
+    push qword [rbp+32]
     push qword [rbp-16]
+    push qword [rbp-24]
     push 0
     call f_jm_search_3__hOOZ__xFileFilter_AbFile_boolean ; jsig IIII>I
     add rsp, 32
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -548,198 +748,223 @@ f_Directory__m_search_2__pOO__xFileFilter_AbFile: ; jsig III>I
 f_Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 80
-    mov rax, [rbp+32]
-    mov [rbp-8], rax
-    mov rax, [rbp+24]
-    mov [rbp-16], rax
-    mov rax, [rbp+16]
-    mov [rbp-24], rax
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 104
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
     mov [rbp-40], rax
-    push qword [rbp-16]
-    call f_jm_isDirectory_0 ; jsig I>I
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-16]
     push qword [rbp-8]
-    call f_jm_listFilesFileFilter_1__hO__xFileFilter ; jsig II>I
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
+    jmp .ret
+.L1:
+    xor eax, eax
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, [rbp-48]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, [rbp-32]
-    jmp .ret
-.L3:
     push qword [rbp-48]
-    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jm_isDirectory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L2
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-24]
+    push qword [rbp-16]
+    call f_jm_listFilesFileFilter_1__hO__xFileFilter ; jsig II>I
+    add rsp, 16
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    cmp qword [rbp-72], 0
+    jne .L4
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, [rbp-56]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-72]
+    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [rbp-32]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    push qword [rbp-56]
+    cmp qword [rbp-80], 0
+    jne .L6
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-80]
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, 0
-    mov [rbp-72], rax
-    mov rax, 1
-    mov [rbp-80], rax
-.L7:
-    mov rax, [rbp-80]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-72]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    mov [rbp-88], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    xor eax, eax
+    mov [rbp-96], rax
+    mov rax, 1
+    mov [rbp-104], rax
 .L8:
-    mov qword [rbp-80], 0
-    mov rax, [rbp-72]
-    mov rcx, [rbp-64]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
-.L9:
-    push qword [rbp-32]
-    push qword [rbp-56]
-    push qword [rbp-72]
+    cmp qword [rbp-104], 0
+    jnz .L10
+    mov rax, [rbp-96]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-96], rax
+.L10:
+    mov qword [rbp-104], 0
+    mov rax, [rbp-96]
+    cmp rax, [rbp-88]
+    jl .L11
+    jmp .L9
+.L11:
+    push qword [rbp-40]
+    push qword [rbp-80]
+    push qword [rbp-96]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L6
-.L10:
-    mov rax, [rbp-24]
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp+40]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    cmp qword [rbp-32], 0
+    jz .L13
     push qword [rbp-56]
-    push qword [rbp-72]
+    lea rax, [rbp-48]
+    push rax
+    push qword [rbp+40]
+    push qword [rbp-16]
+    push qword [rbp-80]
+    push qword [rbp-96]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_search_3__hOOZ ; jsig IIII>I
     add rsp, 32
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L6
-.L12:
-    push qword [rbp-32]
-    push qword [rbp-40]
-    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    jmp .L6
-.L13:
-.L11:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
-.L1:
-    mov rax, [rbp-32]
+    push qword [rbp-40]
+    push qword [rbp-48]
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L15:
+.L13:
+    jmp .L8
+.L9:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L16
+.L2:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+.L16:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -749,16 +974,25 @@ f_Directory__m_search_3__pOOZ__xFileFilter_AbFile_boolean: ; jsig IIII>I
 f_Directory__m_search_1__pO__xAbFile: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    push qword [rbp+24]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp-8]
+    push qword [rbp+24]
+    push qword [rbp-16]
     push 0
     call f_jm_search_2__hOZ__xAbFile_boolean ; jsig III>I
     add rsp, 24
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -768,108 +1002,120 @@ f_Directory__m_search_1__pO__xAbFile: ; jsig II>I
 f_Directory__m_search_2__pOZ__xAbFile_boolean: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
     mov [rbp-32], rax
-    push qword [rbp-8]
-    call f_jm_isDirectory_0 ; jsig I>I
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
     push qword [rbp-8]
-    call f_jm_listFiles_0 ; jsig I>I
-    add rsp, 8
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    xor eax, eax
     mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, [rbp-40]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, [rbp-24]
-    jmp .ret
-.L3:
     push qword [rbp-40]
-    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jm_isDirectory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L2
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-16]
+    call f_jm_listFiles_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    cmp qword [rbp-64], 0
+    jne .L4
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, [rbp-48]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-64]
+    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [rbp-24]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, 0
-    mov [rbp-56], rax
+    cmp qword [rbp-72], 0
+    jne .L6
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    xor eax, eax
+    mov [rbp-80], rax
     mov rax, 1
-    mov [rbp-64], rax
+    mov [rbp-88], rax
 .L7:
-    mov rax, [rbp-64]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-56]
-    mov rcx, 1
-    add rax, rcx
+    cmp qword [rbp-88], 0
+    jnz .L9
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L9:
+    mov qword [rbp-88], 0
+    push qword [rbp-8]
+    mov rax, [rbp-80]
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-56], rax
-.L8:
-    mov qword [rbp-64], 0
-    mov rax, [rbp-56]
-    push rax
-    push qword [rbp-48]
+    push qword [rbp-72]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -877,86 +1123,104 @@ f_Directory__m_search_2__pOZ__xAbFile_boolean: ; jsig III>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
-.L9:
-    push qword [rbp-24]
-    push qword [rbp-48]
-    push qword [rbp-56]
+    jnz .L10
+    jmp .L8
+.L10:
+    push qword [rbp-32]
+    push qword [rbp-72]
+    push qword [rbp-80]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L6
-.L10:
-    mov rax, [rbp-16]
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    push qword [rbp+32]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    cmp qword [rbp-24], 0
+    jz .L12
     push qword [rbp-48]
-    push qword [rbp-56]
+    lea rax, [rbp-40]
+    push rax
+    push qword [rbp+32]
+    push qword [rbp-72]
+    push qword [rbp-80]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_search_2__hOZ ; jsig III>I
     add rsp, 24
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L6
-.L12:
-    push qword [rbp-24]
-    push qword [rbp-32]
-    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L13:
-.L11:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-32]
+    push qword [rbp-40]
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
-.L1:
-    mov rax, [rbp-24]
+.L12:
+    jmp .L7
+.L8:
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L15:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L16
+.L2:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+.L16:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -966,19 +1230,28 @@ f_Directory__m_search_2__pOZ__xAbFile_boolean: ; jsig III>I
 f_Directory__m_search_2__pSO__xString_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-    push qword [rbp+32]
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp-8]
+    push qword [rbp+32]
     push qword [rbp-16]
+    push qword [rbp-24]
     push 0
     call f_jm_search_3__hSOZ__xString_AbFile_boolean ; jsig IIII>I
     add rsp, 32
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -988,110 +1261,122 @@ f_Directory__m_search_2__pSO__xString_AbFile: ; jsig III>I
 f_Directory__m_search_3__pSOZ__xString_AbFile_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
-    mov rax, [rbp+32]
-    mov [rbp-8], rax
-    mov rax, [rbp+24]
-    mov [rbp-16], rax
-    mov rax, [rbp+16]
-    mov [rbp-24], rax
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 96
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
     mov [rbp-40], rax
-    push qword [rbp-16]
-    call f_jm_isDirectory_0 ; jsig I>I
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-16]
-    call f_jm_listFiles_0 ; jsig I>I
-    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    xor eax, eax
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, [rbp-48]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, [rbp-32]
-    jmp .ret
-.L3:
     push qword [rbp-48]
-    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jm_isDirectory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L2
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-24]
+    call f_jm_listFiles_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    cmp qword [rbp-72], 0
+    jne .L4
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, [rbp-56]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-72]
+    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [rbp-32]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, 0
-    mov [rbp-64], rax
+    cmp qword [rbp-80], 0
+    jne .L6
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    xor eax, eax
+    mov [rbp-88], rax
     mov rax, 1
-    mov [rbp-72], rax
+    mov [rbp-96], rax
 .L7:
-    mov rax, [rbp-72]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-64]
-    mov rcx, 1
-    add rax, rcx
+    cmp qword [rbp-96], 0
+    jnz .L9
+    mov rax, [rbp-88]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-88], rax
+.L9:
+    mov qword [rbp-96], 0
+    push qword [rbp-8]
+    mov rax, [rbp-88]
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-64], rax
-.L8:
-    mov qword [rbp-72], 0
-    mov rax, [rbp-64]
-    push rax
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -1099,108 +1384,136 @@ f_Directory__m_search_3__pSOZ__xString_AbFile_boolean: ; jsig IIII>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
-.L9:
-    push qword [rbp-56]
-    push qword [rbp-64]
+    jnz .L10
+    jmp .L8
+.L10:
+    push qword [rbp-8]
+    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getPath_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_indexOf_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     setge al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    push qword [rbp-32]
-    push qword [rbp-56]
-    push qword [rbp-64]
+    jz .L11
+    push qword [rbp-40]
+    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L6
-.L11:
-.L10:
-    mov rax, [rbp-24]
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    push qword [rbp+40]
     push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    jmp .L13
+.L11:
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+.L13:
+    cmp qword [rbp-32], 0
+    jz .L15
     push qword [rbp-56]
-    push qword [rbp-64]
+    lea rax, [rbp-48]
+    push rax
+    push qword [rbp+40]
+    push qword [rbp-16]
+    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_search_3__hSOZ ; jsig IIII>I
     add rsp, 32
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    jmp .L6
-.L13:
-    push qword [rbp-32]
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
     push qword [rbp-40]
+    push qword [rbp-48]
     call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L6
-.L14:
-.L12:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L17:
 .L15:
-.L1:
-    mov rax, [rbp-32]
+    jmp .L7
+.L8:
+    cmp qword [g_jexc], 0
+    je .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L18:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L19
+.L2:
+    cmp qword [g_jexc], 0
+    je .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+.L19:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1210,19 +1523,28 @@ f_Directory__m_search_3__pSOZ__xString_AbFile_boolean: ; jsig IIII>I
 f_Directory__m_search_2__pIO__xint_AbFile: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
-    mov rax, [rbp+24]
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-    push qword [rbp+32]
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp-8]
+    push qword [rbp+32]
     push qword [rbp-16]
+    push qword [rbp-24]
     push 0
     call f_jm_search_3__hIOZ__xint_AbFile_boolean ; jsig IIII>I
     add rsp, 32
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1232,110 +1554,122 @@ f_Directory__m_search_2__pIO__xint_AbFile: ; jsig III>I
 f_Directory__m_search_3__pIOZ__xint_AbFile_boolean: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 72
-    mov rax, [rbp+32]
-    mov [rbp-8], rax
-    mov rax, [rbp+24]
-    mov [rbp-16], rax
-    mov rax, [rbp+16]
-    mov [rbp-24], rax
-    call f_BasicArrayListD__new_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 96
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    call f_BasicArrayListD__new_0 ; jsig >I
     mov [rbp-40], rax
-    push qword [rbp-16]
-    call f_jm_isDirectory_0 ; jsig I>I
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    push qword [rbp-16]
-    call f_jm_listFiles_0 ; jsig I>I
-    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    xor eax, eax
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    mov rax, [rbp-48]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, [rbp-32]
-    jmp .ret
-.L3:
     push qword [rbp-48]
-    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jm_isDirectory_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L2
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-24]
+    call f_jm_listFiles_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    cmp qword [rbp-72], 0
+    jne .L4
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
-    mov rax, [rbp-56]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-72]
+    call f_FileWrapperUtil__s_wrapFiles_1__hA__xAnyA ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [rbp-32]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, 0
-    mov [rbp-64], rax
+    cmp qword [rbp-80], 0
+    jne .L6
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    xor eax, eax
+    mov [rbp-88], rax
     mov rax, 1
-    mov [rbp-72], rax
+    mov [rbp-96], rax
 .L7:
-    mov rax, [rbp-72]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-64]
-    mov rcx, 1
-    add rax, rcx
+    cmp qword [rbp-96], 0
+    jnz .L9
+    mov rax, [rbp-88]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-88], rax
+.L9:
+    mov qword [rbp-96], 0
+    push qword [rbp-8]
+    mov rax, [rbp-88]
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-64], rax
-.L8:
-    mov qword [rbp-72], 0
-    mov rax, [rbp-64]
-    push rax
-    push qword [rbp-56]
+    push qword [rbp-80]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -1343,107 +1677,117 @@ f_Directory__m_search_3__pIOZ__xint_AbFile_boolean: ; jsig IIII>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
-.L9:
-    push qword [rbp-32]
-    push qword [rbp-56]
-    push qword [rbp-64]
+    jnz .L10
+    jmp .L8
+.L10:
+    push qword [rbp-40]
+    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_add_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L6
-.L10:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, [rbp-32]
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    push qword [rbp+40]
-    mov rax, [rbp-8]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
+    cmp qword [rbp-16], 0
+    jg .L12
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
     push qword [rbp-56]
-    push qword [rbp-64]
+    lea rax, [rbp-48]
+    push rax
+    push qword [rbp+40]
+    mov rax, [rbp-16]
+    sub rax, 1
+    movsxd rax, eax
+    push rax
+    push qword [rbp-80]
+    push qword [rbp-88]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_search_3__hIOZ ; jsig IIII>I
     add rsp, 32
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L6
-.L12:
-    push qword [rbp-32]
-    push qword [rbp-40]
-    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L13:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-40]
+    push qword [rbp-48]
+    call f_jm_addAllList_1__hO__xBasicArrayList ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
-.L1:
-    mov rax, [rbp-32]
+    jmp .L7
+.L8:
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L15:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L16
+.L2:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+.L16:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_Directory__sinit: dq 0
-g_Directory__sv_instance: dq 0
-section .text
 

@@ -1,24 +1,48 @@
-section .text
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.input
+
 ; jclass AndroidKeyFactory extends ActivityFractureUtil
 ; jfield AndroidKeyFactory logUtil UNKNOWN KEYCODE_BUTTON_L1 KEYCODE_BUTTON_R1 KEYCODE_BUTTON_THUMBR KEYCODE_BUTTON_THUMBL KEYCODE_BUTTON_START KEYCODE_BUTTON_MODE KEYCODE_BUTTON_B KEYCODE_BUTTON_A KEYCODE_BUTTON_X KEYCODE_BUTTON_Y KEYCODE_BUTTON_L2 KEYCODE_BUTTON_R2 KEYCODE_BUTTON_SELECT KEYCODE_BUTTON_C KEYCODE_BUTTON_Z KEYCODE_BUTTON_1 KEYCODE_BUTTON_10 KEYCODE_BUTTON_11 KEYCODE_BUTTON_12 KEYCODE_BUTTON_13 KEYCODE_BUTTON_14 KEYCODE_BUTTON_15 KEYCODE_BUTTON_16 KEYCODE_BUTTON_2 KEYCODE_BUTTON_3 KEYCODE_BUTTON_4 KEYCODE_BUTTON_5 KEYCODE_BUTTON_6 KEYCODE_BUTTON_7 KEYCODE_BUTTON_8 KEYCODE_BUTTON_9 SOFT_LEFT SOFT_RIGHT HOME BACK CALL ENDCALL ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE STAR POUND DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_CENTER VOLUME_UP VOLUME_DOWN POWER CAMERA CLEAR A B C D E F G H I J K L M N O P Q R S T U V W X Y Z COMMA PERIOD ALT_LEFT ALT_RIGHT SHIFT_LEFT SHIFT_RIGHT TAB SPACE SYM EXPLORER ENVELOPE ENTER DEL GRAVE MINUS EQUALS LEFT_BRACKET RIGHT_BRACKET BACKSLASH SEMICOLON APOSTROPHE SLASH AT NUM HEADSETHOOK FOCUS PLUS MENU NOTIFICATION SEARCH
+; jfref AndroidKeyFactory logUtil:LogUtil UNKNOWN:AndroidGameKey KEYCODE_BUTTON_L1:AndroidGameKey KEYCODE_BUTTON_R1:AndroidGameKey KEYCODE_BUTTON_THUMBR:AndroidGameKey KEYCODE_BUTTON_THUMBL:AndroidGameKey KEYCODE_BUTTON_START:AndroidGameKey KEYCODE_BUTTON_MODE:AndroidGameKey KEYCODE_BUTTON_B:AndroidGameKey KEYCODE_BUTTON_A:AndroidGameKey KEYCODE_BUTTON_X:AndroidGameKey KEYCODE_BUTTON_Y:AndroidGameKey KEYCODE_BUTTON_L2:AndroidGameKey KEYCODE_BUTTON_R2:AndroidGameKey KEYCODE_BUTTON_SELECT:AndroidGameKey KEYCODE_BUTTON_C:AndroidGameKey KEYCODE_BUTTON_Z:AndroidGameKey KEYCODE_BUTTON_1:AndroidGameKey KEYCODE_BUTTON_10:AndroidGameKey KEYCODE_BUTTON_11:AndroidGameKey KEYCODE_BUTTON_12:AndroidGameKey KEYCODE_BUTTON_13:AndroidGameKey KEYCODE_BUTTON_14:AndroidGameKey KEYCODE_BUTTON_15:AndroidGameKey KEYCODE_BUTTON_16:AndroidGameKey KEYCODE_BUTTON_2:AndroidGameKey KEYCODE_BUTTON_3:AndroidGameKey KEYCODE_BUTTON_4:AndroidGameKey KEYCODE_BUTTON_5:AndroidGameKey KEYCODE_BUTTON_6:AndroidGameKey KEYCODE_BUTTON_7:AndroidGameKey KEYCODE_BUTTON_8:AndroidGameKey KEYCODE_BUTTON_9:AndroidGameKey SOFT_LEFT:AndroidGameKey SOFT_RIGHT:AndroidGameKey HOME:AndroidGameKey BACK:AndroidGameKey CALL:AndroidGameKey ENDCALL:AndroidGameKey ZERO:AndroidGameKey ONE:AndroidGameKey TWO:AndroidGameKey THREE:AndroidGameKey FOUR:AndroidGameKey FIVE:AndroidGameKey SIX:AndroidGameKey SEVEN:AndroidGameKey EIGHT:AndroidGameKey NINE:AndroidGameKey STAR:AndroidGameKey POUND:AndroidGameKey DPAD_UP:AndroidGameKey DPAD_DOWN:AndroidGameKey DPAD_LEFT:AndroidGameKey DPAD_RIGHT:AndroidGameKey DPAD_CENTER:AndroidGameKey VOLUME_UP:AndroidGameKey VOLUME_DOWN:AndroidGameKey POWER:AndroidGameKey CAMERA:AndroidGameKey CLEAR:AndroidGameKey A:AndroidGameKey B:AndroidGameKey C:AndroidGameKey D:AndroidGameKey E:AndroidGameKey F:AndroidGameKey G:AndroidGameKey H:AndroidGameKey I:AndroidGameKey J:AndroidGameKey K:AndroidGameKey L:AndroidGameKey M:AndroidGameKey N:AndroidGameKey O:AndroidGameKey P:AndroidGameKey Q:AndroidGameKey R:AndroidGameKey S:AndroidGameKey T:AndroidGameKey U:AndroidGameKey V:AndroidGameKey W:AndroidGameKey X:AndroidGameKey Y:AndroidGameKey Z:AndroidGameKey COMMA:AndroidGameKey PERIOD:AndroidGameKey ALT_LEFT:AndroidGameKey ALT_RIGHT:AndroidGameKey SHIFT_LEFT:AndroidGameKey SHIFT_RIGHT:AndroidGameKey TAB:AndroidGameKey SPACE:AndroidGameKey SYM:AndroidGameKey EXPLORER:AndroidGameKey ENVELOPE:AndroidGameKey ENTER:AndroidGameKey DEL:AndroidGameKey GRAVE:AndroidGameKey MINUS:AndroidGameKey EQUALS:AndroidGameKey LEFT_BRACKET:AndroidGameKey RIGHT_BRACKET:AndroidGameKey BACKSLASH:AndroidGameKey SEMICOLON:AndroidGameKey APOSTROPHE:AndroidGameKey SLASH:AndroidGameKey AT:AndroidGameKey NUM:AndroidGameKey HEADSETHOOK:AndroidGameKey FOCUS:AndroidGameKey PLUS:AndroidGameKey MENU:AndroidGameKey NOTIFICATION:AndroidGameKey SEARCH:AndroidGameKey
+section .data
+g_AndroidKeyFactory__sinit: dq 0
+section .text
 f_AndroidKeyFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_AndroidKeyFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_AndroidKeyFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_AndroidKeyFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_ActivityFractureUtil__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -100,59 +124,50 @@ f_AndroidKeyFactory__clinit: ; jsig >I
 f_AndroidKeyFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_AndroidKeyFactory__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_UNKNOWN ; jsig >I
     push rax
-    call f_jlit_455d58c06efb25a1a8dc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_455d58c06efb25a1a8dc]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_UNKNOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_L1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
@@ -160,16 +175,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_R1 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_L1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
@@ -177,16 +193,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_THUMBR ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_R1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
@@ -194,16 +211,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_THUMBL ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_THUMBR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
@@ -211,16 +229,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_START ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_THUMBL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
     push qword [rbp+16]
@@ -228,16 +247,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_MODE ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_START ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
     push qword [rbp+16]
@@ -245,16 +265,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_B ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_MODE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
     push qword [rbp+16]
@@ -262,16 +283,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_A ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_B ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
     push qword [rbp+16]
@@ -279,16 +301,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_X ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_A ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
     push qword [rbp+16]
@@ -296,16 +319,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_Y ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_X ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
     push qword [rbp+16]
@@ -313,16 +337,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_L2 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_Y ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L12:
     push qword [rbp+16]
@@ -330,16 +355,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_R2 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_L2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L13:
     push qword [rbp+16]
@@ -347,16 +373,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_SELECT ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_R2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L14:
     push qword [rbp+16]
@@ -364,16 +391,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_C ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_SELECT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L15:
     push qword [rbp+16]
@@ -381,16 +409,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_Z ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_C ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L16:
     push qword [rbp+16]
@@ -398,16 +427,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_1 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_Z ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L17
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
     push qword [rbp+16]
@@ -415,16 +445,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_10 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L18
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L18:
     push qword [rbp+16]
@@ -432,16 +463,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_11 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_10 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L19
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L19:
     push qword [rbp+16]
@@ -449,16 +481,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_12 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_11 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L20
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L20:
     push qword [rbp+16]
@@ -466,16 +499,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_13 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_12 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L21:
     push qword [rbp+16]
@@ -483,16 +517,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_14 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_13 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L22
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L22:
     push qword [rbp+16]
@@ -500,16 +535,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_15 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_14 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L23:
     push qword [rbp+16]
@@ -517,16 +553,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_16 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_15 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L24
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L24:
     push qword [rbp+16]
@@ -534,16 +571,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_2 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_16 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L25
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L25:
     push qword [rbp+16]
@@ -551,16 +589,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_3 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L26:
     push qword [rbp+16]
@@ -568,16 +607,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_4 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_3 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L27
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L27:
     push qword [rbp+16]
@@ -585,16 +625,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_5 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_4 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L28
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L28:
     push qword [rbp+16]
@@ -602,16 +643,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_6 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_5 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L29
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L29:
     push qword [rbp+16]
@@ -619,16 +661,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_7 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_6 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L30
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L30:
     push qword [rbp+16]
@@ -636,16 +679,17 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_8 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_7 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L31
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L31:
     push qword [rbp+16]
@@ -653,162 +697,175 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
     add rsp, 8
     push rax
-    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_9 ; jsig II>I
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_8 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L32
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L32:
     push qword [rbp+16]
+    push qword [rbp+16]
+    call f_AndroidKeyFactory__uget_UNKNOWN ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_AndroidKeyFactory__uset_KEYCODE_BUTTON_9 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L33:
+    push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SOFT_LEFT ; jsig >I
     push rax
-    call f_jlit_68c3073d9b20c639691b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_68c3073d9b20c639691b]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SOFT_LEFT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    mov rax, 0
+    jz .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
+.L34:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SOFT_RIGHT ; jsig >I
     push rax
-    call f_jlit_7aff666fe1c55af8c2a9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7aff666fe1c55af8c2a9]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SOFT_RIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, 0
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
+.L35:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_HOME ; jsig >I
     push rax
-    call f_jlit_3cccd82d2d3dd0cdcaee ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3cccd82d2d3dd0cdcaee]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_HOME ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L35:
+.L36:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_BACK ; jsig >I
     push rax
-    call f_jlit_8b4f44916dd0f14b9670 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8b4f44916dd0f14b9670]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_BACK ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L36:
+.L37:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_CALL ; jsig >I
     push rax
-    call f_jlit_283b9a5d5129346de8e2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_283b9a5d5129346de8e2]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_CALL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    mov rax, 0
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L37:
+.L38:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_ENDCALL ; jsig >I
     push rax
-    call f_jlit_6b3da221e0a4c294651a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_6b3da221e0a4c294651a]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_ENDCALL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    mov rax, 0
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
+.L39:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_0 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ZERO ; jsig I>I
+    call f_jgetf_ZERO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -816,22 +873,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_ZERO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L39
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L39:
+.L40:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_1 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_ONE ; jsig I>I
+    call f_jgetf_ONE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -839,22 +897,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_ONE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    mov rax, 0
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L40:
+.L41:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_2 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_TWO ; jsig I>I
+    call f_jgetf_TWO__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -862,22 +921,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_TWO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    mov rax, 0
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L41:
+.L42:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_3 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_THREE ; jsig I>I
+    call f_jgetf_THREE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -885,22 +945,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_THREE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    mov rax, 0
+    jz .L43
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L42:
+.L43:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_4 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FOUR ; jsig I>I
+    call f_jgetf_FOUR__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -908,22 +969,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_FOUR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L43
-    mov rax, 0
+    jz .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L43:
+.L44:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_5 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FIVE ; jsig I>I
+    call f_jgetf_FIVE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -931,22 +993,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_FIVE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L44
-    mov rax, 0
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L44:
+.L45:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_6 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SIX ; jsig I>I
+    call f_jgetf_SIX__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -954,22 +1017,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_SIX ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L45
-    mov rax, 0
+    jz .L46
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L45:
+.L46:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_7 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SEVEN ; jsig I>I
+    call f_jgetf_SEVEN__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -977,22 +1041,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_SEVEN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L46
-    mov rax, 0
+    jz .L47
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L46:
+.L47:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_8 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EIGHT ; jsig I>I
+    call f_jgetf_EIGHT__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -1000,22 +1065,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_EIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L47
-    mov rax, 0
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L47:
+.L48:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_9 ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NINE ; jsig I>I
+    call f_jgetf_NINE__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -1023,22 +1089,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_NINE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L48
-    mov rax, 0
+    jz .L49
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L48:
+.L49:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_STAR ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_STAR ; jsig I>I
+    call f_jgetf_STAR__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -1046,22 +1113,23 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_STAR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L49
-    mov rax, 0
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L49:
+.L50:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_POUND ; jsig >I
     push rax
     call f_CommonPhoneStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_POUND ; jsig I>I
+    call f_jgetf_POUND__of_org_dallbinary_dstring_dCommonPhoneStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -1069,873 +1137,837 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_POUND ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L50
-    mov rax, 0
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L50:
+.L51:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_DPAD_UP ; jsig >I
     push rax
-    call f_jlit_339a1f053c36d33a0015 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_339a1f053c36d33a0015]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_DPAD_UP ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L51
-    mov rax, 0
+    jz .L52
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L51:
+.L52:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_DPAD_DOWN ; jsig >I
     push rax
-    call f_jlit_2a963ee00f6a2e295d2a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_2a963ee00f6a2e295d2a]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_DPAD_DOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L52
-    mov rax, 0
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L52:
+.L53:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_DPAD_LEFT ; jsig >I
     push rax
-    call f_jlit_91729f522cbe9fb8c55e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_91729f522cbe9fb8c55e]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_DPAD_LEFT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L53
-    mov rax, 0
+    jz .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L53:
+.L54:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_DPAD_RIGHT ; jsig >I
     push rax
-    call f_jlit_9b00fb072f30a6def4d0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_9b00fb072f30a6def4d0]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_DPAD_RIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L54
-    mov rax, 0
+    jz .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L54:
+.L55:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_DPAD_CENTER ; jsig >I
     push rax
-    call f_jlit_37536bc67bd46aa8c15b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_37536bc67bd46aa8c15b]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_DPAD_CENTER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L55
-    mov rax, 0
+    jz .L56
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L55:
+.L56:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_VOLUME_UP ; jsig >I
     push rax
-    call f_jlit_dccdab73527c0a325248 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_dccdab73527c0a325248]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_VOLUME_UP ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L56
-    mov rax, 0
+    jz .L57
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L56:
+.L57:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_VOLUME_DOWN ; jsig >I
     push rax
-    call f_jlit_8d0951354a68ebd9817f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8d0951354a68ebd9817f]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_VOLUME_DOWN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L57
-    mov rax, 0
+    jz .L58
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L57:
+.L58:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_POWER ; jsig >I
     push rax
-    call f_jlit_4c671b7443e47a69d317 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4c671b7443e47a69d317]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_POWER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L58
-    mov rax, 0
+    jz .L59
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L58:
+.L59:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_CAMERA ; jsig >I
     push rax
-    call f_jlit_cfe78034337aa4d82af1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_cfe78034337aa4d82af1]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_CAMERA ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L59
-    mov rax, 0
+    jz .L60
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L59:
+.L60:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_CLEAR ; jsig >I
     push rax
-    call f_jlit_73211077df0f46ab069d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_73211077df0f46ab069d]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_CLEAR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L60
-    mov rax, 0
+    jz .L61
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L60:
+.L61:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_A ; jsig >I
     push rax
-    call f_jlit_d5aafaf745d53f3699f1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d5aafaf745d53f3699f1]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_A ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L61
-    mov rax, 0
+    jz .L62
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L61:
+.L62:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_B ; jsig >I
     push rax
-    call f_jlit_4d75a03f5a52413121b8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4d75a03f5a52413121b8]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_B ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L62
-    mov rax, 0
+    jz .L63
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L62:
+.L63:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_C ; jsig >I
     push rax
-    call f_jlit_23c755a5feaf1c679d94 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_23c755a5feaf1c679d94]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_C ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L63
-    mov rax, 0
+    jz .L64
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L63:
+.L64:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_D ; jsig >I
     push rax
-    call f_jlit_3d0ae0e307f938901fb2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3d0ae0e307f938901fb2]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_D ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L64
-    mov rax, 0
+    jz .L65
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L64:
+.L65:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_E ; jsig >I
     push rax
-    call f_jlit_19e9b241ae6e00c55880 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_19e9b241ae6e00c55880]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_E ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L65
-    mov rax, 0
+    jz .L66
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L65:
+.L66:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_F ; jsig >I
     push rax
-    call f_jlit_8e4f8cdcd7dccbc9654c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8e4f8cdcd7dccbc9654c]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_F ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L66
-    mov rax, 0
+    jz .L67
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L66:
+.L67:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_G ; jsig >I
     push rax
-    call f_jlit_8d4abc8b4f409bde988c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8d4abc8b4f409bde988c]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_G ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L67
-    mov rax, 0
+    jz .L68
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L67:
+.L68:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_H ; jsig >I
     push rax
-    call f_jlit_01bca6c242a67ab513e2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_01bca6c242a67ab513e2]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_H ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L68
-    mov rax, 0
+    jz .L69
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L68:
+.L69:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_I ; jsig >I
     push rax
-    call f_jlit_6659f188f42ff9a51680 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_6659f188f42ff9a51680]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_I ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L69
-    mov rax, 0
+    jz .L70
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L69:
+.L70:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_J ; jsig >I
     push rax
-    call f_jlit_15720a654b727d02f401 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_15720a654b727d02f401]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_J ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L70
-    mov rax, 0
+    jz .L71
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L70:
+.L71:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_K ; jsig >I
     push rax
-    call f_jlit_79f1f2cb01645d6738fa ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_79f1f2cb01645d6738fa]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_K ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L71
-    mov rax, 0
+    jz .L72
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L71:
+.L72:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_L ; jsig >I
     push rax
-    call f_jlit_c613640c4b9a5bb1ecd6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c613640c4b9a5bb1ecd6]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_L ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L72
-    mov rax, 0
+    jz .L73
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L72:
+.L73:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_M ; jsig >I
     push rax
-    call f_jlit_f0ab60f88e117ae57457 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f0ab60f88e117ae57457]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_M ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L73
-    mov rax, 0
+    jz .L74
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L73:
+.L74:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_N ; jsig >I
     push rax
-    call f_jlit_e46f50321b8fc9ad0c50 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e46f50321b8fc9ad0c50]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_N ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L74
-    mov rax, 0
+    jz .L75
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L74:
+.L75:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_O ; jsig >I
     push rax
-    call f_jlit_22035c68a33d6ab2441d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_22035c68a33d6ab2441d]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_O ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L75
-    mov rax, 0
+    jz .L76
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L75:
+.L76:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_P ; jsig >I
     push rax
-    call f_jlit_972a7c1aa4bee026a3f6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_972a7c1aa4bee026a3f6]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_P ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L76
-    mov rax, 0
+    jz .L77
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L76:
+.L77:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_Q ; jsig >I
     push rax
-    call f_jlit_da4eb5b4ceb3dfda6403 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_da4eb5b4ceb3dfda6403]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_Q ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L77
-    mov rax, 0
+    jz .L78
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L77:
+.L78:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_R ; jsig >I
     push rax
-    call f_jlit_86736d2b58397750052a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_86736d2b58397750052a]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_R ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L78
-    mov rax, 0
+    jz .L79
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L78:
+.L79:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_S ; jsig >I
     push rax
-    call f_jlit_56f25ea3b3e30b9bef21 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_56f25ea3b3e30b9bef21]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_S ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L79
-    mov rax, 0
+    jz .L80
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L79:
+.L80:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_T ; jsig >I
     push rax
-    call f_jlit_d491787bd81ed43cb9e0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d491787bd81ed43cb9e0]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_T ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L80
-    mov rax, 0
+    jz .L81
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L80:
+.L81:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_U ; jsig >I
     push rax
-    call f_jlit_08c42adf607deb95c0ba ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_08c42adf607deb95c0ba]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_U ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L81
-    mov rax, 0
+    jz .L82
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L81:
+.L82:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_V ; jsig >I
     push rax
-    call f_jlit_138392f50417c2245974 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_138392f50417c2245974]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_V ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L82
-    mov rax, 0
+    jz .L83
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L82:
+.L83:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_W ; jsig >I
     push rax
-    call f_jlit_81d3ddccd869b2a4ca13 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_81d3ddccd869b2a4ca13]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_W ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L83
-    mov rax, 0
+    jz .L84
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L83:
+.L84:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_X ; jsig >I
     push rax
-    call f_jlit_1e160201945908b45576 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1e160201945908b45576]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_X ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L84
-    mov rax, 0
+    jz .L85
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L84:
+.L85:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_Y ; jsig >I
     push rax
-    call f_jlit_99a22ff80e15a8ca12e3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_99a22ff80e15a8ca12e3]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_Y ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L85
-    mov rax, 0
+    jz .L86
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L85:
+.L86:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_Z ; jsig >I
     push rax
-    call f_jlit_f7efebb853cfaa469fb4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f7efebb853cfaa469fb4]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_Z ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L86
-    mov rax, 0
+    jz .L87
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L86:
+.L87:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_COMMA ; jsig >I
     push rax
-    call f_jlit_c0a9d712151c969f9e1d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c0a9d712151c969f9e1d]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_COMMA ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L87
-    mov rax, 0
+    jz .L88
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L87:
+.L88:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_PERIOD ; jsig >I
     push rax
     call f_AbPathData__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EXTENSION_SEP ; jsig I>I
+    call f_jgetf_EXTENSION_SEP__of_org_dallbinary_dlogic_dio_dpath_dAbPathData ; jsig I>I
     add rsp, 8
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
@@ -1943,661 +1975,637 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
     push rax
     call f_AndroidKeyFactory__uset_PERIOD ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L88
-    mov rax, 0
+    jz .L89
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L88:
+.L89:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_ALT_LEFT ; jsig >I
     push rax
-    call f_jlit_51517f4e3947123c94af ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_51517f4e3947123c94af]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_ALT_LEFT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L89
-    mov rax, 0
+    jz .L90
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L89:
+.L90:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_ALT_RIGHT ; jsig >I
     push rax
-    call f_jlit_55da9711d1235b4aff55 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_55da9711d1235b4aff55]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_ALT_RIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L90
-    mov rax, 0
+    jz .L91
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L90:
+.L91:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SHIFT_LEFT ; jsig >I
     push rax
-    call f_jlit_bb1230293275f29fd213 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_bb1230293275f29fd213]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SHIFT_LEFT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L91
-    mov rax, 0
+    jz .L92
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L91:
+.L92:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SHIFT_RIGHT ; jsig >I
     push rax
-    call f_jlit_4e0cc26325a2fb7cc11c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4e0cc26325a2fb7cc11c]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SHIFT_RIGHT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L92
-    mov rax, 0
+    jz .L93
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L92:
+.L93:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_TAB ; jsig >I
     push rax
-    call f_jlit_93dac54dc8ca28eeb1bc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_93dac54dc8ca28eeb1bc]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_TAB ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L93
-    mov rax, 0
+    jz .L94
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L93:
+.L94:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SPACE ; jsig >I
     push rax
-    call f_jlit_a47c14b2ad181930177f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a47c14b2ad181930177f]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SPACE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L94
-    mov rax, 0
+    jz .L95
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L94:
+.L95:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SYM ; jsig >I
     push rax
-    call f_jlit_283da16333589965c712 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_283da16333589965c712]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SYM ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L95
-    mov rax, 0
+    jz .L96
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L95:
+.L96:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_EXPLORER ; jsig >I
     push rax
-    call f_jlit_628adcf79c6331b93177 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_628adcf79c6331b93177]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_EXPLORER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L96
-    mov rax, 0
+    jz .L97
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L96:
+.L97:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_ENVELOPE ; jsig >I
     push rax
-    call f_jlit_7ec36d2c315b40b035bb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7ec36d2c315b40b035bb]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_ENVELOPE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L97
-    mov rax, 0
+    jz .L98
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L97:
+.L98:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_ENTER ; jsig >I
     push rax
-    call f_jlit_4923e8921aaf1703005e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_4923e8921aaf1703005e]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_ENTER ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L98
-    mov rax, 0
+    jz .L99
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L98:
+.L99:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_DEL ; jsig >I
     push rax
-    call f_jlit_d459f8dc5240e4542036 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d459f8dc5240e4542036]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_DEL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L99
-    mov rax, 0
+    jz .L100
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L99:
+.L100:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_GRAVE ; jsig >I
     push rax
-    call f_jlit_6255591621f4dae68d79 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_6255591621f4dae68d79]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_GRAVE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L100
-    mov rax, 0
+    jz .L101
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L100:
+.L101:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_MINUS ; jsig >I
     push rax
-    call f_jlit_7dcb86484d66991d384d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_7dcb86484d66991d384d]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_MINUS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L101
-    mov rax, 0
+    jz .L102
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L101:
+.L102:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_EQUALS ; jsig >I
     push rax
-    call f_jlit_af74d2f7dc113059f5c5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_af74d2f7dc113059f5c5]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_EQUALS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L102
-    mov rax, 0
+    jz .L103
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L102:
+.L103:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_LEFT_BRACKET ; jsig >I
     push rax
-    call f_jlit_22f171449f097764aa13 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_22f171449f097764aa13]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_LEFT_BRACKET ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L103
-    mov rax, 0
+    jz .L104
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L103:
+.L104:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_RIGHT_BRACKET ; jsig >I
     push rax
-    call f_jlit_28e7b67892cb15e2f202 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_28e7b67892cb15e2f202]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_RIGHT_BRACKET ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L104
-    mov rax, 0
+    jz .L105
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L104:
+.L105:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_BACKSLASH ; jsig >I
     push rax
-    call f_jlit_b1de82bd1d18a4022065 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b1de82bd1d18a4022065]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_BACKSLASH ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L105
-    mov rax, 0
+    jz .L106
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L105:
+.L106:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SEMICOLON ; jsig >I
     push rax
-    call f_jlit_dc466a56c4e0ea083378 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_dc466a56c4e0ea083378]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SEMICOLON ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L106
-    mov rax, 0
+    jz .L107
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L106:
+.L107:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_APOSTROPHE ; jsig >I
     push rax
-    call f_jlit_498878b4d3ccb797b6f2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_498878b4d3ccb797b6f2]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_APOSTROPHE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L107
-    mov rax, 0
+    jz .L108
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L107:
+.L108:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SLASH ; jsig >I
     push rax
-    call f_jlit_04c2796a0b8f17f3f3c7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_04c2796a0b8f17f3f3c7]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SLASH ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L108
-    mov rax, 0
+    jz .L109
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L108:
+.L109:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_AT ; jsig >I
     push rax
-    call f_jlit_e8073790a0a29389049e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e8073790a0a29389049e]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_AT ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L109
-    mov rax, 0
+    jz .L110
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L109:
+.L110:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_NUM ; jsig >I
     push rax
-    call f_jlit_22acb9bb283af6fc29c9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_22acb9bb283af6fc29c9]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_NUM ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L110
-    mov rax, 0
+    jz .L111
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L110:
+.L111:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_HEADSETHOOK ; jsig >I
     push rax
-    call f_jlit_800dffe8365fc4472b9c ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_800dffe8365fc4472b9c]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_HEADSETHOOK ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L111
-    mov rax, 0
+    jz .L112
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L111:
+.L112:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_FOCUS ; jsig >I
     push rax
-    call f_jlit_b1ce5aba52023b0bde7e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b1ce5aba52023b0bde7e]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_FOCUS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L112
-    mov rax, 0
+    jz .L113
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L112:
+.L113:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_PLUS ; jsig >I
     push rax
-    call f_jlit_d752f83d1574d9057d0b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d752f83d1574d9057d0b]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_PLUS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L113
-    mov rax, 0
+    jz .L114
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L113:
+.L114:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_MENU ; jsig >I
     push rax
-    call f_jlit_00134cb357903a79d576 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_00134cb357903a79d576]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_MENU ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L114
-    mov rax, 0
+    jz .L115
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L114:
+.L115:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_NOTIFICATION ; jsig >I
     push rax
-    call f_jlit_b3cc86372eeb38d3f8bc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b3cc86372eeb38d3f8bc]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_NOTIFICATION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L115
-    mov rax, 0
+    jz .L116
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L115:
+.L116:
     push qword [rbp+16]
     call f_KeyEvent__sget_KEYCODE_SEARCH ; jsig >I
     push rax
-    call f_jlit_d43264c99a09f21c56e9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d43264c99a09f21c56e9]
+    shr rax, 3
     push rax
     call f_AndroidGameKey__new_2 ; jsig II>I
     add rsp, 16
     push rax
     call f_AndroidKeyFactory__uset_SEARCH ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L116
-    mov rax, 0
+    jz .L117
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L116:
-    mov rax, 0
+.L117:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2607,22 +2615,35 @@ f_AndroidKeyFactory__initFields: ; jsig I>I
 f_AndroidKeyFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_ActivityFractureUtil__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_AndroidKeyFactory__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2632,27 +2653,35 @@ f_AndroidKeyFactory__init_0: ; jsig I>I
 f_AndroidKeyFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_AndroidKeyFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_AndroidKeyFactory
     push jsize_AndroidKeyFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_AndroidKeyFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2663,46 +2692,59 @@ f_AndroidKeyFactory__new_0: ; jsig >I
 f_AndroidKeyFactory__m_init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+16]
     call f_AndroidKeyFactory__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_e2cbb97c818ce4b334c7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e2cbb97c818ce4b334c7]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    push qword [rbp-8]
-    call f_jgetf_INIT ; jsig I>I
+    push qword [rbp-16]
+    call f_jgetf_INIT__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2712,10 +2754,18 @@ f_AndroidKeyFactory__m_init_0: ; jsig I>I
 f_AndroidKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_ENTER ; jsig I>I
@@ -2725,16 +2775,20 @@ f_AndroidKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
-    mov rax, [rbp-8]
+    jmp .L2
+.L1:
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DPAD_CENTER ; jsig I>I
@@ -2744,18 +2798,22 @@ f_AndroidKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 1
+    jz .L3
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L3:
 .L2:
-.L1:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2765,12 +2823,20 @@ f_AndroidKeyFactory__m_isSubmission_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2780,10 +2846,18 @@ f_AndroidKeyFactory__m_isDelete_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DEL ; jsig I>I
@@ -2793,17 +2867,21 @@ f_AndroidKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2813,10 +2891,18 @@ f_AndroidKeyFactory__m_isBackSpace_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DPAD_LEFT ; jsig I>I
@@ -2826,17 +2912,21 @@ f_AndroidKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2846,10 +2936,18 @@ f_AndroidKeyFactory__m_isLeft_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DPAD_RIGHT ; jsig I>I
@@ -2859,17 +2957,21 @@ f_AndroidKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2879,10 +2981,18 @@ f_AndroidKeyFactory__m_isRight_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DPAD_UP ; jsig I>I
@@ -2892,17 +3002,21 @@ f_AndroidKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2912,10 +3026,18 @@ f_AndroidKeyFactory__m_isUp_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DPAD_DOWN ; jsig I>I
@@ -2925,17 +3047,21 @@ f_AndroidKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2945,10 +3071,18 @@ f_AndroidKeyFactory__m_isDown_1__pO__xInput: ; jsig II>I
 f_AndroidKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_DPAD_CENTER ; jsig I>I
@@ -2958,16 +3092,20 @@ f_AndroidKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
-    mov rax, [rbp-8]
+    jmp .L2
+.L1:
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_ENTER ; jsig I>I
@@ -2977,16 +3115,20 @@ f_AndroidKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 1
+    jz .L3
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L3
-.L2:
-    mov rax, [rbp-8]
+    jmp .L4
+.L3:
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     push qword [rbp+24]
     call f_AndroidKeyFactory__uget_CALL ; jsig I>I
@@ -2996,26 +3138,27 @@ f_AndroidKeyFactory__m_isEnter_1__pO__xInput: ; jsig II>I
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 1
+    jz .L5
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L5:
 .L4:
-.L3:
-.L1:
-    mov rax, 0
-    jmp .ret
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_AndroidKeyFactory__sinit: dq 0
-section .text
 

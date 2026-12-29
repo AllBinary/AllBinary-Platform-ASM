@@ -1,38 +1,61 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage views.admin.orderhistory
+
 ; jclass DateRangeOrderHistoryView extends HttpStoreComponentView implements ValidationComponentInterface DomNodeInterface
 ; jfield DateRangeOrderHistoryView logUtil VIEWALLORDERS VIEWORDERSINLASTHOUR VIEWORDERSINLASTDAY VIEWORDERSINLASTWEEK VIEWORDERSINLAST30DAYS request shipped partiallyShipped processing preprocessing cancelled dateType toDate fromDate fromYear fromMonth fromDay fromHour toYear toMonth toDay toHour command ON MAXLEN
+; jprim DateRangeOrderHistoryView MAXLEN
+; jfref DateRangeOrderHistoryView logUtil:LogUtil VIEWALLORDERS:String VIEWORDERSINLASTHOUR:String VIEWORDERSINLASTDAY:String VIEWORDERSINLASTWEEK:String VIEWORDERSINLAST30DAYS:String request:HttpServletRequest shipped:String partiallyShipped:String processing:String preprocessing:String cancelled:String dateType:String toDate:String fromDate:String fromYear:String fromMonth:String fromDay:String fromHour:String toYear:String toMonth:String toDay:String toHour:String command:String ON:String
+section .data
+g_DateRangeOrderHistoryView__sinit: dq 0
+section .text
 f_DateRangeOrderHistoryView__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_DateRangeOrderHistoryView__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_DateRangeOrderHistoryView__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_DateRangeOrderHistoryView__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_HttpStoreComponentView__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -48,144 +71,151 @@ f_DateRangeOrderHistoryView__clinit: ; jsig >I
 f_DateRangeOrderHistoryView__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_DateRangeOrderHistoryView__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_ced41c7ced42a1ec7166 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_DateRangeOrderHistoryView__uset_VIEWALLORDERS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_jlit_840f300d7dae5254f66a ; jsig >I
+    lea rax, [jlso_ced41c7ced42a1ec7166]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLASTHOUR ; jsig II>I
+    call f_DateRangeOrderHistoryView__uset_VIEWALLORDERS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
     push qword [rbp+16]
-    call f_jlit_ce37f92b650272c51eb0 ; jsig >I
+    lea rax, [jlso_840f300d7dae5254f66a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLASTDAY ; jsig II>I
+    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLASTHOUR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
     push qword [rbp+16]
-    call f_jlit_57d9ddbcaa0f5006c4fb ; jsig >I
+    lea rax, [jlso_ce37f92b650272c51eb0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLASTWEEK ; jsig II>I
+    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLASTDAY ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
-    call f_jlit_1c0098daf04b6ec3a0da ; jsig >I
+    lea rax, [jlso_57d9ddbcaa0f5006c4fb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLAST30DAYS ; jsig II>I
+    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLASTWEEK ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
     push qword [rbp+16]
-    call f_jlit_75dc21ccc718618b26ff ; jsig >I
+    lea rax, [jlso_1c0098daf04b6ec3a0da]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_DateRangeOrderHistoryView__uset_VIEWORDERSINLAST30DAYS ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp+16]
+    lea rax, [jlso_75dc21ccc718618b26ff]
+    shr rax, 3
     push rax
     call f_DateRangeOrderHistoryView__uset_ON ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     push 15
     call f_DateRangeOrderHistoryView__uset_MAXLEN ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -195,26 +225,45 @@ f_DateRangeOrderHistoryView__initFields: ; jsig I>I
 f_DateRangeOrderHistoryView__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_HttpStoreComponentView__init_1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_HttpStoreComponentView__init_1 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_jm_getPageContext_0 ; jsig I>I
@@ -223,32 +272,40 @@ f_DateRangeOrderHistoryView__init_1: ; jsig II>I
     call f_jm_getRequest_0 ; jsig I>I
     add rsp, 8
     push rax
+    call f_jcast_HttpServletRequest ; jsig I>I
+    add rsp, 8
+    push rax
     call f_DateRangeOrderHistoryView__uset_request ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp+24]
-    call f_jm_getFormData_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp+24]
+    call f_jm_getFormData_0__of_views_dadmin_dorderhistory_dDateRangeOrderHistoryView ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -258,28 +315,36 @@ f_DateRangeOrderHistoryView__init_1: ; jsig II>I
 f_DateRangeOrderHistoryView__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_DateRangeOrderHistoryView__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_DateRangeOrderHistoryView
     push jsize_DateRangeOrderHistoryView
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -289,6 +354,14 @@ f_DateRangeOrderHistoryView__new_1: ; jsig I>I
 f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -301,16 +374,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_dateType ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -323,16 +397,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_preprocessing ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -345,16 +420,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_shipped ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -367,16 +443,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_partiallyShipped ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L4:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -389,16 +466,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_processing ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -411,16 +489,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_cancelled ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -433,16 +512,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_fromYear ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -455,16 +535,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_fromMonth ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -477,16 +558,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_fromDay ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L9:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -499,16 +581,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_fromHour ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -521,16 +604,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_toYear ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L11:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -543,16 +627,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_toMonth ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
+.L12:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -565,16 +650,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_toDay ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    mov rax, 0
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
+.L13:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -587,16 +673,17 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_toHour ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
+.L14:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_request ; jsig I>I
@@ -609,17 +696,21 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_command ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
-    mov rax, 0
+.L15:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -629,21 +720,36 @@ f_DateRangeOrderHistoryView__m_getFormData_0: ; jsig I>I
 f_DateRangeOrderHistoryView__m_addDomNodeInterfaces_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_jm_addDomNodeInterface_1__hO__xDomNodeInterface ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_jcast_DomNodeInterface ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_addDomNodeInterface_1__hO__xDomNodeInterface ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -654,66 +760,77 @@ f_DateRangeOrderHistoryView__m_addDomNodeInterfaces_0: ; jsig I>I
 f_DateRangeOrderHistoryView__m_view_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
     push qword [rbp+16]
     call f_jm_addDomNodeInterfaces_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
     push qword [rbp+16]
     call f_HttpStoreComponentView__m_view_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
-    mov rax, [rbp-8]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L4
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
+    jmp .L2
 .L4:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L5
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, [g_jexc]
-    mov [rbp-16], rax
-    mov qword [g_jexc], 0
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_TAGHELPERERROR ; jsig I>I
+    call f_jgetf_TAGHELPERERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L6
     push qword [rbp+16]
@@ -724,54 +841,68 @@ f_DateRangeOrderHistoryView__m_view_0: ; jsig I>I
     call f_DateRangeOrderHistoryView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_6080306ba09febb0f7cd ; jsig >I
+    lea rax, [jlso_6080306ba09febb0f7cd]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-16]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
+    jmp .L8
 .L6:
-    push qword [rbp-16]
-    call f_jthrow ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-.L5:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
-    mov rax, 0
+.L8:
+    push qword [rbp-24]
+    call f_jthrow ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L5:
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -785,182 +916,177 @@ f_DateRangeOrderHistoryView__m_view_0: ; jsig I>I
 ; jstr bf43c630964ca40132a8 27 65 100 100 105 110 103 32 80 114 101 112 114 111 99 101 115 115 105 110 103 32 79 114 100 101 114 115
 ; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
 ; jstr 5e5a5a0ecf88ceb0c70e 21 65 100 100 105 110 103 32 83 104 105 112 112 101 100 32 79 114 100 101 114 115
-; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
 ; jstr c44ec5fdc6339d60beb3 31 65 100 100 105 110 103 32 80 97 114 116 105 97 108 108 121 32 83 104 105 112 112 101 100 32 79 114 100 101 114 115
 ; jstr 8d40faa5a496a4710b64 9 116 111 68 111 109 78 111 100 101
 ; jstr 3ae336053fde3c54968a 24 65 100 100 105 110 103 32 80 114 111 99 101 115 115 105 110 103 32 79 114 100 101 114 115
-; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
 ; jstr d01bd5f07ff592f74b46 23 65 100 100 105 110 103 32 67 97 110 99 101 108 108 101 100 32 79 114 100 101 114 115
-; jstr ff60c592e56c33390bf3 4 118 105 101 119
-; jstr 54c2c814e0bd60a822e1 9 116 111 88 109 108 78 111 100 101
 f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 112
-    mov rax, [rbp+16]
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L3
-    jmp .L0
-.L3:
-    push qword [rbp-16]
-    call f_jlit_efd22a1df1b135336edd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    jmp .L0
+    jmp .L2
 .L4:
-    push qword [rbp-16]
+    push qword [rbp-48]
+    lea rax, [jlso_efd22a1df1b135336edd]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    jmp .L2
+.L5:
+    push qword [rbp-48]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_fromDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    push qword [rbp-16]
-    call f_jlit_464eccbaa9979291de7f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L6
-    jmp .L0
+    jmp .L2
 .L6:
-    push qword [rbp-16]
+    push qword [rbp-48]
+    lea rax, [jlso_464eccbaa9979291de7f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    jmp .L2
+.L7:
+    push qword [rbp-48]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    push qword [rbp-16]
-    call f_jlit_05eb90c569a088ef318b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L8
-    jmp .L0
+    jmp .L2
 .L8:
+    push qword [rbp-48]
+    lea rax, [jlso_05eb90c569a088ef318b]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    jmp .L2
+.L9:
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-48]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_ff60c592e56c33390bf3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ff60c592e56c33390bf3]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
-.L2:
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    jmp .L2
+.L10:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L11
+.L3:
+    cmp qword [g_jexc], 0
+    je .L12
+    jmp .L2
+.L12:
+.L11:
+    push qword [rbp-16]
     call f_OrderData__sget_ORDERS ; jsig >I
     push rax
     call f_jm_createElement_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L0
-.L10:
+    jz .L13
+    jmp .L2
+.L13:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_preprocessing ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
+    je .L15
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_preprocessing ; jsig I>I
     add rsp, 8
@@ -971,60 +1097,62 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L11:
+    jne .L15
+    mov eax, 1
+    jmp .L16
+.L15:
+    xor eax, eax
+.L16:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
+    jz .L14
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
+    jz .L17
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_bf43c630964ca40132a8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_bf43c630964ca40132a8]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_54c2c814e0bd60a822e1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_54c2c814e0bd60a822e1]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L0
-.L14:
-.L13:
+    jz .L18
+    jmp .L2
+.L18:
+    jmp .L19
+.L17:
+    cmp qword [g_jexc], 0
+    je .L20
+    jmp .L2
+.L20:
+.L19:
     call f_OrderHistoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_OrderHistoryData__sget_PREPROCESSING ; jsig >I
@@ -1037,117 +1165,114 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOrders_3__hSSS ; jsig IIII>I
+    call f_jm_getOrders_3__hSSS__xString_String_String ; jsig IIII>I
     add rsp, 32
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    jmp .L0
-.L15:
-    push qword [rbp-32]
-    call f_jm_size_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    jmp .L0
-.L16:
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
     mov [rbp-56], rax
-.L18:
-    mov rax, [rbp-56]
-    xor eax, 1
-    test rax, rax
-    jz .L19
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-.L19:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L20
-    jmp .L17
-.L20:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    jmp .L17
+    jmp .L2
 .L21:
-    push qword [rbp-24]
-    push qword [rbp-64]
+    push qword [rbp-56]
+    call f_jm_size_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    jmp .L2
+.L22:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    mov rax, 1
+    mov [rbp-96], rax
+.L23:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-96], 0
+    jnz .L25
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L25:
+    mov qword [rbp-96], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L26
+    jmp .L24
+.L26:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-56]
+    push qword [rbp-80]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_OrderHistory ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L27
+    jmp .L2
+.L27:
+    push qword [rbp-40]
+    push qword [rbp-112]
+    push qword [rbp-16]
     call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L22
-    jmp .L17
-.L22:
-    jmp .L18
-.L17:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    jmp .L0
-.L23:
-.L12:
+    jz .L28
+    jmp .L2
+.L28:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L23
+.L24:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L29
+.L14:
+    cmp qword [g_jexc], 0
+    je .L30
+    jmp .L2
+.L30:
+.L29:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_shipped ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
+    je .L32
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_shipped ; jsig I>I
     add rsp, 8
@@ -1158,60 +1283,62 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L24:
+    jne .L32
+    mov eax, 1
+    jmp .L33
+.L32:
+    xor eax, eax
+.L33:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
+    jz .L31
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
+    jz .L34
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_5e5a5a0ecf88ceb0c70e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_5e5a5a0ecf88ceb0c70e]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_54c2c814e0bd60a822e1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_54c2c814e0bd60a822e1]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    jmp .L0
-.L27:
-.L26:
+    jz .L35
+    jmp .L2
+.L35:
+    jmp .L36
+.L34:
+    cmp qword [g_jexc], 0
+    je .L37
+    jmp .L2
+.L37:
+.L36:
     call f_OrderHistoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_OrderHistoryData__sget_SHIPPED ; jsig >I
@@ -1224,117 +1351,114 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOrders_3__hSSS ; jsig IIII>I
+    call f_jm_getOrders_3__hSSS__xString_String_String ; jsig IIII>I
     add rsp, 32
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    jmp .L0
-.L28:
-    push qword [rbp-32]
+    jz .L38
+    jmp .L2
+.L38:
+    push qword [rbp-56]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    jmp .L0
-.L29:
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-72], rax
-.L31:
-    mov rax, [rbp-72]
-    xor eax, 1
-    test rax, rax
-    jz .L32
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
-.L32:
-    mov qword [rbp-72], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L33
-    jmp .L30
-.L33:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
     mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    jmp .L30
-.L34:
-    push qword [rbp-24]
-    push qword [rbp-64]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L39
+    jmp .L2
+.L39:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    mov rax, 1
+    mov [rbp-96], rax
+.L40:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-96], 0
+    jnz .L42
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L42:
+    mov qword [rbp-96], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L43
+    jmp .L41
+.L43:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-56]
+    push qword [rbp-80]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_OrderHistory ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L44
+    jmp .L2
+.L44:
+    push qword [rbp-40]
+    push qword [rbp-112]
+    push qword [rbp-16]
     call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    jmp .L30
-.L35:
-    jmp .L31
-.L30:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L36
-    jmp .L0
-.L36:
-.L25:
+    jz .L45
+    jmp .L2
+.L45:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L40
+.L41:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L46
+.L31:
+    cmp qword [g_jexc], 0
+    je .L47
+    jmp .L2
+.L47:
+.L46:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_partiallyShipped ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
+    je .L49
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_partiallyShipped ; jsig I>I
     add rsp, 8
@@ -1345,60 +1469,62 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L37:
+    jne .L49
+    mov eax, 1
+    jmp .L50
+.L49:
+    xor eax, eax
+.L50:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
+    jz .L48
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L39
+    jz .L51
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c44ec5fdc6339d60beb3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c44ec5fdc6339d60beb3]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_8d40faa5a496a4710b64 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_8d40faa5a496a4710b64]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    jmp .L0
-.L40:
-.L39:
+    jz .L52
+    jmp .L2
+.L52:
+    jmp .L53
+.L51:
+    cmp qword [g_jexc], 0
+    je .L54
+    jmp .L2
+.L54:
+.L53:
     call f_OrderHistoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_OrderHistoryData__sget_PARTIALLYSHIPPED ; jsig >I
@@ -1411,117 +1537,114 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOrders_3__hSSS ; jsig IIII>I
+    call f_jm_getOrders_3__hSSS__xString_String_String ; jsig IIII>I
     add rsp, 32
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    jmp .L0
-.L41:
-    push qword [rbp-32]
+    jz .L55
+    jmp .L2
+.L55:
+    push qword [rbp-56]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L42
-    jmp .L0
-.L42:
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-80], rax
-.L44:
-    mov rax, [rbp-80]
-    xor eax, 1
-    test rax, rax
-    jz .L45
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
-.L45:
-    mov qword [rbp-80], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L46
-    jmp .L43
-.L46:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
     mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L47
-    jmp .L43
-.L47:
-    push qword [rbp-24]
-    push qword [rbp-64]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L56
+    jmp .L2
+.L56:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    mov rax, 1
+    mov [rbp-96], rax
+.L57:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-96], 0
+    jnz .L59
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L59:
+    mov qword [rbp-96], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L60
+    jmp .L58
+.L60:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-56]
+    push qword [rbp-80]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_OrderHistory ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L61
+    jmp .L2
+.L61:
+    push qword [rbp-40]
+    push qword [rbp-112]
+    push qword [rbp-16]
     call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L48
-    jmp .L43
+    jz .L62
+    jmp .L2
+.L62:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L57
+.L58:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L63
 .L48:
-    jmp .L44
-.L43:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L49
-    jmp .L0
-.L49:
-.L38:
+    cmp qword [g_jexc], 0
+    je .L64
+    jmp .L2
+.L64:
+.L63:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_processing ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L50
+    je .L66
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_processing ; jsig I>I
     add rsp, 8
@@ -1532,60 +1655,62 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L50:
+    jne .L66
+    mov eax, 1
+    jmp .L67
+.L66:
+    xor eax, eax
+.L67:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L51
+    jz .L65
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L52
+    jz .L68
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_3ae336053fde3c54968a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3ae336053fde3c54968a]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_54c2c814e0bd60a822e1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_54c2c814e0bd60a822e1]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L53
-    jmp .L0
-.L53:
-.L52:
+    jz .L69
+    jmp .L2
+.L69:
+    jmp .L70
+.L68:
+    cmp qword [g_jexc], 0
+    je .L71
+    jmp .L2
+.L71:
+.L70:
     call f_OrderHistoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_OrderHistoryData__sget_PROCESSING ; jsig >I
@@ -1598,117 +1723,114 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOrders_3__hSSS ; jsig IIII>I
+    call f_jm_getOrders_3__hSSS__xString_String_String ; jsig IIII>I
     add rsp, 32
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L54
-    jmp .L0
-.L54:
-    push qword [rbp-32]
+    jz .L72
+    jmp .L2
+.L72:
+    push qword [rbp-56]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L55
-    jmp .L0
-.L55:
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-88], rax
-.L57:
-    mov rax, [rbp-88]
-    xor eax, 1
-    test rax, rax
-    jz .L58
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
-.L58:
-    mov qword [rbp-88], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L59
-    jmp .L56
-.L59:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
     mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L60
-    jmp .L56
-.L60:
-    push qword [rbp-24]
-    push qword [rbp-64]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L73
+    jmp .L2
+.L73:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    mov rax, 1
+    mov [rbp-96], rax
+.L74:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-96], 0
+    jnz .L76
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L76:
+    mov qword [rbp-96], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L77
+    jmp .L75
+.L77:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-56]
+    push qword [rbp-80]
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_OrderHistory ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L78
+    jmp .L2
+.L78:
+    push qword [rbp-40]
+    push qword [rbp-112]
+    push qword [rbp-16]
     call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L61
-    jmp .L56
-.L61:
-    jmp .L57
-.L56:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L62
-    jmp .L0
-.L62:
-.L51:
+    jz .L79
+    jmp .L2
+.L79:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L74
+.L75:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L80
+.L65:
+    cmp qword [g_jexc], 0
+    je .L81
+    jmp .L2
+.L81:
+.L80:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_cancelled ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L63
+    je .L83
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_cancelled ; jsig I>I
     add rsp, 8
@@ -1719,60 +1841,62 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L63:
+    jne .L83
+    mov eax, 1
+    jmp .L84
+.L83:
+    xor eax, eax
+.L84:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L64
+    jz .L82
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L65
+    jz .L85
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_d01bd5f07ff592f74b46 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_d01bd5f07ff592f74b46]
+    shr rax, 3
     push rax
     push qword [rbp+24]
-    call f_jlit_ff60c592e56c33390bf3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ff60c592e56c33390bf3]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L66
-    jmp .L0
-.L66:
-.L65:
+    jz .L86
+    jmp .L2
+.L86:
+    jmp .L87
+.L85:
+    cmp qword [g_jexc], 0
+    je .L88
+    jmp .L2
+.L88:
+.L87:
     call f_OrderHistoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_OrderHistoryData__sget_CANCELLED ; jsig >I
@@ -1785,107 +1909,110 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getOrders_3__hSSS ; jsig IIII>I
+    call f_jm_getOrders_3__hSSS__xString_String_String ; jsig IIII>I
     add rsp, 32
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L67
-    jmp .L0
-.L67:
-    push qword [rbp-32]
+    jz .L89
+    jmp .L2
+.L89:
+    push qword [rbp-56]
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L68
-    jmp .L0
-.L68:
-    mov rax, 0
-    mov [rbp-48], rax
+    jz .L90
+    jmp .L2
+.L90:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
     mov rax, 1
     mov [rbp-96], rax
-.L70:
-    mov rax, [rbp-96]
-    xor eax, 1
-    test rax, rax
-    jz .L71
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+.L91:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-.L71:
+    cmp qword [rbp-96], 0
+    jnz .L93
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
+.L93:
     mov qword [rbp-96], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-40]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L72
-    jmp .L69
-.L72:
-    push qword [rbp-32]
-    push qword [rbp-48]
-    call f_jm_get_1__hI ; jsig II>I
+    mov rax, [rbp-80]
+    cmp rax, [rbp-64]
+    jl .L94
+    jmp .L92
+.L94:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-56]
+    push qword [rbp-80]
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L73
-    jmp .L69
-.L73:
-    push qword [rbp-24]
-    push qword [rbp-64]
+    push rax
+    call f_jcast_OrderHistory ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L95
+    jmp .L2
+.L95:
+    push qword [rbp-40]
+    push qword [rbp-112]
+    push qword [rbp-16]
     call f_jm_toXmlNode_1__hO__xDocument ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L74
-    jmp .L69
-.L74:
-    jmp .L70
-.L69:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L75
-    jmp .L0
-.L75:
-.L64:
-    push qword [rbp-24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L96
+    jmp .L2
+.L96:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L91
+.L92:
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L97
+.L82:
+    cmp qword [g_jexc], 0
+    je .L98
+    jmp .L2
+.L98:
+.L97:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_OrderHistoryData__sget_PREPROCESSINGNAME ; jsig >I
     push rax
     call f_OrderHistoryData__sget_PREPROCESSING ; jsig >I
@@ -1893,19 +2020,17 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L76
-    jmp .L0
-.L76:
-    push qword [rbp-24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L99
+    jmp .L2
+.L99:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_OrderHistoryData__sget_PROCESSINGNAME ; jsig >I
     push rax
     call f_OrderHistoryData__sget_PROCESSING ; jsig >I
@@ -1913,19 +2038,17 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L77
-    jmp .L0
-.L77:
-    push qword [rbp-24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L100
+    jmp .L2
+.L100:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_OrderHistoryData__sget_CANCELLEDNAME ; jsig >I
     push rax
     call f_OrderHistoryData__sget_CANCELLED ; jsig >I
@@ -1933,19 +2056,17 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L78
-    jmp .L0
-.L78:
-    push qword [rbp-24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L101
+    jmp .L2
+.L101:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_OrderHistoryData__sget_PARTIALLYSHIPPEDNAME ; jsig >I
     push rax
     call f_OrderHistoryData__sget_PARTIALLYSHIPPED ; jsig >I
@@ -1953,19 +2074,17 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L79
-    jmp .L0
-.L79:
-    push qword [rbp-24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L102
+    jmp .L2
+.L102:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_OrderHistoryData__sget_SHIPPEDNAME ; jsig >I
     push rax
     call f_OrderHistoryData__sget_SHIPPED ; jsig >I
@@ -1973,83 +2092,83 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L80
-    jmp .L0
-.L80:
-    push qword [rbp-24]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L103
+    jmp .L2
+.L103:
+    push qword [rbp-40]
+    push qword [rbp-16]
     call f_GLOBALS2__sget_VIEWNAME ; jsig >I
     push rax
     call f_GLOBALS2__sget_VIEW ; jsig >I
     push rax
-    call f_ModDomHelper__s_createNameValueNodes_3__hOSU ; jsig III>I
+    call f_ModDomHelper__s_createNameValueNodes_3__hOSS__xDocument_String_String ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_appendChild_1__hU__xNode ; jsig II>I
+    call f_jm_appendChild_1__hO__xNode ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L81
-    jmp .L0
-.L81:
-    mov rax, [rbp-24]
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L82
-    jmp .L0
-.L82:
-    mov rax, [rbp-104]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L83
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L83:
     test rax, rax
-    jz .L84
-    mov rax, [g_jexc]
-    mov [rbp-112], rax
-    mov qword [g_jexc], 0
+    jz .L104
+    jmp .L2
+.L104:
+    mov rax, [rbp-40]
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L105
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L105:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L106
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L106
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_XSLLOGGINGERROR ; jsig I>I
+    call f_jgetf_XSLLOGGINGERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L85
+    jz .L107
     push qword [rbp+24]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -2058,43 +2177,69 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
     call f_DateRangeOrderHistoryView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_FAILURE ; jsig I>I
+    call f_jgetf_FAILURE__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_54c2c814e0bd60a822e1 ; jsig >I
+    lea rax, [jlso_54c2c814e0bd60a822e1]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-112]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L86
-    mov rax, 0
+    jz .L108
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L86:
-.L85:
-    mov rax, 0
+.L108:
+    jmp .L109
+.L107:
+    cmp qword [g_jexc], 0
+    je .L110
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L84:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L87
-    mov rax, 0
+.L110:
+.L109:
+    xor eax, eax
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L111
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L87:
-    mov rax, 0
+.L111:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L106:
+    cmp qword [g_jexc], 0
+    je .L112
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L112:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2108,22 +2253,38 @@ f_DateRangeOrderHistoryView__m_toXmlNode_1__pO__xDocument: ; jsig II>I
 f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 104
-.L1:
-    mov rax, 1
+    sub rsp, 96
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_Boolean__sget_TRUE ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L3
+    je .L7
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
@@ -2132,15 +2293,8 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
+    je .L5
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
@@ -2149,37 +2303,53 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L2:
-    test rax, rax
-    setne al
-    movzx eax, al
-.L3:
-    test rax, rax
-    setne al
-    movzx eax, al
+    je .L5
+.L7:
+    mov eax, 1
+    jmp .L6
+.L5:
+    xor eax, eax
+.L6:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L4
-    mov qword [rbp-8], 0
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    jmp .L2
+.L8:
+    jmp .L9
 .L4:
+    cmp qword [g_jexc], 0
+    je .L10
+    jmp .L2
+.L10:
+.L9:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L5
+    jz .L11
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
@@ -2188,53 +2358,56 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
+    jz .L12
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     call f_Calendar__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    push qword [rbp-16]
+    jz .L13
+    jmp .L2
+.L13:
+    push qword [rbp-56]
     call f_jm_getTimeInMillis_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
+    jz .L14
+    jmp .L2
+.L14:
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
+    jz .L15
+    jmp .L2
+.L15:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_command ; jsig I>I
     add rsp, 8
@@ -2245,42 +2418,45 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    push 60
-    push 60
-    call f_jlmul ; jsig II>I
-    add rsp, 16
     push rax
-    push 1000
-    call f_jlmul ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    push qword [rbp-40]
+    test rax, rax
+    jz .L16
+    mov rax, 60
+    imul rax, rax, 60
+    imul rax, rax, 1000
+    mov [rbp-88], rax
+    push qword [rbp-80]
+    lea rax, [rbp-72]
+    push rax
+    push qword [rbp-88]
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L0
-.L11:
-    jmp .L12
-.L10:
+    jz .L17
+    jmp .L2
+.L17:
+    jmp .L18
+.L16:
+    cmp qword [g_jexc], 0
+    je .L19
+    jmp .L2
+    jmp .L20
+.L19:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_command ; jsig I>I
     add rsp, 8
@@ -2291,46 +2467,46 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    push 24
-    push 60
-    call f_jlmul ; jsig II>I
-    add rsp, 16
     push rax
-    push 60
-    call f_jlmul ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
+    test rax, rax
+    jz .L21
+    mov rax, 24
+    imul rax, rax, 60
+    imul rax, rax, 60
+    imul rax, rax, 1000
+    mov [rbp-88], rax
+    push qword [rbp-80]
+    lea rax, [rbp-72]
     push rax
-    push 1000
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    mov [rbp-48], rax
-    push qword [rbp-48]
+    push qword [rbp-88]
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    jmp .L0
-.L14:
-    jmp .L15
-.L13:
+    jz .L22
+    jmp .L2
+.L22:
+    jmp .L23
+.L21:
+    cmp qword [g_jexc], 0
+    je .L24
+    jmp .L2
+    jmp .L25
+.L24:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_command ; jsig I>I
     add rsp, 8
@@ -2341,50 +2517,47 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    push 7
-    push 24
-    call f_jlmul ; jsig II>I
-    add rsp, 16
+    jz .L26
+    mov rax, 7
+    imul rax, rax, 24
+    imul rax, rax, 60
+    imul rax, rax, 60
+    imul rax, rax, 1000
+    mov [rbp-88], rax
+    push qword [rbp-80]
+    lea rax, [rbp-72]
     push rax
-    push 60
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    push rax
-    push 60
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    push rax
-    push 1000
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    mov [rbp-56], rax
-    push qword [rbp-56]
+    push qword [rbp-88]
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
-    jmp .L18
-.L16:
+    jz .L27
+    jmp .L2
+.L27:
+    jmp .L28
+.L26:
+    cmp qword [g_jexc], 0
+    je .L29
+    jmp .L2
+    jmp .L30
+.L29:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_command ; jsig I>I
     add rsp, 8
@@ -2395,50 +2568,47 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    push 30
-    push 24
-    call f_jlmul ; jsig II>I
-    add rsp, 16
+    jz .L31
+    mov rax, 30
+    imul rax, rax, 24
+    imul rax, rax, 60
+    imul rax, rax, 60
+    imul rax, rax, 1000
+    mov [rbp-88], rax
+    push qword [rbp-80]
+    lea rax, [rbp-72]
     push rax
-    push 60
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    push rax
-    push 60
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    push rax
-    push 1000
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    mov [rbp-64], rax
-    push qword [rbp-64]
+    push qword [rbp-88]
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    jmp .L0
-.L20:
-    jmp .L21
-.L19:
+    jz .L32
+    jmp .L2
+.L32:
+    jmp .L33
+.L31:
+    cmp qword [g_jexc], 0
+    je .L34
+    jmp .L2
+    jmp .L35
+.L34:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_command ; jsig I>I
     add rsp, 8
@@ -2449,57 +2619,65 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
-    push qword [rbp-24]
+    jz .L36
+    push qword [rbp-80]
+    lea rax, [rbp-72]
+    push rax
+    push qword [rbp-64]
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L23
-    jmp .L0
+    jz .L37
+    jmp .L2
+.L37:
+    jmp .L38
+.L36:
+    cmp qword [g_jexc], 0
+    je .L39
+    jmp .L2
+.L39:
+.L38:
+.L35:
+.L33:
+.L30:
+.L28:
+.L25:
 .L23:
-.L22:
-.L21:
+.L20:
 .L18:
-.L15:
-.L12:
-    push qword [rbp-32]
-    call f_Long__new_1 ; jsig I>I
+    push qword [rbp-72]
+    call f_Long__s_valueOfString_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_longValue_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L24
-    jmp .L0
-.L24:
+    jz .L40
+    jmp .L2
+.L40:
     push qword [rbp+16]
-    push qword [rbp-24]
-    push qword [rbp-72]
-    call f_jlsub ; jsig II>I
-    add rsp, 16
+    mov rax, [rbp-64]
+    sub rax, [rbp-88]
     push rax
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
@@ -2509,16 +2687,14 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_fromDate ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L25
-    jmp .L0
-.L25:
-    push qword [rbp-24]
+    jz .L41
+    jmp .L2
+.L41:
+    push qword [rbp-64]
     call f_Long__new_1 ; jsig I>I
     add rsp, 8
     push rax
@@ -2527,22 +2703,32 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jr_newString1 ; jsig I>I
     add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L26
-    jmp .L0
-.L26:
+    jz .L42
+    jmp .L2
+.L42:
     push qword [rbp+16]
-    push qword [rbp-80]
+    push qword [rbp-96]
     call f_DateRangeOrderHistoryView__uset_toDate ; jsig II>I
     add rsp, 16
-    jmp .L27
-.L6:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L43
+.L12:
+    cmp qword [g_jexc], 0
+    je .L44
+    jmp .L2
+    jmp .L45
+.L44:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
@@ -2551,29 +2737,31 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
+    jz .L46
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     call f_Calendar__s_getInstance_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L29
-    jmp .L0
-.L29:
+    jz .L47
+    jmp .L2
+.L47:
     call f_TimeUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-16]
+    push qword [rbp-56]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_fromYear ; jsig I>I
     add rsp, 8
@@ -2592,17 +2780,15 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String ; jsig IIIIII>I
     add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L30
-    jmp .L0
-.L30:
+    jz .L48
+    jmp .L2
+.L48:
     push qword [rbp+16]
-    push qword [rbp-16]
+    push qword [rbp-56]
     call f_jm_getTimeInMillis_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2614,18 +2800,16 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_fromDate ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    jmp .L0
-.L31:
+    jz .L49
+    jmp .L2
+.L49:
     call f_TimeUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-16]
+    push qword [rbp-56]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_toYear ; jsig I>I
     add rsp, 8
@@ -2644,17 +2828,15 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_setCalendar_5__hOSSSS__xCalendar_String_String_String_String ; jsig IIIIII>I
     add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L32
-    jmp .L0
-.L32:
+    jz .L50
+    jmp .L2
+.L50:
     push qword [rbp+16]
-    push qword [rbp-16]
+    push qword [rbp-56]
     call f_jm_getTimeInMillis_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2666,30 +2848,36 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     push rax
     call f_DateRangeOrderHistoryView__uset_toDate ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    jmp .L0
-.L33:
-.L28:
-.L27:
+    jz .L51
+    jmp .L2
+.L51:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L52
+.L46:
+    cmp qword [g_jexc], 0
+    je .L53
+    jmp .L2
+.L53:
+.L52:
+.L45:
+.L43:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L34
+    jnz .L57
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
@@ -2703,32 +2891,50 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setg al
-    movzx eax, al
+    jle .L55
+.L57:
+    mov eax, 1
+    jmp .L56
+.L55:
+    xor eax, eax
+.L56:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L34:
+    jz .L54
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L35
-    mov qword [rbp-8], 0
-.L35:
+    jz .L58
+    jmp .L2
+.L58:
+    jmp .L59
+.L54:
+    cmp qword [g_jexc], 0
+    je .L60
+    jmp .L2
+.L60:
+.L59:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_fromDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L36
+    jnz .L64
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_fromDate ; jsig I>I
     add rsp, 8
@@ -2742,133 +2948,141 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setg al
-    movzx eax, al
+    jle .L62
+.L64:
+    mov eax, 1
+    jmp .L63
+.L62:
+    xor eax, eax
+.L63:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L36:
+    jz .L61
+    push qword [rbp-40]
+    lea rax, [rbp-32]
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
-    mov qword [rbp-8], 0
-.L37:
-.L5:
+    jz .L65
+    jmp .L2
+.L65:
+    jmp .L66
+.L61:
+    cmp qword [g_jexc], 0
+    je .L67
+    jmp .L2
+.L67:
+.L66:
+.L11:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
+    jz .L68
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L39
-    jmp .L0
-.L39:
-    push qword [rbp-88]
-    call f_jlit_efd22a1df1b135336edd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    jmp .L0
-.L40:
-    push qword [rbp-88]
+    jz .L69
+    jmp .L2
+.L69:
+    push qword [rbp-56]
+    lea rax, [jlso_efd22a1df1b135336edd]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L70
+    jmp .L2
+.L70:
+    push qword [rbp-56]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_fromDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L41
-    jmp .L0
-.L41:
-    push qword [rbp-88]
-    call f_jlit_464eccbaa9979291de7f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L42
-    jmp .L0
-.L42:
-    push qword [rbp-88]
+    jz .L71
+    jmp .L2
+.L71:
+    push qword [rbp-56]
+    lea rax, [jlso_464eccbaa9979291de7f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L72
+    jmp .L2
+.L72:
+    push qword [rbp-56]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L43
-    jmp .L0
-.L43:
-    push qword [rbp-88]
-    call f_jlit_bd89b0f8193f8c54fe2f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L44
-    jmp .L0
-.L44:
+    jz .L73
+    jmp .L2
+.L73:
+    push qword [rbp-56]
+    lea rax, [jlso_bd89b0f8193f8c54fe2f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L74
+    jmp .L2
+.L74:
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-88]
+    push qword [rbp-56]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2877,112 +3091,149 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
     call f_DateRangeOrderHistoryView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L45
-    jmp .L0
-.L45:
-.L38:
-    mov rax, [rbp-8]
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L46
-    jmp .L0
-.L46:
-    mov rax, [rbp-96]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L47
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L47:
     test rax, rax
-    jz .L48
-    mov rax, [g_jexc]
-    mov [rbp-104], rax
-    mov qword [g_jexc], 0
+    jz .L75
+    jmp .L2
+.L75:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L76
+.L68:
+    cmp qword [g_jexc], 0
+    je .L77
+    jmp .L2
+.L77:
+.L76:
+    mov rax, [rbp-32]
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L78
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L78:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L79
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L79
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L49
+    jz .L80
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_ba9b3206e42a927e8c28 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ba9b3206e42a927e8c28]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-104]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L50
-    mov rax, 0
+    jz .L81
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L50:
-.L49:
-    mov rax, 0
+.L81:
+    jmp .L82
+.L80:
+    cmp qword [g_jexc], 0
+    je .L83
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L48:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L51
-    mov rax, 0
+.L83:
+.L82:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L84
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L51:
-    mov rax, 0
+.L84:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L79:
+    cmp qword [g_jexc], 0
+    je .L85
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L85:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2992,9 +3243,18 @@ f_DateRangeOrderHistoryView__m_isValid_0: ; jsig I>I
 f_DateRangeOrderHistoryView__m_toValidationInfoDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3004,12 +3264,20 @@ f_DateRangeOrderHistoryView__m_toValidationInfoDoc_0: ; jsig I>I
 f_DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3025,31 +3293,37 @@ f_DateRangeOrderHistoryView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>
 f_DateRangeOrderHistoryView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-.L1:
-    call f_StringMaker__new_0 ; jsig >I
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L4
+    je .L7
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
@@ -3058,15 +3332,8 @@ f_DateRangeOrderHistoryView__m_validationInfo_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
+    je .L5
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_dateType ; jsig I>I
     add rsp, 8
@@ -3075,109 +3342,106 @@ f_DateRangeOrderHistoryView__m_validationInfo_0: ; jsig I>I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L3:
-    test rax, rax
-    setne al
-    movzx eax, al
-.L4:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    push qword [rbp-8]
-    call f_jlit_4a559d1fb5e14da6f8af ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-.L5:
-    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp+16]
-    call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L7
-    push qword [rbp+16]
-    call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_length_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    call f_DateRangeOrderHistoryView__uget_MAXLEN ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    je .L5
 .L7:
+    mov eax, 1
+    jmp .L6
+.L5:
+    xor eax, eax
+.L6:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L4
+    push qword [rbp-32]
+    lea rax, [jlso_4a559d1fb5e14da6f8af]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
+    jmp .L2
+.L8:
+    jmp .L9
+.L4:
+    cmp qword [g_jexc], 0
+    je .L10
+    jmp .L2
+.L10:
+.L9:
     push qword [rbp-8]
-    call f_jlit_d2368fa4ca39bfdac30a ; jsig >I
+    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp+16]
+    call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
-.L8:
+    jnz .L14
+    push qword [rbp+16]
+    call f_DateRangeOrderHistoryView__uget_toDate ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_length_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    call f_DateRangeOrderHistoryView__uget_MAXLEN ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    jle .L12
+.L14:
+    mov eax, 1
+    jmp .L13
+.L12:
+    xor eax, eax
+.L13:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L11
+    push qword [rbp-32]
+    lea rax, [jlso_d2368fa4ca39bfdac30a]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    jmp .L2
+.L15:
+    jmp .L16
+.L11:
+    cmp qword [g_jexc], 0
+    je .L17
+    jmp .L2
+.L17:
+.L16:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_fromDate ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L10
+    jnz .L21
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_fromDate ; jsig I>I
     add rsp, 8
@@ -3191,129 +3455,158 @@ f_DateRangeOrderHistoryView__m_validationInfo_0: ; jsig I>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L10:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp-8]
-    call f_jlit_18405a6d18e34d9a4e68 ; jsig >I
+    jle .L19
+.L21:
+    mov eax, 1
+    jmp .L20
+.L19:
+    xor eax, eax
+.L20:
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L12
-    jmp .L0
-.L12:
-.L11:
+    jz .L18
+    push qword [rbp-32]
+    lea rax, [jlso_18405a6d18e34d9a4e68]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    jmp .L2
+.L22:
+    jmp .L23
+.L18:
+    cmp qword [g_jexc], 0
+    je .L24
+    jmp .L2
+.L24:
+.L23:
+    push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    jmp .L0
-.L13:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L25
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-.L14:
+    jmp .L2
+.L25:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L26
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, [g_jexc]
+    jz .L26
+    call f_jr_excTake ; jsig >I
     mov [rbp-24], rax
-    mov qword [g_jexc], 0
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
+    jz .L27
     push qword [rbp+16]
     call f_DateRangeOrderHistoryView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_58b2ebb80fbccc5aa005 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_58b2ebb80fbccc5aa005]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
     push qword [rbp-24]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
-    jmp .ret
-.L17:
-.L16:
-    call f_jlit_cecfced3ac391c3b7e45 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L15:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
-    mov rax, 0
+.L28:
+    jmp .L29
+.L27:
+    cmp qword [g_jexc], 0
+    je .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L30:
+.L29:
+    lea rax, [jlso_cecfced3ac391c3b7e45]
+    shr rax, 3
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L31
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L31:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L26:
+    cmp qword [g_jexc], 0
+    je .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L32:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3323,18 +3616,25 @@ f_DateRangeOrderHistoryView__m_validationInfo_0: ; jsig I>I
 f_DateRangeOrderHistoryView__m_getTransformInfoInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_HttpStoreComponentView__m_getTransformInfoInterface_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_DateRangeOrderHistoryView__sinit: dq 0
-section .text
 

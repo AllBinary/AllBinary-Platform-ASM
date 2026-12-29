@@ -1,38 +1,61 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2003 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2003 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.input
+
 ; jclass SelectedRTSLayersPlayerGameInput extends PlayerGameInput
 ; jfield SelectedRTSLayersPlayerGameInput inputProcessorArray list isSingleKeyProcessing selectedRTSLayersList preSelectedRTSLayersList paintSelectedRTSLayersList rtsPlayerLayerInterface selectRTSLayerVisitorInterface upgradeGameNotificationEvent noMoneyGameNotificationEvent downgradeGameNotificationEvent
+; jprim SelectedRTSLayersPlayerGameInput isSingleKeyProcessing
+; jfref SelectedRTSLayersPlayerGameInput inputProcessorArray:GameInputProcessor[] list:BasicArrayList selectedRTSLayersList:BasicArrayList preSelectedRTSLayersList:BasicArrayList paintSelectedRTSLayersList:BasicArrayList rtsPlayerLayerInterface:RTSPlayerLayerInterface selectRTSLayerVisitorInterface:Visitor upgradeGameNotificationEvent:GameNotificationEvent noMoneyGameNotificationEvent:GameNotificationEvent downgradeGameNotificationEvent:GameNotificationEvent
+section .data
+g_SelectedRTSLayersPlayerGameInput__sinit: dq 0
+section .text
 f_SelectedRTSLayersPlayerGameInput__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_SelectedRTSLayersPlayerGameInput__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_SelectedRTSLayersPlayerGameInput__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_SelectedRTSLayersPlayerGameInput__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_PlayerGameInput__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,98 +65,111 @@ f_SelectedRTSLayersPlayerGameInput__clinit: ; jsig >I
 f_SelectedRTSLayersPlayerGameInput__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_InputFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_MAX ; jsig I>I
+    call f_jgetf_MAX__of_org_dallbinary_dgame_dinput_dInputFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_inputProcessorArray ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_Features__s_getInstance_0 ; jsig >I
     push rax
     call f_InputFeatureFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SINGLE_KEY_REPEAT_PRESS ; jsig I>I
+    call f_jgetf_SINGLE_KEY_REPEAT_PRESS__of_org_dallbinary_dgame_dconfiguration_dfeature_dInputFeatureFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isFeature_1__hU ; jsig II>I
+    call f_jm_isFeature_1__hO ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L1
+    jnz .L4
     call f_Features__s_getInstance_0 ; jsig >I
     push rax
     call f_InputFeatureFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_SINGLE_KEY_PRESS ; jsig I>I
+    call f_jgetf_SINGLE_KEY_PRESS__of_org_dallbinary_dgame_dconfiguration_dfeature_dInputFeatureFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isFeature_1__hU ; jsig II>I
+    call f_jm_isFeature_1__hO ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L1:
+    jz .L2
+.L4:
+    mov eax, 1
+    jmp .L3
+.L2:
+    xor eax, eax
+.L3:
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_isSingleKeyProcessing ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L5:
     push qword [rbp+16]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_selectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L6:
     push qword [rbp+16]
     call f_BasicArrayListD__new_0 ; jsig >I
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_preSelectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L7:
     push qword [rbp+16]
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -142,17 +178,21 @@ f_SelectedRTSLayersPlayerGameInput__initFields: ; jsig I>I
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
-    mov rax, 0
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -162,119 +202,148 @@ f_SelectedRTSLayersPlayerGameInput__initFields: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__init_5: ; jsig IIIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, [rbp+48]
-    mov [rbp-8], rax
-    mov rax, [rbp+40]
-    mov [rbp-16], rax
-    mov rax, [rbp+32]
-    mov [rbp-24], rax
-    mov rax, [rbp+24]
-    mov [rbp-32], rax
-    mov rax, [rbp+16]
-    mov [rbp-40], rax
-    push qword [rbp+56]
-    push qword [rbp-24]
-    call f_BasicArrayListD__new_0 ; jsig >I
-    push rax
-    push qword [rbp-32]
-    call f_PlayerGameInput__init_3 ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+48]
+    mov [rbp-16], rax
+    mov rax, [rbp+40]
+    mov [rbp-24], rax
+    mov rax, [rbp+32]
+    mov [rbp-32], rax
+    mov rax, [rbp+24]
+    mov [rbp-40], rax
+    mov rax, [rbp+16]
+    mov [rbp-48], rax
     push qword [rbp+56]
-    call f_SelectedRTSLayersPlayerGameInput__initFields ; jsig I>I
+    push qword [rbp-32]
+    call f_BasicArrayListD__new_0 ; jsig >I
+    push rax
+    push qword [rbp-40]
+    call f_PlayerGameInput__init_3 ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push qword [rbp+56]
-    call f_jm_initInputProcessors_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+56]
-    push qword [rbp-16]
+    call f_SelectedRTSLayersPlayerGameInput__initFields ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+56]
+    call f_jm_initInputProcessors_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+56]
+    push qword [rbp-24]
     call f_SelectedRTSLayersPlayerGameInput__uset_rtsPlayerLayerInterface ; jsig II>I
     add rsp, 16
     push qword [rbp+56]
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_SelectedRTSLayersPlayerGameInput__uset_list ; jsig II>I
     add rsp, 16
     push qword [rbp+56]
-    push qword [rbp-40]
+    push qword [rbp-48]
     push qword [rbp+56]
     call f_jm_create_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_selectRTSLayerVisitorInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    call f_SmallIntegerSingletonFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    call f_BasicColorFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
+    call f_SmallIntegerSingletonFactory__s_getInstance_0 ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    call f_BasicColorFactory__s_getInstance_0 ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
     push qword [rbp+56]
     push qword [rbp+56]
     call f_RTSGameStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_UPGRADE ; jsig I>I
+    call f_jgetf_UPGRADE__of_org_dallbinary_dgame_dlayer_dRTSGameStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     push 2
-    call f_jm_getAt_1__hI ; jsig II>I
+    call f_jm_getAt_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
-    call f_jgetf_PINK ; jsig I>I
+    push qword [rbp-64]
+    call f_jgetf_PINK__of_org_dallbinary_dgraphics_dcolor_dBasicColorFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FALSE ; jsig I>I
+    call f_jgetf_FALSE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_GameNotificationEvent__new_5 ; jsig IIIII>I
@@ -282,35 +351,36 @@ f_SelectedRTSLayersPlayerGameInput__init_5: ; jsig IIIIII>I
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_upgradeGameNotificationEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L7:
     push qword [rbp+56]
     push qword [rbp+56]
     call f_RTSGameStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_NO_MONEY ; jsig I>I
+    call f_jgetf_NO_MONEY__of_org_dallbinary_dgame_dlayer_dRTSGameStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     push 2
-    call f_jm_getAt_1__hI ; jsig II>I
+    call f_jm_getAt_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
-    call f_jgetf_PINK ; jsig I>I
+    push qword [rbp-64]
+    call f_jgetf_PINK__of_org_dallbinary_dgraphics_dcolor_dBasicColorFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FALSE ; jsig I>I
+    call f_jgetf_FALSE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_GameNotificationEvent__new_5 ; jsig IIIII>I
@@ -318,35 +388,36 @@ f_SelectedRTSLayersPlayerGameInput__init_5: ; jsig IIIIII>I
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_noMoneyGameNotificationEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L8:
     push qword [rbp+56]
     push qword [rbp+56]
     call f_RTSGameStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_DOWNGRADE ; jsig I>I
+    call f_jgetf_DOWNGRADE__of_org_dallbinary_dgame_dlayer_dRTSGameStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-48]
+    push qword [rbp-56]
     push 2
-    call f_jm_getAt_1__hI ; jsig II>I
+    call f_jm_getAt_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
-    call f_jgetf_PINK ; jsig I>I
+    push qword [rbp-64]
+    call f_jgetf_PINK__of_org_dallbinary_dgraphics_dcolor_dBasicColorFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_BooleanFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_FALSE ; jsig I>I
+    call f_jgetf_FALSE__of_org_dallbinary_dlogic_djava_dbool_dBooleanFactory ; jsig I>I
     add rsp, 8
     push rax
     call f_GameNotificationEvent__new_5 ; jsig IIIII>I
@@ -354,17 +425,21 @@ f_SelectedRTSLayersPlayerGameInput__init_5: ; jsig IIIIII>I
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_downgradeGameNotificationEvent ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L9:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -374,14 +449,21 @@ f_SelectedRTSLayersPlayerGameInput__init_5: ; jsig IIIIII>I
 f_SelectedRTSLayersPlayerGameInput__new_5: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_SelectedRTSLayersPlayerGameInput__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SelectedRTSLayersPlayerGameInput
     push jsize_SelectedRTSLayersPlayerGameInput
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+48]
     push qword [rbp+40]
     push qword [rbp+32]
@@ -389,17 +471,18 @@ f_SelectedRTSLayersPlayerGameInput__new_5: ; jsig IIIII>I
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__init_5 ; jsig IIIIII>I
     add rsp, 48
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -409,90 +492,123 @@ f_SelectedRTSLayersPlayerGameInput__new_5: ; jsig IIIII>I
 f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBinaryGameLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
+    sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp-8]
+    mov rax, [rbp+16]
     mov [rbp-16], rax
     push qword [rbp-16]
+    call f_jcast_GeographicMapCompositeInterface ; jsig I>I
+    add rsp, 8
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-24]
     call f_jm_getGeographicMapInterface_0 ; jsig I>I
     add rsp, 8
     push rax
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L2:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_upgradeGameNotificationEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
+    call f_jm_setBasicColorP_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L3:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_noMoneyGameNotificationEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
+    call f_jm_setBasicColorP_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_downgradeGameNotificationEvent ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
+    push qword [rbp-32]
     call f_jm_getForegroundBasicColor_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_setBasicColorP_1__hU__xBasicColor ; jsig II>I
+    call f_jm_setBasicColorP_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 0
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -502,29 +618,56 @@ f_SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO__xAllBi
 f_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_contains_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
-    mov rax, 0
-    jmp .ret
+    jmp .L2
 .L1:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L4
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -534,107 +677,136 @@ f_SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO__xRTSLayer: ; jsig II>I
 f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, 0
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    xor eax, eax
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
-    mov rax, [rbp-24]
-    xor eax, 1
-    test rax, rax
-    jz .L2
-    mov rax, [rbp-16]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    mov rax, 1
+    mov [rbp-48], rax
 .L2:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-48], 0
+    jnz .L4
+    mov rax, [rbp-32]
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+.L4:
+    mov qword [rbp-48], 0
+    cmp qword [rbp-32], 0
+    jge .L5
+    jmp .L3
+.L5:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
     push qword [rbp-32]
-    call f_jm_isUpgradeable_0 ; jsig I>I
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_RTSLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jm_isUpgradeable_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L5
+    jz .L7
+    call f_jr_lmark ; jsig >I
+    mov [rbp-72], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getCapital_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-    push qword [rbp-32]
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-64]
     call f_jm_getUpgradeCost_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    mov rax, [rbp-48]
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    push qword [rbp-8]
+    mov rax, [rbp-88]
     push rax
-    push qword [rbp-40]
+    push qword [rbp-80]
     call f_jm_getTotalMoney_0 ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -642,68 +814,75 @@ f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
     cmp rax, rcx
     setle al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov qword [rbp-8], 1
+    jz .L10
+    mov qword [rbp-16], 1
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_UpgradeSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU__xSound ; jsig II>I
+    call f_jm_add_1__hO__xSound ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
-    push qword [rbp-32]
-    call f_jm_upgrade_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    jmp .L0
-.L10:
-    push qword [rbp-40]
-    push qword [rbp-48]
-    call f_jm_removeMoney_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L11
-    jmp .L0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L11:
+    push qword [rbp-64]
+    call f_jm_upgrade_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp-80]
+    push qword [rbp-88]
+    call f_jm_removeMoney_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_implmentsArtificialIntelligenceCompositeInterface_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L12
+    jz .L14
     call f_GameNotificationEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -712,49 +891,73 @@ f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
     push rax
     call f_jm_fireEvent_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    jmp .L0
-.L13:
-.L12:
-    jmp .L14
-.L8:
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    jmp .L16
+.L14:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+.L16:
+    jmp .L18
+.L10:
+    cmp qword [g_jexc], 0
+    je .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L20
+.L19:
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_ErrorSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU__xSound ; jsig II>I
+    call f_jm_add_1__hO__xSound ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    jmp .L0
-.L15:
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_implmentsArtificialIntelligenceCompositeInterface_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L16
+    jz .L22
     call f_GameNotificationEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -763,68 +966,102 @@ f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
     push rax
     call f_jm_fireEvent_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
-.L16:
-.L14:
-.L5:
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L23:
+    jmp .L24
+.L22:
+    cmp qword [g_jexc], 0
+    je .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L25:
+.L24:
+.L20:
 .L18:
-    mov rax, [rbp-8]
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
+    push qword [rbp-72]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L26
+.L7:
+    cmp qword [g_jexc], 0
+    je .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L27:
+.L26:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-16], 0
+    jz .L28
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getPlayerGameInput_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_RTSPlayerGameInput ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    mov rax, 0
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L20:
-    push qword [rbp-56]
+.L29:
+    push qword [rbp-32]
     call f_jm_updatePaintable_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    mov rax, 0
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L21:
-.L19:
-    mov rax, 0
+.L30:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L28:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -834,149 +1071,188 @@ f_SelectedRTSLayersPlayerGameInput__m_upgrade_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_downgrade_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, 0
+    sub rsp, 80
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    xor eax, eax
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
-    mov rcx, rax
-    sub rcx, 1
-    movsxd rcx, ecx
-    mov [rbp-16], rcx
-    mov rax, rcx
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L2
-    jmp .L0
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
 .L2:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    lea rax, [rbp-32]
+    push rax
+    call f_jr_predec ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jge .L4
+    jmp .L3
+.L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
     push qword [rbp-32]
-    call f_jm_isDowngradeable_0 ; jsig I>I
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_RTSLayer ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jm_isDowngradeable_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L4
-    mov qword [rbp-8], 1
+    jz .L6
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    mov qword [rbp-16], 1
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_DowngradeSound__s_getInstance_0 ; jsig >I
     push rax
-    call f_jm_add_1__hU__xSound ; jsig II>I
+    call f_jm_add_1__hO__xSound ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    push qword [rbp-32]
-    call f_jm_getDowngradeCost_0 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L0
-.L6:
-    push qword [rbp-32]
-    call f_jm_downgrade_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L7
-    jmp .L0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L7:
+    push qword [rbp-56]
+    call f_jm_getDowngradeCost_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-56]
+    call f_jm_downgrade_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getCapital_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-    push qword [rbp-48]
-    push qword [rbp-40]
-    call f_jm_addMoney_1__hI ; jsig II>I
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    jmp .ret
+.L10:
+    push qword [rbp-80]
+    push qword [rbp-72]
+    call f_jm_addMoney_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    jmp .L0
-.L9:
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_implmentsArtificialIntelligenceCompositeInterface_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L10
+    jz .L12
     call f_GameNotificationEventHandler__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
@@ -985,67 +1261,100 @@ f_SelectedRTSLayersPlayerGameInput__m_downgrade_0: ; jsig I>I
     push rax
     call f_jm_fireEvent_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L0
-.L11:
-.L10:
-.L4:
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    mov rax, [rbp-8]
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    jmp .L14
+.L12:
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+.L14:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L16
+.L6:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+.L16:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-16], 0
+    jz .L18
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_rtsPlayerLayerInterface ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getPlayerGameInput_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_RTSPlayerGameInput ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
-    push qword [rbp-56]
+.L19:
+    push qword [rbp-32]
     call f_jm_updatePaintable_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
-.L13:
-    mov rax, 0
+.L20:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L18:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1055,6 +1364,14 @@ f_SelectedRTSLayersPlayerGameInput__m_downgrade_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_initInputProcessors_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
@@ -1067,16 +1384,17 @@ f_SelectedRTSLayersPlayerGameInput__m_initInputProcessors_0: ; jsig I>I
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
@@ -1089,33 +1407,38 @@ f_SelectedRTSLayersPlayerGameInput__m_initInputProcessors_0: ; jsig I>I
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
     push rax
     call f_GameInputProcessorUtil__s_init_1__hA ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1125,26 +1448,33 @@ f_SelectedRTSLayersPlayerGameInput__m_initInputProcessors_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L0
+    jz .L1
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_inputProcessorArray ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
@@ -1152,20 +1482,24 @@ f_SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI: ; jsig II>I
     push rax
     call f_GameKeyEvent__sget_NONE ; jsig >I
     push rax
-    call f_jm_processEvent_2__hUU ; jsig III>I
+    call f_jm_processEvent_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L2:
 .L1:
-.L0:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1175,9 +1509,18 @@ f_SelectedRTSLayersPlayerGameInput__m_processInputKey_1__pI: ; jsig II>I
 f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 56
-    mov rax, [rbp+16]
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L1:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_list ; jsig I>I
@@ -1185,157 +1528,151 @@ f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
-    mov rax, 0
-    mov [rbp-24], rax
-    mov rax, 0
     mov [rbp-32], rax
-    mov rax, 1
-    mov [rbp-40], rax
-.L4:
-    mov rax, [rbp-40]
-    xor eax, 1
-    test rax, rax
-    jz .L5
-    mov rax, [rbp-32]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-.L5:
-    mov qword [rbp-40], 0
-    mov rax, [rbp-32]
-    mov rcx, [rbp-16]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    jmp .L3
+    jz .L3
+    jmp .L2
+.L3:
+    xor eax, eax
+    mov [rbp-40], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    xor eax, eax
+    mov [rbp-56], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-64], rax
+    mov rax, 1
+    mov [rbp-72], rax
+.L4:
+    push qword [rbp-64]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-72], 0
+    jnz .L6
+    mov rax, [rbp-56]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-56], rax
 .L6:
+    mov qword [rbp-72], 0
+    mov rax, [rbp-56]
+    cmp rax, [rbp-32]
+    jl .L7
+    jmp .L5
+.L7:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-80], rax
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_list ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    call f_jm_get_1__hI ; jsig II>I
+    push qword [rbp-56]
+    call f_jm_get_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L3
-.L7:
-    push qword [rbp-48]
-    call f_jm_getKey_0 ; jsig I>I
+    push rax
+    call f_jcast_GameKeyEvent ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    jmp .L3
+    jmp .L2
 .L8:
-    push qword [rbp+24]
-    push qword [rbp-24]
-    call f_jm_processInputKey_1__hI ; jsig II>I
+    lea rax, [rbp-40]
+    push rax
+    push qword [rbp-88]
+    call f_jm_getKey_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jasg ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    jmp .L3
+    jmp .L2
 .L9:
-    jmp .L4
-.L3:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp+24]
+    push qword [rbp-40]
+    call f_jm_processInputKey_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    jmp .L0
+    jmp .L2
 .L10:
+    push qword [rbp-80]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L4
+.L5:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_isSingleKeyProcessing ; jsig I>I
     add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L11
     push qword [rbp+24]
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    jmp .L0
+    jmp .L2
 .L12:
     jmp .L13
 .L11:
     push qword [rbp+24]
     call f_jm_update_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L0
+    jmp .L2
 .L14:
 .L13:
-    jmp .L0
+    jmp .L2
     jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L2:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L15
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-.L15:
-    test rax, rax
-    jz .L16
-    mov rax, [g_jexc]
-    mov [rbp-56], rax
-    mov qword [g_jexc], 0
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_logUtil ; jsig I>I
     add rsp, 8
@@ -1344,7 +1681,7 @@ f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager
     call f_SelectedRTSLayersPlayerGameInput__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
@@ -1352,34 +1689,39 @@ f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager
     call f_SelectedRTSLayersPlayerGameInput__uget_gameInputStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_PROCESS_INPUT ; jsig I>I
+    call f_jgetf_PROCESS_INPUT__of_org_dallbinary_dgame_dinput_dGameInputStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L15:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
-.L16:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1389,11 +1731,21 @@ f_SelectedRTSLayersPlayerGameInput__m_processInput_1__pO__xAllBinaryLayerManager
 f_SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1403,9 +1755,16 @@ f_SelectedRTSLayersPlayerGameInput__m_getSelectedBasicArrayList_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -1414,17 +1773,19 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: ; js
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     mov rcx, rax
@@ -1432,76 +1793,100 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: ; js
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
+    jz .L2
     push qword [rbp+24]
     call f_jm_deselectAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    jmp .L4
-.L1:
+.L4:
+    jmp .L5
+.L2:
+    cmp qword [g_jexc], 0
+    je .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L7
+.L6:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_contains_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L5
+    jz .L8
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_add_1__hO__xRTSLayer ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L9:
+    jmp .L10
+.L8:
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+.L10:
+.L7:
 .L5:
-.L4:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
@@ -1509,7 +1894,13 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: ; js
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1519,97 +1910,98 @@ f_SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO__xRTSLayer: ; js
 ; jstr 52ec7c031c92dddad9cb 16 83 101 108 101 99 116 101 100 32 76 97 121 101 114 58 32
 ; jstr b70a916c95ca6fba5486 19 115 101 116 83 101 108 101 99 116 101 100 82 84 83 76 97 121 101 114
 ; jstr 81a08d2b3af1b538309a 13 80 114 101 115 101 108 101 99 116 101 100 58 32
-; jstr b70a916c95ca6fba5486 19 115 101 116 83 101 108 101 99 116 101 100 82 84 83 76 97 121 101 114
 f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDestroyableDamageableLayer: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp-16]
-    call f_jlit_52ec7c031c92dddad9cb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-24]
+    lea rax, [jlso_52ec7c031c92dddad9cb]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L2
-    push qword [rbp-16]
     push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    cmp qword [rbp-16], 0
+    je .L3
+    push qword [rbp-24]
+    push qword [rbp-16]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L4:
 .L3:
-.L2:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_b70a916c95ca6fba5486 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b70a916c95ca6fba5486]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+24]
     call f_BasicArrayListUtil__s_getInstance_0 ; jsig >I
     push rax
@@ -1618,91 +2010,101 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_visit_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+24]
     call f_jm_deselectAll_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     setg al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
+    jz .L9
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+24]
     call f_jm_getPreSelectedRTSLayersList_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
     push qword [rbp+24]
     call f_jm_getPreSelectedRTSLayersList_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L11:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
@@ -1710,8 +2112,11 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_preSelectedRTSLayersList ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
-    push qword [rbp-24]
+    push qword [rbp-40]
     call f_SelectedRTSLayersPlayerGameInput__uset_selectedRTSLayersList ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
@@ -1720,12 +2125,10 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
     push rax
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    call f_jlit_81a08d2b3af1b538309a ; jsig >I
+    lea rax, [jlso_81a08d2b3af1b538309a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+24]
@@ -1735,32 +2138,45 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+24]
-    call f_jlit_b70a916c95ca6fba5486 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_b70a916c95ca6fba5486]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
-.L8:
-    mov rax, [rbp-8]
+.L12:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L13
+.L9:
+    cmp qword [g_jexc], 0
+    je .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+.L13:
+    push qword [rbp-8]
+    mov rax, [rbp-16]
     push rax
     call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
     mov rcx, rax
@@ -1768,29 +2184,40 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
     cmp rax, rcx
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
+    jz .L15
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_add_1__hO__xCollidableDestroyableDamageableLayer ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
-.L12:
+.L16:
+    jmp .L17
+.L15:
+    cmp qword [g_jexc], 0
+    je .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+.L17:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
@@ -1798,7 +2225,13 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
     push rax
     call f_SelectedRTSLayersPlayerGameInput__uset_paintSelectedRTSLayersList ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1808,14 +2241,24 @@ f_SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO__xCollidableDest
 f_SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_jm_isAnyRTSLayerSelected_0 ; jsig I>I
     add rsp, 8
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
+    jz .L1
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
@@ -1826,21 +2269,41 @@ f_SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0: ; jsig I>I
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
+    sub rax, 1
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_CollidableDestroyableDamageableLayer ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_get_1__hI ; jsig II>I
+    call f_jr_fret ; jsig II>I
     add rsp, 16
     jmp .ret
-    jmp .L1
-.L0:
-    call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
-    jmp .ret
+    jmp .L2
 .L1:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L4
+.L3:
+    push qword [rbp-8]
+    call f_CollidableDestroyableDamageableLayer__s_getNullInstance_0 ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1852,38 +2315,48 @@ f_SelectedRTSLayersPlayerGameInput__m_getLastSelectedRtsLayer_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp-8]
-    call f_jlit_2b685d1987f90a2060c6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
+    push qword [rbp-16]
+    lea rax, [jlso_2b685d1987f90a2060c6]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
@@ -1891,127 +2364,139 @@ f_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_a1d1b134fd8cbfd3ef00 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a1d1b134fd8cbfd3ef00]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L5:
-    mov rax, [rbp-24]
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    mov rax, [rbp-16]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    mov rax, 1
+    mov [rbp-48], rax
 .L6:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L7
-    jmp .L4
-.L7:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-48], 0
+    jnz .L8
+    mov rax, [rbp-32]
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+.L8:
+    mov qword [rbp-48], 0
+    cmp qword [rbp-32], 0
+    jge .L9
+    jmp .L7
+.L9:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L4
-.L8:
     push qword [rbp-32]
-    call f_jm_select_0 ; jsig I>I
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_RTSLayer ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L4
-.L9:
-    jmp .L5
-.L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
-    mov rax, 0
+    push qword [rbp-64]
+    call f_jm_select_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L6
+.L7:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2023,38 +2508,48 @@ f_SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    push qword [rbp-8]
-    call f_jlit_de37a35805617a0fb3af ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
+    push qword [rbp-16]
+    lea rax, [jlso_de37a35805617a0fb3af]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
@@ -2062,143 +2557,156 @@ f_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
-    call f_jlit_757ebd6e5558c0c6c7d8 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_757ebd6e5558c0c6c7d8]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L4:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, 1
-    mov [rbp-24], rax
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L5:
-    mov rax, [rbp-24]
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    mov rax, [rbp-16]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    mov rax, 1
+    mov [rbp-48], rax
 .L6:
-    mov qword [rbp-24], 0
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L7
-    jmp .L4
-.L7:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-48], 0
+    jnz .L8
+    mov rax, [rbp-32]
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+.L8:
+    mov qword [rbp-48], 0
+    cmp qword [rbp-32], 0
+    jge .L9
+    jmp .L7
+.L9:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-56], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L4
-.L8:
     push qword [rbp-32]
-    call f_jm_deselect_0 ; jsig I>I
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_RTSLayer ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L4
-.L9:
-    jmp .L5
-.L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
+    push qword [rbp-64]
+    call f_jm_deselect_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-56]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L6
+.L7:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_clear_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
-    mov rax, 0
+.L12:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2208,90 +2716,109 @@ f_SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_deselectAll_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
+    sub rsp, 56
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-24], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, 1
-    mov [rbp-16], rax
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L1:
-    mov rax, [rbp-16]
-    xor eax, 1
-    test rax, rax
-    jz .L2
-    mov rax, [rbp-8]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    mov rax, 1
+    mov [rbp-40], rax
 .L2:
-    mov qword [rbp-16], 0
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [rbp-40], 0
+    jnz .L4
+    mov rax, [rbp-24]
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-24], rax
+.L4:
+    mov qword [rbp-40], 0
+    cmp qword [rbp-24], 0
+    jge .L5
+    jmp .L3
+.L5:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
-    call f_jm_get_1__hI ; jsig II>I
-    add rsp, 16
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
     push qword [rbp-24]
-    call f_jm_deselect_0 ; jsig I>I
+    call f_jm_get_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_RTSLayer ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    mov rax, 0
+    push qword [rbp-56]
+    call f_jm_deselect_0 ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L3:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2301,27 +2828,49 @@ f_SelectedRTSLayersPlayerGameInput__m_deselectAll_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_isAnyRTSLayerSelected_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_size_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 1
+    jmp .L2
+.L1:
+    cmp qword [g_jexc], 0
+    je .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L3:
+.L2:
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2331,11 +2880,21 @@ f_SelectedRTSLayersPlayerGameInput__m_isAnyRTSLayerSelected_0: ; jsig I>I
 f_SelectedRTSLayersPlayerGameInput__m_getPaintSelectedRTSLayersList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_paintSelectedRTSLayersList ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2345,18 +2904,25 @@ f_SelectedRTSLayersPlayerGameInput__m_getPaintSelectedRTSLayersList_0: ; jsig I>
 f_SelectedRTSLayersPlayerGameInput__m_getPreSelectedRTSLayersList_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_SelectedRTSLayersPlayerGameInput__sinit: dq 0
-section .text
 

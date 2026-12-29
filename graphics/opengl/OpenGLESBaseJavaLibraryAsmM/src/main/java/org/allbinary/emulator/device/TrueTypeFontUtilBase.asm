@@ -1,38 +1,61 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2025 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2025 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.emulator.device
+
 ; jclass TrueTypeFontUtilBase extends Object
 ; jfield TrueTypeFontUtilBase shortPattern patternAsBytes pattern charArray _characterWidth characterArray size lastCapIndex currentFont scale CELLS_PER_ROW fontSize baseCharWidth cellSize textureSize actualCellsPerRow
+; jprim TrueTypeFontUtilBase size lastCapIndex scale CELLS_PER_ROW fontSize baseCharWidth cellSize textureSize actualCellsPerRow
+; jfref TrueTypeFontUtilBase shortPattern:String patternAsBytes:byte[] pattern:String charArray:short[] _characterWidth:int[] characterArray:char[] currentFont:Font
+section .data
+g_TrueTypeFontUtilBase__sinit: dq 0
+section .text
 f_TrueTypeFontUtilBase__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_TrueTypeFontUtilBase__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_TrueTypeFontUtilBase__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_TrueTypeFontUtilBase__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,2805 +65,1642 @@ f_TrueTypeFontUtilBase__clinit: ; jsig >I
 f_TrueTypeFontUtilBase__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     push 132
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
-    push rax
+    mov [rbp-16], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+0], rax
     mov rax, 48
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+8], rax
     mov rax, 49
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+16], rax
     mov rax, 50
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+24], rax
     mov rax, 51
-    mov rcx, [rsp]
-    push rcx
-    push 4
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+32], rax
     mov rax, 52
-    mov rcx, [rsp]
-    push rcx
-    push 5
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+40], rax
     mov rax, 53
-    mov rcx, [rsp]
-    push rcx
-    push 6
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+48], rax
     mov rax, 54
-    mov rcx, [rsp]
-    push rcx
-    push 7
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+56], rax
     mov rax, 55
-    mov rcx, [rsp]
-    push rcx
-    push 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+64], rax
     mov rax, 56
-    mov rcx, [rsp]
-    push rcx
-    push 9
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+72], rax
     mov rax, 57
-    mov rcx, [rsp]
-    push rcx
-    push 10
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+80], rax
     mov rax, 65
-    mov rcx, [rsp]
-    push rcx
-    push 11
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+88], rax
     mov rax, 66
-    mov rcx, [rsp]
-    push rcx
-    push 12
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+96], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 13
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+104], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 14
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+112], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 15
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+120], rax
     mov rax, 67
-    mov rcx, [rsp]
-    push rcx
-    push 16
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+128], rax
     mov rax, 68
-    mov rcx, [rsp]
-    push rcx
-    push 17
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+136], rax
     mov rax, 69
-    mov rcx, [rsp]
-    push rcx
-    push 18
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+144], rax
     mov rax, 70
-    mov rcx, [rsp]
-    push rcx
-    push 19
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+152], rax
     mov rax, 71
-    mov rcx, [rsp]
-    push rcx
-    push 20
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+160], rax
     mov rax, 72
-    mov rcx, [rsp]
-    push rcx
-    push 21
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+168], rax
     mov rax, 73
-    mov rcx, [rsp]
-    push rcx
-    push 22
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+176], rax
     mov rax, 74
-    mov rcx, [rsp]
-    push rcx
-    push 23
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+184], rax
     mov rax, 75
-    mov rcx, [rsp]
-    push rcx
-    push 24
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+192], rax
     mov rax, 76
-    mov rcx, [rsp]
-    push rcx
-    push 25
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+200], rax
     mov rax, 77
-    mov rcx, [rsp]
-    push rcx
-    push 26
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+208], rax
     mov rax, 78
-    mov rcx, [rsp]
-    push rcx
-    push 27
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+216], rax
     mov rax, 79
-    mov rcx, [rsp]
-    push rcx
-    push 28
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+224], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 29
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+232], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 30
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+240], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 31
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+248], rax
     mov rax, 80
-    mov rcx, [rsp]
-    push rcx
-    push 32
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+256], rax
     mov rax, 81
-    mov rcx, [rsp]
-    push rcx
-    push 33
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+264], rax
     mov rax, 82
-    mov rcx, [rsp]
-    push rcx
-    push 34
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+272], rax
     mov rax, 83
-    mov rcx, [rsp]
-    push rcx
-    push 35
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+280], rax
     mov rax, 84
-    mov rcx, [rsp]
-    push rcx
-    push 36
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+288], rax
     mov rax, 85
-    mov rcx, [rsp]
-    push rcx
-    push 37
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+296], rax
     mov rax, 86
-    mov rcx, [rsp]
-    push rcx
-    push 38
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+304], rax
     mov rax, 87
-    mov rcx, [rsp]
-    push rcx
-    push 39
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+312], rax
     mov rax, 88
-    mov rcx, [rsp]
-    push rcx
-    push 40
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+320], rax
     mov rax, 89
-    mov rcx, [rsp]
-    push rcx
-    push 41
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+328], rax
     mov rax, 90
-    mov rcx, [rsp]
-    push rcx
-    push 42
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+336], rax
     mov rax, 97
-    mov rcx, [rsp]
-    push rcx
-    push 43
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+344], rax
     mov rax, 98
-    mov rcx, [rsp]
-    push rcx
-    push 44
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+352], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 45
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+360], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 46
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+368], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 47
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+376], rax
     mov rax, 99
-    mov rcx, [rsp]
-    push rcx
-    push 48
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+384], rax
     mov rax, 100
-    mov rcx, [rsp]
-    push rcx
-    push 49
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+392], rax
     mov rax, 101
-    mov rcx, [rsp]
-    push rcx
-    push 50
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+400], rax
     mov rax, 102
-    mov rcx, [rsp]
-    push rcx
-    push 51
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+408], rax
     mov rax, 103
-    mov rcx, [rsp]
-    push rcx
-    push 52
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+416], rax
     mov rax, 104
-    mov rcx, [rsp]
-    push rcx
-    push 53
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+424], rax
     mov rax, 105
-    mov rcx, [rsp]
-    push rcx
-    push 54
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+432], rax
     mov rax, 106
-    mov rcx, [rsp]
-    push rcx
-    push 55
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+440], rax
     mov rax, 107
-    mov rcx, [rsp]
-    push rcx
-    push 56
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+448], rax
     mov rax, 108
-    mov rcx, [rsp]
-    push rcx
-    push 57
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+456], rax
     mov rax, 109
-    mov rcx, [rsp]
-    push rcx
-    push 58
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+464], rax
     mov rax, 110
-    mov rcx, [rsp]
-    push rcx
-    push 59
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+472], rax
     mov rax, 111
-    mov rcx, [rsp]
-    push rcx
-    push 60
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+480], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 61
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+488], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 62
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+496], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 63
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+504], rax
     mov rax, 112
-    mov rcx, [rsp]
-    push rcx
-    push 64
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+512], rax
     mov rax, 113
-    mov rcx, [rsp]
-    push rcx
-    push 65
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+520], rax
     mov rax, 114
-    mov rcx, [rsp]
-    push rcx
-    push 66
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+528], rax
     mov rax, 115
-    mov rcx, [rsp]
-    push rcx
-    push 67
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+536], rax
     mov rax, 116
-    mov rcx, [rsp]
-    push rcx
-    push 68
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+544], rax
     mov rax, 117
-    mov rcx, [rsp]
-    push rcx
-    push 69
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+552], rax
     mov rax, 118
-    mov rcx, [rsp]
-    push rcx
-    push 70
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+560], rax
     mov rax, 119
-    mov rcx, [rsp]
-    push rcx
-    push 71
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+568], rax
     mov rax, 120
-    mov rcx, [rsp]
-    push rcx
-    push 72
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+576], rax
     mov rax, 121
-    mov rcx, [rsp]
-    push rcx
-    push 73
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+584], rax
     mov rax, 122
-    mov rcx, [rsp]
-    push rcx
-    push 74
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+592], rax
     mov rax, 46
-    mov rcx, [rsp]
-    push rcx
-    push 75
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+600], rax
     mov rax, 63
-    mov rcx, [rsp]
-    push rcx
-    push 76
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+608], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 77
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+616], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 78
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+624], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 79
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+632], rax
     mov rax, 33
-    mov rcx, [rsp]
-    push rcx
-    push 80
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+640], rax
     mov rax, 36
-    mov rcx, [rsp]
-    push rcx
-    push 81
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+648], rax
     mov rax, 37
-    mov rcx, [rsp]
-    push rcx
-    push 82
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+656], rax
     mov rax, 96
-    mov rcx, [rsp]
-    push rcx
-    push 83
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 84
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -84
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 85
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 86
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -84
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 87
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+664], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+672], rax
+    mov rax, -84
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+680], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+688], rax
+    mov rax, -84
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+696], rax
     mov rax, 34
-    mov rcx, [rsp]
-    push rcx
-    push 88
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 89
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -93
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 90
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 91
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -93
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 92
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+704], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+712], rax
+    mov rax, -93
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+720], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+728], rax
+    mov rax, -93
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+736], rax
     mov rax, 94
-    mov rcx, [rsp]
-    push rcx
-    push 93
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+744], rax
     mov rax, 38
-    mov rcx, [rsp]
-    push rcx
-    push 94
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+752], rax
     mov rax, 42
-    mov rcx, [rsp]
-    push rcx
-    push 95
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+760], rax
     mov rax, 40
-    mov rcx, [rsp]
-    push rcx
-    push 96
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+768], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 97
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+776], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 98
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+784], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 99
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+792], rax
     mov rax, 41
-    mov rcx, [rsp]
-    push rcx
-    push 100
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+800], rax
     mov rax, 95
-    mov rcx, [rsp]
-    push rcx
-    push 101
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+808], rax
     mov rax, 43
-    mov rcx, [rsp]
-    push rcx
-    push 102
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+816], rax
     mov rax, 45
-    mov rcx, [rsp]
-    push rcx
-    push 103
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+824], rax
     mov rax, 61
-    mov rcx, [rsp]
-    push rcx
-    push 104
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+832], rax
     mov rax, 91
-    mov rcx, [rsp]
-    push rcx
-    push 105
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+840], rax
     mov rax, 93
-    mov rcx, [rsp]
-    push rcx
-    push 106
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+848], rax
     mov rax, 123
-    mov rcx, [rsp]
-    push rcx
-    push 107
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+856], rax
     mov rax, 125
-    mov rcx, [rsp]
-    push rcx
-    push 108
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+864], rax
     mov rax, 59
-    mov rcx, [rsp]
-    push rcx
-    push 109
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+872], rax
     mov rax, 39
-    mov rcx, [rsp]
-    push rcx
-    push 110
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+880], rax
     mov rax, 35
-    mov rcx, [rsp]
-    push rcx
-    push 111
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+888], rax
     mov rax, 58
-    mov rcx, [rsp]
-    push rcx
-    push 112
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+896], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 113
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+904], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 114
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+912], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 115
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+920], rax
     mov rax, 64
-    mov rcx, [rsp]
-    push rcx
-    push 116
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+928], rax
     mov rax, 126
-    mov rcx, [rsp]
-    push rcx
-    push 117
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+936], rax
     mov rax, 44
-    mov rcx, [rsp]
-    push rcx
-    push 118
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+944], rax
     mov rax, 47
-    mov rcx, [rsp]
-    push rcx
-    push 119
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+952], rax
     mov rax, 60
-    mov rcx, [rsp]
-    push rcx
-    push 120
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+960], rax
     mov rax, 62
-    mov rcx, [rsp]
-    push rcx
-    push 121
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+968], rax
     mov rax, 92
-    mov rcx, [rsp]
-    push rcx
-    push 122
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+976], rax
     mov rax, 124
-    mov rcx, [rsp]
-    push rcx
-    push 123
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 124
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -82
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 125
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 126
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -82
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 127
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 128
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -87
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 129
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 130
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -87
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 131
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+984], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+992], rax
+    mov rax, -82
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1000], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1008], rax
+    mov rax, -82
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1016], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1024], rax
+    mov rax, -87
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1032], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1040], rax
+    mov rax, -87
+    movsx rax, al
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1048], rax
+    mov rax, [rbp-16]
     push rax
     call f_TrueTypeFontUtilBase__uset_patternAsBytes ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__uget_patternAsBytes ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_newString1 ; jsig I>I
-    add rsp, 8
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
     push rax
     call f_TrueTypeFontUtilBase__uset_pattern ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     push 255
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
-    push rax
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 4
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 5
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 6
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 7
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 9
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 10
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 11
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 12
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 13
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 14
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 15
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 16
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 17
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 18
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 19
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 20
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 21
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 22
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 23
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 24
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 25
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 26
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 27
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 28
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 29
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 30
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 31
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x6f
-    mov rcx, [rsp]
-    push rcx
-    push 32
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x50
-    mov rcx, [rsp]
-    push rcx
-    push 33
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x56
-    mov rcx, [rsp]
-    push rcx
-    push 34
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x6b
-    mov rcx, [rsp]
-    push rcx
-    push 35
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x51
-    mov rcx, [rsp]
-    push rcx
-    push 36
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x52
-    mov rcx, [rsp]
-    push rcx
-    push 37
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x5a
-    mov rcx, [rsp]
-    push rcx
-    push 38
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x6a
-    mov rcx, [rsp]
-    push rcx
-    push 39
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x5c
-    mov rcx, [rsp]
-    push rcx
-    push 40
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x60
-    mov rcx, [rsp]
-    push rcx
-    push 41
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x5b
-    mov rcx, [rsp]
-    push rcx
-    push 42
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x62
-    mov rcx, [rsp]
-    push rcx
-    push 43
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x72
-    mov rcx, [rsp]
-    push rcx
-    push 44
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x63
-    mov rcx, [rsp]
-    push rcx
-    push 45
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x4b
-    mov rcx, [rsp]
-    push rcx
-    push 46
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x73
-    mov rcx, [rsp]
-    push rcx
-    push 47
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x1
-    mov rcx, [rsp]
-    push rcx
-    push 48
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x2
-    mov rcx, [rsp]
-    push rcx
-    push 49
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x3
-    mov rcx, [rsp]
-    push rcx
-    push 50
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x4
-    mov rcx, [rsp]
-    push rcx
-    push 51
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x5
-    mov rcx, [rsp]
-    push rcx
-    push 52
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x6
-    mov rcx, [rsp]
-    push rcx
-    push 53
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x7
-    mov rcx, [rsp]
-    push rcx
-    push 54
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x8
-    mov rcx, [rsp]
-    push rcx
-    push 55
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x9
-    mov rcx, [rsp]
-    push rcx
-    push 56
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0xa
-    mov rcx, [rsp]
-    push rcx
-    push 57
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x6c
-    mov rcx, [rsp]
-    push rcx
-    push 58
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x69
-    mov rcx, [rsp]
-    push rcx
-    push 59
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x74
-    mov rcx, [rsp]
-    push rcx
-    push 60
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x64
-    mov rcx, [rsp]
-    push rcx
-    push 61
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x75
-    mov rcx, [rsp]
-    push rcx
-    push 62
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x4c
-    mov rcx, [rsp]
-    push rcx
-    push 63
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x70
-    mov rcx, [rsp]
-    push rcx
-    push 64
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0xb
-    mov rcx, [rsp]
-    push rcx
-    push 65
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0xc
-    mov rcx, [rsp]
-    push rcx
-    push 66
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x10
-    mov rcx, [rsp]
-    push rcx
-    push 67
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x11
-    mov rcx, [rsp]
-    push rcx
-    push 68
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x12
-    mov rcx, [rsp]
-    push rcx
-    push 69
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x13
-    mov rcx, [rsp]
-    push rcx
-    push 70
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x14
-    mov rcx, [rsp]
-    push rcx
-    push 71
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x15
-    mov rcx, [rsp]
-    push rcx
-    push 72
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x16
-    mov rcx, [rsp]
-    push rcx
-    push 73
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x17
-    mov rcx, [rsp]
-    push rcx
-    push 74
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x18
-    mov rcx, [rsp]
-    push rcx
-    push 75
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x19
-    mov rcx, [rsp]
-    push rcx
-    push 76
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x1a
-    mov rcx, [rsp]
-    push rcx
-    push 77
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x1b
-    mov rcx, [rsp]
-    push rcx
-    push 78
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x1c
-    mov rcx, [rsp]
-    push rcx
-    push 79
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x20
-    mov rcx, [rsp]
-    push rcx
-    push 80
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x21
-    mov rcx, [rsp]
-    push rcx
-    push 81
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x22
-    mov rcx, [rsp]
-    push rcx
-    push 82
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x23
-    mov rcx, [rsp]
-    push rcx
-    push 83
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x24
-    mov rcx, [rsp]
-    push rcx
-    push 84
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x25
-    mov rcx, [rsp]
-    push rcx
-    push 85
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x26
-    mov rcx, [rsp]
-    push rcx
-    push 86
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x27
-    mov rcx, [rsp]
-    push rcx
-    push 87
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x28
-    mov rcx, [rsp]
-    push rcx
-    push 88
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x29
-    mov rcx, [rsp]
-    push rcx
-    push 89
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x2a
-    mov rcx, [rsp]
-    push rcx
-    push 90
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x65
-    mov rcx, [rsp]
-    push rcx
-    push 91
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x76
-    mov rcx, [rsp]
-    push rcx
-    push 92
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x66
-    mov rcx, [rsp]
-    push rcx
-    push 93
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x59
-    mov rcx, [rsp]
-    push rcx
-    push 94
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x61
-    mov rcx, [rsp]
-    push rcx
-    push 95
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x53
-    mov rcx, [rsp]
-    push rcx
-    push 96
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x2b
-    mov rcx, [rsp]
-    push rcx
-    push 97
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x2c
-    mov rcx, [rsp]
-    push rcx
-    push 98
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x30
-    mov rcx, [rsp]
-    push rcx
-    push 99
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x31
-    mov rcx, [rsp]
-    push rcx
-    push 100
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x32
-    mov rcx, [rsp]
-    push rcx
-    push 101
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x33
-    mov rcx, [rsp]
-    push rcx
-    push 102
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x34
-    mov rcx, [rsp]
-    push rcx
-    push 103
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x35
-    mov rcx, [rsp]
-    push rcx
-    push 104
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x36
-    mov rcx, [rsp]
-    push rcx
-    push 105
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x37
-    mov rcx, [rsp]
-    push rcx
-    push 106
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x38
-    mov rcx, [rsp]
-    push rcx
-    push 107
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x39
-    mov rcx, [rsp]
-    push rcx
-    push 108
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x3a
-    mov rcx, [rsp]
-    push rcx
-    push 109
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x3b
-    mov rcx, [rsp]
-    push rcx
-    push 110
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x3c
-    mov rcx, [rsp]
-    push rcx
-    push 111
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x40
-    mov rcx, [rsp]
-    push rcx
-    push 112
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x41
-    mov rcx, [rsp]
-    push rcx
-    push 113
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x42
-    mov rcx, [rsp]
-    push rcx
-    push 114
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x43
-    mov rcx, [rsp]
-    push rcx
-    push 115
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x44
-    mov rcx, [rsp]
-    push rcx
-    push 116
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x45
-    mov rcx, [rsp]
-    push rcx
-    push 117
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x46
-    mov rcx, [rsp]
-    push rcx
-    push 118
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x47
-    mov rcx, [rsp]
-    push rcx
-    push 119
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x48
-    mov rcx, [rsp]
-    push rcx
-    push 120
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x49
-    mov rcx, [rsp]
-    push rcx
-    push 121
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x4a
-    mov rcx, [rsp]
-    push rcx
-    push 122
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x67
-    mov rcx, [rsp]
-    push rcx
-    push 123
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x77
-    mov rcx, [rsp]
-    push rcx
-    push 124
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x68
-    mov rcx, [rsp]
-    push rcx
-    push 125
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x71
-    mov rcx, [rsp]
-    push rcx
-    push 126
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 127
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 128
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 129
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 130
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 131
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 132
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 133
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 134
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 135
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 136
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 137
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 138
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 139
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 140
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 141
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 142
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 143
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 144
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 145
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 146
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 147
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 148
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 149
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 150
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 151
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 152
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 153
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 154
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 155
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 156
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 157
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 158
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 159
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 160
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 161
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 162
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x58
-    mov rcx, [rsp]
-    push rcx
-    push 163
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 164
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 165
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 166
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 167
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 168
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x7b
-    mov rcx, [rsp]
-    push rcx
-    push 169
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 170
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 171
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x55
-    mov rcx, [rsp]
-    push rcx
-    push 172
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 173
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x79
-    mov rcx, [rsp]
-    push rcx
-    push 174
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 175
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 176
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 177
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 178
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 179
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 180
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 181
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 182
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 183
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 184
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 185
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 186
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 187
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 188
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 189
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 190
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 191
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 192
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 193
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 194
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 195
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 196
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 197
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 198
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 199
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 200
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 201
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 202
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 203
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 204
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 205
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 206
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 207
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 208
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 209
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 210
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 211
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 212
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 213
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 214
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 215
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 216
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 217
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 218
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 219
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 220
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 221
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 222
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 223
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 224
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 225
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 226
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 227
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 228
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 229
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 230
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 231
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 232
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 233
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 234
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 235
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 236
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 237
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 238
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 239
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 240
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 241
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 242
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 243
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 244
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 245
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 246
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 247
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 248
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 249
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 250
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 251
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 252
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 253
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 0x0
-    mov rcx, [rsp]
-    push rcx
-    push 254
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
+    mov [rbp-16], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+0], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+8], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+16], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+24], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+32], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+40], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+48], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+56], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+64], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+72], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+80], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+88], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+96], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+104], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+112], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+120], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+128], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+136], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+144], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+152], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+160], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+168], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+176], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+184], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+192], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+200], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+208], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+216], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+224], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+232], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+240], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+248], rax
+    mov rax, 111
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+256], rax
+    mov rax, 80
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+264], rax
+    mov rax, 86
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+272], rax
+    mov rax, 107
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+280], rax
+    mov rax, 81
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+288], rax
+    mov rax, 82
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+296], rax
+    mov rax, 90
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+304], rax
+    mov rax, 106
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+312], rax
+    mov rax, 92
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+320], rax
+    mov rax, 96
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+328], rax
+    mov rax, 91
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+336], rax
+    mov rax, 98
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+344], rax
+    mov rax, 114
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+352], rax
+    mov rax, 99
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+360], rax
+    mov rax, 75
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+368], rax
+    mov rax, 115
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+376], rax
+    mov rax, 1
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+384], rax
+    mov rax, 2
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+392], rax
+    mov rax, 3
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+400], rax
+    mov rax, 4
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+408], rax
+    mov rax, 5
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+416], rax
+    mov rax, 6
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+424], rax
+    mov rax, 7
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+432], rax
+    mov rax, 8
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+440], rax
+    mov rax, 9
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+448], rax
+    mov rax, 10
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+456], rax
+    mov rax, 108
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+464], rax
+    mov rax, 105
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+472], rax
+    mov rax, 116
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+480], rax
+    mov rax, 100
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+488], rax
+    mov rax, 117
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+496], rax
+    mov rax, 76
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+504], rax
+    mov rax, 112
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+512], rax
+    mov rax, 11
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+520], rax
+    mov rax, 12
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+528], rax
+    mov rax, 16
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+536], rax
+    mov rax, 17
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+544], rax
+    mov rax, 18
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+552], rax
+    mov rax, 19
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+560], rax
+    mov rax, 20
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+568], rax
+    mov rax, 21
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+576], rax
+    mov rax, 22
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+584], rax
+    mov rax, 23
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+592], rax
+    mov rax, 24
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+600], rax
+    mov rax, 25
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+608], rax
+    mov rax, 26
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+616], rax
+    mov rax, 27
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+624], rax
+    mov rax, 28
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+632], rax
+    mov rax, 32
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+640], rax
+    mov rax, 33
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+648], rax
+    mov rax, 34
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+656], rax
+    mov rax, 35
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+664], rax
+    mov rax, 36
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+672], rax
+    mov rax, 37
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+680], rax
+    mov rax, 38
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+688], rax
+    mov rax, 39
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+696], rax
+    mov rax, 40
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+704], rax
+    mov rax, 41
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+712], rax
+    mov rax, 42
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+720], rax
+    mov rax, 101
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+728], rax
+    mov rax, 118
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+736], rax
+    mov rax, 102
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+744], rax
+    mov rax, 89
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+752], rax
+    mov rax, 97
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+760], rax
+    mov rax, 83
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+768], rax
+    mov rax, 43
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+776], rax
+    mov rax, 44
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+784], rax
+    mov rax, 48
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+792], rax
+    mov rax, 49
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+800], rax
+    mov rax, 50
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+808], rax
+    mov rax, 51
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+816], rax
+    mov rax, 52
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+824], rax
+    mov rax, 53
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+832], rax
+    mov rax, 54
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+840], rax
+    mov rax, 55
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+848], rax
+    mov rax, 56
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+856], rax
+    mov rax, 57
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+864], rax
+    mov rax, 58
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+872], rax
+    mov rax, 59
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+880], rax
+    mov rax, 60
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+888], rax
+    mov rax, 64
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+896], rax
+    mov rax, 65
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+904], rax
+    mov rax, 66
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+912], rax
+    mov rax, 67
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+920], rax
+    mov rax, 68
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+928], rax
+    mov rax, 69
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+936], rax
+    mov rax, 70
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+944], rax
+    mov rax, 71
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+952], rax
+    mov rax, 72
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+960], rax
+    mov rax, 73
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+968], rax
+    mov rax, 74
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+976], rax
+    mov rax, 103
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+984], rax
+    mov rax, 119
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+992], rax
+    mov rax, 104
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1000], rax
+    mov rax, 113
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1008], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1016], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1024], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1032], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1040], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1048], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1056], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1064], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1072], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1080], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1088], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1096], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1104], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1112], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1120], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1128], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1136], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1144], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1152], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1160], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1168], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1176], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1184], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1192], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1200], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1208], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1216], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1224], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1232], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1240], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1248], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1256], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1264], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1272], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1280], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1288], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1296], rax
+    mov rax, 88
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1304], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1312], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1320], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1328], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1336], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1344], rax
+    mov rax, 123
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1352], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1360], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1368], rax
+    mov rax, 85
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1376], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1384], rax
+    mov rax, 121
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1392], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1400], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1408], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1416], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1424], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1432], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1440], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1448], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1456], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1464], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1472], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1480], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1488], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1496], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1504], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1512], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1520], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1528], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1536], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1544], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1552], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1560], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1568], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1576], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1584], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1592], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1600], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1608], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1616], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1624], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1632], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1640], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1648], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1656], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1664], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1672], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1680], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1688], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1696], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1704], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1712], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1720], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1728], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1736], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1744], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1752], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1760], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1768], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1776], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1784], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1792], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1800], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1808], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1816], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1824], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1832], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1840], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1848], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1856], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1864], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1872], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1880], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1888], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1896], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1904], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1912], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1920], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1928], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1936], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1944], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1952], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1960], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1968], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1976], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1984], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+1992], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+2000], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+2008], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+2016], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+2024], rax
+    xor eax, eax
+    mov rcx, [rbp-16]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+2032], rax
+    mov rax, [rbp-16]
     push rax
     call f_TrueTypeFontUtilBase__uset_charArray ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__uget_pattern ; jsig I>I
@@ -2849,38 +1709,40 @@ f_TrueTypeFontUtilBase__initFields: ; jsig I>I
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
     push rax
     call f_TrueTypeFontUtilBase__uset__characterWidth ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
+.L4:
     push qword [rbp+16]
     push 1
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
     push rax
     call f_TrueTypeFontUtilBase__uset_characterArray ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L5:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__uget_pattern ; jsig I>I
@@ -2891,16 +1753,17 @@ f_TrueTypeFontUtilBase__initFields: ; jsig I>I
     push rax
     call f_TrueTypeFontUtilBase__uset_size ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L6:
     push qword [rbp+16]
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__uget_pattern ; jsig I>I
@@ -2912,32 +1775,37 @@ f_TrueTypeFontUtilBase__initFields: ; jsig I>I
     push rax
     call f_TrueTypeFontUtilBase__uset_lastCapIndex ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     call f_Font__s_getDefaultFont_0 ; jsig >I
     push rax
     call f_TrueTypeFontUtilBase__uset_currentFont ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
-    mov rax, 0
+.L8:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2947,1641 +1815,1066 @@ f_TrueTypeFontUtilBase__initFields: ; jsig I>I
 f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-    mov rax, [rbp+16]
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_TrueTypeFontUtilBase__initFields ; jsig I>I
     add rsp, 8
-    call f_StringUtil__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    call f_AvianUtil__s_isAvian_0 ; jsig >I
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    push 111
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
-    push rax
-    mov rax, 32
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-8]
     push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 48
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 49
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 50
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 51
-    mov rcx, [rsp]
-    push rcx
-    push 4
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 52
-    mov rcx, [rsp]
-    push rcx
-    push 5
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 53
-    mov rcx, [rsp]
-    push rcx
-    push 6
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 54
-    mov rcx, [rsp]
-    push rcx
-    push 7
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 55
-    mov rcx, [rsp]
-    push rcx
-    push 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 56
-    mov rcx, [rsp]
-    push rcx
-    push 9
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 57
-    mov rcx, [rsp]
-    push rcx
-    push 10
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 65
-    mov rcx, [rsp]
-    push rcx
-    push 11
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 66
-    mov rcx, [rsp]
-    push rcx
-    push 12
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 67
-    mov rcx, [rsp]
-    push rcx
-    push 13
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 68
-    mov rcx, [rsp]
-    push rcx
-    push 14
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 69
-    mov rcx, [rsp]
-    push rcx
-    push 15
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 70
-    mov rcx, [rsp]
-    push rcx
-    push 16
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 71
-    mov rcx, [rsp]
-    push rcx
-    push 17
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 72
-    mov rcx, [rsp]
-    push rcx
-    push 18
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 73
-    mov rcx, [rsp]
-    push rcx
-    push 19
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 74
-    mov rcx, [rsp]
-    push rcx
-    push 20
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 75
-    mov rcx, [rsp]
-    push rcx
-    push 21
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 76
-    mov rcx, [rsp]
-    push rcx
-    push 22
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 77
-    mov rcx, [rsp]
-    push rcx
-    push 23
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 78
-    mov rcx, [rsp]
-    push rcx
-    push 24
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 79
-    mov rcx, [rsp]
-    push rcx
-    push 25
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 80
-    mov rcx, [rsp]
-    push rcx
-    push 26
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 81
-    mov rcx, [rsp]
-    push rcx
-    push 27
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 82
-    mov rcx, [rsp]
-    push rcx
-    push 28
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 83
-    mov rcx, [rsp]
-    push rcx
-    push 29
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 84
-    mov rcx, [rsp]
-    push rcx
-    push 30
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 85
-    mov rcx, [rsp]
-    push rcx
-    push 31
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 86
-    mov rcx, [rsp]
-    push rcx
-    push 32
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 87
-    mov rcx, [rsp]
-    push rcx
-    push 33
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 88
-    mov rcx, [rsp]
-    push rcx
-    push 34
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 89
-    mov rcx, [rsp]
-    push rcx
-    push 35
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 90
-    mov rcx, [rsp]
-    push rcx
-    push 36
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 97
-    mov rcx, [rsp]
-    push rcx
-    push 37
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 98
-    mov rcx, [rsp]
-    push rcx
-    push 38
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 99
-    mov rcx, [rsp]
-    push rcx
-    push 39
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 100
-    mov rcx, [rsp]
-    push rcx
-    push 40
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 101
-    mov rcx, [rsp]
-    push rcx
-    push 41
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 102
-    mov rcx, [rsp]
-    push rcx
-    push 42
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 103
-    mov rcx, [rsp]
-    push rcx
-    push 43
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 104
-    mov rcx, [rsp]
-    push rcx
-    push 44
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 105
-    mov rcx, [rsp]
-    push rcx
-    push 45
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 106
-    mov rcx, [rsp]
-    push rcx
-    push 46
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 107
-    mov rcx, [rsp]
-    push rcx
-    push 47
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 108
-    mov rcx, [rsp]
-    push rcx
-    push 48
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 109
-    mov rcx, [rsp]
-    push rcx
-    push 49
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 110
-    mov rcx, [rsp]
-    push rcx
-    push 50
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 111
-    mov rcx, [rsp]
-    push rcx
-    push 51
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 112
-    mov rcx, [rsp]
-    push rcx
-    push 52
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 113
-    mov rcx, [rsp]
-    push rcx
-    push 53
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 114
-    mov rcx, [rsp]
-    push rcx
-    push 54
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 115
-    mov rcx, [rsp]
-    push rcx
-    push 55
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 116
-    mov rcx, [rsp]
-    push rcx
-    push 56
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 117
-    mov rcx, [rsp]
-    push rcx
-    push 57
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 118
-    mov rcx, [rsp]
-    push rcx
-    push 58
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 119
-    mov rcx, [rsp]
-    push rcx
-    push 59
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 120
-    mov rcx, [rsp]
-    push rcx
-    push 60
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 121
-    mov rcx, [rsp]
-    push rcx
-    push 61
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 122
-    mov rcx, [rsp]
-    push rcx
-    push 62
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 46
-    mov rcx, [rsp]
-    push rcx
-    push 63
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 63
-    mov rcx, [rsp]
-    push rcx
-    push 64
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 33
-    mov rcx, [rsp]
-    push rcx
-    push 65
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 36
-    mov rcx, [rsp]
-    push rcx
-    push 66
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 37
-    mov rcx, [rsp]
-    push rcx
-    push 67
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 96
-    mov rcx, [rsp]
-    push rcx
-    push 68
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    call f_StringUtil__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 69
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -84
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 70
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 71
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -84
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 72
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 34
-    mov rcx, [rsp]
-    push rcx
-    push 73
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 74
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -93
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 75
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 76
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -93
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 77
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 94
-    mov rcx, [rsp]
-    push rcx
-    push 78
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 38
-    mov rcx, [rsp]
-    push rcx
-    push 79
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 42
-    mov rcx, [rsp]
-    push rcx
-    push 80
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 40
-    mov rcx, [rsp]
-    push rcx
-    push 81
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 41
-    mov rcx, [rsp]
-    push rcx
-    push 82
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 95
-    mov rcx, [rsp]
-    push rcx
-    push 83
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 43
-    mov rcx, [rsp]
-    push rcx
-    push 84
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 45
-    mov rcx, [rsp]
-    push rcx
-    push 85
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 61
-    mov rcx, [rsp]
-    push rcx
-    push 86
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 91
-    mov rcx, [rsp]
-    push rcx
-    push 87
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 93
-    mov rcx, [rsp]
-    push rcx
-    push 88
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 123
-    mov rcx, [rsp]
-    push rcx
-    push 89
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 125
-    mov rcx, [rsp]
-    push rcx
-    push 90
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 59
-    mov rcx, [rsp]
-    push rcx
-    push 91
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 39
-    mov rcx, [rsp]
-    push rcx
-    push 92
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 35
-    mov rcx, [rsp]
-    push rcx
-    push 93
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 58
-    mov rcx, [rsp]
-    push rcx
-    push 94
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 64
-    mov rcx, [rsp]
-    push rcx
-    push 95
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 126
-    mov rcx, [rsp]
-    push rcx
-    push 96
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 44
-    mov rcx, [rsp]
-    push rcx
-    push 97
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 47
-    mov rcx, [rsp]
-    push rcx
-    push 98
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 60
-    mov rcx, [rsp]
-    push rcx
-    push 99
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 62
-    mov rcx, [rsp]
-    push rcx
-    push 100
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 92
-    mov rcx, [rsp]
-    push rcx
-    push 101
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, 124
-    mov rcx, [rsp]
-    push rcx
-    push 102
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 103
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -82
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 104
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 105
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -82
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 106
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 107
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -87
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 108
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 109
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -87
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 110
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
     mov [rbp-24], rax
     push qword [rbp-24]
-    call f_jr_newString1 ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-32], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
-    jmp .L4
-.L2:
-    push 103
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
+    push qword [rbp-8]
+    call f_AvianUtil__s_isAvian_0 ; jsig >I
     push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L4
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    push 111
+    call f_jr_newArrayP ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
     mov rax, 32
-    mov rcx, [rsp]
-    push rcx
-    push 0
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+0], rax
     mov rax, 48
-    mov rcx, [rsp]
-    push rcx
-    push 1
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+8], rax
     mov rax, 49
-    mov rcx, [rsp]
-    push rcx
-    push 2
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+16], rax
     mov rax, 50
-    mov rcx, [rsp]
-    push rcx
-    push 3
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+24], rax
     mov rax, 51
-    mov rcx, [rsp]
-    push rcx
-    push 4
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+32], rax
     mov rax, 52
-    mov rcx, [rsp]
-    push rcx
-    push 5
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+40], rax
     mov rax, 53
-    mov rcx, [rsp]
-    push rcx
-    push 6
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+48], rax
     mov rax, 54
-    mov rcx, [rsp]
-    push rcx
-    push 7
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+56], rax
     mov rax, 55
-    mov rcx, [rsp]
-    push rcx
-    push 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+64], rax
     mov rax, 56
-    mov rcx, [rsp]
-    push rcx
-    push 9
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+72], rax
     mov rax, 57
-    mov rcx, [rsp]
-    push rcx
-    push 10
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+80], rax
     mov rax, 65
-    mov rcx, [rsp]
-    push rcx
-    push 11
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+88], rax
     mov rax, 66
-    mov rcx, [rsp]
-    push rcx
-    push 12
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+96], rax
     mov rax, 67
-    mov rcx, [rsp]
-    push rcx
-    push 13
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+104], rax
     mov rax, 68
-    mov rcx, [rsp]
-    push rcx
-    push 14
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+112], rax
     mov rax, 69
-    mov rcx, [rsp]
-    push rcx
-    push 15
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+120], rax
     mov rax, 70
-    mov rcx, [rsp]
-    push rcx
-    push 16
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+128], rax
     mov rax, 71
-    mov rcx, [rsp]
-    push rcx
-    push 17
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+136], rax
     mov rax, 72
-    mov rcx, [rsp]
-    push rcx
-    push 18
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+144], rax
     mov rax, 73
-    mov rcx, [rsp]
-    push rcx
-    push 19
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+152], rax
     mov rax, 74
-    mov rcx, [rsp]
-    push rcx
-    push 20
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+160], rax
     mov rax, 75
-    mov rcx, [rsp]
-    push rcx
-    push 21
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+168], rax
     mov rax, 76
-    mov rcx, [rsp]
-    push rcx
-    push 22
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+176], rax
     mov rax, 77
-    mov rcx, [rsp]
-    push rcx
-    push 23
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+184], rax
     mov rax, 78
-    mov rcx, [rsp]
-    push rcx
-    push 24
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+192], rax
     mov rax, 79
-    mov rcx, [rsp]
-    push rcx
-    push 25
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+200], rax
     mov rax, 80
-    mov rcx, [rsp]
-    push rcx
-    push 26
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+208], rax
     mov rax, 81
-    mov rcx, [rsp]
-    push rcx
-    push 27
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+216], rax
     mov rax, 82
-    mov rcx, [rsp]
-    push rcx
-    push 28
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+224], rax
     mov rax, 83
-    mov rcx, [rsp]
-    push rcx
-    push 29
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+232], rax
     mov rax, 84
-    mov rcx, [rsp]
-    push rcx
-    push 30
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+240], rax
     mov rax, 85
-    mov rcx, [rsp]
-    push rcx
-    push 31
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+248], rax
     mov rax, 86
-    mov rcx, [rsp]
-    push rcx
-    push 32
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+256], rax
     mov rax, 87
-    mov rcx, [rsp]
-    push rcx
-    push 33
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+264], rax
     mov rax, 88
-    mov rcx, [rsp]
-    push rcx
-    push 34
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+272], rax
     mov rax, 89
-    mov rcx, [rsp]
-    push rcx
-    push 35
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+280], rax
     mov rax, 90
-    mov rcx, [rsp]
-    push rcx
-    push 36
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+288], rax
     mov rax, 97
-    mov rcx, [rsp]
-    push rcx
-    push 37
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+296], rax
     mov rax, 98
-    mov rcx, [rsp]
-    push rcx
-    push 38
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+304], rax
     mov rax, 99
-    mov rcx, [rsp]
-    push rcx
-    push 39
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+312], rax
     mov rax, 100
-    mov rcx, [rsp]
-    push rcx
-    push 40
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+320], rax
     mov rax, 101
-    mov rcx, [rsp]
-    push rcx
-    push 41
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+328], rax
     mov rax, 102
-    mov rcx, [rsp]
-    push rcx
-    push 42
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+336], rax
     mov rax, 103
-    mov rcx, [rsp]
-    push rcx
-    push 43
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+344], rax
     mov rax, 104
-    mov rcx, [rsp]
-    push rcx
-    push 44
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+352], rax
     mov rax, 105
-    mov rcx, [rsp]
-    push rcx
-    push 45
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+360], rax
     mov rax, 106
-    mov rcx, [rsp]
-    push rcx
-    push 46
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+368], rax
     mov rax, 107
-    mov rcx, [rsp]
-    push rcx
-    push 47
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+376], rax
     mov rax, 108
-    mov rcx, [rsp]
-    push rcx
-    push 48
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+384], rax
     mov rax, 109
-    mov rcx, [rsp]
-    push rcx
-    push 49
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+392], rax
     mov rax, 110
-    mov rcx, [rsp]
-    push rcx
-    push 50
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+400], rax
     mov rax, 111
-    mov rcx, [rsp]
-    push rcx
-    push 51
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+408], rax
     mov rax, 112
-    mov rcx, [rsp]
-    push rcx
-    push 52
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+416], rax
     mov rax, 113
-    mov rcx, [rsp]
-    push rcx
-    push 53
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+424], rax
     mov rax, 114
-    mov rcx, [rsp]
-    push rcx
-    push 54
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+432], rax
     mov rax, 115
-    mov rcx, [rsp]
-    push rcx
-    push 55
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+440], rax
     mov rax, 116
-    mov rcx, [rsp]
-    push rcx
-    push 56
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+448], rax
     mov rax, 117
-    mov rcx, [rsp]
-    push rcx
-    push 57
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+456], rax
     mov rax, 118
-    mov rcx, [rsp]
-    push rcx
-    push 58
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+464], rax
     mov rax, 119
-    mov rcx, [rsp]
-    push rcx
-    push 59
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+472], rax
     mov rax, 120
-    mov rcx, [rsp]
-    push rcx
-    push 60
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+480], rax
     mov rax, 121
-    mov rcx, [rsp]
-    push rcx
-    push 61
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+488], rax
     mov rax, 122
-    mov rcx, [rsp]
-    push rcx
-    push 62
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+496], rax
     mov rax, 46
-    mov rcx, [rsp]
-    push rcx
-    push 63
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+504], rax
     mov rax, 63
-    mov rcx, [rsp]
-    push rcx
-    push 64
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+512], rax
     mov rax, 33
-    mov rcx, [rsp]
-    push rcx
-    push 65
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+520], rax
     mov rax, 36
-    mov rcx, [rsp]
-    push rcx
-    push 66
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+528], rax
     mov rax, 37
-    mov rcx, [rsp]
-    push rcx
-    push 67
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+536], rax
     mov rax, 96
-    mov rcx, [rsp]
-    push rcx
-    push 68
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 69
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -84
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 70
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+544], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+552], rax
+    mov rax, -84
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+560], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+568], rax
+    mov rax, -84
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+576], rax
     mov rax, 34
-    mov rcx, [rsp]
-    push rcx
-    push 71
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 72
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -93
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 73
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+584], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+592], rax
+    mov rax, -93
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+600], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+608], rax
+    mov rax, -93
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+616], rax
     mov rax, 94
-    mov rcx, [rsp]
-    push rcx
-    push 74
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+624], rax
     mov rax, 38
-    mov rcx, [rsp]
-    push rcx
-    push 75
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+632], rax
     mov rax, 42
-    mov rcx, [rsp]
-    push rcx
-    push 76
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+640], rax
     mov rax, 40
-    mov rcx, [rsp]
-    push rcx
-    push 77
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+648], rax
     mov rax, 41
-    mov rcx, [rsp]
-    push rcx
-    push 78
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+656], rax
     mov rax, 95
-    mov rcx, [rsp]
-    push rcx
-    push 79
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+664], rax
     mov rax, 43
-    mov rcx, [rsp]
-    push rcx
-    push 80
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+672], rax
     mov rax, 45
-    mov rcx, [rsp]
-    push rcx
-    push 81
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+680], rax
     mov rax, 61
-    mov rcx, [rsp]
-    push rcx
-    push 82
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+688], rax
     mov rax, 91
-    mov rcx, [rsp]
-    push rcx
-    push 83
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+696], rax
     mov rax, 93
-    mov rcx, [rsp]
-    push rcx
-    push 84
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+704], rax
     mov rax, 123
-    mov rcx, [rsp]
-    push rcx
-    push 85
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+712], rax
     mov rax, 125
-    mov rcx, [rsp]
-    push rcx
-    push 86
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+720], rax
     mov rax, 59
-    mov rcx, [rsp]
-    push rcx
-    push 87
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+728], rax
     mov rax, 39
-    mov rcx, [rsp]
-    push rcx
-    push 88
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+736], rax
     mov rax, 35
-    mov rcx, [rsp]
-    push rcx
-    push 89
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+744], rax
     mov rax, 58
-    mov rcx, [rsp]
-    push rcx
-    push 90
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+752], rax
     mov rax, 64
-    mov rcx, [rsp]
-    push rcx
-    push 91
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+760], rax
     mov rax, 126
-    mov rcx, [rsp]
-    push rcx
-    push 92
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+768], rax
     mov rax, 44
-    mov rcx, [rsp]
-    push rcx
-    push 93
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+776], rax
     mov rax, 47
-    mov rcx, [rsp]
-    push rcx
-    push 94
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+784], rax
     mov rax, 60
-    mov rcx, [rsp]
-    push rcx
-    push 95
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+792], rax
     mov rax, 62
-    mov rcx, [rsp]
-    push rcx
-    push 96
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+800], rax
     mov rax, 92
-    mov rcx, [rsp]
-    push rcx
-    push 97
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+808], rax
     mov rax, 124
-    mov rcx, [rsp]
-    push rcx
-    push 98
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+816], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+824], rax
+    mov rax, -82
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+832], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+840], rax
+    mov rax, -82
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+848], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+856], rax
+    mov rax, -87
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+864], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+872], rax
+    mov rax, -87
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+880], rax
+    mov rax, [rbp-48]
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 99
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -82
-    call f_jr_i8 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 100
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -62
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 101
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    push -87
-    call f_jr_i8 ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
-    push 102
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    pop rax
-    mov [rbp-24], rax
-    push qword [rbp-24]
-    call f_jr_newString1 ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
+    push qword [rbp-32]
+    lea rax, [rbp-24]
+    push rax
+    push qword [rbp-48]
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L7
 .L4:
+    cmp qword [g_jexc], 0
+    je .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L9
+.L8:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    push 103
+    call f_jr_newArrayP ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    mov rax, 32
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+0], rax
+    mov rax, 48
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+8], rax
+    mov rax, 49
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+16], rax
+    mov rax, 50
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+24], rax
+    mov rax, 51
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+32], rax
+    mov rax, 52
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+40], rax
+    mov rax, 53
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+48], rax
+    mov rax, 54
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+56], rax
+    mov rax, 55
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+64], rax
+    mov rax, 56
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+72], rax
+    mov rax, 57
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+80], rax
+    mov rax, 65
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+88], rax
+    mov rax, 66
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+96], rax
+    mov rax, 67
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+104], rax
+    mov rax, 68
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+112], rax
+    mov rax, 69
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+120], rax
+    mov rax, 70
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+128], rax
+    mov rax, 71
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+136], rax
+    mov rax, 72
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+144], rax
+    mov rax, 73
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+152], rax
+    mov rax, 74
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+160], rax
+    mov rax, 75
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+168], rax
+    mov rax, 76
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+176], rax
+    mov rax, 77
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+184], rax
+    mov rax, 78
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+192], rax
+    mov rax, 79
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+200], rax
+    mov rax, 80
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+208], rax
+    mov rax, 81
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+216], rax
+    mov rax, 82
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+224], rax
+    mov rax, 83
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+232], rax
+    mov rax, 84
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+240], rax
+    mov rax, 85
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+248], rax
+    mov rax, 86
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+256], rax
+    mov rax, 87
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+264], rax
+    mov rax, 88
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+272], rax
+    mov rax, 89
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+280], rax
+    mov rax, 90
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+288], rax
+    mov rax, 97
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+296], rax
+    mov rax, 98
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+304], rax
+    mov rax, 99
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+312], rax
+    mov rax, 100
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+320], rax
+    mov rax, 101
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+328], rax
+    mov rax, 102
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+336], rax
+    mov rax, 103
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+344], rax
+    mov rax, 104
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+352], rax
+    mov rax, 105
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+360], rax
+    mov rax, 106
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+368], rax
+    mov rax, 107
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+376], rax
+    mov rax, 108
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+384], rax
+    mov rax, 109
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+392], rax
+    mov rax, 110
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+400], rax
+    mov rax, 111
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+408], rax
+    mov rax, 112
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+416], rax
+    mov rax, 113
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+424], rax
+    mov rax, 114
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+432], rax
+    mov rax, 115
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+440], rax
+    mov rax, 116
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+448], rax
+    mov rax, 117
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+456], rax
+    mov rax, 118
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+464], rax
+    mov rax, 119
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+472], rax
+    mov rax, 120
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+480], rax
+    mov rax, 121
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+488], rax
+    mov rax, 122
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+496], rax
+    mov rax, 46
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+504], rax
+    mov rax, 63
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+512], rax
+    mov rax, 33
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+520], rax
+    mov rax, 36
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+528], rax
+    mov rax, 37
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+536], rax
+    mov rax, 96
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+544], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+552], rax
+    mov rax, -84
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+560], rax
+    mov rax, 34
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+568], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+576], rax
+    mov rax, -93
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+584], rax
+    mov rax, 94
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+592], rax
+    mov rax, 38
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+600], rax
+    mov rax, 42
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+608], rax
+    mov rax, 40
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+616], rax
+    mov rax, 41
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+624], rax
+    mov rax, 95
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+632], rax
+    mov rax, 43
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+640], rax
+    mov rax, 45
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+648], rax
+    mov rax, 61
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+656], rax
+    mov rax, 91
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+664], rax
+    mov rax, 93
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+672], rax
+    mov rax, 123
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+680], rax
+    mov rax, 125
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+688], rax
+    mov rax, 59
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+696], rax
+    mov rax, 39
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+704], rax
+    mov rax, 35
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+712], rax
+    mov rax, 58
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+720], rax
+    mov rax, 64
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+728], rax
+    mov rax, 126
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+736], rax
+    mov rax, 44
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+744], rax
+    mov rax, 47
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+752], rax
+    mov rax, 60
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+760], rax
+    mov rax, 62
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+768], rax
+    mov rax, 92
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+776], rax
+    mov rax, 124
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+784], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+792], rax
+    mov rax, -82
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+800], rax
+    mov rax, -62
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+808], rax
+    mov rax, -87
+    movsx rax, al
+    mov rcx, [rbp-48]
+    mov rcx, [rcx*8+8]
+    mov [rcx*8+816], rax
+    mov rax, [rbp-48]
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-32]
+    lea rax, [rbp-24]
+    push rax
+    push qword [rbp-48]
+    push 0
+    push -1
+    push 0
+    call f_jr_newStringBytes ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L9:
+.L7:
     push qword [rbp+24]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_TrueTypeFontUtilBase__uset_shortPattern ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_TrueTypeFontUtilBase__uset_scale ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
@@ -4590,11 +2883,8 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     add rsp, 16
     push qword [rbp+24]
     mov rax, 20
-    mov rcx, 6
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    add rax, 6
+    movsxd rax, eax
     push rax
     push qword [rbp+24]
     call f_TrueTypeFontUtilBase__uget_scale ; jsig I>I
@@ -4602,12 +2892,13 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     mov rcx, rax
     pop rax
     imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movsxd rax, eax
     push rax
     call f_TrueTypeFontUtilBase__uset_fontSize ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     push qword [rbp+24]
     call f_TrueTypeFontUtilBase__uget_fontSize ; jsig I>I
@@ -4621,18 +2912,17 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     mov rcx, rax
     pop rax
     imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movsxd rax, eax
     mov rcx, rax
     pop rax
     add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movsxd rax, eax
     push rax
     call f_TrueTypeFontUtilBase__uset_baseCharWidth ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     push qword [rbp+24]
     call f_TrueTypeFontUtilBase__uget_fontSize ; jsig I>I
@@ -4646,18 +2936,17 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     mov rcx, rax
     pop rax
     imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movsxd rax, eax
     mov rcx, rax
     pop rax
     add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    movsxd rax, eax
     push rax
     call f_TrueTypeFontUtilBase__uset_cellSize ; jsig II>I
     add rsp, 16
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
     push qword [rbp+24]
     push qword [rbp+24]
     push qword [rbp+24]
@@ -4670,25 +2959,24 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     mov rcx, rax
     pop rax
     imul rax, rcx
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getAsTextureSize_1__hI ; jsig II>I
+    call f_jm_getAsTextureSize_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
     call f_TrueTypeFontUtilBase__uset_textureSize ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L12:
     push qword [rbp+24]
     push qword [rbp+24]
     call f_TrueTypeFontUtilBase__uget_textureSize ; jsig I>I
@@ -4703,7 +2991,21 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
     push rax
     call f_TrueTypeFontUtilBase__uset_actualCellsPerRow ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -4713,28 +3015,36 @@ f_TrueTypeFontUtilBase__init_1: ; jsig II>I
 f_TrueTypeFontUtilBase__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_TrueTypeFontUtilBase__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_TrueTypeFontUtilBase
     push jsize_TrueTypeFontUtilBase
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -4744,80 +3054,48 @@ f_TrueTypeFontUtilBase__new_1: ; jsig I>I
 f_TrueTypeFontUtilBase__m_getAsTextureSize_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, [rbp-8]
-    mov rcx, 64
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov qword [rbp-8], 64
-    jmp .L1
-.L0:
-    mov rax, [rbp-8]
-    mov rcx, 128
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov qword [rbp-8], 128
-    jmp .L3
-.L2:
-    mov rax, [rbp-8]
-    mov rcx, 256
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov qword [rbp-8], 256
-    jmp .L5
-.L4:
-    mov rax, [rbp-8]
-    mov rcx, 512
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov qword [rbp-8], 512
-    jmp .L7
-.L6:
-    mov rax, [rbp-8]
-    mov rcx, 1024
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov qword [rbp-8], 1024
-.L8:
-.L7:
-.L5:
-.L3:
-.L1:
-    mov rax, [rbp-8]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    cmp qword [rbp-16], 64
+    jg .L1
+    mov qword [rbp-16], 64
+    jmp .L2
+.L1:
+    cmp qword [rbp-16], 128
+    jg .L3
+    mov qword [rbp-16], 128
+    jmp .L4
+.L3:
+    cmp qword [rbp-16], 256
+    jg .L5
+    mov qword [rbp-16], 256
+    jmp .L6
+.L5:
+    cmp qword [rbp-16], 512
+    jg .L7
+    mov qword [rbp-16], 512
+    jmp .L8
+.L7:
+    cmp qword [rbp-16], 1024
+    jg .L9
+    mov qword [rbp-16], 1024
+.L9:
+.L8:
+.L6:
+.L4:
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -4827,80 +3105,48 @@ f_TrueTypeFontUtilBase__m_getAsTextureSize_1__pI: ; jsig II>I
 f_TrueTypeFontUtilBase__m_getCellSize_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, [rbp-8]
-    mov rcx, 16
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov qword [rbp-8], 16
-    jmp .L1
-.L0:
-    mov rax, [rbp-8]
-    mov rcx, 32
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov qword [rbp-8], 32
-    jmp .L3
-.L2:
-    mov rax, [rbp-8]
-    mov rcx, 64
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov qword [rbp-8], 64
-    jmp .L5
-.L4:
-    mov rax, [rbp-8]
-    mov rcx, 128
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov qword [rbp-8], 128
-    jmp .L7
-.L6:
-    mov rax, [rbp-8]
-    mov rcx, 256
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov qword [rbp-8], 256
-.L8:
-.L7:
-.L5:
-.L3:
-.L1:
-    mov rax, [rbp-8]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    cmp qword [rbp-16], 16
+    jg .L1
+    mov qword [rbp-16], 16
+    jmp .L2
+.L1:
+    cmp qword [rbp-16], 32
+    jg .L3
+    mov qword [rbp-16], 32
+    jmp .L4
+.L3:
+    cmp qword [rbp-16], 64
+    jg .L5
+    mov qword [rbp-16], 64
+    jmp .L6
+.L5:
+    cmp qword [rbp-16], 128
+    jg .L7
+    mov qword [rbp-16], 128
+    jmp .L8
+.L7:
+    cmp qword [rbp-16], 256
+    jg .L9
+    mov qword [rbp-16], 256
+.L9:
+.L8:
+.L6:
+.L4:
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -4910,14 +3156,20 @@ f_TrueTypeFontUtilBase__m_getCellSize_1__pI: ; jsig II>I
 f_TrueTypeFontUtilBase__m_getYOffset_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__uget_scale ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     push rax
     push qword [rbp+16]
     call f_TrueTypeFontUtilBase__uget_cellSize ; jsig I>I
@@ -4925,18 +3177,14 @@ f_TrueTypeFontUtilBase__m_getYOffset_0: ; jsig I>I
     mov rcx, rax
     pop rax
     imul rax, rcx
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    mov rax, 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_TrueTypeFontUtilBase__sinit: dq 0
-section .text
 

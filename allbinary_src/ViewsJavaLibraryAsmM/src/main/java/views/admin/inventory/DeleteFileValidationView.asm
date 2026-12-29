@@ -1,38 +1,60 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage views.admin.inventory
+
 ; jclass DeleteFileValidationView extends InventoryItemView implements ValidationComponentInterface
 ; jfield DeleteFileValidationView id
+; jfref DeleteFileValidationView id:String
+section .data
+g_DeleteFileValidationView__sinit: dq 0
+section .text
 f_DeleteFileValidationView__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_DeleteFileValidationView__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_DeleteFileValidationView__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_DeleteFileValidationView__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_InventoryItemView__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,7 +64,18 @@ f_DeleteFileValidationView__clinit: ; jsig >I
 f_DeleteFileValidationView__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -52,45 +85,68 @@ f_DeleteFileValidationView__initFields: ; jsig I>I
 f_DeleteFileValidationView__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_InventoryItemView__init_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+24]
     call f_DeleteFileValidationView__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     push qword [rbp+24]
     call f_jm_getFormData_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -100,28 +156,36 @@ f_DeleteFileValidationView__init_1: ; jsig II>I
 f_DeleteFileValidationView__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_DeleteFileValidationView__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_DeleteFileValidationView
     push jsize_DeleteFileValidationView
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_DeleteFileValidationView__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -132,7 +196,14 @@ f_DeleteFileValidationView__new_1: ; jsig I>I
 f_DeleteFileValidationView__m_getFormData_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_request ; jsig I>I
     add rsp, 8
@@ -142,73 +213,75 @@ f_DeleteFileValidationView__m_getFormData_0: ; jsig I>I
     push rax
     call f_jm_toHashMap_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L1
-    call f_jlit_704423c7acbbc6362ad7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    cmp qword [rbp-16], 0
+    jne .L2
+    lea rax, [jlso_704423c7acbbc6362ad7]
+    shr rax, 3
     push rax
     call f_Exception__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-.L1:
-    push qword [rbp+16]
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+.L2:
+    push qword [rbp+16]
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_basicItemData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_ID ; jsig I>I
+    call f_jgetf_ID__of_org_dallbinary_dbusiness_duser_dcommerce_dinventory_ditem_dBasicItemData ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    push rax
     call f_DeleteFileValidationView__uset_id ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 0
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -219,53 +292,64 @@ f_DeleteFileValidationView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_id ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L2
+    je .L6
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_id ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isNumber_1__hS ; jsig II>I
+    call f_jm_isNumber_1__hS__xString ; jsig II>I
     add rsp, 16
+    test rax, rax
+    jnz .L4
+.L6:
+    mov eax, 1
+    jmp .L5
+.L4:
+    xor eax, eax
+.L5:
     push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-.L2:
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L3
-    mov rax, 0
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L0
-.L4:
-    mov rax, [rbp-8]
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L7
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L7:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
+    jmp .L8
 .L3:
+    cmp qword [g_jexc], 0
+    je .L9
+    jmp .L2
+.L9:
+.L8:
     push qword [rbp+16]
     call f_InventoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
@@ -276,92 +360,117 @@ f_DeleteFileValidationView__m_isValid_0: ; jsig I>I
     call f_DeleteFileValidationView__uget_id ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getItem_1__hS ; jsig II>I
+    call f_jm_getItem_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_DeleteFileValidationView__uset_itemInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
+    jz .L10
+    jmp .L2
+.L10:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_itemInterface ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    mov rax, [rbp-16]
-    jmp .ret
-.L6:
-    mov rax, 1
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-    mov rax, [rbp-24]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L9:
-    test rax, rax
-    jz .L10
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
-    mov rax, 0
-    jmp .ret
-.L10:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L11
-    mov rax, 0
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L12:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
+    jmp .L13
 .L11:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L14
+    jmp .L2
+.L14:
+.L13:
+    call f_Boolean__sget_TRUE ; jsig >I
+    mov [rbp-24], rax
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L15:
+    push qword [rbp-8]
+    push qword [rbp-24]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L16
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    cmp qword [g_jexc], 0
+    je .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -371,9 +480,18 @@ f_DeleteFileValidationView__m_isValid_0: ; jsig I>I
 f_DeleteFileValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -383,12 +501,20 @@ f_DeleteFileValidationView__m_toValidationInfoDoc_0: ; jsig I>I
 f_DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -401,69 +527,79 @@ f_DeleteFileValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
 f_DeleteFileValidationView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 24
-.L1:
-    call f_StringMaker__new_0 ; jsig >I
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_id ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L3
+    je .L7
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp+16]
     call f_DeleteFileValidationView__uget_id ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_isNumber_1__hS ; jsig II>I
+    call f_jm_isNumber_1__hS__xString ; jsig II>I
     add rsp, 16
+    test rax, rax
+    jnz .L5
+.L7:
+    mov eax, 1
+    jmp .L6
+.L5:
+    xor eax, eax
+.L6:
     push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
-.L3:
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L4
-    push qword [rbp-8]
-    call f_jlit_5a4fe8e98c6cc97fb64a ; jsig >I
+    push qword [rbp-32]
+    lea rax, [jlso_5a4fe8e98c6cc97fb64a]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L0
-.L5:
+    jz .L8
+    jmp .L2
+.L8:
+    jmp .L9
 .L4:
+    cmp qword [g_jexc], 0
+    je .L10
+    jmp .L2
+.L10:
+.L9:
+    push qword [rbp-8]
     call f_InventoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getInventoryEntityInstance_0 ; jsig I>I
@@ -473,86 +609,105 @@ f_DeleteFileValidationView__m_validationInfo_0: ; jsig I>I
     call f_DeleteFileValidationView__uget_id ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getItem_1__hS ; jsig II>I
+    call f_jm_getItem_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    push qword [rbp-8]
-    call f_jlit_cec479ff5852a886a54c ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-.L6:
-    push qword [rbp-8]
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L0
-.L8:
-    mov rax, [rbp-16]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L9:
-    test rax, rax
-    jz .L10
-    mov rax, [g_jexc]
-    mov [rbp-24], rax
-    mov qword [g_jexc], 0
-    call f_jlit_4fb6c2d7d7089d7dcc07 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L10:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L11
-    mov rax, 0
-    jmp .ret
+    push qword [rbp-32]
+    lea rax, [jlso_cec479ff5852a886a54c]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L12
+    jmp .L2
+.L12:
+    jmp .L13
 .L11:
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L14
+    jmp .L2
+.L14:
+.L13:
+    push qword [rbp-32]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L15:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L16
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_4fb6c2d7d7089d7dcc07]
+    shr rax, 3
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    cmp qword [g_jexc], 0
+    je .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -562,18 +717,25 @@ f_DeleteFileValidationView__m_validationInfo_0: ; jsig I>I
 f_DeleteFileValidationView__m_getTransformInfoInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_InventoryItemView__m_getTransformInfoInterface_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_DeleteFileValidationView__sinit: dq 0
-section .text
 

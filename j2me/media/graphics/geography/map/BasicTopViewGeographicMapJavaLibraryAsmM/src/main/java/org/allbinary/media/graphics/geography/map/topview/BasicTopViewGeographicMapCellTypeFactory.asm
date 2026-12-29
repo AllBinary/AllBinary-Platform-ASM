@@ -1,38 +1,61 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2022 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2022 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.media.graphics.geography.map.topview
+
 ; jclass BasicTopViewGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
 ; jfield BasicTopViewGeographicMapCellTypeFactory BLOCK_CELL_TYPE OFF_MAP_CELL_TYPE FLOOR_CELL_TYPE DOOR_CELL_TYPE STAIRS_UP_CELL_TYPE STAIRS_DOWN_CELL_TYPE OTHER_CELL_TYPE maxTileId
+; jprim BasicTopViewGeographicMapCellTypeFactory maxTileId
+; jfref BasicTopViewGeographicMapCellTypeFactory BLOCK_CELL_TYPE:BasicTopViewGeographicMapCellType OFF_MAP_CELL_TYPE:BasicTopViewGeographicMapCellType FLOOR_CELL_TYPE:BasicTopViewGeographicMapCellType DOOR_CELL_TYPE:BasicTopViewGeographicMapCellType STAIRS_UP_CELL_TYPE:BasicTopViewGeographicMapCellType STAIRS_DOWN_CELL_TYPE:BasicTopViewGeographicMapCellType OTHER_CELL_TYPE:BasicTopViewGeographicMapCellType
+section .data
+g_BasicTopViewGeographicMapCellTypeFactory__sinit: dq 0
+section .text
 f_BasicTopViewGeographicMapCellTypeFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_BasicTopViewGeographicMapCellTypeFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_BasicTopViewGeographicMapCellTypeFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_BasicTopViewGeographicMapCellTypeFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_GeographicMapCellTypeFactory__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,7 +65,18 @@ f_BasicTopViewGeographicMapCellTypeFactory__clinit: ; jsig >I
 f_BasicTopViewGeographicMapCellTypeFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -52,632 +86,911 @@ f_BasicTopViewGeographicMapCellTypeFactory__initFields: ; jsig I>I
 f_BasicTopViewGeographicMapCellTypeFactory__init_2: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 168
-    mov rax, [rbp+24]
+    sub rsp, 256
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
     push qword [rbp+32]
     call f_GeographicMapCellTypeFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+32]
     call f_BasicTopViewGeographicMapCellTypeFactory__initFields ; jsig I>I
     add rsp, 8
-    call f_CommonStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
+    call f_CommonStrings__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
     push qword [rbp+32]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-24]
-    call f_jgetf_START ; jsig I>I
+    push qword [rbp-32]
+    call f_jgetf_START__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+32]
-    push qword [rbp-24]
-    call f_jgetf_CONSTRUCTOR ; jsig I>I
+    push qword [rbp-32]
+    call f_jgetf_CONSTRUCTOR__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L4:
     push qword [rbp+32]
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_maxTileId ; jsig II>I
     add rsp, 16
     call f_BasicTopViewGeographicMapStrings__s_getInstance_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    call f_GeographicMapCellTypeFactory__s_getInstance_0 ; jsig >I
     mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
     push qword [rbp-40]
-    call f_jm_getGeographicMapCellTypeArray_0 ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    mov rax, 0
-    mov [rbp-56], rax
+    call f_GeographicMapCellTypeFactory__s_getInstance_0 ; jsig >I
+    mov [rbp-48], rax
     push qword [rbp-48]
-    push qword [rbp-56]
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp-48]
+    call f_jm_getGeographicMapCellTypeArray_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    xor eax, eax
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    push qword [rbp-56]
+    push qword [rbp-64]
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    sete al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L8
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_UNKNOWN ; jsig I>I
+    call f_jgetf_UNKNOWN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     push 999
     push 0
     call f_RaceTrackGeographicMapCellType__new_4 ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-    jmp .L8
-.L6:
-.L8:
-    push qword [rbp-32]
-    call f_jgetf_DEFAULT ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push 1
-    push 1
-    call f_BasicTopViewGeographicMapCellType__s_createType_3__hSII ; jsig III>I
-    add rsp, 24
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
-    mov rax, [rbp-64]
-    mov [rbp-72], rax
-    mov rax, [rbp-64]
-    mov [rbp-80], rax
-    mov rax, [rbp-64]
-    mov [rbp-88], rax
-    mov rax, [rbp-64]
-    mov [rbp-96], rax
-    mov rax, [rbp-64]
-    mov [rbp-104], rax
-    mov rax, [rbp-64]
-    mov [rbp-112], rax
-    call f_HashtableUtil__s_getInstance_0 ; jsig >I
-    push rax
+    jmp .L10
+.L8:
+    cmp qword [g_jexc], 0
+    je .L11
     push qword [rbp-8]
-    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov [rbp-120], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
     jmp .ret
-.L10:
-    push qword [rbp-120]
-    call f_jr_alen ; jsig I>I
-    add rsp, 8
-    mov [rbp-128], rax
-    mov rax, 0
-    mov [rbp-136], rax
-    mov rax, 0
-    mov [rbp-144], rax
-    mov rax, 0
-    mov [rbp-152], rax
-    mov rax, 0
-    mov [rbp-160], rax
-    mov rax, 1
-    mov [rbp-168], rax
+    jmp .L12
+.L11:
 .L12:
-    mov rax, [rbp-168]
-    xor eax, 1
+.L10:
+    push qword [rbp-40]
+    call f_jgetf_DEFAULT__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push 1
+    push 1
+    call f_BasicTopViewGeographicMapCellType__s_createType_3__hSII__xString_int_int ; jsig III>I
+    add rsp, 24
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-80], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    mov rax, [rbp-160]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    mov rax, [rbp-72]
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-96], rax
+    mov rax, [rbp-72]
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    mov rax, [rbp-72]
+    mov [rbp-120], rax
+    push qword [rbp-120]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-128], rax
+    mov rax, [rbp-72]
+    mov [rbp-136], rax
+    push qword [rbp-136]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-144], rax
+    mov rax, [rbp-72]
+    mov [rbp-152], rax
+    push qword [rbp-152]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
     mov [rbp-160], rax
-.L13:
-    mov qword [rbp-168], 0
-    mov rax, [rbp-160]
-    mov rcx, [rbp-128]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
+    mov rax, [rbp-72]
+    mov [rbp-168], rax
+    push qword [rbp-168]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-176], rax
+    call f_HashtableUtil__s_getInstance_0 ; jsig >I
+    push rax
+    push qword [rbp-16]
+    call f_jm_getKeysAsArray_1__hO__xABHashtable ; jsig II>I
+    add rsp, 16
+    mov [rbp-184], rax
+    push qword [rbp-184]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L11
-.L14:
-    push qword [rbp-120]
-    push qword [rbp-160]
-    call f_jr_aget ; jsig II>I
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov [rbp-144], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    jmp .ret
+.L14:
+    push qword [rbp-184]
+    call f_jr_alen ; jsig I>I
+    add rsp, 8
+    mov [rbp-192], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    jmp .L11
-.L15:
     push qword [rbp-8]
-    push qword [rbp-144]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    xor eax, eax
+    mov [rbp-200], rax
+    push qword [rbp-200]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-208], rax
+    xor eax, eax
+    mov [rbp-216], rax
+    push qword [rbp-216]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-224], rax
+    xor eax, eax
+    mov [rbp-232], rax
+    push qword [rbp-232]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-240], rax
+    xor eax, eax
+    mov [rbp-248], rax
+    mov rax, 1
+    mov [rbp-256], rax
+.L16:
+    cmp qword [rbp-256], 0
+    jnz .L18
+    mov rax, [rbp-248]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-248], rax
+.L18:
+    mov qword [rbp-256], 0
+    mov rax, [rbp-248]
+    cmp rax, [rbp-192]
+    jl .L19
+    jmp .L17
+.L19:
+    push qword [rbp-224]
+    lea rax, [rbp-216]
+    push rax
+    push qword [rbp-184]
+    push qword [rbp-248]
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+    push qword [rbp-208]
+    lea rax, [rbp-200]
+    push rax
+    push qword [rbp-16]
+    push qword [rbp-216]
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-136], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_BasicArrayList ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    jmp .L11
-.L16:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_WALL ; jsig I>I
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_WALL__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_equals_1__hS ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    push qword [rbp-32]
-    call f_jgetf_WALL ; jsig I>I
+    jz .L22
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_WALL__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-200]
     push 1000
     call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
     add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    jmp .L11
-.L18:
-    mov rax, [rbp-152]
-    mov [rbp-64], rax
-    jmp .L19
-.L17:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_OFF_MAP ; jsig I>I
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-80]
+    lea rax, [rbp-72]
+    push rax
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    jmp .L24
+.L22:
+    cmp qword [g_jexc], 0
+    je .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L26
+.L25:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_OFF_MAP__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_equals_1__hS ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L20
-    push qword [rbp-32]
-    call f_jgetf_OFF_MAP ; jsig I>I
+    jz .L27
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_OFF_MAP__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-200]
     push 1001
     call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
     add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    jmp .L11
-.L21:
-    mov rax, [rbp-152]
-    mov [rbp-72], rax
-    jmp .L22
-.L20:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_FLOOR ; jsig I>I
-    add rsp, 8
     push rax
-    call f_jm_equals_1__hS ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    push qword [rbp-32]
-    call f_jgetf_FLOOR ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-136]
-    push 1
-    call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
+    call f_jr_lset ; jsig III>I
     add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    jmp .L11
-.L24:
-    mov rax, [rbp-152]
-    mov [rbp-80], rax
-    jmp .L25
-.L23:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_DOOR ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_equals_1__hS ; jsig II>I
+    test rax, rax
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    push qword [rbp-32]
-    call f_jgetf_DOOR ; jsig I>I
-    add rsp, 8
+    jmp .ret
+.L28:
+    push qword [rbp-96]
+    lea rax, [rbp-88]
     push rax
-    push qword [rbp-136]
-    push 1
-    call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
     add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    jmp .L11
+    jmp .L29
 .L27:
-    mov rax, [rbp-152]
-    mov [rbp-88], rax
-    jmp .L28
-.L26:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_STAIRS_UP ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_equals_1__hS ; jsig II>I
+    cmp qword [g_jexc], 0
+    je .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    push qword [rbp-32]
-    call f_jgetf_STAIRS_UP ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-136]
-    push 1
-    call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
-    add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    jmp .L11
-.L30:
-    mov rax, [rbp-152]
-    mov [rbp-96], rax
+    jmp .ret
     jmp .L31
-.L29:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_STAIRS_DOWN ; jsig I>I
+.L30:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_FLOOR__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_equals_1__hS ; jsig II>I
     add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L32
-    push qword [rbp-32]
-    call f_jgetf_STAIRS_DOWN ; jsig I>I
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_FLOOR__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-200]
     push 1
     call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
     add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L33
-    jmp .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L33:
-    mov rax, [rbp-152]
-    mov [rbp-104], rax
+    push qword [rbp-112]
+    lea rax, [rbp-104]
+    push rax
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
     jmp .L34
 .L32:
-    push qword [rbp-144]
-    push qword [rbp-32]
-    call f_jgetf_OTHER ; jsig I>I
+    cmp qword [g_jexc], 0
+    je .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L36
+.L35:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_DOOR__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_equals_1__hS ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L35
-    push qword [rbp-32]
-    call f_jgetf_OTHER ; jsig I>I
+    jz .L37
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_DOOR__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-200]
     push 1
     call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
     add rsp, 24
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    jmp .L11
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L38:
+    push qword [rbp-128]
+    lea rax, [rbp-120]
+    push rax
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    jmp .L39
+.L37:
+    cmp qword [g_jexc], 0
+    je .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L41
+.L40:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_STAIRS_UP__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_equals_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L42
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_STAIRS_UP__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-200]
+    push 1
+    call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L43
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L43:
+    push qword [rbp-144]
+    lea rax, [rbp-136]
+    push rax
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    jmp .L44
+.L42:
+    cmp qword [g_jexc], 0
+    je .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L46
+.L45:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_STAIRS_DOWN__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_equals_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L47
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_STAIRS_DOWN__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-200]
+    push 1
+    call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L48:
+    push qword [rbp-160]
+    lea rax, [rbp-152]
+    push rax
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    jmp .L49
+.L47:
+    cmp qword [g_jexc], 0
+    je .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L51
+.L50:
+    push qword [rbp-8]
+    push qword [rbp-216]
+    push qword [rbp-40]
+    call f_jgetf_OTHER__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_equals_1__hS ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L52
+    push qword [rbp-240]
+    lea rax, [rbp-232]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_OTHER__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-200]
+    push 1
+    call f_BasicTopViewGeographicMapCellType__new_3 ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L53:
+    push qword [rbp-176]
+    lea rax, [rbp-168]
+    push rax
+    push qword [rbp-232]
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    jmp .L54
+.L52:
+    cmp qword [g_jexc], 0
+    je .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L55:
+.L54:
+.L51:
+.L49:
+.L46:
+.L44:
+.L41:
+.L39:
 .L36:
-    mov rax, [rbp-152]
-    mov [rbp-112], rax
-.L35:
 .L34:
 .L31:
-.L28:
-.L25:
-.L22:
-.L19:
-    jmp .L12
-.L11:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
-    mov rax, 0
-    jmp .ret
-.L37:
+.L29:
+.L26:
+.L24:
+    jmp .L16
+.L17:
     push qword [rbp+32]
-    push qword [rbp-64]
+    push qword [rbp-72]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-72]
+    push qword [rbp-88]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_OFF_MAP_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-80]
+    push qword [rbp-104]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_FLOOR_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-88]
+    push qword [rbp-120]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_DOOR_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-96]
+    push qword [rbp-136]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_UP_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-104]
+    push qword [rbp-152]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_DOWN_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
-    push qword [rbp-112]
+    push qword [rbp-168]
     call f_BasicTopViewGeographicMapCellTypeFactory__uset_OTHER_CELL_TYPE ; jsig II>I
     add rsp, 16
     push qword [rbp+32]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    push qword [rbp-48]
+    push qword [rbp-8]
     push qword [rbp-56]
+    push qword [rbp-64]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
-    push qword [rbp-24]
-    call f_jgetf_START ; jsig I>I
+    jz .L56
+    push qword [rbp-32]
+    call f_jgetf_START__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     push 1
     push 0
     call f_RaceTrackGeographicMapCellType__new_4 ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L39
-    mov rax, 0
+    jz .L57
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L39:
-    jmp .L40
-.L38:
-.L40:
+.L57:
+    jmp .L58
+.L56:
+    cmp qword [g_jexc], 0
+    je .L59
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L60
+.L59:
+.L60:
+.L58:
     push qword [rbp+32]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId ; jsig I>I
     add rsp, 8
-    mov rcx, 2
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    sub rax, 2
+    movsxd rax, eax
+    mov [rbp-64], rax
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    push qword [rbp-48]
+    push qword [rbp-8]
     push qword [rbp-56]
+    push qword [rbp-64]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L41
-    push qword [rbp-24]
-    call f_jgetf_START ; jsig I>I
+    jz .L61
+    push qword [rbp-32]
+    call f_jgetf_START__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
+    push qword [rbp-64]
     push 1
     push 0
     call f_RaceTrackGeographicMapCellType__new_4 ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    mov rax, 0
+    jz .L62
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L42:
-    jmp .L43
-.L41:
-.L43:
-    mov rax, 0
+.L62:
+    jmp .L63
+.L61:
+    cmp qword [g_jexc], 0
+    je .L64
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L65
+.L64:
+.L65:
+.L63:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -687,29 +1000,37 @@ f_BasicTopViewGeographicMapCellTypeFactory__init_2: ; jsig III>I
 f_BasicTopViewGeographicMapCellTypeFactory__new_2: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_BasicTopViewGeographicMapCellTypeFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_BasicTopViewGeographicMapCellTypeFactory
     push jsize_BasicTopViewGeographicMapCellTypeFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+24]
     push qword [rbp+16]
     call f_BasicTopViewGeographicMapCellTypeFactory__init_2 ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -719,16 +1040,23 @@ f_BasicTopViewGeographicMapCellTypeFactory__new_2: ; jsig II>I
 f_BasicTopViewGeographicMapCellTypeFactory__m_getStartType_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
+    sub rax, 1
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    mov rax, 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -738,16 +1066,23 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_getStartType_0: ; jsig I>I
 f_BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId ; jsig I>I
     add rsp, 8
-    mov rcx, 2
-    sub rax, rcx
+    sub rax, 2
+    movsxd rax, eax
     push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    mov rax, 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -757,6 +1092,15 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0: ; jsig I>I
 f_BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ; jsig I>I
     add rsp, 8
@@ -767,8 +1111,9 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0: ; jsig I>I
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -778,27 +1123,49 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0: ; jsig I>I
 f_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellType: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_isType_1__hO__xGeographicMapCellType ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 1
+    jz .L1
+    push qword [rbp-8]
+    push 1
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+    jmp .L2
+.L1:
+    cmp qword [g_jexc], 0
+    je .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L3:
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -815,14 +1182,21 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO__xGeographicMapCellTy
 f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     call f_StringMaker__new_0 ; jsig >I
     push rax
-    call f_jlit_a8290b09916aabb8d58d ; jsig >I
+    lea rax, [jlso_a8290b09916aabb8d58d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -832,15 +1206,13 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_28df2cd237d8bb5a12ea ; jsig >I
+    lea rax, [jlso_28df2cd237d8bb5a12ea]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -850,15 +1222,13 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_e6f171b57456434eb657 ; jsig >I
+    lea rax, [jlso_e6f171b57456434eb657]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -868,15 +1238,13 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_b1769773eb9c4564bd85 ; jsig >I
+    lea rax, [jlso_b1769773eb9c4564bd85]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -886,15 +1254,13 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_53f37c6e013632ec42b8 ; jsig >I
+    lea rax, [jlso_53f37c6e013632ec42b8]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -904,15 +1270,13 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_df706fe95eda0ef87167 ; jsig >I
+    lea rax, [jlso_df706fe95eda0ef87167]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -922,15 +1286,13 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_e6b61c6348f647eb7bb1 ; jsig >I
+    lea rax, [jlso_e6b61c6348f647eb7bb1]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -940,20 +1302,18 @@ f_BasicTopViewGeographicMapCellTypeFactory__m_toString_0: ; jsig I>I
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_BasicTopViewGeographicMapCellTypeFactory__sinit: dq 0
-section .text
 

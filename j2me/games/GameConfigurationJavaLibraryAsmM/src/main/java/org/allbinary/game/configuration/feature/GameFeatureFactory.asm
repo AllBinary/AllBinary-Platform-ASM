@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.configuration.feature
+
 ; jclass GameFeatureFactory extends Object
 ; jfield GameFeatureFactory SOUND MUSIC SCREEN_SHAKE POST_IMAGE_LOADING_MODIFICATION HEALTH_BARS DAMAGE_FLOATERS GAME_INPUT_LAYER_PROCESSOR ARTIFICIAL_INTELLEGENCE_PROCESSOR COLLIDABLE_INTERFACE_LAYER_PROCESSOR TICKABLE_LAYER_PROCESSOR CHEATING DROPPED_ITEMS DROPPED_ITEMS_FROM_DEATH TEST_DESTROYED_LAYER_PROCESSOR COLLISIONS_WITH_SOURCE COLLISIONS_FORCED_TWO_DIMENSIONAL
+; jfref GameFeatureFactory SOUND:GameFeature MUSIC:GameFeature SCREEN_SHAKE:Feature POST_IMAGE_LOADING_MODIFICATION:Feature HEALTH_BARS:GameFeature DAMAGE_FLOATERS:GameFeature GAME_INPUT_LAYER_PROCESSOR:GameFeature ARTIFICIAL_INTELLEGENCE_PROCESSOR:GameFeature COLLIDABLE_INTERFACE_LAYER_PROCESSOR:GameFeature TICKABLE_LAYER_PROCESSOR:GameFeature CHEATING:GameFeature DROPPED_ITEMS:GameFeature DROPPED_ITEMS_FROM_DEATH:GameFeature TEST_DESTROYED_LAYER_PROCESSOR:GameFeature COLLISIONS_WITH_SOURCE:GameFeature COLLISIONS_FORCED_TWO_DIMENSIONAL:GameFeature
+section .data
+g_GameFeatureFactory__sinit: dq 0
+g_GameFeatureFactory__sv_instance: dq 0
+section .text
 f_GameFeatureFactory__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_GameFeatureFactory__clinit ; jsig >I
-    mov rax, [g_GameFeatureFactory__sv_instance]
+    push qword [g_GameFeatureFactory__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_GameFeatureFactory__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_GameFeatureFactory__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_GameFeatureFactory__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_GameFeatureFactory__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +55,56 @@ f_GameFeatureFactory__sset_instance: ; jsig I>I
 f_GameFeatureFactory__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_GameFeatureFactory__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_GameFeatureFactory__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_GameFeatureFactory__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_GameFeatureFactory__sv_instance]
+    push rax
     call f_GameFeatureFactory__new_0 ; jsig >I
-    mov [g_GameFeatureFactory__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -84,343 +130,338 @@ f_GameFeatureFactory__clinit: ; jsig >I
 f_GameFeatureFactory__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
-    call f_jlit_34ae315a1e5c44ce8a48 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_34ae315a1e5c44ce8a48]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_SOUND ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+16]
-    call f_jlit_38a5a31e9075bb4150e9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp+16]
+    lea rax, [jlso_38a5a31e9075bb4150e9]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_MUSIC ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    push qword [rbp+16]
-    call f_jlit_790355a9a59903cdd896 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+16]
+    lea rax, [jlso_790355a9a59903cdd896]
+    shr rax, 3
     push rax
     call f_Feature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_SCREEN_SHAKE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+16]
-    call f_jlit_6f607caec5a0cd090707 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+16]
+    lea rax, [jlso_6f607caec5a0cd090707]
+    shr rax, 3
     push rax
     call f_Feature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp+16]
-    call f_jlit_2f5c383810d1d946b72f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp+16]
+    lea rax, [jlso_2f5c383810d1d946b72f]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_HEALTH_BARS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-    push qword [rbp+16]
-    call f_jlit_3a08f43b938852417a78 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp+16]
+    lea rax, [jlso_3a08f43b938852417a78]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_DAMAGE_FLOATERS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    push qword [rbp+16]
-    call f_jlit_6cbfd7c6b98d03250d19 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp+16]
+    lea rax, [jlso_6cbfd7c6b98d03250d19]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push qword [rbp+16]
-    call f_jlit_e2d73c25c5cfd935bb0f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push qword [rbp+16]
+    lea rax, [jlso_e2d73c25c5cfd935bb0f]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
-    push qword [rbp+16]
-    call f_jlit_bbd78fdbf2b04ca0dac9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp+16]
+    lea rax, [jlso_bbd78fdbf2b04ca0dac9]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-    push qword [rbp+16]
-    call f_jlit_18e66af608c5908457af ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    push qword [rbp+16]
+    lea rax, [jlso_18e66af608c5908457af]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
-    jmp .ret
-.L9:
-    push qword [rbp+16]
-    call f_jlit_e48f7cda07e3fdaeda63 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp+16]
+    lea rax, [jlso_e48f7cda07e3fdaeda63]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_CHEATING ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, 0
-    jmp .ret
-.L10:
-    push qword [rbp+16]
-    call f_jlit_7d3547db63e66598c4de ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp+16]
+    lea rax, [jlso_7d3547db63e66598c4de]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_DROPPED_ITEMS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    push qword [rbp+16]
-    call f_jlit_4880806e6b4c041fa352 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    push qword [rbp+16]
+    lea rax, [jlso_4880806e6b4c041fa352]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp+16]
-    call f_jlit_71533e17bed0747ee7dd ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    push qword [rbp+16]
+    lea rax, [jlso_71533e17bed0747ee7dd]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp+16]
-    call f_jlit_d0bc73df9c251740a279 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    push qword [rbp+16]
+    lea rax, [jlso_d0bc73df9c251740a279]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-    push qword [rbp+16]
-    call f_jlit_d3bceb6b9e9f7e3f9397 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    push qword [rbp+16]
+    lea rax, [jlso_d3bceb6b9e9f7e3f9397]
+    shr rax, 3
     push rax
     call f_GameFeature__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
-    mov rax, 0
+.L16:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -430,10 +471,20 @@ f_GameFeatureFactory__initFields: ; jsig I>I
 f_GameFeatureFactory__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_GameFeatureFactory__clinit ; jsig >I
-    call f_GameFeatureFactory__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_GameFeatureFactory__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -443,23 +494,46 @@ f_GameFeatureFactory__s_getInstance_0: ; jsig >I
 f_GameFeatureFactory__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_GameFeatureFactory__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -469,35 +543,39 @@ f_GameFeatureFactory__init_0: ; jsig I>I
 f_GameFeatureFactory__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_GameFeatureFactory__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_GameFeatureFactory
     push jsize_GameFeatureFactory
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_GameFeatureFactory__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_GameFeatureFactory__sinit: dq 0
-g_GameFeatureFactory__sv_instance: dq 0
-section .text
 

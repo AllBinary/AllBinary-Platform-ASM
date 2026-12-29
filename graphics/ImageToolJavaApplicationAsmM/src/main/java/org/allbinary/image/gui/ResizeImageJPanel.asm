@@ -1,38 +1,60 @@
-section .text
-; 
-;  * 
-;  * AllBinary Open License Version 1 
-;  * Copyright (c) 2022 AllBinary 
-;  *  
-;  * By agreeing to this license you and any business entity you represent are 
-;  * legally bound to the AllBinary Open License Version 1 legal agreement. 
-;  *  
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from 
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
-;  *  
-;  * Created By: Travis Berthelot 
-;  *   
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2022 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.image.gui
+
 ; jclass ResizeImageJPanel extends JPanel implements ImageProcessorInputCompositeInterface
 ; jfield ResizeImageJPanel logUtil commonStrings imageProcessorInput aboveJButton adjustFor16AboveJButton adjustFor16BelowJButton floatPercentJTextField jComboBox1 jLabel1 jLabel2 jLabel3 jTextField1 jTextField2 updateJButton
+; jfref ResizeImageJPanel logUtil:LogUtil commonStrings:CommonStrings imageProcessorInput:ImageProcessorInput aboveJButton:JButton adjustFor16AboveJButton:JButton adjustFor16BelowJButton:JButton floatPercentJTextField:JTextField jComboBox1:JComboBox jLabel1:JLabel jLabel2:JLabel jLabel3:JLabel jTextField1:JTextField jTextField2:JTextField updateJButton:JButton
+section .data
+g_ResizeImageJPanel__sinit: dq 0
+section .text
 f_ResizeImageJPanel__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_ResizeImageJPanel__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_ResizeImageJPanel__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_ResizeImageJPanel__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_JPanel__clinit ; jsig >I
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -42,37 +64,50 @@ f_ResizeImageJPanel__clinit: ; jsig >I
 f_ResizeImageJPanel__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_CommonStrings__s_getInstance_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_commonStrings ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -85,56 +120,80 @@ f_ResizeImageJPanel__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
     sub rsp, 40
-    mov rax, [rbp+16]
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_JPanel__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
-    push qword [rbp+24]
-    call f_ResizeImageJPanel__initFields ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push qword [rbp+24]
-    call f_ResizeImageJPanel__u_initComponents_0 ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L1
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
     push qword [rbp+24]
+    call f_ResizeImageJPanel__initFields ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp+24]
+    call f_ResizeImageJPanel__u_initComponents_0__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    push qword [rbp+24]
+    push qword [rbp-16]
     call f_ResizeImageJPanel__uset_imageProcessorInput ; jsig II>I
     add rsp, 16
     push 101
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
-    push qword [rbp-16]
+.L4:
+    push qword [rbp-24]
     push 0
     push -1
     call f_jr_strOfLong ; jsig I>I
@@ -142,96 +201,76 @@ f_ResizeImageJPanel__init_1: ; jsig II>I
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L3:
-    mov rax, 1
-    mov [rbp-24], rax
+.L5:
     mov rax, 1
     mov [rbp-32], rax
-.L5:
-    mov rax, [rbp-32]
-    xor eax, 1
-    test rax, rax
-    jz .L6
-    mov rax, [rbp-24]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-24], rax
+    mov rax, 1
+    mov [rbp-40], rax
 .L6:
-    mov qword [rbp-32], 0
-    mov rax, [rbp-24]
-    mov rcx, 100
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L7
-    jmp .L4
-.L7:
-    push qword [rbp-16]
+    cmp qword [rbp-40], 0
+    jnz .L8
+    mov rax, [rbp-32]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-32], rax
+.L8:
+    mov qword [rbp-40], 0
+    cmp qword [rbp-32], 100
+    jl .L9
+    jmp .L7
+.L9:
     push qword [rbp-24]
-    push qword [rbp-24]
+    push qword [rbp-32]
+    push qword [rbp-32]
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    jmp .L4
-.L8:
-    jmp .L5
-.L4:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L10:
+    jmp .L6
+.L7:
     push qword [rbp+24]
     call f_ResizeImageJPanel__uget_jComboBox1 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L11:
     push qword [rbp+24]
     call f_ResizeImageJPanel__uget_imageProcessorInput ; jsig I>I
     add rsp, 8
@@ -245,65 +284,62 @@ f_ResizeImageJPanel__init_1: ; jsig II>I
     push rax
     call f_jm_getAlphaRaster_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    mov rax, 0
-    jmp .ret
-.L11:
-    mov rax, [rbp-40]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    call f_jlit_e40aa8f015d6333e4092 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_println ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
-    jmp .L14
 .L12:
-    call f_jlit_e9f700efcb7b14e8bf59 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    cmp qword [rbp-32], 0
+    jne .L13
+    lea rax, [jlso_e40aa8f015d6333e4092]
+    shr rax, 3
     push rax
     call f_jr_println ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
 .L14:
-    mov rax, 0
+    jmp .L15
+.L13:
+    lea rax, [jlso_e9f700efcb7b14e8bf59]
+    shr rax, 3
+    push rax
+    call f_jr_println ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+.L15:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -313,28 +349,36 @@ f_ResizeImageJPanel__init_1: ; jsig II>I
 f_ResizeImageJPanel__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_ResizeImageJPanel__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel
     push jsize_ResizeImageJPanel
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -344,23 +388,35 @@ f_ResizeImageJPanel__new_1: ; jsig I>I
 f_ResizeImageJPanel__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_1__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_start_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -370,23 +426,35 @@ f_ResizeImageJPanel__m_process_0: ; jsig I>I
 f_ResizeImageJPanel__m_update_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_2__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_start_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -396,23 +464,35 @@ f_ResizeImageJPanel__m_update_0: ; jsig I>I
 f_ResizeImageJPanel__m_updateFor16Above_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_3__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_start_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -422,23 +502,35 @@ f_ResizeImageJPanel__m_updateFor16Above_0: ; jsig I>I
 f_ResizeImageJPanel__m_updateFor16Below_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_4__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_start_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -448,11 +540,21 @@ f_ResizeImageJPanel__m_updateFor16Below_0: ; jsig I>I
 f_ResizeImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_imageProcessorInput ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -462,14 +564,24 @@ f_ResizeImageJPanel__m_getImageProcessorInput_0: ; jsig I>I
 f_ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ResizeImageJPanel__uset_imageProcessorInput ; jsig II>I
     add rsp, 16
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -491,279 +603,284 @@ f_ResizeImageJPanel__m_setImageProcessorInput_1__pO__xImageProcessorInput: ; jsi
 f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_jLabel1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_JComboBox__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_jComboBox1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
+.L2:
     push qword [rbp+16]
     call f_JButton__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_aboveJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    mov rax, 0
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L2:
+.L3:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_jTextField1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp+16]
-    call f_JLabel__new_0 ; jsig >I
-    push rax
-    call f_ResizeImageJPanel__uset_jLabel2 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L4
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L4:
     push qword [rbp+16]
     call f_JLabel__new_0 ; jsig >I
     push rax
-    call f_ResizeImageJPanel__uset_jLabel3 ; jsig II>I
+    call f_ResizeImageJPanel__uset_jLabel2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
+    push qword [rbp+16]
+    call f_JLabel__new_0 ; jsig >I
+    push rax
+    call f_ResizeImageJPanel__uset_jLabel3 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_jTextField2 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L7:
     push qword [rbp+16]
     call f_JButton__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_updateJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L8:
     push qword [rbp+16]
     call f_JTextField__new_0 ; jsig >I
     push rax
     call f_ResizeImageJPanel__uset_floatPercentJTextField ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    mov rax, 0
-    jmp .ret
-.L8:
-    push qword [rbp+16]
-    call f_JButton__new_0 ; jsig >I
-    push rax
-    call f_ResizeImageJPanel__uset_adjustFor16AboveJButton ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
     push qword [rbp+16]
     call f_JButton__new_0 ; jsig >I
     push rax
-    call f_ResizeImageJPanel__uset_adjustFor16BelowJButton ; jsig II>I
+    call f_ResizeImageJPanel__uset_adjustFor16AboveJButton ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
+    push qword [rbp+16]
+    call f_JButton__new_0 ; jsig >I
+    push rax
+    call f_ResizeImageJPanel__uset_adjustFor16BelowJButton ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel1 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_5a967877a690bf160d72 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_5a967877a690bf160d72]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
+.L12:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jComboBox1 ; jsig I>I
     add rsp, 8
     push rax
     push 4
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayR ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jlit_fbd538429d17b082a77e ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push 0
+    lea rax, [jlso_fbd538429d17b082a77e]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_e6bef603c90655f667f2 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 1
+    lea rax, [jlso_e6bef603c90655f667f2]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_6adf74834431084dbd92 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 2
+    lea rax, [jlso_6adf74834431084dbd92]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    call f_jlit_ce109074177af84df2c4 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov rcx, [rsp]
-    push rcx
+    push qword [rbp-16]
     push 3
+    lea rax, [jlso_ce109074177af84df2c4]
+    shr rax, 3
     push rax
-    call f_jr_aset ; jsig III>I
+    call f_jr_elementSet ; jsig III>I
     add rsp, 24
-    pop rax
+    mov rax, [rbp-16]
     push rax
     call f_DefaultComboBoxModel__new_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setModel_1__hO__xDefaultComboBoxModel ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    mov rax, 0
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
+.L13:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_aboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_32ef4ece815499a4b60d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_32ef4ece815499a4b60d]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
+.L14:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_aboveJButton ; jsig I>I
     add rsp, 8
@@ -774,79 +891,77 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L15:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel2 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_6b9d4fe5ba9c34553c0a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_6b9d4fe5ba9c34553c0a]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
+.L16:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_jLabel3 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_3d519a3a673970d073e5 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_3d519a3a673970d073e5]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
+.L17:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_updateJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_f3a3e591d8002187e14f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f3a3e591d8002187e14f]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L17:
+.L18:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_updateJButton ; jsig I>I
     add rsp, 8
@@ -857,37 +972,37 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
+.L19:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_floatPercentJTextField ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_bfc8badde29819fd63bc ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_bfc8badde29819fd63bc]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L19:
+.L20:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_floatPercentJTextField ; jsig I>I
     add rsp, 8
@@ -899,37 +1014,37 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_setMinimumSize_1__hO__xDimension ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L20:
+.L21:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16AboveJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_f86f5c37606d82a4966f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_f86f5c37606d82a4966f]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    mov rax, 0
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L21:
+.L22:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16AboveJButton ; jsig I>I
     add rsp, 8
@@ -940,37 +1055,37 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L22
-    mov rax, 0
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L22:
+.L23:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16BelowJButton ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_e1f82f30edef43ad048a ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_e1f82f30edef43ad048a]
+    shr rax, 3
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L23
-    mov rax, 0
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L23:
+.L24:
     push qword [rbp+16]
     call f_ResizeImageJPanel__uget_adjustFor16BelowJButton ; jsig I>I
     add rsp, 8
@@ -981,46 +1096,52 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     push rax
     call f_jm_addActionListener_1__hO__xActionListener ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    mov rax, 0
-    jmp .ret
-.L24:
-    push qword [rbp+16]
-    call f_GroupLayout__new_1 ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L25
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L25:
     push qword [rbp+16]
+    call f_GroupLayout__new_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L26
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L26:
+    push qword [rbp+16]
+    push qword [rbp-16]
+    call f_jm_setLayout_1__hO__xGroupLayout ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L27
     push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L27:
+    push qword [rbp-16]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1029,14 +1150,14 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1066,7 +1187,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJLabel ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1077,7 +1198,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1113,7 +1234,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJTextField ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1124,7 +1245,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1160,7 +1281,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_GroupLayout__sget_DEFAULT_SIZE ; jsig >I
@@ -1170,10 +1291,10 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -1206,23 +1327,24 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setHorizontalGroup_1__hU ; jsig II>I
+    call f_jm_setHorizontalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    mov rax, 0
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L27:
-    push qword [rbp-8]
-    push qword [rbp-8]
+.L28:
+    push qword [rbp-16]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_LEADING ; jsig I>I
@@ -1231,14 +1353,14 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_createParallelGroup_1__hI ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jm_createSequentialGroup_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_addContainerGap_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -1280,7 +1402,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_4__hOIII__xJTextField_int_int_int ; jsig IIIII>I
     add rsp, 40
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1291,7 +1413,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -1327,7 +1449,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     call f_LayoutStyle__sget_ComponentPlacement ; jsig >I
@@ -1338,7 +1460,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addPreferredGap_1__hU ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -1374,7 +1496,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     push 18
@@ -1383,7 +1505,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addGap_3__hIII ; jsig IIII>I
     add rsp, 32
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_GroupLayout__sget_Alignment ; jsig >I
     push rax
     call f_jgetf_BASELINE ; jsig I>I
@@ -1406,7 +1528,7 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addComponent_1__hO__xJButton ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
     push 175
@@ -1415,22 +1537,26 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
     call f_jm_addContainerGap_2__hII ; jsig III>I
     add rsp, 24
     push rax
-    call f_jm_addGroup_1__hU ; jsig II>I
+    call f_jm_addGroup_1__hO ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_setVerticalGroup_1__hU ; jsig II>I
+    call f_jm_setVerticalGroup_1__hO ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    mov rax, 0
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L28:
-    mov rax, 0
+.L29:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1440,23 +1566,34 @@ f_ResizeImageJPanel__m_initComponents_0: ; jsig I>I
 f_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_jm_process_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1466,23 +1603,34 @@ f_ResizeImageJPanel__m_aboveJButtonActionPerformed_1__pO__xActionEvent: ; jsig I
 f_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_jm_update_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1492,23 +1640,34 @@ f_ResizeImageJPanel__m_updateJButtonActionPerformed_1__pO__xActionEvent: ; jsig 
 f_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_jm_updateFor16Above_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1518,36 +1677,49 @@ f_ResizeImageJPanel__m_adjustFor16AboveJButtonActionPerformed_1__pO__xActionEven
 f_ResizeImageJPanel__m_adjustFor16BelowJButtonActionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
     push qword [rbp+24]
     call f_jm_updateFor16Below_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, 0
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_1 extends Thread
 ; jfield ResizeImageJPanel_1 jouter
+; jfref ResizeImageJPanel_1 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_1 ResizeImageJPanel
 f_ResizeImageJPanel_1__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -1557,7 +1729,18 @@ f_ResizeImageJPanel_1__clinit: ; jsig >I
 f_ResizeImageJPanel_1__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1567,43 +1750,50 @@ f_ResizeImageJPanel_1__initFields: ; jsig I>I
 f_ResizeImageJPanel_1__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_Thread__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_1
     push jsize_ResizeImageJPanel_1
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_1__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_Thread__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_1__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_1__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1615,52 +1805,78 @@ f_ResizeImageJPanel_1__new_1: ; jsig I>I
 f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 112
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 120
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-.L2:
-    call f_ImageUtil__s_getInstance_0 ; jsig >I
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
     mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+.L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
+    call f_ImageUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    jmp .L3
+.L4:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_1__uget_jComboBox1 ; jsig I>I
+    call f_ResizeImageJPanel_1__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_jComboBox1__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getSelectedItem_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
+    call f_jcast_String ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_Integer__s_valueOfString_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
+    jz .L5
+    jmp .L3
+.L5:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_1__uget_floatPercentJTextField ; jsig I>I
+    call f_ResizeImageJPanel_1__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_floatPercentJTextField__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getText_0 ; jsig I>I
@@ -1668,267 +1884,305 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     call f_Float__s_parseFloat_1__hS ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_Float__s_valueOf_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    jmp .L1
-.L5:
+    jz .L6
+    jmp .L3
+.L6:
     push qword [rbp+16]
     call f_ResizeImageJPanel_1__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getImageProcessorInput_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    jmp .L1
-.L6:
-    push qword [rbp-40]
-    call f_jm_getFiles_0 ; jsig I>I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    jmp .L1
+    jmp .L3
 .L7:
-    mov rax, 0
-    mov [rbp-56], rax
-    push qword [rbp-32]
-    call f_jm_intValue_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, -1
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    push qword [rbp-16]
-    push qword [rbp-40]
-    call f_jm_getBufferedImageArray_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    push 1
-    call f_jm_createBufferedImage2_3__hUOZ__xBufferedImageA_Float_boolean ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
-    jmp .L1
-.L9:
-    jmp .L10
-.L8:
-    push qword [rbp-24]
-    call f_jm_intValue_0 ; jsig I>I
-    add rsp, 8
-    mov rcx, -1
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp-16]
-    push qword [rbp-40]
-    call f_jm_getBufferedImageArray_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    push 1
-    call f_jm_createBufferedImageForResize_3__hUOZ__xBufferedImageA_Integer_boolean ; jsig IIII>I
-    add rsp, 32
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L1
-.L12:
-    jmp .L13
-.L11:
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_1__uget_jTextField1 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getText_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
-    add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    jmp .L1
-.L14:
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_1__uget_jTextField2 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_getText_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_Integer__s_valueOf_1__hO__xString ; jsig I>I
+    push qword [rbp-64]
+    call f_jm_getFiles_0 ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    jmp .L3
+.L8:
+    xor eax, eax
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-88], rax
+    push qword [rbp-8]
+    push qword [rbp-56]
+    call f_jm_intValue_0 ; jsig I>I
+    add rsp, 8
+    cmp rax, -1
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L15
-    jmp .L1
-.L15:
-    push qword [rbp-16]
+    jz .L9
+    push qword [rbp-88]
+    lea rax, [rbp-80]
+    push rax
     push qword [rbp-40]
+    push qword [rbp-64]
     call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-64]
-    push qword [rbp-72]
+    push qword [rbp-56]
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    push rax
     push 1
-    call f_jm_createBufferedImage3_4__hUOOZ__xBufferedImageA_Integer_Integer_boolean ; jsig IIIII>I
-    add rsp, 40
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
+    call f_jm_createBufferedImage2_3__hADZ ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    jmp .L3
+.L10:
+    jmp .L11
+.L9:
+    cmp qword [g_jexc], 0
+    je .L12
+    jmp .L3
+    jmp .L13
+.L12:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jm_intValue_0 ; jsig I>I
+    add rsp, 8
+    cmp rax, -1
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L16
-    jmp .L1
+    jz .L14
+    push qword [rbp-88]
+    lea rax, [rbp-80]
+    push rax
+    push qword [rbp-40]
+    push qword [rbp-64]
+    call f_jm_getBufferedImageArray_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    push rax
+    push 1
+    call f_jm_createBufferedImageForResize_3__hAIZ ; jsig IIII>I
+    add rsp, 32
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L15
+    jmp .L3
+.L15:
+    jmp .L16
+.L14:
+    cmp qword [g_jexc], 0
+    je .L17
+    jmp .L3
+    jmp .L18
+.L17:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-96], rax
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_1__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_jTextField1__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getText_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_Integer__s_valueOfString_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    jmp .L3
+.L19:
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_1__uget_jouter ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_jTextField2__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_getText_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_Integer__s_valueOfString_1 ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    jmp .L3
+.L20:
+    push qword [rbp-88]
+    lea rax, [rbp-80]
+    push rax
+    push qword [rbp-40]
+    push qword [rbp-64]
+    call f_jm_getBufferedImageArray_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-104]
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-112]
+    call f_jr_unbox ; jsig I>I
+    add rsp, 8
+    push rax
+    push 1
+    call f_jm_createBufferedImage3_4__hAIIZ ; jsig IIIII>I
+    add rsp, 40
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L21
+    jmp .L3
+.L21:
+    push qword [rbp-96]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L18:
 .L16:
 .L13:
-.L10:
-    push qword [rbp-56]
+.L11:
+    push qword [rbp-80]
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_getAlphaRaster_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L1
-.L17:
-    mov rax, [rbp-80]
-    mov rcx, 0
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    call f_jlit_257a98658609f4f36273 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jr_println ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
-    jmp .L1
-.L19:
-    jmp .L20
-.L18:
-    call f_jlit_caf08e389821613a27c6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_println ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    jmp .L1
-.L21:
-.L20:
-    call f_ImagePersistanceUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L22
-    jmp .L1
+    jmp .L3
 .L22:
-    mov rax, 0
-    mov [rbp-96], rax
-    mov rax, 1
-    mov [rbp-104], rax
-.L24:
-    mov rax, [rbp-104]
-    xor eax, 1
-    test rax, rax
-    jz .L25
-    mov rax, [rbp-96]
-    mov rcx, 1
-    add rax, rcx
+    cmp qword [rbp-96], 0
+    jne .L23
+    lea rax, [jlso_257a98658609f4f36273]
+    shr rax, 3
     push rax
-    call f_ji ; jsig I>I
+    call f_jr_println ; jsig I>I
     add rsp, 8
-    mov [rbp-96], rax
-.L25:
-    mov qword [rbp-104], 0
-    mov rax, [rbp-96]
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L24
+    jmp .L3
+.L24:
+    jmp .L25
+.L23:
+    lea rax, [jlso_caf08e389821613a27c6]
+    shr rax, 3
     push rax
-    push qword [rbp-56]
+    call f_jr_println ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L26
+    jmp .L3
+.L26:
+.L25:
+    call f_ImagePersistanceUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L27
+    jmp .L3
+.L27:
+    xor eax, eax
+    mov [rbp-112], rax
+    mov rax, 1
+    mov [rbp-120], rax
+.L28:
+    cmp qword [rbp-120], 0
+    jnz .L30
+    mov rax, [rbp-112]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-112], rax
+.L30:
+    mov qword [rbp-120], 0
+    push qword [rbp-8]
+    mov rax, [rbp-112]
+    push rax
+    push qword [rbp-80]
     call f_jr_alen ; jsig I>I
     add rsp, 8
     mov rcx, rax
@@ -1936,50 +2190,42 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L26
-    jmp .L23
-.L26:
-    push qword [rbp-88]
-    push qword [rbp-48]
-    push qword [rbp-96]
+    jnz .L31
+    jmp .L29
+.L31:
+    push qword [rbp-104]
+    push qword [rbp-72]
+    push qword [rbp-112]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
     call f_FileWrapperUtil__s_wrapFile_1__hO ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-56]
-    push qword [rbp-96]
+    push qword [rbp-80]
+    push qword [rbp-112]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_saveWithBatik_2__hUO ; jsig III>I
+    call f_jm_saveWithBatik_2__hOO ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    jmp .L23
-.L27:
-    jmp .L24
-.L23:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
-    jmp .L1
-.L28:
+    jz .L32
+    jmp .L3
+.L32:
+    jmp .L28
+.L29:
+    cmp qword [g_jexc], 0
+    je .L33
+    jmp .L3
+.L33:
     push qword [rbp+16]
     call f_ResizeImageJPanel_1__uget_jouter ; jsig I>I
     add rsp, 8
@@ -1989,40 +2235,43 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     push rax
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    jmp .L1
-.L29:
-    jmp .L1
-    jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
-    add rsp, 8
-.L30:
-    test rax, rax
-    jz .L31
-    mov rax, [g_jexc]
-    mov [rbp-112], rax
-    mov qword [g_jexc], 0
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L34
+    jmp .L3
+.L34:
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
+    jmp .L2
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L35
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L35
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_1__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -2030,47 +2279,54 @@ f_ResizeImageJPanel_1__m_run_0: ; jsig I>I
     call f_ResizeImageJPanel_1__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_RUN ; jsig I>I
+    call f_jgetf_RUN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-112]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L32
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L32:
-.L31:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L33
-    mov rax, 0
+.L36:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L35:
+    cmp qword [g_jexc], 0
+    je .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
-    mov rax, 0
+.L37:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_2 extends Thread
 ; jfield ResizeImageJPanel_2 jouter
+; jfref ResizeImageJPanel_2 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_2 ResizeImageJPanel
 f_ResizeImageJPanel_2__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2080,7 +2336,18 @@ f_ResizeImageJPanel_2__clinit: ; jsig >I
 f_ResizeImageJPanel_2__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2090,43 +2357,50 @@ f_ResizeImageJPanel_2__initFields: ; jsig I>I
 f_ResizeImageJPanel_2__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_Thread__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_2
     push jsize_ResizeImageJPanel_2
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_2__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_Thread__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_2__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_2__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2136,117 +2410,129 @@ f_ResizeImageJPanel_2__new_1: ; jsig I>I
 f_ResizeImageJPanel_2__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_2__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getImageProcessorInput_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
-    push qword [rbp-16]
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-40]
     call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    push qword [rbp-16]
-    call f_jm_getBufferedImageArray_0 ; jsig I>I
+    mov [rbp-48], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    jmp .L1
+    jmp .L3
 .L5:
-    mov rax, 0
-    mov [rbp-40], rax
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-56], rax
-.L7:
-    mov rax, [rbp-56]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-40]
+    call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-.L8:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
+    jz .L6
+    jmp .L3
+.L6:
+    xor eax, eax
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    mov rax, 1
+    mov [rbp-88], rax
+.L7:
+    cmp qword [rbp-88], 0
+    jnz .L9
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
 .L9:
-    push qword [rbp-32]
+    mov qword [rbp-88], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-48]
+    jl .L10
+    jmp .L8
+.L10:
+    push qword [rbp-72]
+    lea rax, [rbp-64]
+    push rax
+    push qword [rbp-56]
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L6
-.L10:
+    jz .L11
+    jmp .L3
+.L11:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_2__uget_jTextField1 ; jsig I>I
+    call f_ResizeImageJPanel_2__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    call f_jgetf_jTextField1__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2255,20 +2541,21 @@ f_ResizeImageJPanel_2__m_run_0: ; jsig I>I
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L6
-.L11:
+    jz .L12
+    jmp .L3
+.L12:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_2__uget_jTextField2 ; jsig I>I
+    call f_ResizeImageJPanel_2__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    call f_jgetf_jTextField2__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2277,26 +2564,15 @@ f_ResizeImageJPanel_2__m_run_0: ; jsig I>I
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L6
-.L12:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L1
+    jmp .L3
 .L13:
+    jmp .L7
+.L8:
     push qword [rbp+16]
     call f_ResizeImageJPanel_2__uget_jouter ; jsig I>I
     add rsp, 8
@@ -2306,88 +2582,98 @@ f_ResizeImageJPanel_2__m_run_0: ; jsig I>I
     push rax
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L1
+    jmp .L3
 .L14:
-    jmp .L1
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
     jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L15
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-.L15:
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_2__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_2__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_RUN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    add rsp, 40
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L16
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
     push qword [rbp-8]
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_2__uget_commonStrings ; jsig I>I
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_2__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_RUN ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
+.L15:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
-.L16:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_3 extends Thread
 ; jfield ResizeImageJPanel_3 jouter
+; jfref ResizeImageJPanel_3 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_3 ResizeImageJPanel
 f_ResizeImageJPanel_3__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2397,7 +2683,18 @@ f_ResizeImageJPanel_3__clinit: ; jsig >I
 f_ResizeImageJPanel_3__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2407,43 +2704,50 @@ f_ResizeImageJPanel_3__initFields: ; jsig I>I
 f_ResizeImageJPanel_3__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_Thread__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_3
     push jsize_ResizeImageJPanel_3
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_3__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_Thread__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_3__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_3__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2453,185 +2757,181 @@ f_ResizeImageJPanel_3__new_1: ; jsig I>I
 f_ResizeImageJPanel_3__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_3__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getImageProcessorInput_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
-    push qword [rbp-16]
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-40]
     call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    push qword [rbp-16]
-    call f_jm_getBufferedImageArray_0 ; jsig I>I
+    mov [rbp-48], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    jmp .L1
+    jmp .L3
 .L5:
-    mov rax, 0
-    mov [rbp-40], rax
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-56], rax
-.L7:
-    mov rax, [rbp-56]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-40]
+    call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-.L8:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
+    jz .L6
+    jmp .L3
+.L6:
+    xor eax, eax
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    mov rax, 1
+    mov [rbp-88], rax
+.L7:
+    cmp qword [rbp-88], 0
+    jnz .L9
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
 .L9:
-    push qword [rbp-32]
+    mov qword [rbp-88], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-48]
+    jl .L10
+    jmp .L8
+.L10:
+    push qword [rbp-72]
+    lea rax, [rbp-64]
+    push rax
+    push qword [rbp-56]
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L6
-.L10:
+    jz .L11
+    jmp .L3
+.L11:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_3__uget_jTextField1 ; jsig I>I
+    call f_ResizeImageJPanel_3__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    call f_jgetf_jTextField1__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
     push 16
     call f_jidiv ; jsig II>I
     add rsp, 16
-    mov rcx, 16
-    imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    imul rax, rax, 16
+    movsxd rax, eax
     push rax
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L6
-.L11:
+    jz .L12
+    jmp .L3
+.L12:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_3__uget_jTextField2 ; jsig I>I
+    call f_ResizeImageJPanel_3__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    call f_jgetf_jTextField2__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
     push 16
     call f_jidiv ; jsig II>I
     add rsp, 16
-    mov rcx, 16
-    imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    imul rax, rax, 16
+    movsxd rax, eax
     push rax
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L6
-.L12:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L1
+    jmp .L3
 .L13:
+    jmp .L7
+.L8:
     push qword [rbp+16]
     call f_ResizeImageJPanel_3__uget_jouter ; jsig I>I
     add rsp, 8
@@ -2641,88 +2941,98 @@ f_ResizeImageJPanel_3__m_run_0: ; jsig I>I
     push rax
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L1
+    jmp .L3
 .L14:
-    jmp .L1
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
     jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L15
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-.L15:
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_3__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_3__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_RUN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    add rsp, 40
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L16
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
     push qword [rbp-8]
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_3__uget_commonStrings ; jsig I>I
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_3__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_RUN ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
+.L15:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
-.L16:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_4 extends Thread
 ; jfield ResizeImageJPanel_4 jouter
+; jfref ResizeImageJPanel_4 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_4 ResizeImageJPanel
 f_ResizeImageJPanel_4__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -2732,7 +3042,18 @@ f_ResizeImageJPanel_4__clinit: ; jsig >I
 f_ResizeImageJPanel_4__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2742,43 +3063,50 @@ f_ResizeImageJPanel_4__initFields: ; jsig I>I
 f_ResizeImageJPanel_4__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_Thread__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_4
     push jsize_ResizeImageJPanel_4
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_4__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_Thread__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_4__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_4__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2788,195 +3116,185 @@ f_ResizeImageJPanel_4__new_1: ; jsig I>I
 f_ResizeImageJPanel_4__m_run_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 64
-    call f_LogUtil__s_getInstance_0 ; jsig >I
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 88
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_LogUtil__s_getInstance_0 ; jsig >I
+    mov [rbp-16], rax
+    push qword [rbp-16]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
 .L2:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-32], rax
     push qword [rbp+16]
     call f_ResizeImageJPanel_4__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_getImageProcessorInput_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L1
-.L3:
-    push qword [rbp-16]
+    jz .L4
+    jmp .L3
+.L4:
+    push qword [rbp-40]
     call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    jmp .L1
-.L4:
-    push qword [rbp-16]
-    call f_jm_getBufferedImageArray_0 ; jsig I>I
+    mov [rbp-48], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L5
-    jmp .L1
+    jmp .L3
 .L5:
-    mov rax, 0
-    mov [rbp-40], rax
-    mov rax, 0
-    mov [rbp-48], rax
-    mov rax, 1
-    mov [rbp-56], rax
-.L7:
-    mov rax, [rbp-56]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-48]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-40]
+    call f_jm_getBufferedImageArray_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-48], rax
-.L8:
-    mov qword [rbp-56], 0
-    mov rax, [rbp-48]
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    setl al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
+    jz .L6
+    jmp .L3
+.L6:
+    xor eax, eax
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    mov [rbp-72], rax
+    xor eax, eax
+    mov [rbp-80], rax
+    mov rax, 1
+    mov [rbp-88], rax
+.L7:
+    cmp qword [rbp-88], 0
+    jnz .L9
+    mov rax, [rbp-80]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-80], rax
 .L9:
-    push qword [rbp-32]
+    mov qword [rbp-88], 0
+    mov rax, [rbp-80]
+    cmp rax, [rbp-48]
+    jl .L10
+    jmp .L8
+.L10:
+    push qword [rbp-72]
+    lea rax, [rbp-64]
+    push rax
+    push qword [rbp-56]
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L6
-.L10:
+    jz .L11
+    jmp .L3
+.L11:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_4__uget_jTextField1 ; jsig I>I
+    call f_ResizeImageJPanel_4__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    call f_jgetf_jTextField1__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
     call f_jm_getWidth_0 ; jsig I>I
     add rsp, 8
     push rax
     push 16
     call f_jidiv ; jsig II>I
     add rsp, 16
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov rcx, 16
-    imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
+    imul rax, rax, 16
+    movsxd rax, eax
     push rax
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L6
-.L11:
+    jz .L12
+    jmp .L3
+.L12:
     push qword [rbp+16]
-    call f_ResizeImageJPanel_4__uget_jTextField2 ; jsig I>I
+    call f_ResizeImageJPanel_4__uget_jouter ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
+    call f_jgetf_jTextField2__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-64]
     call f_jm_getHeight_0 ; jsig I>I
     add rsp, 8
     push rax
     push 16
     call f_jidiv ; jsig II>I
     add rsp, 16
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov rcx, 16
-    imul rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
+    imul rax, rax, 16
+    movsxd rax, eax
     push rax
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_setText_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L6
-.L12:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L13
-    jmp .L1
+    jmp .L3
 .L13:
+    jmp .L7
+.L8:
     push qword [rbp+16]
     call f_ResizeImageJPanel_4__uget_jouter ; jsig I>I
     add rsp, 8
@@ -2986,88 +3304,98 @@ f_ResizeImageJPanel_4__m_run_0: ; jsig I>I
     push rax
     call f_jm_repaint_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L14
-    jmp .L1
+    jmp .L3
 .L14:
-    jmp .L1
+    push qword [rbp-32]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L3
     jmp .L2
-.L1:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+.L3:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L15
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L15
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    call f_jr_excTake ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-.L15:
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-16]
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_4__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_EXCEPTION__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+16]
+    push qword [rbp+16]
+    call f_ResizeImageJPanel_4__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_RUN__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-32]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
+    add rsp, 40
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L16
-    mov rax, [g_jexc]
-    mov [rbp-64], rax
-    mov qword [g_jexc], 0
     push qword [rbp-8]
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_4__uget_commonStrings ; jsig I>I
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    push qword [rbp-24]
+    call f_jr_lto ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jgetf_EXCEPTION ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+16]
-    push qword [rbp+16]
-    call f_ResizeImageJPanel_4__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_RUN ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
-    add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
+.L15:
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L17:
-.L16:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
-    mov rax, 0
-    jmp .ret
-.L18:
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_5 extends ActionListener
 ; jfield ResizeImageJPanel_5 jouter
+; jfref ResizeImageJPanel_5 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_5 ResizeImageJPanel
 f_ResizeImageJPanel_5__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3077,7 +3405,18 @@ f_ResizeImageJPanel_5__clinit: ; jsig >I
 f_ResizeImageJPanel_5__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3087,43 +3426,50 @@ f_ResizeImageJPanel_5__initFields: ; jsig I>I
 f_ResizeImageJPanel_5__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_5
     push jsize_ResizeImageJPanel_5
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_5__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_5__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_5__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3133,37 +3479,50 @@ f_ResizeImageJPanel_5__new_1: ; jsig I>I
 f_ResizeImageJPanel_5__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_5__u_aboveJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_6 extends ActionListener
 ; jfield ResizeImageJPanel_6 jouter
+; jfref ResizeImageJPanel_6 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_6 ResizeImageJPanel
 f_ResizeImageJPanel_6__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3173,7 +3532,18 @@ f_ResizeImageJPanel_6__clinit: ; jsig >I
 f_ResizeImageJPanel_6__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3183,43 +3553,50 @@ f_ResizeImageJPanel_6__initFields: ; jsig I>I
 f_ResizeImageJPanel_6__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_6
     push jsize_ResizeImageJPanel_6
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_6__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_6__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_6__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3229,37 +3606,50 @@ f_ResizeImageJPanel_6__new_1: ; jsig I>I
 f_ResizeImageJPanel_6__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_6__u_updateJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_7 extends ActionListener
 ; jfield ResizeImageJPanel_7 jouter
+; jfref ResizeImageJPanel_7 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_7 ResizeImageJPanel
 f_ResizeImageJPanel_7__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3269,7 +3659,18 @@ f_ResizeImageJPanel_7__clinit: ; jsig >I
 f_ResizeImageJPanel_7__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3279,43 +3680,50 @@ f_ResizeImageJPanel_7__initFields: ; jsig I>I
 f_ResizeImageJPanel_7__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_7
     push jsize_ResizeImageJPanel_7
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_7__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_7__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_7__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3325,37 +3733,50 @@ f_ResizeImageJPanel_7__new_1: ; jsig I>I
 f_ResizeImageJPanel_7__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_7__u_adjustFor16AboveJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
+
 ; jclass ResizeImageJPanel_8 extends ActionListener
 ; jfield ResizeImageJPanel_8 jouter
+; jfref ResizeImageJPanel_8 jouter:ResizeImageJPanel
 ; jouter ResizeImageJPanel_8 ResizeImageJPanel
 f_ResizeImageJPanel_8__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    xor eax, eax
     jmp .ret
     xor eax, eax
 .ret:
@@ -3365,7 +3786,18 @@ f_ResizeImageJPanel_8__clinit: ; jsig >I
 f_ResizeImageJPanel_8__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3375,43 +3807,50 @@ f_ResizeImageJPanel_8__initFields: ; jsig I>I
 f_ResizeImageJPanel_8__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
+    call f_ActionListener__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_ResizeImageJPanel_8
     push jsize_ResizeImageJPanel_8
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_ResizeImageJPanel_8__uset_jouter ; jsig II>I
     add rsp, 16
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_ActionListener__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
-    jmp .ret
-.L0:
+    cmp qword [g_jexc], 0
+    je .L1
     push qword [rbp-8]
-    call f_ResizeImageJPanel_8__initFields ; jsig I>I
-    add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L1:
-    mov rax, [rbp-8]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_8__initFields ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3421,31 +3860,39 @@ f_ResizeImageJPanel_8__new_1: ; jsig I>I
 f_ResizeImageJPanel_8__m_actionPerformed_1__pO__xActionEvent: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hU__xActionEvent ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, 0
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_ResizeImageJPanel_8__u_adjustFor16BelowJButtonActionPerformed_1__hO__xActionEvent__of_org_dallbinary_dimage_dgui_dResizeImageJPanel ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_ResizeImageJPanel__sinit: dq 0
-section .text
 

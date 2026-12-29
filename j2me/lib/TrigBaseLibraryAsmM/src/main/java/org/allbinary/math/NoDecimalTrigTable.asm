@@ -1,27 +1,33 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.math
+
 ; jclass NoDecimalTrigTable extends Object
 ; jfield NoDecimalTrigTable mathUtil noDecimalSin noDecimalCos noDecimalTan SCALE
+; jprim NoDecimalTrigTable SCALE
+; jfref NoDecimalTrigTable mathUtil:MathUtil noDecimalSin:long[] noDecimalCos:long[] noDecimalTan:long[]
+section .data
+g_NoDecimalTrigTable__sinit: dq 0
+g_NoDecimalTrigTable__sv_instance: dq 0
+section .text
 f_NoDecimalTrigTable__sget_instance: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_NoDecimalTrigTable__clinit ; jsig >I
-    mov rax, [g_NoDecimalTrigTable__sv_instance]
+    push qword [g_NoDecimalTrigTable__sv_instance]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +38,14 @@ f_NoDecimalTrigTable__sset_instance: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_NoDecimalTrigTable__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_NoDecimalTrigTable__sv_instance], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_NoDecimalTrigTable__sv_instance]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -44,21 +56,56 @@ f_NoDecimalTrigTable__sset_instance: ; jsig I>I
 f_NoDecimalTrigTable__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_NoDecimalTrigTable__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_NoDecimalTrigTable__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_NoDecimalTrigTable__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_NoDecimalTrigTable__sv_instance]
+    push rax
     call f_NoDecimalTrigTable__new_0 ; jsig >I
-    mov [g_NoDecimalTrigTable__sv_instance], rax
-    mov rax, 0
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -68,36 +115,49 @@ f_NoDecimalTrigTable__clinit: ; jsig >I
 f_NoDecimalTrigTable__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_MathUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_NoDecimalTrigTable__uset_mathUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     push 10000
     call f_NoDecimalTrigTable__uset_SCALE ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -107,10 +167,20 @@ f_NoDecimalTrigTable__initFields: ; jsig I>I
 f_NoDecimalTrigTable__s_getInstance_0: ; jsig >I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
     call f_NoDecimalTrigTable__clinit ; jsig >I
-    call f_NoDecimalTrigTable__sget_instance ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    call f_NoDecimalTrigTable__sget_instance ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -120,97 +190,128 @@ f_NoDecimalTrigTable__s_getInstance_0: ; jsig >I
 f_NoDecimalTrigTable__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 16
+    sub rsp, 24
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__initFields ; jsig I>I
     add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
     call f_AngleFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_TOTAL_ANGLE ; jsig I>I
+    call f_jgetf_TOTAL_ANGLE__of_org_dallbinary_dmath_dAngleFactory ; jsig I>I
     add rsp, 8
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    call f_Integer__sget_MAX_VALUE ; jsig >I
     mov [rbp-16], rax
-    push qword [rbp+16]
     push qword [rbp-8]
-    call f_jr_newArray ; jsig I>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    call f_Integer__sget_MAX_VALUE ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    push qword [rbp+16]
+    push qword [rbp-16]
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
     push rax
     call f_NoDecimalTrigTable__uset_noDecimalSin ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    mov rax, 0
-    jmp .ret
-.L2:
-    push qword [rbp+16]
     push qword [rbp-8]
-    call f_jr_newArray ; jsig I>I
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp+16]
+    push qword [rbp-16]
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
     push rax
     call f_NoDecimalTrigTable__uset_noDecimalCos ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    mov rax, 0
-    jmp .ret
-.L3:
-    push qword [rbp+16]
-    mov rax, [rbp-8]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    push qword [rbp+16]
+    mov rax, [rbp-16]
+    add rax, 1
+    movsxd rax, eax
     push rax
-    call f_jr_newArray ; jsig I>I
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
     push rax
     call f_NoDecimalTrigTable__uset_noDecimalTan ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L4
-    mov rax, 0
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L4:
+.L7:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -219,16 +320,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 0
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L5
-    mov rax, 0
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L5:
+.L8:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -237,16 +339,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L6
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+.L9:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -255,16 +358,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    mov rax, 0
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L7:
+.L10:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -273,16 +377,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L11:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -291,16 +396,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L12:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -309,16 +415,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L13:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -327,16 +434,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    mov rax, 0
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L11:
+.L14:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -345,16 +453,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    mov rax, 0
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L12:
+.L15:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -363,16 +472,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L13
-    mov rax, 0
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L13:
+.L16:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -381,16 +491,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L14
-    mov rax, 0
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
+.L17:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -399,16 +510,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L15
-    mov rax, 0
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L15:
+.L18:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -417,16 +529,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    mov rax, 0
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L16:
+.L19:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -435,16 +548,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L17:
+.L20:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -453,16 +567,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L18
-    mov rax, 0
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
+.L21:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -471,16 +586,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    mov rax, 0
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L19:
+.L22:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -489,16 +605,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    mov rax, 0
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L20:
+.L23:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -507,16 +624,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L21
-    mov rax, 0
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L21:
+.L24:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -525,16 +643,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L22
-    mov rax, 0
+    jz .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L22:
+.L25:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -543,16 +662,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L23
-    mov rax, 0
+    jz .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L23:
+.L26:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -561,16 +681,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L24
-    mov rax, 0
+    jz .L27
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L24:
+.L27:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -579,16 +700,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L25
-    mov rax, 0
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L25:
+.L28:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -597,16 +719,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L26
-    mov rax, 0
+    jz .L29
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L26:
+.L29:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -615,16 +738,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    mov rax, 0
+    jz .L30
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L27:
+.L30:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -633,16 +757,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    mov rax, 0
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L28:
+.L31:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -651,16 +776,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L29
-    mov rax, 0
+    jz .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L29:
+.L32:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -669,16 +795,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L30
-    mov rax, 0
+    jz .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L30:
+.L33:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -687,16 +814,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    mov rax, 0
+    jz .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L31:
+.L34:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -705,16 +833,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L32
-    mov rax, 0
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L32:
+.L35:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -723,16 +852,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    mov rax, 0
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L33:
+.L36:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -741,16 +871,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, 0
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L34:
+.L37:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -759,16 +890,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4999
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L35
-    mov rax, 0
+    jz .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L35:
+.L38:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -777,16 +909,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    mov rax, 0
+    jz .L39
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L36:
+.L39:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -795,16 +928,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    mov rax, 0
+    jz .L40
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L37:
+.L40:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -813,16 +947,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    mov rax, 0
+    jz .L41
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L38:
+.L41:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -831,16 +966,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L39
-    mov rax, 0
+    jz .L42
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L39:
+.L42:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -849,16 +985,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    mov rax, 0
+    jz .L43
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L40:
+.L43:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -867,16 +1004,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    mov rax, 0
+    jz .L44
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L41:
+.L44:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -885,16 +1023,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    mov rax, 0
+    jz .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L42:
+.L45:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -903,16 +1042,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L43
-    mov rax, 0
+    jz .L46
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L43:
+.L46:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -921,16 +1061,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L44
-    mov rax, 0
+    jz .L47
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L44:
+.L47:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -939,16 +1080,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L45
-    mov rax, 0
+    jz .L48
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L45:
+.L48:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -957,16 +1099,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L46
-    mov rax, 0
+    jz .L49
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L46:
+.L49:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -975,16 +1118,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L47
-    mov rax, 0
+    jz .L50
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L47:
+.L50:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -993,16 +1137,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L48
-    mov rax, 0
+    jz .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L48:
+.L51:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1011,16 +1156,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L49
-    mov rax, 0
+    jz .L52
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L49:
+.L52:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1029,16 +1175,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L50
-    mov rax, 0
+    jz .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L50:
+.L53:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1047,16 +1194,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L51
-    mov rax, 0
+    jz .L54
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L51:
+.L54:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1065,16 +1213,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L52
-    mov rax, 0
+    jz .L55
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L52:
+.L55:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1083,16 +1232,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L53
-    mov rax, 0
+    jz .L56
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L53:
+.L56:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1101,16 +1251,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L54
-    mov rax, 0
+    jz .L57
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L54:
+.L57:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1119,16 +1270,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L55
-    mov rax, 0
+    jz .L58
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L55:
+.L58:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1137,16 +1289,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L56
-    mov rax, 0
+    jz .L59
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L56:
+.L59:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1155,16 +1308,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L57
-    mov rax, 0
+    jz .L60
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L57:
+.L60:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1173,16 +1327,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L58
-    mov rax, 0
+    jz .L61
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L58:
+.L61:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1191,16 +1346,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L59
-    mov rax, 0
+    jz .L62
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L59:
+.L62:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1209,16 +1365,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L60
-    mov rax, 0
+    jz .L63
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L60:
+.L63:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1227,16 +1384,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L61
-    mov rax, 0
+    jz .L64
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L61:
+.L64:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1245,16 +1403,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L62
-    mov rax, 0
+    jz .L65
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L62:
+.L65:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1263,16 +1422,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L63
-    mov rax, 0
+    jz .L66
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L63:
+.L66:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1281,16 +1441,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L64
-    mov rax, 0
+    jz .L67
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L64:
+.L67:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1299,16 +1460,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L65
-    mov rax, 0
+    jz .L68
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L65:
+.L68:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1317,16 +1479,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L66
-    mov rax, 0
+    jz .L69
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L66:
+.L69:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1335,16 +1498,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L67
-    mov rax, 0
+    jz .L70
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L67:
+.L70:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1353,16 +1517,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L68
-    mov rax, 0
+    jz .L71
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L68:
+.L71:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1371,16 +1536,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L69
-    mov rax, 0
+    jz .L72
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L69:
+.L72:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1389,16 +1555,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L70
-    mov rax, 0
+    jz .L73
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L70:
+.L73:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1407,16 +1574,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L71
-    mov rax, 0
+    jz .L74
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L71:
+.L74:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1425,16 +1593,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L72
-    mov rax, 0
+    jz .L75
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L72:
+.L75:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1443,16 +1612,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L73
-    mov rax, 0
+    jz .L76
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L73:
+.L76:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1461,16 +1631,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L74
-    mov rax, 0
+    jz .L77
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L74:
+.L77:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1479,16 +1650,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L75
-    mov rax, 0
+    jz .L78
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L75:
+.L78:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1497,16 +1669,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L76
-    mov rax, 0
+    jz .L79
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L76:
+.L79:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1515,16 +1688,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L77
-    mov rax, 0
+    jz .L80
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L77:
+.L80:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1533,16 +1707,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L78
-    mov rax, 0
+    jz .L81
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L78:
+.L81:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1551,16 +1726,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L79
-    mov rax, 0
+    jz .L82
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L79:
+.L82:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1569,16 +1745,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L80
-    mov rax, 0
+    jz .L83
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L80:
+.L83:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1587,16 +1764,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L81
-    mov rax, 0
+    jz .L84
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L81:
+.L84:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1605,16 +1783,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L82
-    mov rax, 0
+    jz .L85
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L82:
+.L85:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1623,16 +1802,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L83
-    mov rax, 0
+    jz .L86
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L83:
+.L86:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1641,16 +1821,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L84
-    mov rax, 0
+    jz .L87
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L84:
+.L87:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1659,16 +1840,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L85
-    mov rax, 0
+    jz .L88
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L85:
+.L88:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1677,16 +1859,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L86
-    mov rax, 0
+    jz .L89
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L86:
+.L89:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1695,16 +1878,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L87
-    mov rax, 0
+    jz .L90
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L87:
+.L90:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1713,16 +1897,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L88
-    mov rax, 0
+    jz .L91
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L88:
+.L91:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1731,16 +1916,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L89
-    mov rax, 0
+    jz .L92
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L89:
+.L92:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1749,16 +1935,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L90
-    mov rax, 0
+    jz .L93
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L90:
+.L93:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1767,16 +1954,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L91
-    mov rax, 0
+    jz .L94
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L91:
+.L94:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1785,16 +1973,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L92
-    mov rax, 0
+    jz .L95
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L92:
+.L95:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1803,16 +1992,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L93
-    mov rax, 0
+    jz .L96
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L93:
+.L96:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1821,16 +2011,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L94
-    mov rax, 0
+    jz .L97
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L94:
+.L97:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1839,16 +2030,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 10000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L95
-    mov rax, 0
+    jz .L98
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L95:
+.L98:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1857,16 +2049,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L96
-    mov rax, 0
+    jz .L99
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L96:
+.L99:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1875,16 +2068,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L97
-    mov rax, 0
+    jz .L100
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L97:
+.L100:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1893,16 +2087,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L98
-    mov rax, 0
+    jz .L101
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L98:
+.L101:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1911,16 +2106,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L99
-    mov rax, 0
+    jz .L102
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L99:
+.L102:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1929,16 +2125,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L100
-    mov rax, 0
+    jz .L103
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L100:
+.L103:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1947,16 +2144,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L101
-    mov rax, 0
+    jz .L104
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L101:
+.L104:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1965,16 +2163,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L102
-    mov rax, 0
+    jz .L105
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L102:
+.L105:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -1983,16 +2182,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L103
-    mov rax, 0
+    jz .L106
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L103:
+.L106:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2001,16 +2201,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L104
-    mov rax, 0
+    jz .L107
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L104:
+.L107:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2019,16 +2220,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L105
-    mov rax, 0
+    jz .L108
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L105:
+.L108:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2037,16 +2239,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L106
-    mov rax, 0
+    jz .L109
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L106:
+.L109:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2055,16 +2258,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L107
-    mov rax, 0
+    jz .L110
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L107:
+.L110:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2073,16 +2277,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L108
-    mov rax, 0
+    jz .L111
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L108:
+.L111:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2091,16 +2296,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L109
-    mov rax, 0
+    jz .L112
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L109:
+.L112:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2109,16 +2315,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L110
-    mov rax, 0
+    jz .L113
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L110:
+.L113:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2127,16 +2334,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L111
-    mov rax, 0
+    jz .L114
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L111:
+.L114:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2145,16 +2353,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L112
-    mov rax, 0
+    jz .L115
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L112:
+.L115:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2163,16 +2372,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L113
-    mov rax, 0
+    jz .L116
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L113:
+.L116:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2181,16 +2391,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L114
-    mov rax, 0
+    jz .L117
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L114:
+.L117:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2199,16 +2410,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L115
-    mov rax, 0
+    jz .L118
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L115:
+.L118:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2217,16 +2429,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L116
-    mov rax, 0
+    jz .L119
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L116:
+.L119:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2235,16 +2448,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L117
-    mov rax, 0
+    jz .L120
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L117:
+.L120:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2253,16 +2467,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L118
-    mov rax, 0
+    jz .L121
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L118:
+.L121:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2271,16 +2486,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L119
-    mov rax, 0
+    jz .L122
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L119:
+.L122:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2289,16 +2505,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L120
-    mov rax, 0
+    jz .L123
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L120:
+.L123:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2307,16 +2524,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L121
-    mov rax, 0
+    jz .L124
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L121:
+.L124:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2325,16 +2543,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L122
-    mov rax, 0
+    jz .L125
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L122:
+.L125:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2343,16 +2562,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L123
-    mov rax, 0
+    jz .L126
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L123:
+.L126:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2361,16 +2581,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L124
-    mov rax, 0
+    jz .L127
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L124:
+.L127:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2379,16 +2600,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L125
-    mov rax, 0
+    jz .L128
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L125:
+.L128:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2397,16 +2619,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L126
-    mov rax, 0
+    jz .L129
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L126:
+.L129:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2415,16 +2638,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L127
-    mov rax, 0
+    jz .L130
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L127:
+.L130:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2433,16 +2657,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L128
-    mov rax, 0
+    jz .L131
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L128:
+.L131:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2451,16 +2676,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L129
-    mov rax, 0
+    jz .L132
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L129:
+.L132:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2469,16 +2695,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L130
-    mov rax, 0
+    jz .L133
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L130:
+.L133:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2487,16 +2714,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L131
-    mov rax, 0
+    jz .L134
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L131:
+.L134:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2505,16 +2733,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L132
-    mov rax, 0
+    jz .L135
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L132:
+.L135:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2523,16 +2752,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L133
-    mov rax, 0
+    jz .L136
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L133:
+.L136:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2541,16 +2771,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L134
-    mov rax, 0
+    jz .L137
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L134:
+.L137:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2559,16 +2790,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L135
-    mov rax, 0
+    jz .L138
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L135:
+.L138:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2577,16 +2809,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L136
-    mov rax, 0
+    jz .L139
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L136:
+.L139:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2595,16 +2828,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L137
-    mov rax, 0
+    jz .L140
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L137:
+.L140:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2613,16 +2847,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L138
-    mov rax, 0
+    jz .L141
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L138:
+.L141:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2631,16 +2866,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L139
-    mov rax, 0
+    jz .L142
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L139:
+.L142:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2649,16 +2885,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L140
-    mov rax, 0
+    jz .L143
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L140:
+.L143:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2667,16 +2904,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L141
-    mov rax, 0
+    jz .L144
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L141:
+.L144:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2685,16 +2923,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L142
-    mov rax, 0
+    jz .L145
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L142:
+.L145:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2703,16 +2942,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L143
-    mov rax, 0
+    jz .L146
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L143:
+.L146:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2721,16 +2961,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L144
-    mov rax, 0
+    jz .L147
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L144:
+.L147:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2739,16 +2980,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L145
-    mov rax, 0
+    jz .L148
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L145:
+.L148:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2757,16 +2999,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L146
-    mov rax, 0
+    jz .L149
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L146:
+.L149:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2775,16 +3018,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L147
-    mov rax, 0
+    jz .L150
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L147:
+.L150:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2793,16 +3037,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L148
-    mov rax, 0
+    jz .L151
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L148:
+.L151:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2811,16 +3056,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L149
-    mov rax, 0
+    jz .L152
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L149:
+.L152:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2829,16 +3075,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L150
-    mov rax, 0
+    jz .L153
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L150:
+.L153:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2847,16 +3094,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L151
-    mov rax, 0
+    jz .L154
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L151:
+.L154:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2865,16 +3113,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L152
-    mov rax, 0
+    jz .L155
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L152:
+.L155:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2883,16 +3132,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L153
-    mov rax, 0
+    jz .L156
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L153:
+.L156:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2901,16 +3151,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L154
-    mov rax, 0
+    jz .L157
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L154:
+.L157:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2919,16 +3170,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4999
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L155
-    mov rax, 0
+    jz .L158
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L155:
+.L158:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2937,16 +3189,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L156
-    mov rax, 0
+    jz .L159
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L156:
+.L159:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2955,16 +3208,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L157
-    mov rax, 0
+    jz .L160
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L157:
+.L160:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2973,16 +3227,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L158
-    mov rax, 0
+    jz .L161
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L158:
+.L161:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -2991,16 +3246,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L159
-    mov rax, 0
+    jz .L162
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L159:
+.L162:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3009,16 +3265,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L160
-    mov rax, 0
+    jz .L163
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L160:
+.L163:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3027,16 +3284,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L161
-    mov rax, 0
+    jz .L164
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L161:
+.L164:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3045,16 +3303,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L162
-    mov rax, 0
+    jz .L165
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L162:
+.L165:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3063,16 +3322,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L163
-    mov rax, 0
+    jz .L166
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L163:
+.L166:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3081,16 +3341,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L164
-    mov rax, 0
+    jz .L167
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L164:
+.L167:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3099,16 +3360,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L165
-    mov rax, 0
+    jz .L168
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L165:
+.L168:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3117,16 +3379,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L166
-    mov rax, 0
+    jz .L169
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L166:
+.L169:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3135,16 +3398,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L167
-    mov rax, 0
+    jz .L170
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L167:
+.L170:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3153,16 +3417,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L168
-    mov rax, 0
+    jz .L171
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L168:
+.L171:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3171,16 +3436,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L169
-    mov rax, 0
+    jz .L172
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L169:
+.L172:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3189,16 +3455,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L170
-    mov rax, 0
+    jz .L173
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L170:
+.L173:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3207,16 +3474,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L171
-    mov rax, 0
+    jz .L174
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L171:
+.L174:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3225,16 +3493,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L172
-    mov rax, 0
+    jz .L175
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L172:
+.L175:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3243,16 +3512,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L173
-    mov rax, 0
+    jz .L176
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L173:
+.L176:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3261,16 +3531,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L174
-    mov rax, 0
+    jz .L177
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L174:
+.L177:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3279,16 +3550,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L175
-    mov rax, 0
+    jz .L178
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L175:
+.L178:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3297,16 +3569,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L176
-    mov rax, 0
+    jz .L179
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L176:
+.L179:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3315,16 +3588,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L177
-    mov rax, 0
+    jz .L180
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L177:
+.L180:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3333,16 +3607,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L178
-    mov rax, 0
+    jz .L181
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L178:
+.L181:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3351,16 +3626,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L179
-    mov rax, 0
+    jz .L182
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L179:
+.L182:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3369,16 +3645,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L180
-    mov rax, 0
+    jz .L183
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L180:
+.L183:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3387,16 +3664,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L181
-    mov rax, 0
+    jz .L184
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L181:
+.L184:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3405,16 +3683,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L182
-    mov rax, 0
+    jz .L185
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L182:
+.L185:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3423,16 +3702,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L183
-    mov rax, 0
+    jz .L186
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L183:
+.L186:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3441,16 +3721,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L184
-    mov rax, 0
+    jz .L187
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L184:
+.L187:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3459,16 +3740,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 0
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L185
-    mov rax, 0
+    jz .L188
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L185:
+.L188:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3477,16 +3759,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L186
-    mov rax, 0
+    jz .L189
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L186:
+.L189:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3495,16 +3778,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L187
-    mov rax, 0
+    jz .L190
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L187:
+.L190:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3513,16 +3797,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L188
-    mov rax, 0
+    jz .L191
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L188:
+.L191:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3531,16 +3816,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L189
-    mov rax, 0
+    jz .L192
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L189:
+.L192:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3549,16 +3835,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L190
-    mov rax, 0
+    jz .L193
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L190:
+.L193:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3567,16 +3854,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L191
-    mov rax, 0
+    jz .L194
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L191:
+.L194:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3585,16 +3873,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L192
-    mov rax, 0
+    jz .L195
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L192:
+.L195:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3603,16 +3892,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L193
-    mov rax, 0
+    jz .L196
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L193:
+.L196:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3621,16 +3911,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L194
-    mov rax, 0
+    jz .L197
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L194:
+.L197:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3639,16 +3930,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L195
-    mov rax, 0
+    jz .L198
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L195:
+.L198:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3657,16 +3949,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L196
-    mov rax, 0
+    jz .L199
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L196:
+.L199:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3675,16 +3968,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L197
-    mov rax, 0
+    jz .L200
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L197:
+.L200:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3693,16 +3987,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L198
-    mov rax, 0
+    jz .L201
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L198:
+.L201:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3711,16 +4006,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L199
-    mov rax, 0
+    jz .L202
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L199:
+.L202:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3729,16 +4025,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L200
-    mov rax, 0
+    jz .L203
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L200:
+.L203:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3747,16 +4044,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L201
-    mov rax, 0
+    jz .L204
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L201:
+.L204:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3765,16 +4063,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L202
-    mov rax, 0
+    jz .L205
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L202:
+.L205:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3783,16 +4082,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L203
-    mov rax, 0
+    jz .L206
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L203:
+.L206:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3801,16 +4101,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L204
-    mov rax, 0
+    jz .L207
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L204:
+.L207:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3819,16 +4120,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L205
-    mov rax, 0
+    jz .L208
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L205:
+.L208:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3837,16 +4139,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L206
-    mov rax, 0
+    jz .L209
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L206:
+.L209:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3855,16 +4158,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L207
-    mov rax, 0
+    jz .L210
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L207:
+.L210:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3873,16 +4177,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L208
-    mov rax, 0
+    jz .L211
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L208:
+.L211:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3891,16 +4196,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L209
-    mov rax, 0
+    jz .L212
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L209:
+.L212:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3909,16 +4215,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L210
-    mov rax, 0
+    jz .L213
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L210:
+.L213:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3927,16 +4234,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L211
-    mov rax, 0
+    jz .L214
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L211:
+.L214:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3945,16 +4253,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L212
-    mov rax, 0
+    jz .L215
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L212:
+.L215:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3963,16 +4272,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L213
-    mov rax, 0
+    jz .L216
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L213:
+.L216:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3981,16 +4291,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L214
-    mov rax, 0
+    jz .L217
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L214:
+.L217:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -3999,16 +4310,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L215
-    mov rax, 0
+    jz .L218
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L215:
+.L218:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4017,16 +4329,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L216
-    mov rax, 0
+    jz .L219
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L216:
+.L219:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4035,16 +4348,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L217
-    mov rax, 0
+    jz .L220
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L217:
+.L220:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4053,16 +4367,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L218
-    mov rax, 0
+    jz .L221
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L218:
+.L221:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4071,16 +4386,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L219
-    mov rax, 0
+    jz .L222
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L219:
+.L222:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4089,16 +4405,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L220
-    mov rax, 0
+    jz .L223
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L220:
+.L223:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4107,16 +4424,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L221
-    mov rax, 0
+    jz .L224
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L221:
+.L224:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4125,16 +4443,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L222
-    mov rax, 0
+    jz .L225
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L222:
+.L225:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4143,16 +4462,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L223
-    mov rax, 0
+    jz .L226
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L223:
+.L226:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4161,16 +4481,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L224
-    mov rax, 0
+    jz .L227
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L224:
+.L227:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4179,16 +4500,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L225
-    mov rax, 0
+    jz .L228
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L225:
+.L228:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4197,16 +4519,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L226
-    mov rax, 0
+    jz .L229
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L226:
+.L229:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4215,16 +4538,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L227
-    mov rax, 0
+    jz .L230
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L227:
+.L230:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4233,16 +4557,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L228
-    mov rax, 0
+    jz .L231
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L228:
+.L231:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4251,16 +4576,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L229
-    mov rax, 0
+    jz .L232
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L229:
+.L232:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4269,16 +4595,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L230
-    mov rax, 0
+    jz .L233
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L230:
+.L233:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4287,16 +4614,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L231
-    mov rax, 0
+    jz .L234
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L231:
+.L234:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4305,16 +4633,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L232
-    mov rax, 0
+    jz .L235
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L232:
+.L235:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4323,16 +4652,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L233
-    mov rax, 0
+    jz .L236
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L233:
+.L236:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4341,16 +4671,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L234
-    mov rax, 0
+    jz .L237
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L234:
+.L237:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4359,16 +4690,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L235
-    mov rax, 0
+    jz .L238
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L235:
+.L238:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4377,16 +4709,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L236
-    mov rax, 0
+    jz .L239
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L236:
+.L239:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4395,16 +4728,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L237
-    mov rax, 0
+    jz .L240
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L237:
+.L240:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4413,16 +4747,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L238
-    mov rax, 0
+    jz .L241
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L238:
+.L241:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4431,16 +4766,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L239
-    mov rax, 0
+    jz .L242
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L239:
+.L242:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4449,16 +4785,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L240
-    mov rax, 0
+    jz .L243
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L240:
+.L243:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4467,16 +4804,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L241
-    mov rax, 0
+    jz .L244
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L241:
+.L244:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4485,16 +4823,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L242
-    mov rax, 0
+    jz .L245
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L242:
+.L245:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4503,16 +4842,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L243
-    mov rax, 0
+    jz .L246
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L243:
+.L246:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4521,16 +4861,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L244
-    mov rax, 0
+    jz .L247
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L244:
+.L247:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4539,16 +4880,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L245
-    mov rax, 0
+    jz .L248
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L245:
+.L248:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4557,16 +4899,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L246
-    mov rax, 0
+    jz .L249
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L246:
+.L249:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4575,16 +4918,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L247
-    mov rax, 0
+    jz .L250
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L247:
+.L250:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4593,16 +4937,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L248
-    mov rax, 0
+    jz .L251
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L248:
+.L251:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4611,16 +4956,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L249
-    mov rax, 0
+    jz .L252
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L249:
+.L252:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4629,16 +4975,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L250
-    mov rax, 0
+    jz .L253
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L250:
+.L253:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4647,16 +4994,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L251
-    mov rax, 0
+    jz .L254
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L251:
+.L254:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4665,16 +5013,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L252
-    mov rax, 0
+    jz .L255
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L252:
+.L255:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4683,16 +5032,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L253
-    mov rax, 0
+    jz .L256
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L253:
+.L256:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4701,16 +5051,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L254
-    mov rax, 0
+    jz .L257
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L254:
+.L257:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4719,16 +5070,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L255
-    mov rax, 0
+    jz .L258
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L255:
+.L258:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4737,16 +5089,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L256
-    mov rax, 0
+    jz .L259
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L256:
+.L259:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4755,16 +5108,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L257
-    mov rax, 0
+    jz .L260
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L257:
+.L260:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4773,16 +5127,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L258
-    mov rax, 0
+    jz .L261
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L258:
+.L261:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4791,16 +5146,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L259
-    mov rax, 0
+    jz .L262
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L259:
+.L262:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4809,16 +5165,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L260
-    mov rax, 0
+    jz .L263
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L260:
+.L263:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4827,16 +5184,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L261
-    mov rax, 0
+    jz .L264
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L261:
+.L264:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4845,16 +5203,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L262
-    mov rax, 0
+    jz .L265
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L262:
+.L265:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4863,16 +5222,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L263
-    mov rax, 0
+    jz .L266
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L263:
+.L266:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4881,16 +5241,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L264
-    mov rax, 0
+    jz .L267
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L264:
+.L267:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4899,16 +5260,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L265
-    mov rax, 0
+    jz .L268
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L265:
+.L268:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4917,16 +5279,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L266
-    mov rax, 0
+    jz .L269
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L266:
+.L269:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4935,16 +5298,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L267
-    mov rax, 0
+    jz .L270
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L267:
+.L270:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4953,16 +5317,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L268
-    mov rax, 0
+    jz .L271
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L268:
+.L271:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4971,16 +5336,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L269
-    mov rax, 0
+    jz .L272
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L269:
+.L272:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -4989,16 +5355,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L270
-    mov rax, 0
+    jz .L273
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L270:
+.L273:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5007,16 +5374,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L271
-    mov rax, 0
+    jz .L274
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L271:
+.L274:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5025,16 +5393,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L272
-    mov rax, 0
+    jz .L275
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L272:
+.L275:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5043,16 +5412,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L273
-    mov rax, 0
+    jz .L276
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L273:
+.L276:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5061,16 +5431,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L274
-    mov rax, 0
+    jz .L277
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L274:
+.L277:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5079,16 +5450,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L275
-    mov rax, 0
+    jz .L278
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L275:
+.L278:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5097,16 +5469,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L276
-    mov rax, 0
+    jz .L279
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L276:
+.L279:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5115,16 +5488,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L277
-    mov rax, 0
+    jz .L280
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L277:
+.L280:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5133,16 +5507,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L278
-    mov rax, 0
+    jz .L281
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L278:
+.L281:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5151,16 +5526,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L279
-    mov rax, 0
+    jz .L282
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L279:
+.L282:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5169,16 +5545,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L280
-    mov rax, 0
+    jz .L283
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L280:
+.L283:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5187,16 +5564,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L281
-    mov rax, 0
+    jz .L284
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L281:
+.L284:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5205,16 +5583,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L282
-    mov rax, 0
+    jz .L285
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L282:
+.L285:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5223,16 +5602,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L283
-    mov rax, 0
+    jz .L286
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L283:
+.L286:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5241,16 +5621,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L284
-    mov rax, 0
+    jz .L287
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L284:
+.L287:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5259,16 +5640,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L285
-    mov rax, 0
+    jz .L288
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L285:
+.L288:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5277,16 +5659,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L286
-    mov rax, 0
+    jz .L289
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L286:
+.L289:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5295,16 +5678,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L287
-    mov rax, 0
+    jz .L290
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L287:
+.L290:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5313,16 +5697,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L288
-    mov rax, 0
+    jz .L291
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L288:
+.L291:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5331,16 +5716,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L289
-    mov rax, 0
+    jz .L292
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L289:
+.L292:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5349,16 +5735,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L290
-    mov rax, 0
+    jz .L293
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L290:
+.L293:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5367,16 +5754,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L291
-    mov rax, 0
+    jz .L294
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L291:
+.L294:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5385,16 +5773,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L292
-    mov rax, 0
+    jz .L295
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L292:
+.L295:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5403,16 +5792,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L293
-    mov rax, 0
+    jz .L296
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L293:
+.L296:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5421,16 +5811,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L294
-    mov rax, 0
+    jz .L297
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L294:
+.L297:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5439,16 +5830,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L295
-    mov rax, 0
+    jz .L298
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L295:
+.L298:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5457,16 +5849,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L296
-    mov rax, 0
+    jz .L299
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L296:
+.L299:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5475,16 +5868,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L297
-    mov rax, 0
+    jz .L300
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L297:
+.L300:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5493,16 +5887,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L298
-    mov rax, 0
+    jz .L301
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L298:
+.L301:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5511,16 +5906,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L299
-    mov rax, 0
+    jz .L302
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L299:
+.L302:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5529,16 +5925,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L300
-    mov rax, 0
+    jz .L303
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L300:
+.L303:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5547,16 +5944,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L301
-    mov rax, 0
+    jz .L304
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L301:
+.L304:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5565,16 +5963,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L302
-    mov rax, 0
+    jz .L305
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L302:
+.L305:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5583,16 +5982,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L303
-    mov rax, 0
+    jz .L306
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L303:
+.L306:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5601,16 +6001,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L304
-    mov rax, 0
+    jz .L307
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L304:
+.L307:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5619,16 +6020,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L305
-    mov rax, 0
+    jz .L308
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L305:
+.L308:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5637,16 +6039,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L306
-    mov rax, 0
+    jz .L309
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L306:
+.L309:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5655,16 +6058,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L307
-    mov rax, 0
+    jz .L310
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L307:
+.L310:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5673,16 +6077,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L308
-    mov rax, 0
+    jz .L311
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L308:
+.L311:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5691,16 +6096,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L309
-    mov rax, 0
+    jz .L312
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L309:
+.L312:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5709,16 +6115,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L310
-    mov rax, 0
+    jz .L313
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L310:
+.L313:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5727,16 +6134,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L311
-    mov rax, 0
+    jz .L314
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L311:
+.L314:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5745,16 +6153,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L312
-    mov rax, 0
+    jz .L315
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L312:
+.L315:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5763,16 +6172,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L313
-    mov rax, 0
+    jz .L316
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L313:
+.L316:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5781,16 +6191,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L314
-    mov rax, 0
+    jz .L317
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L314:
+.L317:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5799,16 +6210,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L315
-    mov rax, 0
+    jz .L318
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L315:
+.L318:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5817,16 +6229,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L316
-    mov rax, 0
+    jz .L319
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L316:
+.L319:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5835,16 +6248,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L317
-    mov rax, 0
+    jz .L320
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L317:
+.L320:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5853,16 +6267,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L318
-    mov rax, 0
+    jz .L321
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L318:
+.L321:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5871,16 +6286,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L319
-    mov rax, 0
+    jz .L322
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L319:
+.L322:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5889,16 +6305,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L320
-    mov rax, 0
+    jz .L323
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L320:
+.L323:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5907,16 +6324,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L321
-    mov rax, 0
+    jz .L324
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L321:
+.L324:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5925,16 +6343,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L322
-    mov rax, 0
+    jz .L325
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L322:
+.L325:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5943,16 +6362,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L323
-    mov rax, 0
+    jz .L326
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L323:
+.L326:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5961,16 +6381,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L324
-    mov rax, 0
+    jz .L327
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L324:
+.L327:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5979,16 +6400,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L325
-    mov rax, 0
+    jz .L328
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L325:
+.L328:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -5997,16 +6419,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L326
-    mov rax, 0
+    jz .L329
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L326:
+.L329:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6015,16 +6438,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L327
-    mov rax, 0
+    jz .L330
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L327:
+.L330:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6033,16 +6457,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L328
-    mov rax, 0
+    jz .L331
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L328:
+.L331:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6051,16 +6476,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L329
-    mov rax, 0
+    jz .L332
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L329:
+.L332:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6069,16 +6495,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L330
-    mov rax, 0
+    jz .L333
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L330:
+.L333:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6087,16 +6514,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L331
-    mov rax, 0
+    jz .L334
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L331:
+.L334:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6105,16 +6533,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L332
-    mov rax, 0
+    jz .L335
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L332:
+.L335:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6123,16 +6552,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L333
-    mov rax, 0
+    jz .L336
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L333:
+.L336:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6141,16 +6571,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L334
-    mov rax, 0
+    jz .L337
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L334:
+.L337:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6159,16 +6590,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L335
-    mov rax, 0
+    jz .L338
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L335:
+.L338:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6177,16 +6609,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L336
-    mov rax, 0
+    jz .L339
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L336:
+.L339:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6195,16 +6628,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L337
-    mov rax, 0
+    jz .L340
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L337:
+.L340:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6213,16 +6647,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L338
-    mov rax, 0
+    jz .L341
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L338:
+.L341:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6231,16 +6666,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L339
-    mov rax, 0
+    jz .L342
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L339:
+.L342:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6249,16 +6685,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L340
-    mov rax, 0
+    jz .L343
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L340:
+.L343:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6267,16 +6704,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L341
-    mov rax, 0
+    jz .L344
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L341:
+.L344:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6285,16 +6723,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L342
-    mov rax, 0
+    jz .L345
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L342:
+.L345:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6303,16 +6742,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L343
-    mov rax, 0
+    jz .L346
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L343:
+.L346:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6321,16 +6761,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L344
-    mov rax, 0
+    jz .L347
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L344:
+.L347:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6339,16 +6780,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L345
-    mov rax, 0
+    jz .L348
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L345:
+.L348:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6357,16 +6799,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L346
-    mov rax, 0
+    jz .L349
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L346:
+.L349:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6375,16 +6818,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L347
-    mov rax, 0
+    jz .L350
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L347:
+.L350:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6393,16 +6837,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L348
-    mov rax, 0
+    jz .L351
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L348:
+.L351:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6411,16 +6856,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L349
-    mov rax, 0
+    jz .L352
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L349:
+.L352:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6429,16 +6875,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L350
-    mov rax, 0
+    jz .L353
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L350:
+.L353:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6447,16 +6894,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L351
-    mov rax, 0
+    jz .L354
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L351:
+.L354:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6465,16 +6913,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L352
-    mov rax, 0
+    jz .L355
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L352:
+.L355:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6483,16 +6932,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L353
-    mov rax, 0
+    jz .L356
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L353:
+.L356:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6501,16 +6951,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L354
-    mov rax, 0
+    jz .L357
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L354:
+.L357:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6519,16 +6970,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L355
-    mov rax, 0
+    jz .L358
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L355:
+.L358:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6537,16 +6989,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L356
-    mov rax, 0
+    jz .L359
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L356:
+.L359:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6555,16 +7008,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L357
-    mov rax, 0
+    jz .L360
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L357:
+.L360:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6573,16 +7027,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L358
-    mov rax, 0
+    jz .L361
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L358:
+.L361:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6591,16 +7046,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L359
-    mov rax, 0
+    jz .L362
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L359:
+.L362:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6609,16 +7065,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L360
-    mov rax, 0
+    jz .L363
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L360:
+.L363:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6627,16 +7084,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L361
-    mov rax, 0
+    jz .L364
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L361:
+.L364:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6645,16 +7103,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L362
-    mov rax, 0
+    jz .L365
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L362:
+.L365:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6663,16 +7122,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L363
-    mov rax, 0
+    jz .L366
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L363:
+.L366:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
@@ -6681,16 +7141,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L364
-    mov rax, 0
+    jz .L367
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L364:
+.L367:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6699,16 +7160,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 10000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L365
-    mov rax, 0
+    jz .L368
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L365:
+.L368:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6717,16 +7179,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L366
-    mov rax, 0
+    jz .L369
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L366:
+.L369:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6735,16 +7198,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L367
-    mov rax, 0
+    jz .L370
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L367:
+.L370:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6753,16 +7217,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L368
-    mov rax, 0
+    jz .L371
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L368:
+.L371:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6771,16 +7236,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L369
-    mov rax, 0
+    jz .L372
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L369:
+.L372:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6789,16 +7255,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L370
-    mov rax, 0
+    jz .L373
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L370:
+.L373:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6807,16 +7274,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L371
-    mov rax, 0
+    jz .L374
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L371:
+.L374:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6825,16 +7293,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L372
-    mov rax, 0
+    jz .L375
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L372:
+.L375:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6843,16 +7312,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L373
-    mov rax, 0
+    jz .L376
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L373:
+.L376:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6861,16 +7331,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L374
-    mov rax, 0
+    jz .L377
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L374:
+.L377:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6879,16 +7350,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L375
-    mov rax, 0
+    jz .L378
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L375:
+.L378:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6897,16 +7369,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L376
-    mov rax, 0
+    jz .L379
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L376:
+.L379:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6915,16 +7388,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L377
-    mov rax, 0
+    jz .L380
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L377:
+.L380:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6933,16 +7407,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L378
-    mov rax, 0
+    jz .L381
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L378:
+.L381:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6951,16 +7426,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L379
-    mov rax, 0
+    jz .L382
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L379:
+.L382:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6969,16 +7445,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L380
-    mov rax, 0
+    jz .L383
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L380:
+.L383:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -6987,16 +7464,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L381
-    mov rax, 0
+    jz .L384
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L381:
+.L384:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7005,16 +7483,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L382
-    mov rax, 0
+    jz .L385
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L382:
+.L385:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7023,16 +7502,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L383
-    mov rax, 0
+    jz .L386
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L383:
+.L386:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7041,16 +7521,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L384
-    mov rax, 0
+    jz .L387
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L384:
+.L387:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7059,16 +7540,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L385
-    mov rax, 0
+    jz .L388
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L385:
+.L388:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7077,16 +7559,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L386
-    mov rax, 0
+    jz .L389
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L386:
+.L389:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7095,16 +7578,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L387
-    mov rax, 0
+    jz .L390
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L387:
+.L390:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7113,16 +7597,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L388
-    mov rax, 0
+    jz .L391
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L388:
+.L391:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7131,16 +7616,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L389
-    mov rax, 0
+    jz .L392
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L389:
+.L392:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7149,16 +7635,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L390
-    mov rax, 0
+    jz .L393
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L390:
+.L393:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7167,16 +7654,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L391
-    mov rax, 0
+    jz .L394
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L391:
+.L394:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7185,16 +7673,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L392
-    mov rax, 0
+    jz .L395
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L392:
+.L395:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7203,16 +7692,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L393
-    mov rax, 0
+    jz .L396
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L393:
+.L396:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7221,16 +7711,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L394
-    mov rax, 0
+    jz .L397
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L394:
+.L397:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7239,16 +7730,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L395
-    mov rax, 0
+    jz .L398
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L395:
+.L398:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7257,16 +7749,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L396
-    mov rax, 0
+    jz .L399
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L396:
+.L399:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7275,16 +7768,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L397
-    mov rax, 0
+    jz .L400
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L397:
+.L400:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7293,16 +7787,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L398
-    mov rax, 0
+    jz .L401
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L398:
+.L401:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7311,16 +7806,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L399
-    mov rax, 0
+    jz .L402
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L399:
+.L402:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7329,16 +7825,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L400
-    mov rax, 0
+    jz .L403
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L400:
+.L403:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7347,16 +7844,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L401
-    mov rax, 0
+    jz .L404
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L401:
+.L404:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7365,16 +7863,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L402
-    mov rax, 0
+    jz .L405
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L402:
+.L405:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7383,16 +7882,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L403
-    mov rax, 0
+    jz .L406
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L403:
+.L406:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7401,16 +7901,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L404
-    mov rax, 0
+    jz .L407
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L404:
+.L407:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7419,16 +7920,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L405
-    mov rax, 0
+    jz .L408
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L405:
+.L408:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7437,16 +7939,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L406
-    mov rax, 0
+    jz .L409
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L406:
+.L409:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7455,16 +7958,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L407
-    mov rax, 0
+    jz .L410
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L407:
+.L410:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7473,16 +7977,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L408
-    mov rax, 0
+    jz .L411
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L408:
+.L411:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7491,16 +7996,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L409
-    mov rax, 0
+    jz .L412
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L409:
+.L412:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7509,16 +8015,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L410
-    mov rax, 0
+    jz .L413
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L410:
+.L413:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7527,16 +8034,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L411
-    mov rax, 0
+    jz .L414
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L411:
+.L414:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7545,16 +8053,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L412
-    mov rax, 0
+    jz .L415
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L412:
+.L415:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7563,16 +8072,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L413
-    mov rax, 0
+    jz .L416
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L413:
+.L416:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7581,16 +8091,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L414
-    mov rax, 0
+    jz .L417
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L414:
+.L417:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7599,16 +8110,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L415
-    mov rax, 0
+    jz .L418
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L415:
+.L418:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7617,16 +8129,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L416
-    mov rax, 0
+    jz .L419
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L416:
+.L419:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7635,16 +8148,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L417
-    mov rax, 0
+    jz .L420
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L417:
+.L420:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7653,16 +8167,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L418
-    mov rax, 0
+    jz .L421
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L418:
+.L421:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7671,16 +8186,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L419
-    mov rax, 0
+    jz .L422
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L419:
+.L422:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7689,16 +8205,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L420
-    mov rax, 0
+    jz .L423
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L420:
+.L423:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7707,16 +8224,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L421
-    mov rax, 0
+    jz .L424
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L421:
+.L424:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7725,16 +8243,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L422
-    mov rax, 0
+    jz .L425
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L422:
+.L425:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7743,16 +8262,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L423
-    mov rax, 0
+    jz .L426
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L423:
+.L426:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7761,16 +8281,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L424
-    mov rax, 0
+    jz .L427
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L424:
+.L427:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7779,16 +8300,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L425
-    mov rax, 0
+    jz .L428
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L425:
+.L428:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7797,16 +8319,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L426
-    mov rax, 0
+    jz .L429
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L426:
+.L429:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7815,16 +8338,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L427
-    mov rax, 0
+    jz .L430
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L427:
+.L430:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7833,16 +8357,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L428
-    mov rax, 0
+    jz .L431
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L428:
+.L431:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7851,16 +8376,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L429
-    mov rax, 0
+    jz .L432
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L429:
+.L432:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7869,16 +8395,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L430
-    mov rax, 0
+    jz .L433
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L430:
+.L433:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7887,16 +8414,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L431
-    mov rax, 0
+    jz .L434
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L431:
+.L434:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7905,16 +8433,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L432
-    mov rax, 0
+    jz .L435
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L432:
+.L435:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7923,16 +8452,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L433
-    mov rax, 0
+    jz .L436
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L433:
+.L436:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7941,16 +8471,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L434
-    mov rax, 0
+    jz .L437
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L434:
+.L437:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7959,16 +8490,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L435
-    mov rax, 0
+    jz .L438
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L435:
+.L438:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7977,16 +8509,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L436
-    mov rax, 0
+    jz .L439
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L436:
+.L439:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -7995,16 +8528,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L437
-    mov rax, 0
+    jz .L440
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L437:
+.L440:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8013,16 +8547,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L438
-    mov rax, 0
+    jz .L441
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L438:
+.L441:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8031,16 +8566,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L439
-    mov rax, 0
+    jz .L442
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L439:
+.L442:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8049,16 +8585,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L440
-    mov rax, 0
+    jz .L443
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L440:
+.L443:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8067,16 +8604,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L441
-    mov rax, 0
+    jz .L444
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L441:
+.L444:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8085,16 +8623,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L442
-    mov rax, 0
+    jz .L445
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L442:
+.L445:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8103,16 +8642,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L443
-    mov rax, 0
+    jz .L446
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L443:
+.L446:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8121,16 +8661,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L444
-    mov rax, 0
+    jz .L447
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L444:
+.L447:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8139,16 +8680,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L445
-    mov rax, 0
+    jz .L448
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L445:
+.L448:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8157,16 +8699,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L446
-    mov rax, 0
+    jz .L449
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L446:
+.L449:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8175,16 +8718,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L447
-    mov rax, 0
+    jz .L450
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L447:
+.L450:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8193,16 +8737,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L448
-    mov rax, 0
+    jz .L451
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L448:
+.L451:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8211,16 +8756,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L449
-    mov rax, 0
+    jz .L452
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L449:
+.L452:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8229,16 +8775,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L450
-    mov rax, 0
+    jz .L453
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L450:
+.L453:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8247,16 +8794,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L451
-    mov rax, 0
+    jz .L454
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L451:
+.L454:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8265,16 +8813,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L452
-    mov rax, 0
+    jz .L455
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L452:
+.L455:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8283,16 +8832,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L453
-    mov rax, 0
+    jz .L456
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L453:
+.L456:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8301,16 +8851,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L454
-    mov rax, 0
+    jz .L457
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L454:
+.L457:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8319,16 +8870,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 0
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L455
-    mov rax, 0
+    jz .L458
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L455:
+.L458:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8337,16 +8889,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L456
-    mov rax, 0
+    jz .L459
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L456:
+.L459:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8355,16 +8908,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L457
-    mov rax, 0
+    jz .L460
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L457:
+.L460:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8373,16 +8927,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L458
-    mov rax, 0
+    jz .L461
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L458:
+.L461:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8391,16 +8946,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L459
-    mov rax, 0
+    jz .L462
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L459:
+.L462:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8409,16 +8965,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L460
-    mov rax, 0
+    jz .L463
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L460:
+.L463:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8427,16 +8984,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L461
-    mov rax, 0
+    jz .L464
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L461:
+.L464:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8445,16 +9003,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L462
-    mov rax, 0
+    jz .L465
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L462:
+.L465:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8463,16 +9022,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L463
-    mov rax, 0
+    jz .L466
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L463:
+.L466:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8481,16 +9041,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L464
-    mov rax, 0
+    jz .L467
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L464:
+.L467:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8499,16 +9060,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L465
-    mov rax, 0
+    jz .L468
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L465:
+.L468:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8517,16 +9079,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L466
-    mov rax, 0
+    jz .L469
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L466:
+.L469:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8535,16 +9098,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L467
-    mov rax, 0
+    jz .L470
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L467:
+.L470:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8553,16 +9117,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L468
-    mov rax, 0
+    jz .L471
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L468:
+.L471:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8571,16 +9136,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L469
-    mov rax, 0
+    jz .L472
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L469:
+.L472:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8589,16 +9155,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L470
-    mov rax, 0
+    jz .L473
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L470:
+.L473:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8607,16 +9174,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L471
-    mov rax, 0
+    jz .L474
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L471:
+.L474:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8625,16 +9193,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L472
-    mov rax, 0
+    jz .L475
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L472:
+.L475:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8643,16 +9212,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L473
-    mov rax, 0
+    jz .L476
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L473:
+.L476:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8661,16 +9231,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L474
-    mov rax, 0
+    jz .L477
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L474:
+.L477:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8679,16 +9250,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L475
-    mov rax, 0
+    jz .L478
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L475:
+.L478:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8697,16 +9269,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L476
-    mov rax, 0
+    jz .L479
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L476:
+.L479:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8715,16 +9288,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L477
-    mov rax, 0
+    jz .L480
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L477:
+.L480:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8733,16 +9307,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L478
-    mov rax, 0
+    jz .L481
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L478:
+.L481:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8751,16 +9326,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L479
-    mov rax, 0
+    jz .L482
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L479:
+.L482:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8769,16 +9345,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L480
-    mov rax, 0
+    jz .L483
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L480:
+.L483:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8787,16 +9364,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L481
-    mov rax, 0
+    jz .L484
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L481:
+.L484:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8805,16 +9383,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L482
-    mov rax, 0
+    jz .L485
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L482:
+.L485:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8823,16 +9402,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L483
-    mov rax, 0
+    jz .L486
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L483:
+.L486:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8841,16 +9421,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L484
-    mov rax, 0
+    jz .L487
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L484:
+.L487:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8859,16 +9440,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4999
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L485
-    mov rax, 0
+    jz .L488
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L485:
+.L488:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8877,16 +9459,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L486
-    mov rax, 0
+    jz .L489
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L486:
+.L489:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8895,16 +9478,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L487
-    mov rax, 0
+    jz .L490
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L487:
+.L490:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8913,16 +9497,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L488
-    mov rax, 0
+    jz .L491
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L488:
+.L491:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8931,16 +9516,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L489
-    mov rax, 0
+    jz .L492
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L489:
+.L492:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8949,16 +9535,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L490
-    mov rax, 0
+    jz .L493
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L490:
+.L493:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8967,16 +9554,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L491
-    mov rax, 0
+    jz .L494
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L491:
+.L494:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -8985,16 +9573,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L492
-    mov rax, 0
+    jz .L495
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L492:
+.L495:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9003,16 +9592,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L493
-    mov rax, 0
+    jz .L496
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L493:
+.L496:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9021,16 +9611,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L494
-    mov rax, 0
+    jz .L497
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L494:
+.L497:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9039,16 +9630,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L495
-    mov rax, 0
+    jz .L498
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L495:
+.L498:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9057,16 +9649,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L496
-    mov rax, 0
+    jz .L499
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L496:
+.L499:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9075,16 +9668,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L497
-    mov rax, 0
+    jz .L500
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L497:
+.L500:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9093,16 +9687,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L498
-    mov rax, 0
+    jz .L501
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L498:
+.L501:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9111,16 +9706,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L499
-    mov rax, 0
+    jz .L502
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L499:
+.L502:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9129,16 +9725,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L500
-    mov rax, 0
+    jz .L503
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L500:
+.L503:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9147,16 +9744,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L501
-    mov rax, 0
+    jz .L504
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L501:
+.L504:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9165,16 +9763,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L502
-    mov rax, 0
+    jz .L505
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L502:
+.L505:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9183,16 +9782,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L503
-    mov rax, 0
+    jz .L506
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L503:
+.L506:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9201,16 +9801,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L504
-    mov rax, 0
+    jz .L507
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L504:
+.L507:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9219,16 +9820,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L505
-    mov rax, 0
+    jz .L508
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L505:
+.L508:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9237,16 +9839,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L506
-    mov rax, 0
+    jz .L509
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L506:
+.L509:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9255,16 +9858,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L507
-    mov rax, 0
+    jz .L510
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L507:
+.L510:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9273,16 +9877,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L508
-    mov rax, 0
+    jz .L511
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L508:
+.L511:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9291,16 +9896,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L509
-    mov rax, 0
+    jz .L512
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L509:
+.L512:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9309,16 +9915,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L510
-    mov rax, 0
+    jz .L513
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L510:
+.L513:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9327,16 +9934,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L511
-    mov rax, 0
+    jz .L514
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L511:
+.L514:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9345,16 +9953,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L512
-    mov rax, 0
+    jz .L515
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L512:
+.L515:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9363,16 +9972,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L513
-    mov rax, 0
+    jz .L516
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L513:
+.L516:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9381,16 +9991,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L514
-    mov rax, 0
+    jz .L517
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L514:
+.L517:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9399,16 +10010,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L515
-    mov rax, 0
+    jz .L518
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L515:
+.L518:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9417,16 +10029,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L516
-    mov rax, 0
+    jz .L519
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L516:
+.L519:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9435,16 +10048,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L517
-    mov rax, 0
+    jz .L520
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L517:
+.L520:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9453,16 +10067,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L518
-    mov rax, 0
+    jz .L521
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L518:
+.L521:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9471,16 +10086,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L519
-    mov rax, 0
+    jz .L522
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L519:
+.L522:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9489,16 +10105,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L520
-    mov rax, 0
+    jz .L523
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L520:
+.L523:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9507,16 +10124,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L521
-    mov rax, 0
+    jz .L524
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L521:
+.L524:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9525,16 +10143,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L522
-    mov rax, 0
+    jz .L525
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L522:
+.L525:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9543,16 +10162,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L523
-    mov rax, 0
+    jz .L526
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L523:
+.L526:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9561,16 +10181,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L524
-    mov rax, 0
+    jz .L527
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L524:
+.L527:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9579,16 +10200,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L525
-    mov rax, 0
+    jz .L528
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L525:
+.L528:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9597,16 +10219,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L526
-    mov rax, 0
+    jz .L529
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L526:
+.L529:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9615,16 +10238,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L527
-    mov rax, 0
+    jz .L530
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L527:
+.L530:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9633,16 +10257,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L528
-    mov rax, 0
+    jz .L531
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L528:
+.L531:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9651,16 +10276,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L529
-    mov rax, 0
+    jz .L532
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L529:
+.L532:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9669,16 +10295,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L530
-    mov rax, 0
+    jz .L533
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L530:
+.L533:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9687,16 +10314,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L531
-    mov rax, 0
+    jz .L534
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L531:
+.L534:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9705,16 +10333,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L532
-    mov rax, 0
+    jz .L535
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L532:
+.L535:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9723,16 +10352,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L533
-    mov rax, 0
+    jz .L536
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L533:
+.L536:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9741,16 +10371,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L534
-    mov rax, 0
+    jz .L537
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L534:
+.L537:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9759,16 +10390,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L535
-    mov rax, 0
+    jz .L538
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L535:
+.L538:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9777,16 +10409,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L536
-    mov rax, 0
+    jz .L539
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L536:
+.L539:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9795,16 +10428,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L537
-    mov rax, 0
+    jz .L540
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L537:
+.L540:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9813,16 +10447,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L538
-    mov rax, 0
+    jz .L541
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L538:
+.L541:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9831,16 +10466,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L539
-    mov rax, 0
+    jz .L542
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L539:
+.L542:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9849,16 +10485,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L540
-    mov rax, 0
+    jz .L543
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L540:
+.L543:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9867,16 +10504,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L541
-    mov rax, 0
+    jz .L544
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L541:
+.L544:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9885,16 +10523,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L542
-    mov rax, 0
+    jz .L545
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L542:
+.L545:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9903,16 +10542,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L543
-    mov rax, 0
+    jz .L546
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L543:
+.L546:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9921,16 +10561,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L544
-    mov rax, 0
+    jz .L547
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L544:
+.L547:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9939,16 +10580,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L545
-    mov rax, 0
+    jz .L548
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L545:
+.L548:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9957,16 +10599,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L546
-    mov rax, 0
+    jz .L549
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L546:
+.L549:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9975,16 +10618,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L547
-    mov rax, 0
+    jz .L550
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L547:
+.L550:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -9993,16 +10637,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L548
-    mov rax, 0
+    jz .L551
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L548:
+.L551:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10011,16 +10656,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L549
-    mov rax, 0
+    jz .L552
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L549:
+.L552:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10029,16 +10675,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L550
-    mov rax, 0
+    jz .L553
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L550:
+.L553:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10047,16 +10694,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L551
-    mov rax, 0
+    jz .L554
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L551:
+.L554:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10065,16 +10713,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L552
-    mov rax, 0
+    jz .L555
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L552:
+.L555:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10083,16 +10732,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L553
-    mov rax, 0
+    jz .L556
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L553:
+.L556:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10101,16 +10751,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L554
-    mov rax, 0
+    jz .L557
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L554:
+.L557:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10119,16 +10770,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L555
-    mov rax, 0
+    jz .L558
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L555:
+.L558:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10137,16 +10789,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L556
-    mov rax, 0
+    jz .L559
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L556:
+.L559:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10155,16 +10808,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L557
-    mov rax, 0
+    jz .L560
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L557:
+.L560:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10173,16 +10827,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L558
-    mov rax, 0
+    jz .L561
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L558:
+.L561:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10191,16 +10846,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L559
-    mov rax, 0
+    jz .L562
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L559:
+.L562:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10209,16 +10865,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L560
-    mov rax, 0
+    jz .L563
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L560:
+.L563:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10227,16 +10884,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L561
-    mov rax, 0
+    jz .L564
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L561:
+.L564:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10245,16 +10903,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L562
-    mov rax, 0
+    jz .L565
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L562:
+.L565:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10263,16 +10922,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L563
-    mov rax, 0
+    jz .L566
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L563:
+.L566:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10281,16 +10941,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L564
-    mov rax, 0
+    jz .L567
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L564:
+.L567:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10299,16 +10960,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L565
-    mov rax, 0
+    jz .L568
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L565:
+.L568:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10317,16 +10979,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L566
-    mov rax, 0
+    jz .L569
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L566:
+.L569:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10335,16 +10998,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L567
-    mov rax, 0
+    jz .L570
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L567:
+.L570:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10353,16 +11017,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L568
-    mov rax, 0
+    jz .L571
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L568:
+.L571:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10371,16 +11036,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L569
-    mov rax, 0
+    jz .L572
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L569:
+.L572:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10389,16 +11055,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L570
-    mov rax, 0
+    jz .L573
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L570:
+.L573:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10407,16 +11074,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L571
-    mov rax, 0
+    jz .L574
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L571:
+.L574:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10425,16 +11093,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L572
-    mov rax, 0
+    jz .L575
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L572:
+.L575:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10443,16 +11112,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L573
-    mov rax, 0
+    jz .L576
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L573:
+.L576:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10461,16 +11131,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L574
-    mov rax, 0
+    jz .L577
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L574:
+.L577:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10479,16 +11150,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L575
-    mov rax, 0
+    jz .L578
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L575:
+.L578:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10497,16 +11169,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L576
-    mov rax, 0
+    jz .L579
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L576:
+.L579:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10515,16 +11188,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L577
-    mov rax, 0
+    jz .L580
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L577:
+.L580:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10533,16 +11207,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L578
-    mov rax, 0
+    jz .L581
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L578:
+.L581:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10551,16 +11226,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L579
-    mov rax, 0
+    jz .L582
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L579:
+.L582:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10569,16 +11245,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L580
-    mov rax, 0
+    jz .L583
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L580:
+.L583:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10587,16 +11264,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L581
-    mov rax, 0
+    jz .L584
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L581:
+.L584:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10605,16 +11283,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L582
-    mov rax, 0
+    jz .L585
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L582:
+.L585:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10623,16 +11302,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L583
-    mov rax, 0
+    jz .L586
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L583:
+.L586:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10641,16 +11321,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L584
-    mov rax, 0
+    jz .L587
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L584:
+.L587:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10659,16 +11340,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L585
-    mov rax, 0
+    jz .L588
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L585:
+.L588:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10677,16 +11359,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L586
-    mov rax, 0
+    jz .L589
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L586:
+.L589:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10695,16 +11378,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L587
-    mov rax, 0
+    jz .L590
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L587:
+.L590:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10713,16 +11397,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L588
-    mov rax, 0
+    jz .L591
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L588:
+.L591:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10731,16 +11416,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L589
-    mov rax, 0
+    jz .L592
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L589:
+.L592:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10749,16 +11435,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L590
-    mov rax, 0
+    jz .L593
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L590:
+.L593:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10767,16 +11454,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L591
-    mov rax, 0
+    jz .L594
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L591:
+.L594:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10785,16 +11473,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L592
-    mov rax, 0
+    jz .L595
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L592:
+.L595:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10803,16 +11492,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L593
-    mov rax, 0
+    jz .L596
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L593:
+.L596:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10821,16 +11511,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L594
-    mov rax, 0
+    jz .L597
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L594:
+.L597:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10839,16 +11530,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L595
-    mov rax, 0
+    jz .L598
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L595:
+.L598:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10857,16 +11549,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L596
-    mov rax, 0
+    jz .L599
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L596:
+.L599:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10875,16 +11568,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L597
-    mov rax, 0
+    jz .L600
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L597:
+.L600:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10893,16 +11587,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L598
-    mov rax, 0
+    jz .L601
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L598:
+.L601:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10911,16 +11606,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L599
-    mov rax, 0
+    jz .L602
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L599:
+.L602:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10929,16 +11625,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L600
-    mov rax, 0
+    jz .L603
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L600:
+.L603:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10947,16 +11644,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L601
-    mov rax, 0
+    jz .L604
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L601:
+.L604:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10965,16 +11663,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L602
-    mov rax, 0
+    jz .L605
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L602:
+.L605:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -10983,16 +11682,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L603
-    mov rax, 0
+    jz .L606
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L603:
+.L606:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11001,16 +11701,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L604
-    mov rax, 0
+    jz .L607
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L604:
+.L607:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11019,16 +11720,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L605
-    mov rax, 0
+    jz .L608
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L605:
+.L608:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11037,16 +11739,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L606
-    mov rax, 0
+    jz .L609
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L606:
+.L609:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11055,16 +11758,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L607
-    mov rax, 0
+    jz .L610
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L607:
+.L610:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11073,16 +11777,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L608
-    mov rax, 0
+    jz .L611
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L608:
+.L611:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11091,16 +11796,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L609
-    mov rax, 0
+    jz .L612
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L609:
+.L612:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11109,16 +11815,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L610
-    mov rax, 0
+    jz .L613
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L610:
+.L613:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11127,16 +11834,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L611
-    mov rax, 0
+    jz .L614
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L611:
+.L614:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11145,16 +11853,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L612
-    mov rax, 0
+    jz .L615
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L612:
+.L615:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11163,16 +11872,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L613
-    mov rax, 0
+    jz .L616
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L613:
+.L616:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11181,16 +11891,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L614
-    mov rax, 0
+    jz .L617
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L614:
+.L617:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11199,16 +11910,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L615
-    mov rax, 0
+    jz .L618
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L615:
+.L618:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11217,16 +11929,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L616
-    mov rax, 0
+    jz .L619
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L616:
+.L619:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11235,16 +11948,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L617
-    mov rax, 0
+    jz .L620
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L617:
+.L620:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11253,16 +11967,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L618
-    mov rax, 0
+    jz .L621
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L618:
+.L621:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11271,16 +11986,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L619
-    mov rax, 0
+    jz .L622
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L619:
+.L622:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11289,16 +12005,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L620
-    mov rax, 0
+    jz .L623
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L620:
+.L623:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11307,16 +12024,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L621
-    mov rax, 0
+    jz .L624
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L621:
+.L624:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11325,16 +12043,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L622
-    mov rax, 0
+    jz .L625
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L622:
+.L625:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11343,16 +12062,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L623
-    mov rax, 0
+    jz .L626
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L623:
+.L626:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11361,16 +12081,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L624
-    mov rax, 0
+    jz .L627
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L624:
+.L627:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11379,16 +12100,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L625
-    mov rax, 0
+    jz .L628
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L625:
+.L628:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11397,16 +12119,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L626
-    mov rax, 0
+    jz .L629
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L626:
+.L629:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11415,16 +12138,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L627
-    mov rax, 0
+    jz .L630
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L627:
+.L630:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11433,16 +12157,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L628
-    mov rax, 0
+    jz .L631
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L628:
+.L631:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11451,16 +12176,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L629
-    mov rax, 0
+    jz .L632
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L629:
+.L632:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11469,16 +12195,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L630
-    mov rax, 0
+    jz .L633
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L630:
+.L633:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11487,16 +12214,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L631
-    mov rax, 0
+    jz .L634
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L631:
+.L634:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11505,16 +12233,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L632
-    mov rax, 0
+    jz .L635
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L632:
+.L635:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11523,16 +12252,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L633
-    mov rax, 0
+    jz .L636
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L633:
+.L636:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11541,16 +12271,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L634
-    mov rax, 0
+    jz .L637
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L634:
+.L637:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11559,16 +12290,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 0
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L635
-    mov rax, 0
+    jz .L638
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L635:
+.L638:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11577,16 +12309,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L636
-    mov rax, 0
+    jz .L639
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L636:
+.L639:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11595,16 +12328,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L637
-    mov rax, 0
+    jz .L640
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L637:
+.L640:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11613,16 +12347,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 523
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L638
-    mov rax, 0
+    jz .L641
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L638:
+.L641:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11631,16 +12366,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 697
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L639
-    mov rax, 0
+    jz .L642
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L639:
+.L642:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11649,16 +12385,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 871
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L640
-    mov rax, 0
+    jz .L643
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L640:
+.L643:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11667,16 +12404,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1045
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L641
-    mov rax, 0
+    jz .L644
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L641:
+.L644:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11685,16 +12423,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1218
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L642
-    mov rax, 0
+    jz .L645
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L642:
+.L645:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11703,16 +12442,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1391
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L643
-    mov rax, 0
+    jz .L646
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L643:
+.L646:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11721,16 +12461,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1564
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L644
-    mov rax, 0
+    jz .L647
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L644:
+.L647:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11739,16 +12480,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1736
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L645
-    mov rax, 0
+    jz .L648
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L645:
+.L648:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11757,16 +12499,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1908
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L646
-    mov rax, 0
+    jz .L649
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L646:
+.L649:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11775,16 +12518,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2079
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L647
-    mov rax, 0
+    jz .L650
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L647:
+.L650:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11793,16 +12537,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L648
-    mov rax, 0
+    jz .L651
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L648:
+.L651:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11811,16 +12556,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2419
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L649
-    mov rax, 0
+    jz .L652
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L649:
+.L652:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11829,16 +12575,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2588
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L650
-    mov rax, 0
+    jz .L653
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L650:
+.L653:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11847,16 +12594,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2756
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L651
-    mov rax, 0
+    jz .L654
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L651:
+.L654:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11865,16 +12613,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2923
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L652
-    mov rax, 0
+    jz .L655
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L652:
+.L655:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11883,16 +12632,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L653
-    mov rax, 0
+    jz .L656
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L653:
+.L656:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11901,16 +12651,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3255
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L654
-    mov rax, 0
+    jz .L657
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L654:
+.L657:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11919,16 +12670,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3420
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L655
-    mov rax, 0
+    jz .L658
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L655:
+.L658:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11937,16 +12689,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L656
-    mov rax, 0
+    jz .L659
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L656:
+.L659:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11955,16 +12708,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L657
-    mov rax, 0
+    jz .L660
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L657:
+.L660:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11973,16 +12727,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3907
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L658
-    mov rax, 0
+    jz .L661
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L658:
+.L661:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -11991,16 +12746,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4067
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L659
-    mov rax, 0
+    jz .L662
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L659:
+.L662:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12009,16 +12765,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4226
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L660
-    mov rax, 0
+    jz .L663
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L660:
+.L663:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12027,16 +12784,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4383
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L661
-    mov rax, 0
+    jz .L664
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L661:
+.L664:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12045,16 +12803,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4539
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L662
-    mov rax, 0
+    jz .L665
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L662:
+.L665:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12063,16 +12822,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4694
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L663
-    mov rax, 0
+    jz .L666
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L663:
+.L666:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12081,16 +12841,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L664
-    mov rax, 0
+    jz .L667
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L664:
+.L667:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12099,16 +12860,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L665
-    mov rax, 0
+    jz .L668
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L665:
+.L668:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12117,16 +12879,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5150
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L666
-    mov rax, 0
+    jz .L669
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L666:
+.L669:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12135,16 +12898,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5299
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L667
-    mov rax, 0
+    jz .L670
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L667:
+.L670:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12153,16 +12917,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5446
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L668
-    mov rax, 0
+    jz .L671
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L668:
+.L671:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12171,16 +12936,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5591
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L669
-    mov rax, 0
+    jz .L672
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L669:
+.L672:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12189,16 +12955,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5735
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L670
-    mov rax, 0
+    jz .L673
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L670:
+.L673:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12207,16 +12974,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L671
-    mov rax, 0
+    jz .L674
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L671:
+.L674:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12225,16 +12993,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6018
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L672
-    mov rax, 0
+    jz .L675
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L672:
+.L675:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12243,16 +13012,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6156
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L673
-    mov rax, 0
+    jz .L676
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L673:
+.L676:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12261,16 +13031,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6293
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L674
-    mov rax, 0
+    jz .L677
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L674:
+.L677:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12279,16 +13050,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6427
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L675
-    mov rax, 0
+    jz .L678
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L675:
+.L678:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12297,16 +13069,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6560
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L676
-    mov rax, 0
+    jz .L679
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L676:
+.L679:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12315,16 +13088,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6691
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L677
-    mov rax, 0
+    jz .L680
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L677:
+.L680:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12333,16 +13107,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6819
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L678
-    mov rax, 0
+    jz .L681
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L678:
+.L681:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12351,16 +13126,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6946
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L679
-    mov rax, 0
+    jz .L682
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L679:
+.L682:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12369,16 +13145,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7071
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L680
-    mov rax, 0
+    jz .L683
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L680:
+.L683:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12387,16 +13164,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7193
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L681
-    mov rax, 0
+    jz .L684
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L681:
+.L684:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12405,16 +13183,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7313
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L682
-    mov rax, 0
+    jz .L685
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L682:
+.L685:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12423,16 +13202,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7431
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L683
-    mov rax, 0
+    jz .L686
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L683:
+.L686:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12441,16 +13221,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7547
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L684
-    mov rax, 0
+    jz .L687
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L684:
+.L687:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12459,16 +13240,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L685
-    mov rax, 0
+    jz .L688
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L685:
+.L688:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12477,16 +13259,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7771
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L686
-    mov rax, 0
+    jz .L689
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L686:
+.L689:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12495,16 +13278,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7880
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L687
-    mov rax, 0
+    jz .L690
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L687:
+.L690:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12513,16 +13297,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L688
-    mov rax, 0
+    jz .L691
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L688:
+.L691:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12531,16 +13316,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8090
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L689
-    mov rax, 0
+    jz .L692
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L689:
+.L692:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12549,16 +13335,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8191
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L690
-    mov rax, 0
+    jz .L693
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L690:
+.L693:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12567,16 +13354,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8290
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L691
-    mov rax, 0
+    jz .L694
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L691:
+.L694:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12585,16 +13373,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8386
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L692
-    mov rax, 0
+    jz .L695
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L692:
+.L695:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12603,16 +13392,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8480
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L693
-    mov rax, 0
+    jz .L696
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L693:
+.L696:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12621,16 +13411,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8571
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L694
-    mov rax, 0
+    jz .L697
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L694:
+.L697:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12639,16 +13430,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8660
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L695
-    mov rax, 0
+    jz .L698
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L695:
+.L698:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12657,16 +13449,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8746
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L696
-    mov rax, 0
+    jz .L699
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L696:
+.L699:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12675,16 +13468,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8829
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L697
-    mov rax, 0
+    jz .L700
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L697:
+.L700:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12693,16 +13487,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8910
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L698
-    mov rax, 0
+    jz .L701
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L698:
+.L701:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12711,16 +13506,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8987
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L699
-    mov rax, 0
+    jz .L702
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L699:
+.L702:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12729,16 +13525,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9063
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L700
-    mov rax, 0
+    jz .L703
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L700:
+.L703:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12747,16 +13544,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9135
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L701
-    mov rax, 0
+    jz .L704
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L701:
+.L704:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12765,16 +13563,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9205
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L702
-    mov rax, 0
+    jz .L705
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L702:
+.L705:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12783,16 +13582,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9271
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L703
-    mov rax, 0
+    jz .L706
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L703:
+.L706:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12801,16 +13601,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9335
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L704
-    mov rax, 0
+    jz .L707
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L704:
+.L707:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12819,16 +13620,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9396
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L705
-    mov rax, 0
+    jz .L708
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L705:
+.L708:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12837,16 +13639,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9455
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L706
-    mov rax, 0
+    jz .L709
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L706:
+.L709:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12855,16 +13658,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9510
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L707
-    mov rax, 0
+    jz .L710
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L707:
+.L710:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12873,16 +13677,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9563
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L708
-    mov rax, 0
+    jz .L711
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L708:
+.L711:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12891,16 +13696,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9612
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L709
-    mov rax, 0
+    jz .L712
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L709:
+.L712:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12909,16 +13715,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9659
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L710
-    mov rax, 0
+    jz .L713
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L710:
+.L713:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12927,16 +13734,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9702
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L711
-    mov rax, 0
+    jz .L714
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L711:
+.L714:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12945,16 +13753,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9743
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L712
-    mov rax, 0
+    jz .L715
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L712:
+.L715:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12963,16 +13772,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9781
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L713
-    mov rax, 0
+    jz .L716
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L713:
+.L716:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12981,16 +13791,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9816
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L714
-    mov rax, 0
+    jz .L717
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L714:
+.L717:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -12999,16 +13810,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9848
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L715
-    mov rax, 0
+    jz .L718
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L715:
+.L718:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13017,16 +13829,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9876
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L716
-    mov rax, 0
+    jz .L719
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L716:
+.L719:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13035,16 +13848,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9902
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L717
-    mov rax, 0
+    jz .L720
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L717:
+.L720:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13053,16 +13867,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9925
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L718
-    mov rax, 0
+    jz .L721
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L718:
+.L721:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13071,16 +13886,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9945
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L719
-    mov rax, 0
+    jz .L722
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L719:
+.L722:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13089,16 +13905,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9961
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L720
-    mov rax, 0
+    jz .L723
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L720:
+.L723:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13107,16 +13924,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9975
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L721
-    mov rax, 0
+    jz .L724
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L721:
+.L724:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13125,16 +13943,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9986
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L722
-    mov rax, 0
+    jz .L725
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L722:
+.L725:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13143,16 +13962,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9993
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L723
-    mov rax, 0
+    jz .L726
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L723:
+.L726:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
@@ -13161,16 +13981,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9998
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L724
-    mov rax, 0
+    jz .L727
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L724:
+.L727:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13179,16 +14000,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 0
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L725
-    mov rax, 0
+    jz .L728
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L725:
+.L728:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13197,16 +14019,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L726
-    mov rax, 0
+    jz .L729
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L726:
+.L729:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13215,16 +14038,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 349
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L727
-    mov rax, 0
+    jz .L730
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L727:
+.L730:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13233,16 +14057,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 524
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L728
-    mov rax, 0
+    jz .L731
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L728:
+.L731:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13251,16 +14076,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 699
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L729
-    mov rax, 0
+    jz .L732
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L729:
+.L732:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13269,16 +14095,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L730
-    mov rax, 0
+    jz .L733
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L730:
+.L733:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13287,16 +14114,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1051
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L731
-    mov rax, 0
+    jz .L734
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L731:
+.L734:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13305,16 +14133,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1227
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L732
-    mov rax, 0
+    jz .L735
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L732:
+.L735:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13323,16 +14152,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1405
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L733
-    mov rax, 0
+    jz .L736
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L733:
+.L736:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13341,16 +14171,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L734
-    mov rax, 0
+    jz .L737
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L734:
+.L737:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13359,16 +14190,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L735
-    mov rax, 0
+    jz .L738
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L735:
+.L738:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13377,16 +14209,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1943
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L736
-    mov rax, 0
+    jz .L739
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L736:
+.L739:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13395,16 +14228,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2125
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L737
-    mov rax, 0
+    jz .L740
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L737:
+.L740:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13413,16 +14247,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2308
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L738
-    mov rax, 0
+    jz .L741
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L738:
+.L741:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13431,16 +14266,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2493
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L739
-    mov rax, 0
+    jz .L742
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L739:
+.L742:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13449,16 +14285,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2679
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L740
-    mov rax, 0
+    jz .L743
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L740:
+.L743:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13467,16 +14304,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2867
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L741
-    mov rax, 0
+    jz .L744
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L741:
+.L744:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13485,16 +14323,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3057
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L742
-    mov rax, 0
+    jz .L745
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L742:
+.L745:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13503,16 +14342,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L743
-    mov rax, 0
+    jz .L746
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L743:
+.L746:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13521,16 +14361,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L744
-    mov rax, 0
+    jz .L747
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L744:
+.L747:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13539,16 +14380,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3639
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L745
-    mov rax, 0
+    jz .L748
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L745:
+.L748:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13557,16 +14399,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3838
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L746
-    mov rax, 0
+    jz .L749
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L746:
+.L749:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13575,16 +14418,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L747
-    mov rax, 0
+    jz .L750
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L747:
+.L750:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13593,16 +14437,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4244
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L748
-    mov rax, 0
+    jz .L751
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L748:
+.L751:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13611,16 +14456,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4452
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L749
-    mov rax, 0
+    jz .L752
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L749:
+.L752:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13629,16 +14475,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4663
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L750
-    mov rax, 0
+    jz .L753
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L750:
+.L753:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13647,16 +14494,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L751
-    mov rax, 0
+    jz .L754
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L751:
+.L754:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13665,16 +14513,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5095
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L752
-    mov rax, 0
+    jz .L755
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L752:
+.L755:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13683,16 +14532,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5317
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L753
-    mov rax, 0
+    jz .L756
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L753:
+.L756:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13701,16 +14551,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5543
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L754
-    mov rax, 0
+    jz .L757
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L754:
+.L757:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13719,16 +14570,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5773
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L755
-    mov rax, 0
+    jz .L758
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L755:
+.L758:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13737,16 +14589,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6008
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L756
-    mov rax, 0
+    jz .L759
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L756:
+.L759:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13755,16 +14608,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6248
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L757
-    mov rax, 0
+    jz .L760
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L757:
+.L760:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13773,16 +14627,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6494
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L758
-    mov rax, 0
+    jz .L761
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L758:
+.L761:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13791,16 +14646,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6745
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L759
-    mov rax, 0
+    jz .L762
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L759:
+.L762:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13809,16 +14665,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7002
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L760
-    mov rax, 0
+    jz .L763
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L760:
+.L763:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13827,16 +14684,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7265
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L761
-    mov rax, 0
+    jz .L764
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L761:
+.L764:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13845,16 +14703,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7535
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L762
-    mov rax, 0
+    jz .L765
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L762:
+.L765:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13863,16 +14722,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7812
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L763
-    mov rax, 0
+    jz .L766
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L763:
+.L766:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13881,16 +14741,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8097
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L764
-    mov rax, 0
+    jz .L767
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L764:
+.L767:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13899,16 +14760,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8390
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L765
-    mov rax, 0
+    jz .L768
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L765:
+.L768:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13917,16 +14779,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8692
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L766
-    mov rax, 0
+    jz .L769
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L766:
+.L769:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13935,16 +14798,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9004
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L767
-    mov rax, 0
+    jz .L770
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L767:
+.L770:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13953,16 +14817,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9325
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L768
-    mov rax, 0
+    jz .L771
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L768:
+.L771:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13971,16 +14836,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9656
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L769
-    mov rax, 0
+    jz .L772
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L769:
+.L772:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -13989,16 +14855,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9999
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L770
-    mov rax, 0
+    jz .L773
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L770:
+.L773:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14007,16 +14874,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 10355
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L771
-    mov rax, 0
+    jz .L774
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L771:
+.L774:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14025,16 +14893,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 10723
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L772
-    mov rax, 0
+    jz .L775
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L772:
+.L775:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14043,16 +14912,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 11106
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L773
-    mov rax, 0
+    jz .L776
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L773:
+.L776:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14061,16 +14931,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 11503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L774
-    mov rax, 0
+    jz .L777
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L774:
+.L777:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14079,16 +14950,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 11917
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L775
-    mov rax, 0
+    jz .L778
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L775:
+.L778:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14097,16 +14969,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 12348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L776
-    mov rax, 0
+    jz .L779
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L776:
+.L779:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14115,16 +14988,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 12799
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L777
-    mov rax, 0
+    jz .L780
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L777:
+.L780:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14133,16 +15007,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 13270
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L778
-    mov rax, 0
+    jz .L781
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L778:
+.L781:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14151,16 +15026,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 13763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L779
-    mov rax, 0
+    jz .L782
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L779:
+.L782:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14169,16 +15045,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 14281
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L780
-    mov rax, 0
+    jz .L783
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L780:
+.L783:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14187,16 +15064,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 14825
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L781
-    mov rax, 0
+    jz .L784
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L781:
+.L784:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14205,16 +15083,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 15398
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L782
-    mov rax, 0
+    jz .L785
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L782:
+.L785:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14223,16 +15102,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 16003
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L783
-    mov rax, 0
+    jz .L786
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L783:
+.L786:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14241,16 +15121,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 16642
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L784
-    mov rax, 0
+    jz .L787
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L784:
+.L787:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14259,16 +15140,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 17320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L785
-    mov rax, 0
+    jz .L788
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L785:
+.L788:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14277,16 +15159,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 18040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L786
-    mov rax, 0
+    jz .L789
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L786:
+.L789:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14295,16 +15178,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 18807
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L787
-    mov rax, 0
+    jz .L790
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L787:
+.L790:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14313,16 +15197,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 19626
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L788
-    mov rax, 0
+    jz .L791
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L788:
+.L791:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14331,16 +15216,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 20503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L789
-    mov rax, 0
+    jz .L792
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L789:
+.L792:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14349,16 +15235,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 21445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L790
-    mov rax, 0
+    jz .L793
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L790:
+.L793:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14367,16 +15254,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 22460
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L791
-    mov rax, 0
+    jz .L794
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L791:
+.L794:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14385,16 +15273,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 23558
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L792
-    mov rax, 0
+    jz .L795
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L792:
+.L795:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14403,16 +15292,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 24750
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L793
-    mov rax, 0
+    jz .L796
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L793:
+.L796:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14421,16 +15311,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 26050
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L794
-    mov rax, 0
+    jz .L797
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L794:
+.L797:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14439,16 +15330,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 27474
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L795
-    mov rax, 0
+    jz .L798
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L795:
+.L798:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14457,16 +15349,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 29042
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L796
-    mov rax, 0
+    jz .L799
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L796:
+.L799:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14475,16 +15368,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 30776
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L797
-    mov rax, 0
+    jz .L800
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L797:
+.L800:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14493,16 +15387,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 32708
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L798
-    mov rax, 0
+    jz .L801
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L798:
+.L801:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14511,16 +15406,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 34874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L799
-    mov rax, 0
+    jz .L802
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L799:
+.L802:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14529,16 +15425,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 37320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L800
-    mov rax, 0
+    jz .L803
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L800:
+.L803:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14547,16 +15444,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 40107
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L801
-    mov rax, 0
+    jz .L804
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L801:
+.L804:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14565,16 +15463,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 43314
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L802
-    mov rax, 0
+    jz .L805
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L802:
+.L805:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14583,16 +15482,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 47046
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L803
-    mov rax, 0
+    jz .L806
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L803:
+.L806:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14601,16 +15501,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 51445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L804
-    mov rax, 0
+    jz .L807
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L804:
+.L807:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14619,16 +15520,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 56712
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L805
-    mov rax, 0
+    jz .L808
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L805:
+.L808:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14637,16 +15539,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 63137
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L806
-    mov rax, 0
+    jz .L809
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L806:
+.L809:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14655,16 +15558,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 71153
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L807
-    mov rax, 0
+    jz .L810
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L807:
+.L810:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14673,16 +15577,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 81443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L808
-    mov rax, 0
+    jz .L811
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L808:
+.L811:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14691,16 +15596,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 95143
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L809
-    mov rax, 0
+    jz .L812
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L809:
+.L812:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14709,16 +15615,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 114300
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L810
-    mov rax, 0
+    jz .L813
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L810:
+.L813:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14727,16 +15634,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 143006
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L811
-    mov rax, 0
+    jz .L814
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L811:
+.L814:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14745,16 +15653,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 190811
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L812
-    mov rax, 0
+    jz .L815
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L812:
+.L815:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14763,16 +15672,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 286362
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L813
-    mov rax, 0
+    jz .L816
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L813:
+.L816:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14781,34 +15691,36 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 572899
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L814
-    mov rax, 0
+    jz .L817
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L814:
+.L817:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     push 90
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L815
-    mov rax, 0
+    jz .L818
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L815:
+.L818:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14817,16 +15729,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -572899
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L816
-    mov rax, 0
+    jz .L819
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L816:
+.L819:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14835,16 +15748,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -286362
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L817
-    mov rax, 0
+    jz .L820
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L817:
+.L820:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14853,16 +15767,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -190811
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L818
-    mov rax, 0
+    jz .L821
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L818:
+.L821:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14871,16 +15786,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -143006
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L819
-    mov rax, 0
+    jz .L822
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L819:
+.L822:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14889,16 +15805,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -114300
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L820
-    mov rax, 0
+    jz .L823
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L820:
+.L823:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14907,16 +15824,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -95143
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L821
-    mov rax, 0
+    jz .L824
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L821:
+.L824:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14925,16 +15843,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -81443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L822
-    mov rax, 0
+    jz .L825
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L822:
+.L825:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14943,16 +15862,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -71153
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L823
-    mov rax, 0
+    jz .L826
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L823:
+.L826:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14961,16 +15881,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -63137
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L824
-    mov rax, 0
+    jz .L827
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L824:
+.L827:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14979,16 +15900,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -56712
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L825
-    mov rax, 0
+    jz .L828
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L825:
+.L828:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -14997,16 +15919,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -51445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L826
-    mov rax, 0
+    jz .L829
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L826:
+.L829:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15015,16 +15938,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -47046
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L827
-    mov rax, 0
+    jz .L830
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L827:
+.L830:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15033,16 +15957,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -43314
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L828
-    mov rax, 0
+    jz .L831
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L828:
+.L831:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15051,16 +15976,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -40107
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L829
-    mov rax, 0
+    jz .L832
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L829:
+.L832:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15069,16 +15995,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -37320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L830
-    mov rax, 0
+    jz .L833
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L830:
+.L833:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15087,16 +16014,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -34874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L831
-    mov rax, 0
+    jz .L834
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L831:
+.L834:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15105,16 +16033,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -32708
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L832
-    mov rax, 0
+    jz .L835
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L832:
+.L835:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15123,16 +16052,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -30776
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L833
-    mov rax, 0
+    jz .L836
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L833:
+.L836:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15141,16 +16071,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -29042
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L834
-    mov rax, 0
+    jz .L837
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L834:
+.L837:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15159,16 +16090,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -27474
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L835
-    mov rax, 0
+    jz .L838
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L835:
+.L838:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15177,16 +16109,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -26050
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L836
-    mov rax, 0
+    jz .L839
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L836:
+.L839:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15195,16 +16128,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -24750
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L837
-    mov rax, 0
+    jz .L840
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L837:
+.L840:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15213,16 +16147,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -23558
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L838
-    mov rax, 0
+    jz .L841
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L838:
+.L841:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15231,16 +16166,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -22460
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L839
-    mov rax, 0
+    jz .L842
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L839:
+.L842:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15249,16 +16185,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -21445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L840
-    mov rax, 0
+    jz .L843
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L840:
+.L843:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15267,16 +16204,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -20503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L841
-    mov rax, 0
+    jz .L844
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L841:
+.L844:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15285,16 +16223,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -19626
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L842
-    mov rax, 0
+    jz .L845
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L842:
+.L845:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15303,16 +16242,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -18807
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L843
-    mov rax, 0
+    jz .L846
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L843:
+.L846:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15321,16 +16261,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -18040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L844
-    mov rax, 0
+    jz .L847
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L844:
+.L847:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15339,16 +16280,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -17320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L845
-    mov rax, 0
+    jz .L848
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L845:
+.L848:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15357,16 +16299,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -16642
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L846
-    mov rax, 0
+    jz .L849
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L846:
+.L849:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15375,16 +16318,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -16003
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L847
-    mov rax, 0
+    jz .L850
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L847:
+.L850:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15393,16 +16337,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -15398
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L848
-    mov rax, 0
+    jz .L851
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L848:
+.L851:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15411,16 +16356,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -14825
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L849
-    mov rax, 0
+    jz .L852
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L849:
+.L852:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15429,16 +16375,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -14281
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L850
-    mov rax, 0
+    jz .L853
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L850:
+.L853:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15447,16 +16394,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -13763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L851
-    mov rax, 0
+    jz .L854
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L851:
+.L854:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15465,16 +16413,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -13270
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L852
-    mov rax, 0
+    jz .L855
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L852:
+.L855:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15483,16 +16432,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -12799
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L853
-    mov rax, 0
+    jz .L856
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L853:
+.L856:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15501,16 +16451,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -12348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L854
-    mov rax, 0
+    jz .L857
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L854:
+.L857:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15519,16 +16470,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -11917
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L855
-    mov rax, 0
+    jz .L858
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L855:
+.L858:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15537,16 +16489,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -11503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L856
-    mov rax, 0
+    jz .L859
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L856:
+.L859:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15555,16 +16508,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -11106
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L857
-    mov rax, 0
+    jz .L860
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L857:
+.L860:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15573,16 +16527,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10723
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L858
-    mov rax, 0
+    jz .L861
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L858:
+.L861:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15591,16 +16546,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10355
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L859
-    mov rax, 0
+    jz .L862
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L859:
+.L862:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15609,16 +16565,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L860
-    mov rax, 0
+    jz .L863
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L860:
+.L863:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15627,16 +16584,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9656
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L861
-    mov rax, 0
+    jz .L864
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L861:
+.L864:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15645,16 +16603,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9325
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L862
-    mov rax, 0
+    jz .L865
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L862:
+.L865:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15663,16 +16622,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9004
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L863
-    mov rax, 0
+    jz .L866
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L863:
+.L866:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15681,16 +16641,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8692
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L864
-    mov rax, 0
+    jz .L867
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L864:
+.L867:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15699,16 +16660,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8390
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L865
-    mov rax, 0
+    jz .L868
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L865:
+.L868:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15717,16 +16679,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8097
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L866
-    mov rax, 0
+    jz .L869
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L866:
+.L869:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15735,16 +16698,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7812
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L867
-    mov rax, 0
+    jz .L870
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L867:
+.L870:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15753,16 +16717,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7535
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L868
-    mov rax, 0
+    jz .L871
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L868:
+.L871:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15771,16 +16736,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7265
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L869
-    mov rax, 0
+    jz .L872
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L869:
+.L872:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15789,16 +16755,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7002
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L870
-    mov rax, 0
+    jz .L873
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L870:
+.L873:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15807,16 +16774,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6745
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L871
-    mov rax, 0
+    jz .L874
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L871:
+.L874:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15825,16 +16793,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6494
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L872
-    mov rax, 0
+    jz .L875
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L872:
+.L875:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15843,16 +16812,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6248
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L873
-    mov rax, 0
+    jz .L876
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L873:
+.L876:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15861,16 +16831,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6008
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L874
-    mov rax, 0
+    jz .L877
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L874:
+.L877:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15879,16 +16850,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5773
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L875
-    mov rax, 0
+    jz .L878
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L875:
+.L878:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15897,16 +16869,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5543
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L876
-    mov rax, 0
+    jz .L879
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L876:
+.L879:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15915,16 +16888,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5317
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L877
-    mov rax, 0
+    jz .L880
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L877:
+.L880:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15933,16 +16907,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5095
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L878
-    mov rax, 0
+    jz .L881
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L878:
+.L881:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15951,16 +16926,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L879
-    mov rax, 0
+    jz .L882
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L879:
+.L882:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15969,16 +16945,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4663
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L880
-    mov rax, 0
+    jz .L883
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L880:
+.L883:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -15987,16 +16964,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4452
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L881
-    mov rax, 0
+    jz .L884
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L881:
+.L884:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16005,16 +16983,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4244
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L882
-    mov rax, 0
+    jz .L885
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L882:
+.L885:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16023,16 +17002,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L883
-    mov rax, 0
+    jz .L886
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L883:
+.L886:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16041,16 +17021,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3838
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L884
-    mov rax, 0
+    jz .L887
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L884:
+.L887:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16059,16 +17040,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3639
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L885
-    mov rax, 0
+    jz .L888
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L885:
+.L888:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16077,16 +17059,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L886
-    mov rax, 0
+    jz .L889
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L886:
+.L889:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16095,16 +17078,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L887
-    mov rax, 0
+    jz .L890
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L887:
+.L890:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16113,16 +17097,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3057
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L888
-    mov rax, 0
+    jz .L891
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L888:
+.L891:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16131,16 +17116,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2867
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L889
-    mov rax, 0
+    jz .L892
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L889:
+.L892:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16149,16 +17135,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2679
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L890
-    mov rax, 0
+    jz .L893
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L890:
+.L893:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16167,16 +17154,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2493
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L891
-    mov rax, 0
+    jz .L894
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L891:
+.L894:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16185,16 +17173,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2308
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L892
-    mov rax, 0
+    jz .L895
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L892:
+.L895:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16203,16 +17192,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2125
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L893
-    mov rax, 0
+    jz .L896
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L893:
+.L896:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16221,16 +17211,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1943
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L894
-    mov rax, 0
+    jz .L897
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L894:
+.L897:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16239,16 +17230,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L895
-    mov rax, 0
+    jz .L898
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L895:
+.L898:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16257,16 +17249,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L896
-    mov rax, 0
+    jz .L899
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L896:
+.L899:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16275,16 +17268,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1405
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L897
-    mov rax, 0
+    jz .L900
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L897:
+.L900:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16293,16 +17287,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1227
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L898
-    mov rax, 0
+    jz .L901
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L898:
+.L901:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16311,16 +17306,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1051
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L899
-    mov rax, 0
+    jz .L902
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L899:
+.L902:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16329,16 +17325,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L900
-    mov rax, 0
+    jz .L903
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L900:
+.L903:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16347,16 +17344,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -699
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L901
-    mov rax, 0
+    jz .L904
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L901:
+.L904:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16365,16 +17363,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -524
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L902
-    mov rax, 0
+    jz .L905
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L902:
+.L905:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16383,16 +17382,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -349
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L903
-    mov rax, 0
+    jz .L906
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L903:
+.L906:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16401,16 +17401,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L904
-    mov rax, 0
+    jz .L907
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L904:
+.L907:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16419,16 +17420,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 0
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L905
-    mov rax, 0
+    jz .L908
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L905:
+.L908:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16437,16 +17439,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L906
-    mov rax, 0
+    jz .L909
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L906:
+.L909:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16455,16 +17458,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 349
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L907
-    mov rax, 0
+    jz .L910
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L907:
+.L910:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16473,16 +17477,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 524
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L908
-    mov rax, 0
+    jz .L911
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L908:
+.L911:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16491,16 +17496,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 699
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L909
-    mov rax, 0
+    jz .L912
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L909:
+.L912:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16509,16 +17515,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L910
-    mov rax, 0
+    jz .L913
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L910:
+.L913:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16527,16 +17534,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1051
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L911
-    mov rax, 0
+    jz .L914
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L911:
+.L914:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16545,16 +17553,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1227
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L912
-    mov rax, 0
+    jz .L915
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L912:
+.L915:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16563,16 +17572,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1405
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L913
-    mov rax, 0
+    jz .L916
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L913:
+.L916:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16581,16 +17591,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L914
-    mov rax, 0
+    jz .L917
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L914:
+.L917:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16599,16 +17610,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L915
-    mov rax, 0
+    jz .L918
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L915:
+.L918:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16617,16 +17629,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 1943
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L916
-    mov rax, 0
+    jz .L919
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L916:
+.L919:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16635,16 +17648,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2125
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L917
-    mov rax, 0
+    jz .L920
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L917:
+.L920:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16653,16 +17667,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2308
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L918
-    mov rax, 0
+    jz .L921
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L918:
+.L921:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16671,16 +17686,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2493
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L919
-    mov rax, 0
+    jz .L922
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L919:
+.L922:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16689,16 +17705,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2679
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L920
-    mov rax, 0
+    jz .L923
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L920:
+.L923:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16707,16 +17724,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 2867
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L921
-    mov rax, 0
+    jz .L924
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L921:
+.L924:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16725,16 +17743,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3057
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L922
-    mov rax, 0
+    jz .L925
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L922:
+.L925:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16743,16 +17762,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L923
-    mov rax, 0
+    jz .L926
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L923:
+.L926:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16761,16 +17781,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L924
-    mov rax, 0
+    jz .L927
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L924:
+.L927:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16779,16 +17800,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3639
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L925
-    mov rax, 0
+    jz .L928
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L925:
+.L928:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16797,16 +17819,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 3838
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L926
-    mov rax, 0
+    jz .L929
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L926:
+.L929:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16815,16 +17838,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L927
-    mov rax, 0
+    jz .L930
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L927:
+.L930:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16833,16 +17857,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4244
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L928
-    mov rax, 0
+    jz .L931
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L928:
+.L931:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16851,16 +17876,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4452
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L929
-    mov rax, 0
+    jz .L932
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L929:
+.L932:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16869,16 +17895,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4663
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L930
-    mov rax, 0
+    jz .L933
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L930:
+.L933:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16887,16 +17914,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 4877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L931
-    mov rax, 0
+    jz .L934
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L931:
+.L934:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16905,16 +17933,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5095
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L932
-    mov rax, 0
+    jz .L935
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L932:
+.L935:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16923,16 +17952,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5317
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L933
-    mov rax, 0
+    jz .L936
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L933:
+.L936:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16941,16 +17971,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5543
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L934
-    mov rax, 0
+    jz .L937
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L934:
+.L937:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16959,16 +17990,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 5773
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L935
-    mov rax, 0
+    jz .L938
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L935:
+.L938:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16977,16 +18009,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6008
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L936
-    mov rax, 0
+    jz .L939
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L936:
+.L939:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -16995,16 +18028,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6248
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L937
-    mov rax, 0
+    jz .L940
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L937:
+.L940:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17013,16 +18047,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6494
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L938
-    mov rax, 0
+    jz .L941
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L938:
+.L941:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17031,16 +18066,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 6745
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L939
-    mov rax, 0
+    jz .L942
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L939:
+.L942:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17049,16 +18085,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7002
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L940
-    mov rax, 0
+    jz .L943
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L940:
+.L943:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17067,16 +18104,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7265
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L941
-    mov rax, 0
+    jz .L944
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L941:
+.L944:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17085,16 +18123,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7535
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L942
-    mov rax, 0
+    jz .L945
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L942:
+.L945:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17103,16 +18142,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 7812
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L943
-    mov rax, 0
+    jz .L946
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L943:
+.L946:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17121,16 +18161,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8097
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L944
-    mov rax, 0
+    jz .L947
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L944:
+.L947:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17139,16 +18180,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8390
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L945
-    mov rax, 0
+    jz .L948
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L945:
+.L948:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17157,16 +18199,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 8692
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L946
-    mov rax, 0
+    jz .L949
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L946:
+.L949:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17175,16 +18218,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9004
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L947
-    mov rax, 0
+    jz .L950
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L947:
+.L950:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17193,16 +18237,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9325
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L948
-    mov rax, 0
+    jz .L951
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L948:
+.L951:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17211,16 +18256,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9656
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L949
-    mov rax, 0
+    jz .L952
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L949:
+.L952:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17229,16 +18275,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 9999
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L950
-    mov rax, 0
+    jz .L953
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L950:
+.L953:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17247,16 +18294,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 10355
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L951
-    mov rax, 0
+    jz .L954
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L951:
+.L954:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17265,16 +18313,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 10723
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L952
-    mov rax, 0
+    jz .L955
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L952:
+.L955:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17283,16 +18332,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 11106
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L953
-    mov rax, 0
+    jz .L956
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L953:
+.L956:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17301,16 +18351,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 11503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L954
-    mov rax, 0
+    jz .L957
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L954:
+.L957:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17319,16 +18370,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 11917
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L955
-    mov rax, 0
+    jz .L958
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L955:
+.L958:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17337,16 +18389,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 12348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L956
-    mov rax, 0
+    jz .L959
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L956:
+.L959:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17355,16 +18408,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 12799
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L957
-    mov rax, 0
+    jz .L960
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L957:
+.L960:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17373,16 +18427,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 13270
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L958
-    mov rax, 0
+    jz .L961
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L958:
+.L961:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17391,16 +18446,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 13763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L959
-    mov rax, 0
+    jz .L962
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L959:
+.L962:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17409,16 +18465,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 14281
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L960
-    mov rax, 0
+    jz .L963
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L960:
+.L963:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17427,16 +18484,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 14825
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L961
-    mov rax, 0
+    jz .L964
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L961:
+.L964:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17445,16 +18503,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 15398
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L962
-    mov rax, 0
+    jz .L965
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L962:
+.L965:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17463,16 +18522,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 16003
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L963
-    mov rax, 0
+    jz .L966
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L963:
+.L966:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17481,16 +18541,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 16642
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L964
-    mov rax, 0
+    jz .L967
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L964:
+.L967:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17499,16 +18560,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 17320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L965
-    mov rax, 0
+    jz .L968
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L965:
+.L968:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17517,16 +18579,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 18040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L966
-    mov rax, 0
+    jz .L969
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L966:
+.L969:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17535,16 +18598,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 18807
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L967
-    mov rax, 0
+    jz .L970
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L967:
+.L970:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17553,16 +18617,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 19626
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L968
-    mov rax, 0
+    jz .L971
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L968:
+.L971:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17571,16 +18636,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 20503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L969
-    mov rax, 0
+    jz .L972
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L969:
+.L972:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17589,16 +18655,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 21445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L970
-    mov rax, 0
+    jz .L973
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L970:
+.L973:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17607,16 +18674,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 22460
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L971
-    mov rax, 0
+    jz .L974
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L971:
+.L974:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17625,16 +18693,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 23558
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L972
-    mov rax, 0
+    jz .L975
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L972:
+.L975:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17643,16 +18712,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 24750
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L973
-    mov rax, 0
+    jz .L976
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L973:
+.L976:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17661,16 +18731,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 26050
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L974
-    mov rax, 0
+    jz .L977
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L974:
+.L977:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17679,16 +18750,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 27474
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L975
-    mov rax, 0
+    jz .L978
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L975:
+.L978:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17697,16 +18769,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 29042
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L976
-    mov rax, 0
+    jz .L979
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L976:
+.L979:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17715,16 +18788,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 30776
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L977
-    mov rax, 0
+    jz .L980
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L977:
+.L980:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17733,16 +18807,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 32708
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L978
-    mov rax, 0
+    jz .L981
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L978:
+.L981:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17751,16 +18826,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 34874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L979
-    mov rax, 0
+    jz .L982
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L979:
+.L982:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17769,16 +18845,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 37320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L980
-    mov rax, 0
+    jz .L983
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L980:
+.L983:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17787,16 +18864,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 40107
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L981
-    mov rax, 0
+    jz .L984
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L981:
+.L984:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17805,16 +18883,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 43314
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L982
-    mov rax, 0
+    jz .L985
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L982:
+.L985:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17823,16 +18902,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 47046
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L983
-    mov rax, 0
+    jz .L986
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L983:
+.L986:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17841,16 +18921,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 51445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L984
-    mov rax, 0
+    jz .L987
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L984:
+.L987:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17859,16 +18940,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 56712
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L985
-    mov rax, 0
+    jz .L988
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L985:
+.L988:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17877,16 +18959,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 63137
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L986
-    mov rax, 0
+    jz .L989
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L986:
+.L989:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17895,16 +18978,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 71153
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L987
-    mov rax, 0
+    jz .L990
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L987:
+.L990:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17913,16 +18997,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 81443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L988
-    mov rax, 0
+    jz .L991
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L988:
+.L991:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17931,16 +19016,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 95143
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L989
-    mov rax, 0
+    jz .L992
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L989:
+.L992:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17949,16 +19035,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 114300
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L990
-    mov rax, 0
+    jz .L993
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L990:
+.L993:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17967,16 +19054,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 143006
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L991
-    mov rax, 0
+    jz .L994
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L991:
+.L994:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -17985,16 +19073,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 190811
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L992
-    mov rax, 0
+    jz .L995
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L992:
+.L995:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18003,16 +19092,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 286362
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L993
-    mov rax, 0
+    jz .L996
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L993:
+.L996:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18021,34 +19111,36 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push 572899
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L994
-    mov rax, 0
+    jz .L997
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L994:
+.L997:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     push 270
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L995
-    mov rax, 0
+    jz .L998
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L995:
+.L998:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18057,16 +19149,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -572899
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L996
-    mov rax, 0
+    jz .L999
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L996:
+.L999:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18075,16 +19168,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -286362
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L997
-    mov rax, 0
+    jz .L1000
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L997:
+.L1000:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18093,16 +19187,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -190811
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L998
-    mov rax, 0
+    jz .L1001
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L998:
+.L1001:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18111,16 +19206,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -143006
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L999
-    mov rax, 0
+    jz .L1002
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L999:
+.L1002:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18129,16 +19225,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -114300
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1000
-    mov rax, 0
+    jz .L1003
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1000:
+.L1003:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18147,16 +19244,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -95143
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1001
-    mov rax, 0
+    jz .L1004
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1001:
+.L1004:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18165,16 +19263,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -81443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1002
-    mov rax, 0
+    jz .L1005
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1002:
+.L1005:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18183,16 +19282,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -71153
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1003
-    mov rax, 0
+    jz .L1006
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1003:
+.L1006:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18201,16 +19301,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -63137
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1004
-    mov rax, 0
+    jz .L1007
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1004:
+.L1007:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18219,16 +19320,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -56712
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1005
-    mov rax, 0
+    jz .L1008
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1005:
+.L1008:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18237,16 +19339,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -51445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1006
-    mov rax, 0
+    jz .L1009
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1006:
+.L1009:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18255,16 +19358,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -47046
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1007
-    mov rax, 0
+    jz .L1010
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1007:
+.L1010:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18273,16 +19377,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -43314
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1008
-    mov rax, 0
+    jz .L1011
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1008:
+.L1011:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18291,16 +19396,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -40107
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1009
-    mov rax, 0
+    jz .L1012
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1009:
+.L1012:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18309,16 +19415,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -37320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1010
-    mov rax, 0
+    jz .L1013
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1010:
+.L1013:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18327,16 +19434,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -34874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1011
-    mov rax, 0
+    jz .L1014
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1011:
+.L1014:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18345,16 +19453,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -32708
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1012
-    mov rax, 0
+    jz .L1015
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1012:
+.L1015:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18363,16 +19472,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -30776
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1013
-    mov rax, 0
+    jz .L1016
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1013:
+.L1016:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18381,16 +19491,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -29042
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1014
-    mov rax, 0
+    jz .L1017
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1014:
+.L1017:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18399,16 +19510,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -27474
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1015
-    mov rax, 0
+    jz .L1018
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1015:
+.L1018:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18417,16 +19529,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -26050
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1016
-    mov rax, 0
+    jz .L1019
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1016:
+.L1019:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18435,16 +19548,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -24750
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1017
-    mov rax, 0
+    jz .L1020
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1017:
+.L1020:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18453,16 +19567,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -23558
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1018
-    mov rax, 0
+    jz .L1021
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1018:
+.L1021:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18471,16 +19586,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -22460
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1019
-    mov rax, 0
+    jz .L1022
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1019:
+.L1022:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18489,16 +19605,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -21445
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1020
-    mov rax, 0
+    jz .L1023
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1020:
+.L1023:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18507,16 +19624,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -20503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1021
-    mov rax, 0
+    jz .L1024
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1021:
+.L1024:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18525,16 +19643,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -19626
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1022
-    mov rax, 0
+    jz .L1025
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1022:
+.L1025:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18543,16 +19662,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -18807
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1023
-    mov rax, 0
+    jz .L1026
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1023:
+.L1026:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18561,16 +19681,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -18040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1024
-    mov rax, 0
+    jz .L1027
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1024:
+.L1027:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18579,16 +19700,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -17320
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1025
-    mov rax, 0
+    jz .L1028
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1025:
+.L1028:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18597,16 +19719,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -16642
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1026
-    mov rax, 0
+    jz .L1029
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1026:
+.L1029:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18615,16 +19738,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -16003
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1027
-    mov rax, 0
+    jz .L1030
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1027:
+.L1030:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18633,16 +19757,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -15398
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1028
-    mov rax, 0
+    jz .L1031
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1028:
+.L1031:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18651,16 +19776,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -14825
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1029
-    mov rax, 0
+    jz .L1032
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1029:
+.L1032:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18669,16 +19795,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -14281
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1030
-    mov rax, 0
+    jz .L1033
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1030:
+.L1033:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18687,16 +19814,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -13763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1031
-    mov rax, 0
+    jz .L1034
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1031:
+.L1034:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18705,16 +19833,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -13270
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1032
-    mov rax, 0
+    jz .L1035
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1032:
+.L1035:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18723,16 +19852,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -12799
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1033
-    mov rax, 0
+    jz .L1036
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1033:
+.L1036:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18741,16 +19871,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -12348
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1034
-    mov rax, 0
+    jz .L1037
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1034:
+.L1037:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18759,16 +19890,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -11917
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1035
-    mov rax, 0
+    jz .L1038
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1035:
+.L1038:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18777,16 +19909,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -11503
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1036
-    mov rax, 0
+    jz .L1039
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1036:
+.L1039:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18795,16 +19928,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -11106
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1037
-    mov rax, 0
+    jz .L1040
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1037:
+.L1040:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18813,16 +19947,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10723
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1038
-    mov rax, 0
+    jz .L1041
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1038:
+.L1041:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18831,16 +19966,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10355
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1039
-    mov rax, 0
+    jz .L1042
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1039:
+.L1042:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18849,16 +19985,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -10000
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1040
-    mov rax, 0
+    jz .L1043
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1040:
+.L1043:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18867,16 +20004,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9656
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1041
-    mov rax, 0
+    jz .L1044
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1041:
+.L1044:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18885,16 +20023,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9325
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1042
-    mov rax, 0
+    jz .L1045
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1042:
+.L1045:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18903,16 +20042,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -9004
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1043
-    mov rax, 0
+    jz .L1046
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1043:
+.L1046:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18921,16 +20061,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8692
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1044
-    mov rax, 0
+    jz .L1047
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1044:
+.L1047:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18939,16 +20080,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8390
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1045
-    mov rax, 0
+    jz .L1048
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1045:
+.L1048:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18957,16 +20099,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -8097
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1046
-    mov rax, 0
+    jz .L1049
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1046:
+.L1049:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18975,16 +20118,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7812
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1047
-    mov rax, 0
+    jz .L1050
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1047:
+.L1050:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -18993,16 +20137,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7535
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1048
-    mov rax, 0
+    jz .L1051
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1048:
+.L1051:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19011,16 +20156,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7265
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1049
-    mov rax, 0
+    jz .L1052
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1049:
+.L1052:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19029,16 +20175,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -7002
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1050
-    mov rax, 0
+    jz .L1053
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1050:
+.L1053:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19047,16 +20194,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6745
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1051
-    mov rax, 0
+    jz .L1054
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1051:
+.L1054:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19065,16 +20213,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6494
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1052
-    mov rax, 0
+    jz .L1055
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1052:
+.L1055:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19083,16 +20232,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6248
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1053
-    mov rax, 0
+    jz .L1056
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1053:
+.L1056:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19101,16 +20251,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -6008
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1054
-    mov rax, 0
+    jz .L1057
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1054:
+.L1057:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19119,16 +20270,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5773
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1055
-    mov rax, 0
+    jz .L1058
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1055:
+.L1058:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19137,16 +20289,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5543
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1056
-    mov rax, 0
+    jz .L1059
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1056:
+.L1059:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19155,16 +20308,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5317
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1057
-    mov rax, 0
+    jz .L1060
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1057:
+.L1060:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19173,16 +20327,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -5095
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1058
-    mov rax, 0
+    jz .L1061
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1058:
+.L1061:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19191,16 +20346,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4877
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1059
-    mov rax, 0
+    jz .L1062
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1059:
+.L1062:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19209,16 +20365,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4663
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1060
-    mov rax, 0
+    jz .L1063
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1060:
+.L1063:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19227,16 +20384,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4452
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1061
-    mov rax, 0
+    jz .L1064
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1061:
+.L1064:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19245,16 +20403,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4244
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1062
-    mov rax, 0
+    jz .L1065
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1062:
+.L1065:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19263,16 +20422,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -4040
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1063
-    mov rax, 0
+    jz .L1066
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1063:
+.L1066:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19281,16 +20441,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3838
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1064
-    mov rax, 0
+    jz .L1067
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1064:
+.L1067:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19299,16 +20460,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3639
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1065
-    mov rax, 0
+    jz .L1068
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1065:
+.L1068:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19317,16 +20479,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3443
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1066
-    mov rax, 0
+    jz .L1069
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1066:
+.L1069:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19335,16 +20498,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3249
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1067
-    mov rax, 0
+    jz .L1070
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1067:
+.L1070:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19353,16 +20517,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -3057
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1068
-    mov rax, 0
+    jz .L1071
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1068:
+.L1071:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19371,16 +20536,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2867
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1069
-    mov rax, 0
+    jz .L1072
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1069:
+.L1072:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19389,16 +20555,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2679
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1070
-    mov rax, 0
+    jz .L1073
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1070:
+.L1073:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19407,16 +20574,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2493
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1071
-    mov rax, 0
+    jz .L1074
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1071:
+.L1074:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19425,16 +20593,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2308
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1072
-    mov rax, 0
+    jz .L1075
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1072:
+.L1075:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19443,16 +20612,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -2125
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1073
-    mov rax, 0
+    jz .L1076
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1073:
+.L1076:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19461,16 +20631,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1943
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1074
-    mov rax, 0
+    jz .L1077
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1074:
+.L1077:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19479,16 +20650,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1763
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1075
-    mov rax, 0
+    jz .L1078
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1075:
+.L1078:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19497,16 +20669,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1583
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1076
-    mov rax, 0
+    jz .L1079
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1076:
+.L1079:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19515,16 +20688,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1405
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1077
-    mov rax, 0
+    jz .L1080
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1077:
+.L1080:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19533,16 +20707,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1227
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1078
-    mov rax, 0
+    jz .L1081
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1078:
+.L1081:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19551,16 +20726,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -1051
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1079
-    mov rax, 0
+    jz .L1082
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1079:
+.L1082:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19569,16 +20745,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -874
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1080
-    mov rax, 0
+    jz .L1083
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1080:
+.L1083:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19587,16 +20764,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -699
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1081
-    mov rax, 0
+    jz .L1084
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1081:
+.L1084:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19605,16 +20783,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -524
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1082
-    mov rax, 0
+    jz .L1085
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1082:
+.L1085:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19623,16 +20802,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -349
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1083
-    mov rax, 0
+    jz .L1086
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1083:
+.L1086:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19641,16 +20821,17 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1084
-    mov rax, 0
+    jz .L1087
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1084:
+.L1087:
     push qword [rbp+16]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
@@ -19659,17 +20840,21 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
     push -174
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1085
-    mov rax, 0
+    jz .L1088
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1085:
-    mov rax, 0
+.L1088:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -19679,27 +20864,35 @@ f_NoDecimalTrigTable__init_0: ; jsig I>I
 f_NoDecimalTrigTable__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_NoDecimalTrigTable__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_NoDecimalTrigTable
     push jsize_NoDecimalTrigTable
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_NoDecimalTrigTable__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -19709,18 +20902,27 @@ f_NoDecimalTrigTable__new_0: ; jsig >I
 f_NoDecimalTrigTable__m_sin_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_NoDecimalTrigTable__uget_noDecimalSin ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -19730,18 +20932,27 @@ f_NoDecimalTrigTable__m_sin_1__pI: ; jsig II>I
 f_NoDecimalTrigTable__m_cos_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_NoDecimalTrigTable__uget_noDecimalCos ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -19751,18 +20962,27 @@ f_NoDecimalTrigTable__m_cos_1__pI: ; jsig II>I
 f_NoDecimalTrigTable__m_tan_1__pI: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
     push qword [rbp+24]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-8]
+    push qword [rbp-16]
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -19773,144 +20993,127 @@ f_NoDecimalTrigTable__m_tan_1__pI: ; jsig II>I
 f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 96
-    mov rax, [rbp+24]
+    sub rsp, 64
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [rbp+16]
+    mov rax, [rbp+24]
     mov [rbp-16], rax
-    call f_Integer__sget_MAX_VALUE ; jsig >I
+    mov rax, [rbp+16]
     mov [rbp-24], rax
-    call f_Integer__sget_MIN_VALUE ; jsig >I
+    call f_Integer__sget_MAX_VALUE ; jsig >I
     mov [rbp-32], rax
-    push qword [rbp-24]
-    push 1
-    call f_jlsub ; jsig II>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
+    jmp .ret
+.L1:
+    call f_Integer__sget_MIN_VALUE ; jsig >I
     mov [rbp-40], rax
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, [rbp-8]
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    mov rax, [rbp-32]
+    sub rax, 1
     mov [rbp-48], rax
+    cmp qword [rbp-24], 0
+    je .L3
+    mov rax, [rbp-16]
+    mov [rbp-56], rax
+    lea rax, [rbp-48]
+    push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_SCALE ; jsig I>I
     add rsp, 8
+    imul rax, [rbp-56]
     push rax
-    push qword [rbp-48]
-    call f_jlmul ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp-16]
+    push qword [rbp-24]
     call f_jldiv ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setle al
-    movzx eax, al
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L1:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    cmp qword [rbp-16], 0
+    jg .L5
+    cmp qword [rbp-24], 0
+    jge .L5
+    lea rax, [rbp-48]
+    push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_mathUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-40]
-    call f_jm_abslong_1__hL ; jsig II>I
+    push qword [rbp-48]
+    call f_jm_abslong_1__hL__xlong ; jsig II>I
     add rsp, 16
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+.L6:
+.L5:
 .L3:
-.L2:
-.L0:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L4:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
+    cmp qword [rbp-16], 0
+    jl .L7
+    cmp qword [rbp-24], 0
+    jge .L7
     mov rax, 180
     mov [rbp-56], rax
     mov rax, 1
     mov [rbp-64], rax
-.L7:
-    mov rax, [rbp-64]
-    xor eax, 1
-    test rax, rax
-    jz .L8
-    mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-56], rax
 .L8:
-    mov qword [rbp-64], 0
+    cmp qword [rbp-64], 0
+    jnz .L10
     mov rax, [rbp-56]
-    mov rcx, 90
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L9
-    jmp .L6
-.L9:
-    mov rax, [rbp-40]
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-56], rax
+.L10:
+    mov qword [rbp-64], 0
+    cmp qword [rbp-56], 90
+    jg .L11
+    jmp .L9
+.L11:
+    push qword [rbp-8]
+    mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
@@ -19924,23 +21127,21 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     cmp rax, rcx
     setle al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L10
-    mov rax, [rbp-40]
+    jz .L12
+    push qword [rbp-8]
+    mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
@@ -19949,130 +21150,113 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     cmp rax, rcx
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    push qword [rbp-56]
-    call f_jr_i16 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-    jmp .L12
-.L11:
-    push qword [rbp+32]
-    call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
-    add rsp, 8
     push rax
-    mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aget ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    sete al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L13
-    mov rax, [rbp-40]
-    mov rcx, [rbp-32]
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    mov rax, [rbp-56]
+    movsx rax, ax
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L14
 .L13:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    push qword [rbp-56]
-    call f_jr_i16 ; jsig I>I
-    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L14:
-.L12:
-.L10:
-    jmp .L7
-.L6:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
     jmp .L16
-.L5:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+.L15:
+    push qword [rbp-8]
+    push qword [rbp+32]
+    call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
+    add rsp, 8
+    push rax
+    mov rax, [rbp-56]
+    sub rax, 1
+    movsxd rax, eax
+    push rax
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    cmp rax, [rbp-32]
+    jne .L18
+    mov rax, [rbp-48]
+    cmp rax, [rbp-40]
+    jle .L18
+    mov eax, 1
+    jmp .L19
+.L18:
+    xor eax, eax
+.L19:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L17
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setle al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    mov rax, [rbp-56]
+    movsx rax, ax
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L20
 .L17:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
+    cmp qword [g_jexc], 0
+    je .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+.L20:
+.L16:
+.L14:
+    jmp .L22
+.L12:
+    cmp qword [g_jexc], 0
+    je .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+.L22:
+    jmp .L8
+.L9:
+    jmp .L24
+.L7:
+    cmp qword [rbp-16], 0
+    jge .L25
+    cmp qword [rbp-24], 0
+    jg .L25
     mov rax, 270
     mov [rbp-56], rax
     mov rax, 1
-    mov [rbp-72], rax
-.L20:
-    mov rax, [rbp-72]
-    xor eax, 1
-    test rax, rax
-    jz .L21
+    mov [rbp-64], rax
+.L26:
+    cmp qword [rbp-64], 0
+    jnz .L28
     mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     mov [rbp-56], rax
-.L21:
-    mov qword [rbp-72], 0
-    mov rax, [rbp-56]
-    mov rcx, 180
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L22
-    jmp .L19
-.L22:
-    mov rax, [rbp-40]
+.L28:
+    mov qword [rbp-64], 0
+    cmp qword [rbp-56], 180
+    jg .L29
+    jmp .L27
+.L29:
+    push qword [rbp-8]
+    mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
@@ -20084,127 +21268,96 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    mov rax, [rbp-40]
+    jge .L31
+    mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
     mov rcx, rax
     pop rax
     cmp rax, rcx
-    setge al
-    movzx eax, al
+    jl .L31
+    mov eax, 1
+    jmp .L32
+.L31:
+    xor eax, eax
+.L32:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L23:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    push qword [rbp-56]
-    call f_jr_i16 ; jsig I>I
-    add rsp, 8
+    jz .L30
+    push qword [rbp-8]
+    mov rax, [rbp-56]
+    movsx rax, ax
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L24:
-    jmp .L20
-.L19:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    mov rax, 0
+    jmp .L33
+.L30:
+    cmp qword [g_jexc], 0
+    je .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L25:
+.L34:
+.L33:
     jmp .L26
-.L18:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
 .L27:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L28
+    jmp .L35
+.L25:
+    cmp qword [rbp-16], 0
+    jge .L36
+    cmp qword [rbp-24], 0
+    jle .L36
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_alen ; jsig I>I
     add rsp, 8
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     mov [rbp-56], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L37
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L37:
     mov rax, 1
-    mov [rbp-80], rax
-.L30:
-    mov rax, [rbp-80]
-    xor eax, 1
-    test rax, rax
-    jz .L31
+    mov [rbp-64], rax
+.L38:
+    cmp qword [rbp-64], 0
+    jnz .L40
     mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     mov [rbp-56], rax
-.L31:
-    mov qword [rbp-80], 0
-    mov rax, [rbp-56]
-    mov rcx, 270
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L32
-    jmp .L29
-.L32:
-    mov rax, [rbp-40]
+.L40:
+    mov qword [rbp-64], 0
+    cmp qword [rbp-56], 270
+    jg .L41
+    jmp .L39
+.L41:
+    push qword [rbp-8]
+    mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
@@ -20218,23 +21371,21 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     cmp rax, rcx
     setl al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L33
-    mov rax, [rbp-40]
+    jz .L42
+    push qword [rbp-8]
+    mov rax, [rbp-48]
     push rax
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
@@ -20243,343 +21394,330 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     cmp rax, rcx
     setge al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    push qword [rbp-56]
-    call f_jr_i16 ; jsig I>I
-    add rsp, 8
+    jz .L43
+    push qword [rbp-8]
+    mov rax, [rbp-56]
+    movsx rax, ax
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L35
-.L34:
+    jmp .L44
+.L43:
+    cmp qword [g_jexc], 0
+    je .L45
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L46
+.L45:
+    push qword [rbp-8]
     push qword [rbp+32]
     call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
     add rsp, 8
     push rax
     mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, 1
+    movsxd rax, eax
     push rax
     call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov rcx, [rbp-24]
-    cmp rax, rcx
-    sete al
-    movzx eax, al
+    cmp rax, [rbp-32]
+    jne .L48
+    mov rax, [rbp-48]
+    cmp rax, [rbp-40]
+    jl .L48
+    mov eax, 1
+    jmp .L49
+.L48:
+    xor eax, eax
+.L49:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L36
-    mov rax, [rbp-40]
-    mov rcx, [rbp-32]
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
+    jz .L47
+    push qword [rbp-8]
+    mov rax, [rbp-56]
+    movsx rax, ax
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L50
+.L47:
+    cmp qword [g_jexc], 0
+    je .L51
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L51:
+.L50:
+.L46:
+.L44:
+    jmp .L52
+.L42:
+    cmp qword [g_jexc], 0
+    je .L53
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L53:
+.L52:
+    jmp .L38
+.L39:
+    jmp .L54
 .L36:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
-    push qword [rbp-56]
-    call f_jr_i16 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L37:
-.L35:
-.L33:
-    jmp .L30
-.L29:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
-    mov rax, 0
-    jmp .ret
-.L38:
-    jmp .L39
-.L28:
-    mov rax, [rbp-8]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L40
-    mov rax, [rbp-16]
-    mov rcx, 0
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L40:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L41
+    cmp qword [rbp-16], 0
+    jl .L55
+    cmp qword [rbp-24], 0
+    jl .L55
     mov rax, 90
     mov [rbp-56], rax
     mov rax, 1
-    mov [rbp-88], rax
-.L43:
-    mov rax, [rbp-88]
-    xor eax, 1
-    test rax, rax
-    jz .L44
-    mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-56], rax
-.L44:
-    mov qword [rbp-88], 0
-    mov rax, [rbp-56]
-    mov rcx, 0
-    cmp rax, rcx
-    setg al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L45
-    jmp .L42
-.L45:
-    mov rax, [rbp-40]
-    push rax
-    push qword [rbp+32]
-    call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-56]
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L46
-    mov rax, [rbp-40]
-    push rax
-    push qword [rbp+32]
-    call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
-    add rsp, 8
-    push rax
-    mov rax, [rbp-56]
-    mov rcx, 1
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setge al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-.L46:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L47
-    push qword [rbp-56]
-    call f_jr_i16 ; jsig I>I
-    add rsp, 8
-    jmp .ret
-.L47:
-    jmp .L43
-.L42:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L48
-    mov rax, 0
-    jmp .ret
-.L48:
-.L41:
-.L39:
-.L26:
-.L16:
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L49
-    mov rax, 0
-    jmp .ret
-.L49:
-    push qword [rbp-96]
-    call f_jlit_e38371ac738f291df992 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L50
-    mov rax, 0
-    jmp .ret
-.L50:
-    push qword [rbp-96]
-    push qword [rbp-40]
-    call f_jm_appendlong_1__hL ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L51
-    mov rax, 0
-    jmp .ret
-.L51:
-    push qword [rbp-96]
-    call f_CommonSeps__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_SPACE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L52
-    mov rax, 0
-    jmp .ret
-.L52:
-    push qword [rbp-96]
-    call f_PositionStrings__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_DX_LABEL ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L53
-    mov rax, 0
-    jmp .ret
-.L53:
-    push qword [rbp-96]
-    push qword [rbp-8]
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L54
-    mov rax, 0
-    jmp .ret
-.L54:
-    push qword [rbp-96]
-    call f_CommonSeps__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_SPACE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L55
-    mov rax, 0
-    jmp .ret
-.L55:
-    push qword [rbp-96]
-    call f_PositionStrings__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_DX_LABEL ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L56
-    mov rax, 0
-    jmp .ret
+    mov [rbp-64], rax
 .L56:
-    push qword [rbp-96]
-    push qword [rbp-16]
-    call f_jm_appendint_1__hI ; jsig II>I
+    cmp qword [rbp-64], 0
+    jnz .L58
+    mov rax, [rbp-56]
+    sub rax, 1
+    movsxd rax, eax
+    mov [rbp-56], rax
+.L58:
+    mov qword [rbp-64], 0
+    cmp qword [rbp-56], 0
+    jg .L59
+    jmp .L57
+.L59:
+    push qword [rbp-8]
+    mov rax, [rbp-48]
+    push rax
+    push qword [rbp+32]
+    call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-56]
+    call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
-    setne al
-    movzx eax, al
+    jge .L61
+    mov rax, [rbp-48]
+    push rax
+    push qword [rbp+32]
+    call f_NoDecimalTrigTable__uget_noDecimalTan ; jsig I>I
+    add rsp, 8
+    push rax
+    mov rax, [rbp-56]
+    sub rax, 1
+    movsxd rax, eax
+    push rax
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    jl .L61
+    mov eax, 1
+    jmp .L62
+.L61:
+    xor eax, eax
+.L62:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L57
-    mov rax, 0
+    jz .L60
+    push qword [rbp-8]
+    mov rax, [rbp-56]
+    movsx rax, ax
+    push rax
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
+    jmp .L63
+.L60:
+    cmp qword [g_jexc], 0
+    je .L64
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L64:
+.L63:
+    jmp .L56
 .L57:
-    push qword [rbp-96]
+.L55:
+.L54:
+.L35:
+.L24:
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L65
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L65:
+    push qword [rbp-56]
+    lea rax, [jlso_e38371ac738f291df992]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L66
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L66:
+    push qword [rbp-56]
+    push qword [rbp-48]
+    call f_jm_appendlong_1__hL__xlong ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L67
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L67:
+    push qword [rbp-56]
+    call f_CommonSeps__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_SPACE__of_org_dallbinary_dstring_dCommonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L68
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L68:
+    push qword [rbp-56]
+    call f_PositionStrings__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_DX_LABEL__of_org_dallbinary_dmath_dPositionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L69
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L69:
+    push qword [rbp-56]
+    push qword [rbp-16]
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L70
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L70:
+    push qword [rbp-56]
+    call f_CommonSeps__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_SPACE__of_org_dallbinary_dstring_dCommonSeps ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L71
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L71:
+    push qword [rbp-56]
+    call f_PositionStrings__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_DX_LABEL__of_org_dallbinary_dmath_dPositionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L72
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L72:
+    push qword [rbp-56]
+    push qword [rbp-24]
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L73
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L73:
+    push qword [rbp-56]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -20588,17 +21726,21 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
     push rax
     call f_jthrow ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L58
-    mov rax, 0
+    jz .L74
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L58:
-    mov rax, 0
+.L74:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -20615,417 +21757,351 @@ f_NoDecimalTrigTable__m_antiTan_2__pII: ; jsig III>I
 f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 160
-    mov qword [rbp-96], 0
-    mov qword [rbp-104], 0
-    mov rax, [rbp+40]
-    mov [rbp-8], rax
-    mov rax, [rbp+32]
-    mov [rbp-16], rax
-    mov rax, [rbp+24]
-    mov [rbp-24], rax
-    mov rax, [rbp+16]
-    mov [rbp-32], rax
-    call f_jlit_67c1f30191dddb991a70 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-40], rax
-    call f_jlit_f096daea9bbd148b179d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [rbp-48], rax
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 176
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+40]
+    mov [rbp-16], rax
+    mov rax, [rbp+32]
+    mov [rbp-24], rax
+    mov rax, [rbp+24]
+    mov [rbp-32], rax
+    mov rax, [rbp+16]
+    mov [rbp-40], rax
+    lea rax, [jlso_67c1f30191dddb991a70]
+    shr rax, 3
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    lea rax, [jlso_f096daea9bbd148b179d]
+    shr rax, 3
+    mov [rbp-56], rax
     push qword [rbp-56]
-    call f_jlit_548c8e575f2b1760a1ee ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     push qword [rbp-8]
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jlit_16f372857731e10d560d ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-64]
+    lea rax, [jlso_548c8e575f2b1760a1ee]
+    shr rax, 3
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-16]
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_e6b5ffc6e9faf826fe13 ; jsig >I
+    lea rax, [jlso_16f372857731e10d560d]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-24]
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
-    call f_jlit_b403ffccb654808d5152 ; jsig >I
+    lea rax, [jlso_e6b5ffc6e9faf826fe13]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-32]
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    lea rax, [jlso_b403ffccb654808d5152]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-40]
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+48]
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, 0
-    jmp .ret
-.L1:
-    mov rax, 0
-    mov rcx, [rbp-24]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, 0
-    mov rcx, [rbp-32]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-72], rax
-    mov rax, 0
-    mov rcx, [rbp-8]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-80], rax
-    mov rax, 0
-    mov rcx, [rbp-16]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-88], rax
-    push 4
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
-    push rax
-    push rcx
-    push rdx
-    push qword [rbp-96]
-    call f_jr_freeArray ; jsig I>I
-    add rsp, 8
-    pop rdx
-    pop rcx
-    pop rax
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L2
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L2:
-    push qword [rbp-96]
-    push 0
-    mov rax, [rbp-8]
-    mov rcx, [rbp-24]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
+    xor eax, eax
+    sub rax, [rbp-32]
+    movsxd rax, eax
+    mov [rbp-72], rax
+    xor eax, eax
+    sub rax, [rbp-40]
+    movsxd rax, eax
+    mov [rbp-80], rax
+    xor eax, eax
+    sub rax, [rbp-16]
+    movsxd rax, eax
+    mov [rbp-88], rax
+    xor eax, eax
+    sub rax, [rbp-24]
+    movsxd rax, eax
+    mov [rbp-96], rax
+    push 4
+    call f_jr_newArrayP ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L3
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L3:
-    push qword [rbp-96]
-    push 1
-    mov rax, [rbp-8]
-    mov rcx, [rbp-64]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-    push qword [rbp-96]
-    push 2
-    mov rax, [rbp-80]
-    mov rcx, [rbp-24]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    push qword [rbp-96]
-    push 3
-    mov rax, [rbp-80]
-    mov rcx, [rbp-64]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jr_aset ; jsig III>I
-    add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
-    mov rax, 0
-    jmp .ret
-.L6:
-    push 4
-    call f_jr_newArray ; jsig I>I
-    add rsp, 8
-    push rax
-    push rcx
-    push rdx
-    push qword [rbp-104]
-    call f_jr_freeArray ; jsig I>I
-    add rsp, 8
-    pop rdx
-    pop rcx
-    pop rax
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    mov rax, 0
-    jmp .ret
-.L7:
     push qword [rbp-104]
     push 0
     mov rax, [rbp-16]
-    mov rcx, [rbp-32]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, [rbp-32]
+    movsxd rax, eax
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L8
-    mov rax, 0
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+.L4:
     push qword [rbp-104]
     push 1
     mov rax, [rbp-16]
-    mov rcx, [rbp-72]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, [rbp-72]
+    movsxd rax, eax
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L9
-    mov rax, 0
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L9:
+.L5:
     push qword [rbp-104]
     push 2
     mov rax, [rbp-88]
-    mov rcx, [rbp-32]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, [rbp-32]
+    movsxd rax, eax
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    mov rax, 0
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L10:
+.L6:
     push qword [rbp-104]
     push 3
     mov rax, [rbp-88]
-    mov rcx, [rbp-72]
-    sub rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    sub rax, [rbp-72]
+    movsxd rax, eax
     push rax
     call f_jr_aset ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    push 4
+    call f_jr_newArrayP ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    push qword [rbp-112]
+    push 0
+    mov rax, [rbp-24]
+    sub rax, [rbp-40]
+    movsxd rax, eax
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    push qword [rbp-112]
+    push 1
+    mov rax, [rbp-24]
+    sub rax, [rbp-80]
+    movsxd rax, eax
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    push qword [rbp-112]
+    push 2
+    mov rax, [rbp-96]
+    sub rax, [rbp-40]
+    movsxd rax, eax
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L11
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L11:
-    mov rax, 0
-    mov [rbp-112], rax
-    call f_AngleFactory__s_getInstance_0 ; jsig >I
-    mov [rbp-120], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-112]
+    push 3
+    mov rax, [rbp-96]
+    sub rax, [rbp-80]
+    movsxd rax, eax
+    push rax
+    call f_jr_aset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L12
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L12:
-    mov rax, 0
+    xor eax, eax
+    mov [rbp-120], rax
+    call f_AngleFactory__s_getInstance_0 ; jsig >I
     mov [rbp-128], rax
-    mov rax, 0
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    xor eax, eax
     mov [rbp-136], rax
-    mov rax, 1
+    push qword [rbp-136]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
     mov [rbp-144], rax
-.L14:
-    mov rax, [rbp-144]
-    xor eax, 1
-    test rax, rax
-    jz .L15
-    mov rax, [rbp-136]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
-    mov [rbp-136], rax
-.L15:
-    mov qword [rbp-144], 0
-    mov rax, [rbp-136]
-    push rax
-    push qword [rbp-96]
-    call f_jr_alen ; jsig I>I
-    add rsp, 8
-    mov rcx, rax
-    pop rax
-    cmp rax, rcx
-    setl al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L16
-    jmp .L13
-.L16:
-    mov rax, 0
+    xor eax, eax
     mov [rbp-152], rax
     mov rax, 1
     mov [rbp-160], rax
-.L18:
-    mov rax, [rbp-160]
-    xor eax, 1
-    test rax, rax
-    jz .L19
+.L14:
+    cmp qword [rbp-160], 0
+    jnz .L16
     mov rax, [rbp-152]
-    mov rcx, 1
-    add rax, rcx
-    push rax
-    call f_ji ; jsig I>I
-    add rsp, 8
+    add rax, 1
+    movsxd rax, eax
     mov [rbp-152], rax
-.L19:
+.L16:
     mov qword [rbp-160], 0
+    push qword [rbp-8]
     mov rax, [rbp-152]
     push rax
     push qword [rbp-104]
@@ -21036,115 +22112,142 @@ f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     cmp rax, rcx
     setl al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    xor eax, 1
-    test rax, rax
-    jz .L20
-    jmp .L17
-.L20:
-    push qword [rbp+48]
-    push qword [rbp-96]
-    push qword [rbp-136]
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
     push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jnz .L17
+    jmp .L15
+.L17:
+    xor eax, eax
+    mov [rbp-168], rax
+    mov rax, 1
+    mov [rbp-176], rax
+.L18:
+    cmp qword [rbp-176], 0
+    jnz .L20
+    mov rax, [rbp-168]
+    add rax, 1
+    movsxd rax, eax
+    mov [rbp-168], rax
+.L20:
+    mov qword [rbp-176], 0
+    push qword [rbp-8]
+    mov rax, [rbp-168]
+    push rax
+    push qword [rbp-112]
+    call f_jr_alen ; jsig I>I
+    add rsp, 8
+    mov rcx, rax
+    pop rax
+    cmp rax, rcx
+    setl al
+    movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jnz .L21
+    jmp .L19
+.L21:
+    lea rax, [rbp-120]
+    push rax
+    push qword [rbp+48]
     push qword [rbp-104]
     push qword [rbp-152]
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_antiTan_2__hII ; jsig III>I
-    add rsp, 24
-    mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    jmp .L17
-.L21:
-    push qword [rbp-120]
     push qword [rbp-112]
-    call f_jm_getAt_1__hI ; jsig II>I
+    push qword [rbp-168]
+    call f_jr_aget ; jsig II>I
     add rsp, 16
-    mov [rbp-128], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jm_antiTan_2__hII__xint_int ; jsig III>I
+    add rsp, 24
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L22
-    jmp .L17
-.L22:
-    push qword [rbp-56]
+    push qword [rbp-8]
     push 0
-    push qword [rbp-56]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L22:
+    push qword [rbp-144]
+    lea rax, [rbp-136]
+    push rax
+    push qword [rbp-128]
+    push qword [rbp-120]
+    call f_jm_getAt_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_lset ; jsig III>I
+    add rsp, 24
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    push qword [rbp-64]
+    push 0
+    push qword [rbp-64]
     call f_jm_length_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_delete_2__hII ; jsig III>I
+    call f_jm_delete_2__hII__xint_int ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L23
-    jmp .L17
-.L23:
-    push qword [rbp-56]
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+    push qword [rbp-64]
     call f_CommonLabels__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_INDEX_LABEL ; jsig I>I
+    call f_jgetf_INDEX_LABEL__of_org_dallbinary_dstring_dCommonLabels ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp-136]
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jlit_1bc5d4ddbc524ccbb6d9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-152]
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    lea rax, [jlso_1bc5d4ddbc524ccbb6d9]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-168]
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
     call f_PositionStrings__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_DX_LABEL ; jsig I>I
+    call f_jgetf_DX_LABEL__of_org_dallbinary_dmath_dPositionStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    push rax
-    push qword [rbp-96]
-    push qword [rbp-136]
-    call f_jr_aget ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    push rax
-    call f_PositionStrings__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_DY_LABEL ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-104]
@@ -21152,114 +22255,123 @@ f_NoDecimalTrigTable__m_antiTanDebug_4__pIIII: ; jsig IIIII>I
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-48]
-    call f_jm_append_1__hS ; jsig II>I
+    call f_PositionStrings__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_DY_LABEL__of_org_dallbinary_dmath_dPositionStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-112]
-    call f_jm_appendshort_1__hI ; jsig II>I
+    push qword [rbp-168]
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-56]
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push rax
+    push qword [rbp-120]
+    call f_jm_appendshort_1__hI__xshort ; jsig II>I
     add rsp, 16
     push rax
     call f_CommonSeps__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EQUALS ; jsig I>I
+    call f_jgetf_EQUALS__of_org_dallbinary_dstring_dCommonSeps ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-128]
+    push qword [rbp-136]
     call f_jm_getValue_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_appendshort_1__hI ; jsig II>I
+    call f_jm_appendshort_1__hI__xshort ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+48]
-    push qword [rbp-40]
+    push qword [rbp-48]
     call f_PreLogUtil__s_put_3__hSOS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    jmp .L17
-.L24:
-    jmp .L18
-.L17:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L25
-    jmp .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L25:
-    jmp .L14
-.L13:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L26
-    mov rax, 0
+    jmp .L18
+.L19:
+    cmp qword [g_jexc], 0
+    je .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L26:
-    push qword [rbp+48]
-    push qword [rbp-96]
+    jmp .L14
+.L15:
+    cmp qword [g_jexc], 0
+    je .L27
+    push qword [rbp-8]
     push 0
-    call f_jr_aget ; jsig II>I
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
+    jmp .ret
+.L27:
+    lea rax, [rbp-120]
     push rax
+    push qword [rbp+48]
     push qword [rbp-104]
     push 0
     call f_jr_aget ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_antiTan_2__hII ; jsig III>I
+    push qword [rbp-112]
+    push 0
+    call f_jr_aget ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jm_antiTan_2__hII__xint_int ; jsig III>I
     add rsp, 24
-    mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jasg ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L27
-    mov rax, 0
+    jz .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L27:
-    mov rax, [rbp-112]
-    jmp .ret
-    mov rax, 0
+.L28:
+    push qword [rbp-8]
+    push qword [rbp-120]
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
-    push rax
-    push qword [rbp-96]
-    call f_jr_freeArray ; jsig I>I
-    add rsp, 8
-    push qword [rbp-104]
-    call f_jr_freeArray ; jsig I>I
-    add rsp, 8
-    pop rax
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_NoDecimalTrigTable__sinit: dq 0
-g_NoDecimalTrigTable__sv_instance: dq 0
-section .text
 

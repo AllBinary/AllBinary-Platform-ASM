@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.communication.smtp
+
 ; jclass EmailData extends Object
+section .data
+g_EmailData__sinit: dq 0
+g_EmailData__sv_SERVER: dq 0
+section .text
 f_EmailData__sget_SERVER: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_SERVER]
+    push qword [g_EmailData__sv_SERVER]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_EmailData__sset_SERVER: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_SERVER], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_SERVER]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_EmailData__sset_SERVER: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_NAME: dq 0
+section .text
 f_EmailData__sget_NAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_NAME]
+    push qword [g_EmailData__sv_NAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_EmailData__sset_NAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_NAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_NAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_EmailData__sset_NAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_FROM: dq 0
+section .text
 f_EmailData__sget_FROM: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_FROM]
+    push qword [g_EmailData__sv_FROM]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_EmailData__sset_FROM: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_FROM], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_FROM]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,11 +120,16 @@ f_EmailData__sset_FROM: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_TO: dq 0
+section .text
 f_EmailData__sget_TO: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_TO]
+    push qword [g_EmailData__sv_TO]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -103,8 +140,14 @@ f_EmailData__sset_TO: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_TO], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_TO]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -112,11 +155,16 @@ f_EmailData__sset_TO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_CC: dq 0
+section .text
 f_EmailData__sget_CC: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_CC]
+    push qword [g_EmailData__sv_CC]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,8 +175,14 @@ f_EmailData__sset_CC: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_CC], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_CC]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -136,11 +190,16 @@ f_EmailData__sset_CC: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_BCC: dq 0
+section .text
 f_EmailData__sget_BCC: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_BCC]
+    push qword [g_EmailData__sv_BCC]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -151,8 +210,14 @@ f_EmailData__sset_BCC: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_BCC], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_BCC]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -160,11 +225,16 @@ f_EmailData__sset_BCC: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_SUBJECT: dq 0
+section .text
 f_EmailData__sget_SUBJECT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_SUBJECT]
+    push qword [g_EmailData__sv_SUBJECT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -175,8 +245,14 @@ f_EmailData__sset_SUBJECT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_SUBJECT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_SUBJECT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -184,11 +260,16 @@ f_EmailData__sset_SUBJECT: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_EmailData__sv_CONTENT: dq 0
+section .text
 f_EmailData__sget_CONTENT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [g_EmailData__sv_CONTENT]
+    push qword [g_EmailData__sv_CONTENT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -199,8 +280,14 @@ f_EmailData__sset_CONTENT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_EmailData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_EmailData__sv_CONTENT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_EmailData__sv_CONTENT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -219,59 +306,183 @@ f_EmailData__sset_CONTENT: ; jsig I>I
 f_EmailData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_EmailData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_EmailData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_EmailData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_db4a813d29d5be33cc14 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_EmailData__sv_SERVER], rax
-    call f_jlit_68e3375c85fc0a1aaba6 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_EmailData__sv_SERVER]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_EmailData__sv_NAME], rax
-    call f_jlit_7348c97bff4fbbcc51c2 ; jsig >I
+    lea rax, [jlso_db4a813d29d5be33cc14]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_EmailData__sv_FROM], rax
-    call f_jlit_9f036a0e6bf9eafc9f57 ; jsig >I
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_EmailData__sv_NAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_EmailData__sv_TO], rax
-    call f_jlit_73b35d224ee6ca0216eb ; jsig >I
+    lea rax, [jlso_68e3375c85fc0a1aaba6]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_EmailData__sv_CC], rax
-    call f_jlit_c152a9121f8cb177f24b ; jsig >I
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_EmailData__sv_FROM]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_EmailData__sv_BCC], rax
-    call f_jlit_2e63c97bf4c90669d8db ; jsig >I
+    lea rax, [jlso_7348c97bff4fbbcc51c2]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_EmailData__sv_SUBJECT], rax
-    call f_jlit_b70338bcfcdbc3845986 ; jsig >I
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
+    lea rax, [g_EmailData__sv_TO]
     push rax
-    call f_jr_str ; jsig I>I
+    lea rax, [jlso_9f036a0e6bf9eafc9f57]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_EmailData__sv_CONTENT], rax
-    mov rax, 0
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    lea rax, [g_EmailData__sv_CC]
+    push rax
+    lea rax, [jlso_73b35d224ee6ca0216eb]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    lea rax, [g_EmailData__sv_BCC]
+    push rax
+    lea rax, [jlso_c152a9121f8cb177f24b]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    lea rax, [g_EmailData__sv_SUBJECT]
+    push rax
+    lea rax, [jlso_2e63c97bf4c90669d8db]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    lea rax, [g_EmailData__sv_CONTENT]
+    push rax
+    lea rax, [jlso_b70338bcfcdbc3845986]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -281,7 +492,18 @@ f_EmailData__clinit: ; jsig >I
 f_EmailData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -291,23 +513,46 @@ f_EmailData__initFields: ; jsig I>I
 f_EmailData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_EmailData__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -317,42 +562,39 @@ f_EmailData__init_0: ; jsig I>I
 f_EmailData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_EmailData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_EmailData
     push jsize_EmailData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_EmailData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_EmailData__sinit: dq 0
-g_EmailData__sv_SERVER: dq 0
-g_EmailData__sv_NAME: dq 0
-g_EmailData__sv_FROM: dq 0
-g_EmailData__sv_TO: dq 0
-g_EmailData__sv_CC: dq 0
-g_EmailData__sv_BCC: dq 0
-g_EmailData__sv_SUBJECT: dq 0
-g_EmailData__sv_CONTENT: dq 0
-section .text
 

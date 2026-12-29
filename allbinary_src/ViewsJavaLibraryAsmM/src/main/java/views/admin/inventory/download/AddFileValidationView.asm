@@ -1,27 +1,32 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage views.admin.inventory.download
+
 ; jclass AddFileValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
 ; jfield AddFileValidationView logUtil basicItemData
+; jfref AddFileValidationView logUtil:LogUtil basicItemData:BasicItemData
+section .data
+g_AddFileValidationView__sinit: dq 0
+g_AddFileValidationView__sv_ADDPRODUCT: dq 0
+section .text
 f_AddFileValidationView__sget_ADDPRODUCT: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AddFileValidationView__clinit ; jsig >I
-    mov rax, [g_AddFileValidationView__sv_ADDPRODUCT]
+    push qword [g_AddFileValidationView__sv_ADDPRODUCT]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -32,8 +37,14 @@ f_AddFileValidationView__sset_ADDPRODUCT: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AddFileValidationView__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AddFileValidationView__sv_ADDPRODUCT], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AddFileValidationView__sv_ADDPRODUCT]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -41,11 +52,16 @@ f_AddFileValidationView__sset_ADDPRODUCT: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE: dq 0
+section .text
 f_AddFileValidationView__sget_ADDANOTHERDOWNLOADABLE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_AddFileValidationView__clinit ; jsig >I
-    mov rax, [g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE]
+    push qword [g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -56,8 +72,14 @@ f_AddFileValidationView__sset_ADDANOTHERDOWNLOADABLE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_AddFileValidationView__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -70,29 +92,75 @@ f_AddFileValidationView__sset_ADDANOTHERDOWNLOADABLE: ; jsig I>I
 f_AddFileValidationView__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_AddFileValidationView__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_AddFileValidationView__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_AddFileValidationView__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_DownloadableInventoryItemView__clinit ; jsig >I
-    call f_jlit_12ccedd7d4d72bfe82e7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AddFileValidationView__sv_ADDPRODUCT], rax
-    call f_jlit_214445fbd4ff2db9c93f ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_AddFileValidationView__sv_ADDPRODUCT]
     push rax
-    call f_jr_str ; jsig I>I
+    lea rax, [jlso_12ccedd7d4d72bfe82e7]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE], rax
-    mov rax, 0
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE]
+    push rax
+    lea rax, [jlso_214445fbd4ff2db9c93f]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -102,37 +170,50 @@ f_AddFileValidationView__clinit: ; jsig >I
 f_AddFileValidationView__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_LogUtil__s_getInstance_0 ; jsig >I
     push rax
     call f_AddFileValidationView__uset_logUtil ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_BasicItemData__s_getInstance_0 ; jsig >I
     push rax
     call f_AddFileValidationView__uset_basicItemData ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L1
-    mov rax, 0
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L1:
-    mov rax, 0
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -142,27 +223,49 @@ f_AddFileValidationView__initFields: ; jsig I>I
 f_AddFileValidationView__init_1: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    push qword [rbp+24]
-    push qword [rbp-8]
-    call f_DownloadableInventoryItemView__init_1 ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp+24]
+    push qword [rbp-16]
+    call f_DownloadableInventoryItemView__init_1 ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
     push qword [rbp+24]
     call f_AddFileValidationView__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -172,28 +275,36 @@ f_AddFileValidationView__init_1: ; jsig II>I
 f_AddFileValidationView__new_1: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_AddFileValidationView__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_AddFileValidationView
     push jsize_AddFileValidationView
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     push qword [rbp+16]
     call f_AddFileValidationView__init_1 ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -210,8 +321,19 @@ f_AddFileValidationView__new_1: ; jsig I>I
 f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 184
+    sub rsp, 128
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
 .L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -220,88 +342,78 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-8]
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    push qword [rbp-32]
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L4
-    push qword [rbp-8]
+    jnz .L7
+    push qword [rbp-32]
     call f_AddFileValidationView__sget_ADDPRODUCT ; jsig >I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L3
-    push qword [rbp-8]
+    je .L5
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_ADDANOTHERDOWNLOADABLE ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L3:
+    je .L5
+.L7:
+    mov eax, 1
+    jmp .L6
+.L5:
+    xor eax, eax
+.L6:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L4:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L5
+    jz .L4
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
+    jz .L8
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_dfc4c4c01324afc89572 ; jsig >I
+    lea rax, [jlso_dfc4c4c01324afc89572]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-8]
+    push qword [rbp-32]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -310,212 +422,243 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-.L6:
-    mov rax, 0
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    jmp .L0
+    jz .L9
+    jmp .L2
+.L9:
+    jmp .L10
 .L8:
-    mov rax, [rbp-16]
-    jmp .ret
-.L5:
+    cmp qword [g_jexc], 0
+    je .L11
+    jmp .L2
+.L11:
 .L10:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-40], rax
+    cmp qword [g_jexc], 0
+    je .L12
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L12:
+    push qword [rbp-8]
+    push qword [rbp-40]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L13
+.L4:
+    cmp qword [g_jexc], 0
+    je .L14
+    jmp .L2
+.L14:
+.L13:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+.L15:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
     call f_InventoryEntityFactory__s_getInstance_0 ; jsig >I
     push rax
     call f_jm_getInventoryEntityInstance_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L11
-    jmp .L9
-.L11:
+    jz .L17
+    jmp .L16
+.L17:
     push qword [rbp+16]
-    push qword [rbp-24]
+    push qword [rbp-56]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_id ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getItem_1__hU ; jsig II>I
+    call f_jm_getItem_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_AddFileValidationView__uset_itemInterface ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    jmp .L9
-.L12:
-    jmp .L9
-    jmp .L10
-.L9:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    push jcid_MoneyException
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L13:
     test rax, rax
-    jz .L14
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
+    jz .L18
+    jmp .L16
+.L18:
+    push qword [rbp-48]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L16
+    jmp .L15
+.L16:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L19
+    push jcid_MoneyException
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    call f_jr_excTake ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
+    jz .L20
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_1cecf3d7c89b5b373172 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1cecf3d7c89b5b373172]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-48]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    jmp .L0
-.L16:
-.L15:
-.L14:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
+    jz .L21
+    jmp .L2
+.L21:
+    jmp .L22
+.L20:
+    cmp qword [g_jexc], 0
+    je .L23
+    jmp .L2
+.L23:
+.L22:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+.L19:
+    cmp qword [g_jexc], 0
+    je .L24
+    jmp .L2
+.L24:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_itemInterface ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
+    jz .L25
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L19
+    jz .L26
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c68e5e30ed4eda90bb21 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c68e5e30ed4eda90bb21]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    jmp .L0
-.L20:
-.L19:
-    mov rax, 0
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L21
-    jmp .L0
-.L21:
-    mov rax, [rbp-40]
+    jz .L27
+    jmp .L2
+.L27:
+    jmp .L28
+.L26:
+    cmp qword [g_jexc], 0
+    je .L29
+    jmp .L2
+.L29:
+.L28:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L30
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L30:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L18:
+    jmp .L31
+.L25:
+    cmp qword [g_jexc], 0
+    je .L32
+    jmp .L2
+.L32:
+.L31:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -525,72 +668,85 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L22
+    jz .L33
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
+    jz .L34
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_c11b3a7c4a75f50da9c1 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_c11b3a7c4a75f50da9c1]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L24
-    jmp .L0
-.L24:
-.L23:
-    mov rax, 0
+    jz .L35
+    jmp .L2
+.L35:
+    jmp .L36
+.L34:
+    cmp qword [g_jexc], 0
+    je .L37
+    jmp .L2
+.L37:
+.L36:
+    call f_Boolean__sget_FALSE ; jsig >I
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L25
-    jmp .L0
-.L25:
-    mov rax, [rbp-48]
+    cmp qword [g_jexc], 0
+    je .L38
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L38:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L22:
+    jmp .L39
+.L33:
+    cmp qword [g_jexc], 0
+    je .L40
+    jmp .L2
+.L40:
+.L39:
     push qword [rbp+16]
     call f_jm_getWeblisketSession_0 ; jsig I>I
     add rsp, 8
@@ -598,30 +754,31 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     call f_jm_getStoreName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_StoreFrontFactory__s_getInstance_1__hS ; jsig I>I
+    call f_StoreFrontFactory__s_getInstance_1__hS__xString ; jsig I>I
     add rsp, 8
-    mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L26
-    jmp .L0
-.L26:
+    jz .L41
+    jmp .L2
+.L41:
     call f_StringMaker__new_0 ; jsig >I
     push rax
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
-    push qword [rbp-56]
+    push qword [rbp-48]
     call f_jm_getCurrentHostNamePath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -631,69 +788,71 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     call f_jm_getCategory_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    jmp .L0
-.L27:
-    push qword [rbp-64]
-    call f_AbFile__s_createAbFile_1__hS ; jsig I>I
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    jmp .L0
-.L28:
-    push qword [rbp-72]
+    jz .L42
+    jmp .L2
+.L42:
+    push qword [rbp-56]
+    call f_AbFile__s_createAbFile_1__hS__xString ; jsig I>I
+    add rsp, 8
+    mov [rbp-64], rax
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L43
+    jmp .L2
+.L43:
+    push qword [rbp-8]
+    push qword [rbp-64]
     call f_jm_isDirectory_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L29
+    jz .L44
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
+    jz .L45
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_def6d637392eba7b6db3 ; jsig >I
+    lea rax, [jlso_def6d637392eba7b6db3]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-64]
+    push qword [rbp-56]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
@@ -702,187 +861,225 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L31
-    jmp .L0
-.L31:
-.L30:
-    mov rax, 0
-    mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L32
-    jmp .L0
-.L32:
-    mov rax, [rbp-80]
+    jz .L46
+    jmp .L2
+.L46:
+    jmp .L47
+.L45:
+    cmp qword [g_jexc], 0
+    je .L48
+    jmp .L2
+.L48:
+.L47:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-72], rax
+    cmp qword [g_jexc], 0
+    je .L49
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L49:
+    push qword [rbp-8]
+    push qword [rbp-72]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L29:
+    jmp .L50
+.L44:
+    cmp qword [g_jexc], 0
+    je .L51
+    jmp .L2
+.L51:
+.L50:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_DownloadItemData__sget_FILE ; jsig >I
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-88], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-72], rax
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L33
-    jmp .L0
-.L33:
+    jz .L52
+    jmp .L2
+.L52:
+    push qword [rbp-8]
     call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-88]
+    push qword [rbp-72]
     call f_jm_isValid_1__hO__xAny ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L53
+    call f_jr_lmark ; jsig >I
+    mov [rbp-80], rax
+    push qword [rbp-72]
+    call f_jcast_FileItem ; jsig I>I
+    add rsp, 8
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L34
-    mov rax, [rbp-88]
-    mov [rbp-96], rax
-    push qword [rbp-96]
+    jz .L54
+    jmp .L2
+.L54:
+    push qword [rbp-88]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L35
-    jmp .L0
-.L35:
+    mov [rbp-96], rax
     push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L55
+    jmp .L2
+.L55:
+    push qword [rbp-88]
     call f_jm_getSize_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-104], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    jmp .L0
-.L36:
-    push qword [rbp-96]
+    jz .L56
+    jmp .L2
+.L56:
+    push qword [rbp-88]
     call f_HttpFileUploadUtil__s_log_1__hO__xFileItem ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L37
-    jmp .L0
-.L37:
+    jz .L57
+    jmp .L2
+.L57:
+    push qword [rbp-8]
     push qword [rbp+16]
+    push qword [rbp-96]
     push qword [rbp-104]
-    push qword [rbp-112]
-    call f_jm_isValid_2__hSL ; jsig III>I
+    call f_jm_isValid_2__hSL__xString_long__of_views_dadmin_dinventory_ddownload_dAddFileValidationView ; jsig III>I
     add rsp, 24
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L38
-    mov rax, 0
-    mov [rbp-120], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L39
-    jmp .L0
-.L39:
-    mov rax, [rbp-120]
+    jz .L58
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-112], rax
+    cmp qword [g_jexc], 0
+    je .L59
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L59:
+    push qword [rbp-8]
+    push qword [rbp-112]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-    jmp .L40
-.L38:
+    jmp .L60
+.L58:
+    cmp qword [g_jexc], 0
+    je .L61
+    jmp .L2
+    jmp .L62
+.L61:
     push qword [rbp+16]
-    push qword [rbp-96]
+    push qword [rbp-88]
     call f_jm_processFile_1__hO__xFileItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    jmp .L0
-.L41:
+    jz .L63
+    jmp .L2
+.L63:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_DownloadItemData__sget_SIZE ; jsig >I
     push rax
-    push qword [rbp-112]
+    push qword [rbp-104]
     call f_jr_strOfLong ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    jmp .L0
-.L42:
-.L40:
-    jmp .L43
-.L34:
+    jz .L64
+    jmp .L2
+.L64:
+.L62:
+.L60:
+    push qword [rbp-80]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L65
+.L53:
+    cmp qword [g_jexc], 0
+    je .L66
+    jmp .L2
+    jmp .L67
+.L66:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_DownloadItemData__sget_FILE ; jsig >I
     push rax
-    call f_jm_remove_1__hU ; jsig II>I
+    call f_jm_remove_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L44
-    jmp .L0
-.L44:
-.L43:
+    jz .L68
+    jmp .L2
+.L68:
+.L67:
+.L65:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -891,98 +1088,127 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-128], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-80], rax
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L45
-    jmp .L0
-.L45:
+    jz .L69
+    jmp .L2
+.L69:
+    push qword [rbp-8]
     call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-128]
+    push qword [rbp-80]
     call f_jm_isValid_1__hO__xAny ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L46
-    mov rax, [rbp-128]
+    jz .L70
+    call f_jr_lmark ; jsig >I
+    mov [rbp-88], rax
+    push qword [rbp-80]
+    call f_jcast_FileItem ; jsig I>I
+    add rsp, 8
     mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L71
+    jmp .L2
+.L71:
     push qword [rbp-96]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L47
-    jmp .L0
-.L47:
+    jz .L72
+    jmp .L2
+.L72:
     push qword [rbp-96]
     call f_jm_getSize_0 ; jsig I>I
     add rsp, 8
     mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L48
-    jmp .L0
-.L48:
+    jz .L73
+    jmp .L2
+.L73:
     push qword [rbp-96]
     call f_HttpFileUploadUtil__s_log_1__hO__xFileItem ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L49
-    jmp .L0
-.L49:
+    jz .L74
+    jmp .L2
+.L74:
+    push qword [rbp-8]
     push qword [rbp+16]
     push qword [rbp-104]
     push qword [rbp-112]
-    call f_jm_isValid_2__hSL ; jsig III>I
+    call f_jm_isValid_2__hSL__xString_long__of_views_dadmin_dinventory_ddownload_dAddFileValidationView ; jsig III>I
     add rsp, 24
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L50
-    jmp .L51
-.L50:
+    jz .L75
+    jmp .L76
+.L75:
+    cmp qword [g_jexc], 0
+    je .L77
+    jmp .L2
+    jmp .L78
+.L77:
     push qword [rbp+16]
     push qword [rbp-96]
     call f_jm_processFile_1__hO__xFileItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L52
-    jmp .L0
-.L52:
-.L51:
-    jmp .L53
-.L46:
+    jz .L79
+    jmp .L2
+.L79:
+.L78:
+.L76:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L80
+.L70:
+    cmp qword [g_jexc], 0
+    je .L81
+    jmp .L2
+    jmp .L82
+.L81:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -991,16 +1217,15 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_remove_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L54
-    jmp .L0
-.L54:
-.L53:
+    jz .L83
+    jmp .L2
+.L83:
+.L82:
+.L80:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -1009,111 +1234,138 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-136], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-88], rax
+    push qword [rbp-88]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L55
-    jmp .L0
-.L55:
+    jz .L84
+    jmp .L2
+.L84:
+    push qword [rbp-8]
     call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-136]
+    push qword [rbp-88]
     call f_jm_isValid_1__hO__xAny ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L56
-    mov rax, [rbp-136]
+    jz .L85
+    call f_jr_lmark ; jsig >I
     mov [rbp-96], rax
-    push qword [rbp-96]
-    call f_jm_getName_0 ; jsig I>I
+    push qword [rbp-88]
+    call f_jcast_FileItem ; jsig I>I
     add rsp, 8
     mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L57
-    jmp .L0
-.L57:
-    push qword [rbp-96]
-    call f_jm_getSize_0 ; jsig I>I
+    jz .L86
+    jmp .L2
+.L86:
+    push qword [rbp-104]
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L58
-    jmp .L0
-.L58:
-    push qword [rbp-96]
+    jz .L87
+    jmp .L2
+.L87:
+    push qword [rbp-104]
+    call f_jm_getSize_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-120], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L88
+    jmp .L2
+.L88:
+    push qword [rbp-104]
     call f_HttpFileUploadUtil__s_log_1__hO__xFileItem ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L59
-    jmp .L0
-.L59:
+    jz .L89
+    jmp .L2
+.L89:
+    push qword [rbp-8]
     push qword [rbp+16]
-    push qword [rbp-104]
     push qword [rbp-112]
-    call f_jm_isValid_2__hSL ; jsig III>I
+    push qword [rbp-120]
+    call f_jm_isValid_2__hSL__xString_long__of_views_dadmin_dinventory_ddownload_dAddFileValidationView ; jsig III>I
     add rsp, 24
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L60
-    jmp .L61
-.L60:
+    jz .L90
+    jmp .L91
+.L90:
+    cmp qword [g_jexc], 0
+    je .L92
+    jmp .L2
+    jmp .L93
+.L92:
     push qword [rbp+16]
-    push qword [rbp-96]
+    push qword [rbp-104]
     call f_jm_processFile_1__hO__xFileItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L62
-    jmp .L0
-.L62:
+    jz .L94
+    jmp .L2
+.L94:
     push qword [rbp+16]
-    push qword [rbp-96]
+    push qword [rbp-104]
     call f_jm_unzip_1__hO__xFileItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L63
-    jmp .L0
-.L63:
-.L61:
-    jmp .L64
-.L56:
+    jz .L95
+    jmp .L2
+.L95:
+.L93:
+.L91:
+    push qword [rbp-96]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L96
+.L85:
+    cmp qword [g_jexc], 0
+    je .L97
+    jmp .L2
+    jmp .L98
+.L97:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -1122,35 +1374,35 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_remove_1__hS ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L65
-    jmp .L0
-.L65:
-.L64:
+    jz .L99
+    jmp .L2
+.L99:
+.L98:
+.L96:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-144], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L66
-    jmp .L0
-.L66:
-    push qword [rbp-144]
+    jz .L100
+    jmp .L2
+.L100:
+    push qword [rbp-96]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_basicItemData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_ID ; jsig I>I
+    call f_jgetf_ID__of_org_dallbinary_dbusiness_duser_dcommerce_dinventory_ditem_dBasicItemData ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp+16]
@@ -1162,337 +1414,362 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
     push rax
     call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L67
-    jmp .L0
-.L67:
-    push qword [rbp-144]
+    jz .L101
+    jmp .L2
+.L101:
+    push qword [rbp-96]
     call f_DownloadItemData__sget_LICENSE_FILE ; jsig >I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-152], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-104], rax
+    push qword [rbp-104]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L68
-    jmp .L0
-.L68:
-    mov rax, [rbp-152]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L69
-    push qword [rbp-144]
+    jz .L102
+    jmp .L2
+.L102:
+    cmp qword [rbp-104], 0
+    je .L103
+    push qword [rbp-96]
     call f_DownloadItemData__sget_LICENSE_FILE ; jsig >I
     push rax
-    push qword [rbp-152]
+    push qword [rbp-104]
+    call f_jcast_FileItem ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L70
-    jmp .L0
-.L70:
-    jmp .L71
-.L69:
-    push qword [rbp-144]
+    jz .L104
+    jmp .L2
+.L104:
+    jmp .L105
+.L103:
+    push qword [rbp-96]
     call f_DownloadItemData__sget_LICENSE_FILE ; jsig >I
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L72
-    jmp .L0
-.L72:
-.L71:
-    push qword [rbp-144]
+    jz .L106
+    jmp .L2
+.L106:
+.L105:
+    push qword [rbp-96]
     call f_DownloadItemData__sget_FILE ; jsig >I
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-160], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L73
-    jmp .L0
-.L73:
-    mov rax, [rbp-160]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L74
-    push qword [rbp-144]
+    jz .L107
+    jmp .L2
+.L107:
+    cmp qword [rbp-112], 0
+    je .L108
+    push qword [rbp-96]
     call f_DownloadItemData__sget_FILE ; jsig >I
     push rax
-    push qword [rbp-160]
+    push qword [rbp-112]
+    call f_jcast_FileItem ; jsig I>I
+    add rsp, 8
+    push rax
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hUS ; jsig III>I
+    call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L75
-    jmp .L0
-.L75:
-    jmp .L76
-.L74:
-    push qword [rbp-144]
+    jz .L109
+    jmp .L2
+.L109:
+    jmp .L110
+.L108:
+    push qword [rbp-96]
     call f_DownloadItemData__sget_FILE ; jsig >I
     push rax
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_put_2__hUS ; jsig III>I
+    call f_jm_put_2__hSS ; jsig III>I
     add rsp, 24
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L77
-    jmp .L0
-.L77:
-.L76:
+    jz .L111
+    jmp .L2
+.L111:
+.L110:
     push qword [rbp+16]
-    push qword [rbp-144]
+    push qword [rbp-96]
     call f_DownloadableItem__new_b_1 ; jsig I>I
     add rsp, 8
     push rax
     call f_AddFileValidationView__uset_downloadableItem ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L78
-    jmp .L0
-.L78:
+    jz .L112
+    jmp .L2
+.L112:
     push qword [rbp+16]
     call f_AddFileValidationView__uget_downloadableItem ; jsig I>I
     add rsp, 8
     push rax
     call f_DownloadableItemValidation__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-168], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-120], rax
+    push qword [rbp-120]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L79
-    jmp .L0
-.L79:
-    push qword [rbp-168]
+    jz .L113
+    jmp .L2
+.L113:
+    push qword [rbp-8]
+    push qword [rbp-120]
     call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L80
+    jz .L114
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L81
+    jz .L115
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_6153dbc20e5b338486ad ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_6153dbc20e5b338486ad]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L82
-    jmp .L0
-.L82:
-.L81:
-    mov rax, 0
-    mov [rbp-176], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L83
-    jmp .L0
-.L83:
-    mov rax, [rbp-176]
-    jmp .ret
-.L80:
-    mov rax, 1
-    mov [rbp-184], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L84
-    jmp .L0
-.L84:
-    mov rax, [rbp-184]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L85
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-.L85:
     test rax, rax
-    jz .L86
-    mov rax, [g_jexc]
-    mov [rbp-32], rax
-    mov qword [g_jexc], 0
+    jz .L116
+    jmp .L2
+.L116:
+    jmp .L117
+.L115:
+    cmp qword [g_jexc], 0
+    je .L118
+    jmp .L2
+.L118:
+.L117:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-128], rax
+    cmp qword [g_jexc], 0
+    je .L119
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L119:
+    push qword [rbp-8]
+    push qword [rbp-128]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L120
+.L114:
+    cmp qword [g_jexc], 0
+    je .L121
+    jmp .L2
+.L121:
+.L120:
+    call f_Boolean__sget_TRUE ; jsig >I
+    mov [rbp-128], rax
+    cmp qword [g_jexc], 0
+    je .L122
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L122:
+    push qword [rbp-8]
+    push qword [rbp-128]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L123
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L123
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L87
+    jz .L124
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_ba9b3206e42a927e8c28 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_ba9b3206e42a927e8c28]
+    shr rax, 3
     push rax
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L88
-    mov rax, 0
+    jz .L125
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L88:
-.L87:
-    mov rax, 0
+.L125:
+    jmp .L126
+.L124:
+    cmp qword [g_jexc], 0
+    je .L127
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L86:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L89
-    mov rax, 0
+.L127:
+.L126:
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L128
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L89:
-    mov rax, 0
+.L128:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L123:
+    cmp qword [g_jexc], 0
+    je .L129
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L129:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1502,9 +1779,18 @@ f_AddFileValidationView__m_isValid_0: ; jsig I>I
 f_AddFileValidationView__m_toValidationInfoDoc_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1514,12 +1800,20 @@ f_AddFileValidationView__m_toValidationInfoDoc_0: ; jsig I>I
 f_AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
-    mov rax, [rbp+16]
-    mov [rbp-8], rax
-    mov rax, 0
+    sub rsp, 16
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
-    mov rax, 0
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+16]
+    mov [rbp-16], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -1530,32 +1824,40 @@ f_AddFileValidationView__m_toValidationInfoNode_1__pO__xDocument: ; jsig II>I
 ; jstr 1b8ca7cb41b8f2233fbb 16 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
 ; jstr 34f63e976147f4ae763f 5 60 98 114 47 62
 ; jstr a987c58cffda1a8483d3 10 67 97 116 101 103 111 114 121 58 32
-; jstr 1b8ca7cb41b8f2233fbb 16 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
 ; jstr 547a732f969709d85c14 9 67 97 116 101 103 111 114 121 32
 ; jstr c0d078ae6fd8f5b81140 16 32 100 111 101 115 32 110 111 116 32 101 120 105 115 116 46
 ; jstr 2fba14d112dde5deffe3 6 60 98 114 32 47 62
 ; jstr a7ac9c5b1efc702a51e7 21 68 111 119 110 108 111 97 100 32 70 105 108 101 32 77 105 115 115 105 110 103
-; jstr 34f63e976147f4ae763f 5 60 98 114 47 62
-; jstr 34f63e976147f4ae763f 5 60 98 114 47 62
 ; jstr 58b2ebb80fbccc5aa005 40 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
-; jstr 1b8ca7cb41b8f2233fbb 16 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
 ; jstr cecfced3ac391c3b7e45 29 69 114 114 111 114 32 71 101 116 116 105 110 103 32 86 97 108 105 100 97 116 105 111 110 32 73 110 102 111
 f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     push rbp
     mov rbp, rsp
-    sub rsp, 152
-.L1:
-    call f_StringMaker__new_0 ; jsig >I
+    sub rsp, 128
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lmark ; jsig >I
+    mov [rbp-16], rax
+.L1:
+    call f_jr_lmark ; jsig >I
+    mov [rbp-24], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L2
-    jmp .L0
-.L2:
+    jz .L3
+    jmp .L2
+.L3:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -1564,149 +1866,160 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-16], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push rax
+    call f_jcast_String ; jsig I>I
+    add rsp, 8
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L3
-    jmp .L0
-.L3:
+    jz .L4
+    jmp .L2
+.L4:
+    push qword [rbp-8]
     call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-16]
-    call f_jm_isEmpty_1__hS ; jsig II>I
+    push qword [rbp-40]
+    call f_jm_isEmpty_1__hS__xString ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jnz .L5
-    push qword [rbp-16]
+    jnz .L8
+    push qword [rbp-40]
     call f_AddFileValidationView__sget_ADDPRODUCT ; jsig >I
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L4
-    push qword [rbp-16]
+    je .L6
+    push qword [rbp-40]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_ADDANOTHERDOWNLOADABLE ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_compareTo_1__hS ; jsig II>I
     add rsp, 16
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    setne al
-    movzx eax, al
-.L4:
+    je .L6
+.L8:
+    mov eax, 1
+    jmp .L7
+.L6:
+    xor eax, eax
+.L7:
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-.L5:
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L6
+    jz .L5
     call f_StringUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_EMPTY_STRING ; jsig I>I
+    call f_jgetf_EMPTY_STRING__of_org_dallbinary_dlogic_dstring_dStringUtil ; jsig I>I
     add rsp, 8
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L7
-    jmp .L0
-.L7:
-    mov rax, [rbp-24]
+    mov [rbp-48], rax
+    cmp qword [g_jexc], 0
+    je .L9
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L9:
+    push qword [rbp-8]
+    push qword [rbp-48]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L6:
+    jmp .L10
+.L5:
+    cmp qword [g_jexc], 0
+    je .L11
+    jmp .L2
+.L11:
+.L10:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_itemInterface ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
+    test rax, rax
     sete al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L8
-    call f_jlit_c68e5e30ed4eda90bb21 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L12
+    call f_jr_lmark ; jsig >I
+    mov [rbp-48], rax
+    lea rax, [jlso_c68e5e30ed4eda90bb21]
+    shr rax, 3
+    mov [rbp-56], rax
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-32], rax
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L9
+    jz .L13
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-56]
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L10
-    jmp .L0
-.L10:
-.L9:
-    mov rax, [rbp-32]
-    mov [rbp-40], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    jmp .L0
-.L11:
-    mov rax, [rbp-40]
+    jz .L14
+    jmp .L2
+.L14:
+    jmp .L15
+.L13:
+    cmp qword [g_jexc], 0
+    je .L16
+    jmp .L2
+.L16:
+.L15:
+    mov rax, [rbp-56]
+    mov [rbp-64], rax
+    cmp qword [g_jexc], 0
+    je .L17
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    jmp .L2
+.L17:
+    push qword [rbp-8]
+    push qword [rbp-64]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L8:
+    jmp .L18
+.L12:
+    cmp qword [g_jexc], 0
+    je .L19
+    jmp .L2
+.L19:
+.L18:
     push qword [rbp+16]
     call f_AddFileValidationView__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -1714,61 +2027,66 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     call f_BasicItemValidation__new_1 ; jsig I>I
     add rsp, 8
     mov [rbp-48], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L12
-    jmp .L0
-.L12:
+    jz .L20
+    jmp .L2
+.L20:
+    push qword [rbp-8]
     push qword [rbp-48]
     call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    push qword [rbp-8]
+    jz .L21
+    push qword [rbp-32]
     push qword [rbp-48]
     call f_jm_validationInfo_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hU__xString ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    jmp .L0
-.L14:
     push qword [rbp-8]
-    call f_jlit_34f63e976147f4ae763f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L15
-    jmp .L0
-.L15:
-.L13:
+    jz .L22
+    jmp .L2
+.L22:
+    push qword [rbp-32]
+    lea rax, [jlso_34f63e976147f4ae763f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L23
+    jmp .L2
+.L23:
+    jmp .L24
+.L21:
+    cmp qword [g_jexc], 0
+    je .L25
+    jmp .L2
+.L25:
+.L24:
     push qword [rbp+16]
     call f_jm_getWeblisketSession_0 ; jsig I>I
     add rsp, 8
@@ -1776,30 +2094,31 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     call f_jm_getStoreName_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_StoreFrontFactory__s_getInstance_1__hS ; jsig I>I
+    call f_StoreFrontFactory__s_getInstance_1__hS__xString ; jsig I>I
     add rsp, 8
     mov [rbp-56], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-56]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L16
-    jmp .L0
-.L16:
+    jz .L26
+    jmp .L2
+.L26:
     call f_StringMaker__new_0 ; jsig >I
     push rax
     call f_URLGLOBALS__s_getWebappPath_0 ; jsig >I
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp-56]
     call f_jm_getCurrentHostNamePath_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
@@ -1809,108 +2128,108 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     call f_jm_getCategory_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
     push rax
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     mov [rbp-64], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-64]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    jmp .L0
-.L17:
+    jz .L27
+    jmp .L2
+.L27:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L18
+    jz .L28
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_a987c58cffda1a8483d3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_a987c58cffda1a8483d3]
+    shr rax, 3
     push rax
     push qword [rbp-64]
     call f_jr_concat ; jsig II>I
     add rsp, 16
     push rax
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L19
-    jmp .L0
-.L19:
-.L18:
+    jz .L29
+    jmp .L2
+.L29:
+    jmp .L30
+.L28:
+    cmp qword [g_jexc], 0
+    je .L31
+    jmp .L2
+.L31:
+.L30:
     push qword [rbp-64]
-    call f_AbFile__s_createAbFile_1__hS ; jsig I>I
+    call f_AbFile__s_createAbFile_1__hS__xString ; jsig I>I
     add rsp, 8
     mov [rbp-72], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-72]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L20
-    jmp .L0
-.L20:
+    jz .L32
+    jmp .L2
+.L32:
+    push qword [rbp-8]
     push qword [rbp-72]
     call f_jm_isDirectory_0 ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
-    test rax, rax
-    jz .L21
-    push qword [rbp-8]
-    call f_jlit_547a732f969709d85c14 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jr_cond ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L22
-    jmp .L0
-.L22:
+    jz .L33
+    push qword [rbp-32]
+    lea rax, [jlso_547a732f969709d85c14]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L34
+    jmp .L2
+.L34:
+    push qword [rbp-32]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_itemInterface ; jsig I>I
     add rsp, 8
@@ -1918,160 +2237,170 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     call f_jm_getCategory_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L23
-    jmp .L0
-.L23:
     push qword [rbp-8]
-    call f_jlit_c0d078ae6fd8f5b81140 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L24
-    jmp .L0
-.L24:
+    jz .L35
+    jmp .L2
+.L35:
+    push qword [rbp-32]
+    lea rax, [jlso_c0d078ae6fd8f5b81140]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
-    call f_jlit_2fba14d112dde5deffe3 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L25
-    jmp .L0
-.L25:
-.L21:
+    jz .L36
+    jmp .L2
+.L36:
+    push qword [rbp-32]
+    lea rax, [jlso_2fba14d112dde5deffe3]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L37
+    jmp .L2
+.L37:
+    jmp .L38
+.L33:
+    cmp qword [g_jexc], 0
+    je .L39
+    jmp .L2
+.L39:
+.L38:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
     push rax
     call f_DownloadItemData__sget_FILE ; jsig >I
     push rax
-    call f_jm_get_1__hU ; jsig II>I
+    call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
     mov [rbp-80], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-80]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L26
-    jmp .L0
-.L26:
+    jz .L40
+    jmp .L2
+.L40:
+    push qword [rbp-8]
     call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
     push rax
     push qword [rbp-80]
     call f_jm_isValid_1__hO__xAny ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L27
-    mov rax, [rbp-80]
+    jz .L41
+    call f_jr_lmark ; jsig >I
     mov [rbp-88], rax
-    push qword [rbp-88]
-    call f_jm_getName_0 ; jsig I>I
+    push qword [rbp-80]
+    call f_jcast_FileItem ; jsig I>I
     add rsp, 8
     mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L28
-    jmp .L0
-.L28:
-    push qword [rbp-88]
-    call f_jm_getSize_0 ; jsig I>I
+    jz .L42
+    jmp .L2
+.L42:
+    push qword [rbp-96]
+    call f_jm_getName_0 ; jsig I>I
     add rsp, 8
     mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L29
-    jmp .L0
-.L29:
-    push qword [rbp+16]
-    push qword [rbp-8]
-    push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_validationInfo_3__hOSL__xStringMaker_String_long ; jsig IIII>I
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L43
+    jmp .L2
+.L43:
+    push qword [rbp-96]
+    call f_jm_getSize_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L44
+    jmp .L2
+.L44:
+    push qword [rbp+16]
+    push qword [rbp-32]
+    push qword [rbp-104]
+    push qword [rbp-112]
+    call f_jm_validationInfo_3__hOSL__xStringMaker_String_long__of_views_dadmin_dinventory_ddownload_dAddFileValidationView ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L30
-    jmp .L0
-.L30:
-    jmp .L31
-.L27:
     push qword [rbp-8]
-    call f_jlit_a7ac9c5b1efc702a51e7 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L32
-    jmp .L0
-.L32:
+    jz .L45
+    jmp .L2
+.L45:
+    push qword [rbp-88]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L46
+.L41:
+    cmp qword [g_jexc], 0
+    je .L47
+    jmp .L2
+    jmp .L48
+.L47:
+    push qword [rbp-32]
+    lea rax, [jlso_a7ac9c5b1efc702a51e7]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
-    call f_jlit_34f63e976147f4ae763f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L33
-    jmp .L0
-.L33:
-.L31:
+    jz .L49
+    jmp .L2
+.L49:
+    push qword [rbp-32]
+    lea rax, [jlso_34f63e976147f4ae763f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L50
+    jmp .L2
+.L50:
+.L48:
+.L46:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -2080,72 +2409,94 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-112], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L34
-    jmp .L0
-.L34:
-    call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
-    push rax
-    push qword [rbp-112]
-    call f_jm_isValid_1__hO__xAny ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L35
-    mov rax, [rbp-112]
     mov [rbp-88], rax
     push qword [rbp-88]
-    call f_jm_getName_0 ; jsig I>I
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L36
-    jmp .L0
-.L36:
+    jz .L51
+    jmp .L2
+.L51:
+    push qword [rbp-8]
+    call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
+    push rax
     push qword [rbp-88]
-    call f_jm_getSize_0 ; jsig I>I
+    call f_jm_isValid_1__hO__xAny ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L52
+    call f_jr_lmark ; jsig >I
+    mov [rbp-96], rax
+    push qword [rbp-88]
+    call f_jcast_FileItem ; jsig I>I
     add rsp, 8
     mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L37
-    jmp .L0
-.L37:
-    push qword [rbp+16]
-    push qword [rbp-8]
-    push qword [rbp-96]
     push qword [rbp-104]
-    call f_jm_validationInfo_3__hOSL__xStringMaker_String_long ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L38
-    jmp .L0
-.L38:
-    jmp .L39
-.L35:
-.L39:
+    jz .L53
+    jmp .L2
+.L53:
+    push qword [rbp-104]
+    call f_jm_getName_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L54
+    jmp .L2
+.L54:
+    push qword [rbp-104]
+    call f_jm_getSize_0 ; jsig I>I
+    add rsp, 8
+    mov [rbp-120], rax
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L55
+    jmp .L2
+.L55:
+    push qword [rbp+16]
+    push qword [rbp-32]
+    push qword [rbp-112]
+    push qword [rbp-120]
+    call f_jm_validationInfo_3__hOSL__xStringMaker_String_long__of_views_dadmin_dinventory_ddownload_dAddFileValidationView ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L56
+    jmp .L2
+.L56:
+    push qword [rbp-96]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L57
+.L52:
+    cmp qword [g_jexc], 0
+    je .L58
+    jmp .L2
+    jmp .L59
+.L58:
+.L59:
+.L57:
     push qword [rbp+16]
     call f_jm_getRequestHashMap_0 ; jsig I>I
     add rsp, 8
@@ -2154,290 +2505,365 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
     push rax
     call f_jm_get_1__hS ; jsig II>I
     add rsp, 16
-    mov [rbp-120], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-96], rax
+    push qword [rbp-96]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L40
-    jmp .L0
-.L40:
+    jz .L60
+    jmp .L2
+.L60:
+    push qword [rbp-8]
     call f_HttpFileUploadUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-120]
+    push qword [rbp-96]
     call f_jm_isValid_1__hO__xAny ; jsig II>I
     add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L61
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
+    push qword [rbp-96]
+    call f_jcast_FileItem ; jsig I>I
+    add rsp, 8
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L41
-    mov rax, [rbp-120]
-    mov [rbp-88], rax
-    push qword [rbp-88]
+    jz .L62
+    jmp .L2
+.L62:
+    push qword [rbp-112]
     call f_jm_getName_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-96], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-120], rax
+    push qword [rbp-120]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L42
-    jmp .L0
-.L42:
-    push qword [rbp-88]
+    jz .L63
+    jmp .L2
+.L63:
+    push qword [rbp-112]
     call f_jm_getSize_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-104], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L43
-    jmp .L0
-.L43:
-    push qword [rbp+16]
+    mov [rbp-128], rax
     push qword [rbp-8]
-    push qword [rbp-96]
-    push qword [rbp-104]
-    call f_jm_validationInfo_3__hOSL__xStringMaker_String_long ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L44
-    jmp .L0
-.L44:
-    jmp .L45
-.L41:
-.L45:
+    jz .L64
+    jmp .L2
+.L64:
+    push qword [rbp+16]
+    push qword [rbp-32]
+    push qword [rbp-120]
+    push qword [rbp-128]
+    call f_jm_validationInfo_3__hOSL__xStringMaker_String_long__of_views_dadmin_dinventory_ddownload_dAddFileValidationView ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L65
+    jmp .L2
+.L65:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L66
+.L61:
+    cmp qword [g_jexc], 0
+    je .L67
+    jmp .L2
+    jmp .L68
+.L67:
+.L68:
+.L66:
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_downloadableItem ; jsig I>I
     add rsp, 8
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     setne al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    jz .L46
+    jz .L69
+    call f_jr_lmark ; jsig >I
+    mov [rbp-104], rax
     push qword [rbp+16]
     call f_AddFileValidationView__uget_downloadableItem ; jsig I>I
     add rsp, 8
     push rax
     call f_DownloadableItemValidation__new_1 ; jsig I>I
     add rsp, 8
-    mov [rbp-128], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-112], rax
+    push qword [rbp-112]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L47
-    jmp .L0
-.L47:
-    push qword [rbp-128]
+    jz .L70
+    jmp .L2
+.L70:
+    push qword [rbp-8]
+    push qword [rbp-112]
     call f_jm_isValid_0 ; jsig I>I
     add rsp, 8
-    mov rcx, 0
+    push rax
+    call f_Boolean__sget_FALSE ; jsig >I
+    mov rcx, rax
+    pop rax
     cmp rax, rcx
     sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L48
-    push qword [rbp-128]
+    jz .L71
+    call f_jr_lmark ; jsig >I
+    mov [rbp-120], rax
+    push qword [rbp-112]
     call f_jm_validationInfo_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-136], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    mov [rbp-128], rax
+    push qword [rbp-128]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L49
-    jmp .L0
-.L49:
+    jz .L72
+    jmp .L2
+.L72:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L50
+    jz .L73
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-136]
+    push qword [rbp-128]
     push qword [rbp+16]
     push qword [rbp+16]
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L51
-    jmp .L0
-.L51:
-.L50:
     push qword [rbp-8]
-    push qword [rbp-136]
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L52
-    jmp .L0
-.L52:
-    push qword [rbp-8]
-    call f_jlit_34f63e976147f4ae763f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L53
-    jmp .L0
-.L53:
-.L48:
-.L46:
+    jz .L74
+    jmp .L2
+.L74:
+    jmp .L75
+.L73:
+    cmp qword [g_jexc], 0
+    je .L76
+    jmp .L2
+.L76:
+.L75:
+    push qword [rbp-32]
+    push qword [rbp-128]
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
     push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L77
+    jmp .L2
+.L77:
+    push qword [rbp-32]
+    lea rax, [jlso_34f63e976147f4ae763f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L78
+    jmp .L2
+.L78:
+    push qword [rbp-120]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L79
+.L71:
+    cmp qword [g_jexc], 0
+    je .L80
+    jmp .L2
+.L80:
+.L79:
+    push qword [rbp-104]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L81
+.L69:
+    cmp qword [g_jexc], 0
+    je .L82
+    jmp .L2
+.L82:
+.L81:
+    push qword [rbp-32]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
-    mov [rbp-144], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L54
-    jmp .L0
-.L54:
-    mov rax, [rbp-144]
-    jmp .ret
-    jmp .L0
-    jmp .L1
-.L0:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L55
-    push jcid_Exception
-    call f_jr_catch ; jsig I>B
+    mov [rbp-104], rax
+    cmp qword [g_jexc], 0
+    je .L83
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
     add rsp, 8
-.L55:
+    jmp .L2
+.L83:
+    push qword [rbp-8]
+    push qword [rbp-104]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L2
+    jmp .L1
+.L2:
+    push qword [rbp-16]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    cmp qword [g_jexc], 0
+    je .L84
+    push jcid_Exception
+    call f_jr_catch ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L56
-    mov rax, [g_jexc]
-    mov [rbp-152], rax
-    mov qword [g_jexc], 0
+    jz .L84
+    call f_jr_excTake ; jsig >I
+    mov [rbp-24], rax
+    push qword [rbp-24]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEWERROR ; jsig I>I
+    call f_jgetf_VIEWERROR__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L57
+    jz .L85
     push qword [rbp+16]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jlit_58b2ebb80fbccc5aa005 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
+    lea rax, [jlso_58b2ebb80fbccc5aa005]
+    shr rax, 3
     push rax
     push qword [rbp+16]
-    call f_jlit_1b8ca7cb41b8f2233fbb ; jsig >I
+    lea rax, [jlso_1b8ca7cb41b8f2233fbb]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-152]
-    call f_jm_put_4__hSOSU ; jsig IIIII>I
+    push qword [rbp-24]
+    call f_jm_put_4__hSOSO ; jsig IIIII>I
     add rsp, 40
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L58
-    mov rax, 0
-    jmp .ret
-.L58:
-.L57:
-    call f_jlit_cecfced3ac391c3b7e45 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    jmp .ret
-.L56:
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
-    jz .L59
-    mov rax, 0
+    jz .L86
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L59:
-    mov rax, 0
+.L86:
+    jmp .L87
+.L85:
+    cmp qword [g_jexc], 0
+    je .L88
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L88:
+.L87:
+    lea rax, [jlso_cecfced3ac391c3b7e45]
+    shr rax, 3
+    mov [rbp-32], rax
+    cmp qword [g_jexc], 0
+    je .L89
+    push qword [rbp-8]
+    call f_jr_tp ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L89:
+    push qword [rbp-8]
+    push qword [rbp-32]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L84:
+    cmp qword [g_jexc], 0
+    je .L90
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L90:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2448,270 +2874,161 @@ f_AddFileValidationView__m_validationInfo_0: ; jsig I>I
 ; jstr 36c76afaf2a25a304c0b 20 70 105 108 101 32 83 105 122 101 32 84 111 32 76 97 114 103 101 58 32
 ; jstr 60f0933a262c16b7b738 1 62
 ; jstr 80cec00bcefc2459dfd9 20 70 105 108 101 32 83 105 122 101 32 84 111 32 83 109 97 108 108 58 32
-; jstr 60f0933a262c16b7b738 1 62
 f_AddFileValidationView__m_isValid_2__pSL: ; jsig III>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+24]
-    mov [rbp-8], rax
-    mov rax, [rbp+16]
-    mov [rbp-16], rax
-    call f_FileData__s_getInstance_0 ; jsig >I
-    mov [rbp-24], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 48
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-16]
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+24]
+    mov [rbp-16], rax
+    mov rax, [rbp+16]
+    mov [rbp-24], rax
+    call f_FileData__s_getInstance_0 ; jsig >I
+    mov [rbp-32], rax
+    push qword [rbp-32]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    mov rax, [rbp-24]
     push rax
-    push qword [rbp-24]
-    call f_jgetf_MINDOWNLOADABLEFILESIZE ; jsig I>I
+    push qword [rbp-32]
+    call f_jgetf_MINDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, [rbp-16]
     push rax
-    push qword [rbp-24]
-    call f_jgetf_MAXDOWNLOADABLEFILESIZE ; jsig I>I
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    mov rax, [rbp-24]
+    push rax
+    push qword [rbp-32]
+    call f_jgetf_MAXDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     setl al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-8]
-    push qword [rbp-24]
-    call f_jgetf_MINLEN ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-24]
-    call f_jgetf_MAXLEN ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_isValidRequired_3__hSII ; jsig IIII>I
-    add rsp, 32
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L3
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push qword [rbp-8]
+    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_VIEW ; jsig I>I
+    push qword [rbp-16]
+    push qword [rbp-32]
+    call f_jgetf_MINLEN__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
+    push qword [rbp-32]
+    call f_jgetf_MAXLEN__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_isValidRequired_3__hSII__xString_int_int ; jsig IIII>I
+    add rsp, 32
     test rax, rax
-    setne al
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L4
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L5
-    mov rax, 0
-    jmp .ret
-.L5:
-    push qword [rbp-32]
-    call f_jlit_7e9fb22c81f4afb4c314 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
     add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    push qword [rbp-32]
-    push qword [rbp-8]
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-48]
+    lea rax, [jlso_7e9fb22c81f4afb4c314]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-    push qword [rbp+32]
-    call f_AddFileValidationView__uget_logUtil ; jsig I>I
+    push qword [rbp-48]
+    push qword [rbp-16]
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jm_toString_0 ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp+32]
-    push qword [rbp+32]
-    call f_AddFileValidationView__uget_commonStrings ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jgetf_IS_VALID ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_putF_3__hSOS ; jsig IIII>I
-    add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
-.L4:
-    mov rax, 0
-    jmp .ret
-    jmp .L9
-.L3:
-.L9:
-    jmp .L10
-.L2:
-    call f_LogConfigTypes__sget_LOGGING ; jsig >I
-    push rax
-    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
-    push rax
-    call f_jgetf_VIEW ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_contains_1__hU ; jsig II>I
-    add rsp, 16
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L11
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L12
-    mov rax, 0
-    jmp .ret
-.L12:
-    push qword [rbp-32]
-    call f_jlit_36c76afaf2a25a304c0b ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
-    jmp .ret
-.L13:
-    push qword [rbp-32]
-    push qword [rbp-16]
-    call f_jm_appendlong_1__hL ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
-.L14:
-    push qword [rbp-32]
-    call f_jlit_60f0933a262c16b7b738 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-    push qword [rbp-32]
-    push qword [rbp-24]
-    call f_jgetf_MAXDOWNLOADABLEFILESIZE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, 0
-    jmp .ret
-.L16:
     push qword [rbp+32]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-48]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2720,125 +3037,171 @@ f_AddFileValidationView__m_isValid_2__pSL: ; jsig III>I
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L17
-    mov rax, 0
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L17:
+.L9:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L10
+.L5:
+    cmp qword [g_jexc], 0
+    je .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L11:
-    mov rax, 0
-    jmp .ret
 .L10:
-    jmp .L18
-.L1:
+    push qword [rbp-8]
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L12
+.L4:
+    cmp qword [g_jexc], 0
+    je .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L14
+.L13:
+.L14:
+.L12:
+    jmp .L15
+.L3:
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L17
+.L16:
+    push qword [rbp-8]
     call f_LogConfigTypes__sget_LOGGING ; jsig >I
     push rax
     call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_VIEW ; jsig I>I
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_contains_1__hU ; jsig II>I
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
     add rsp, 16
     test rax, rax
-    setne al
-    movzx eax, al
+    jz .L18
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L19
-    call f_StringMaker__new_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    push qword [rbp-48]
+    lea rax, [jlso_36c76afaf2a25a304c0b]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L20
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L20:
-    push qword [rbp-32]
-    call f_jlit_80cec00bcefc2459dfd9 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-48]
+    push qword [rbp-24]
+    call f_jm_appendlong_1__hL__xlong ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L21
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L21:
-    push qword [rbp-32]
-    push qword [rbp-16]
-    call f_jm_appendlong_1__hL ; jsig II>I
+    push qword [rbp-48]
+    lea rax, [jlso_60f0933a262c16b7b738]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L22
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L22:
+    push qword [rbp-48]
     push qword [rbp-32]
-    call f_jlit_60f0933a262c16b7b738 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    call f_jgetf_MAXDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L23
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L23:
-    push qword [rbp-32]
-    push qword [rbp-24]
-    call f_jgetf_MINDOWNLOADABLEFILESIZE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L24
-    mov rax, 0
-    jmp .ret
-.L24:
     push qword [rbp+32]
     call f_AddFileValidationView__uget_logUtil ; jsig I>I
     add rsp, 8
     push rax
-    push qword [rbp-32]
+    push qword [rbp-48]
     call f_jm_toString_0 ; jsig I>I
     add rsp, 8
     push rax
@@ -2847,28 +3210,211 @@ f_AddFileValidationView__m_isValid_2__pSL: ; jsig III>I
     call f_AddFileValidationView__uget_commonStrings ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_IS_VALID ; jsig I>I
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
     add rsp, 8
     push rax
     call f_jm_putF_3__hSOS ; jsig IIII>I
     add rsp, 32
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L25
-    mov rax, 0
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L25:
-.L19:
-    mov rax, 0
-    jmp .ret
+.L24:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L25
 .L18:
-    mov rax, 1
+    cmp qword [g_jexc], 0
+    je .L26
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-    mov rax, 0
+.L26:
+.L25:
+    push qword [rbp-8]
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+.L15:
+    jmp .L27
+.L2:
+    cmp qword [g_jexc], 0
+    je .L28
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L29
+.L28:
+    push qword [rbp-8]
+    call f_LogConfigTypes__sget_LOGGING ; jsig >I
+    push rax
+    call f_LogConfigTypeFactory__s_getInstance_0 ; jsig >I
+    push rax
+    call f_jgetf_VIEW__of_org_dallbinary_dlogic_dcommunication_dlog_dconfig_dtype_dLogConfigTypeFactory ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_contains_1__hO ; jsig II>I
+    add rsp, 16
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L30
+    call f_jr_lmark ; jsig >I
+    mov [rbp-40], rax
+    call f_StringMaker__new_0 ; jsig >I
+    mov [rbp-48], rax
+    push qword [rbp-48]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L31
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L31:
+    push qword [rbp-48]
+    lea rax, [jlso_80cec00bcefc2459dfd9]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L32
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L32:
+    push qword [rbp-48]
+    push qword [rbp-24]
+    call f_jm_appendlong_1__hL__xlong ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L33
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L33:
+    push qword [rbp-48]
+    lea rax, [jlso_60f0933a262c16b7b738]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L34
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L34:
+    push qword [rbp-48]
+    push qword [rbp-32]
+    call f_jgetf_MINDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L35
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L35:
+    push qword [rbp+32]
+    call f_AddFileValidationView__uget_logUtil ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp-48]
+    call f_jm_toString_0 ; jsig I>I
+    add rsp, 8
+    push rax
+    push qword [rbp+32]
+    push qword [rbp+32]
+    call f_AddFileValidationView__uget_commonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jgetf_IS_VALID__of_org_dallbinary_dstring_dCommonStrings ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_putF_3__hSOS ; jsig IIII>I
+    add rsp, 32
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L36
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L36:
+    push qword [rbp-40]
+    call f_jr_lto ; jsig I>I
+    add rsp, 8
+    jmp .L37
+.L30:
+    cmp qword [g_jexc], 0
+    je .L38
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L38:
+.L37:
+    push qword [rbp-8]
+    call f_Boolean__sget_FALSE ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L29:
+.L27:
+    push qword [rbp-8]
+    call f_Boolean__sget_TRUE ; jsig >I
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -2881,296 +3427,340 @@ f_AddFileValidationView__m_isValid_2__pSL: ; jsig III>I
 ; jstr 34f63e976147f4ae763f 5 60 98 114 47 62
 ; jstr a5df1dc3cc831be49a01 28 70 105 108 101 32 73 115 32 78 111 116 32 84 104 101 32 82 105 103 104 116 32 83 105 122 101 46 32
 ; jstr d3c9aea9e3e1105ea778 3 60 32 62
-; jstr 34f63e976147f4ae763f 5 60 98 114 47 62
 f_AddFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long: ; jsig IIII>I
     push rbp
     mov rbp, rsp
-    sub rsp, 32
-    mov rax, [rbp+32]
-    mov [rbp-8], rax
-    mov rax, [rbp+24]
-    mov [rbp-16], rax
-    mov rax, [rbp+16]
-    mov [rbp-24], rax
-    call f_FileData__s_getInstance_0 ; jsig >I
-    mov [rbp-32], rax
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 40
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
     jmp .ret
 .L0:
-    mov rax, [rbp-24]
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    mov rax, [rbp+32]
+    mov [rbp-16], rax
+    mov rax, [rbp+24]
+    mov [rbp-24], rax
+    mov rax, [rbp+16]
+    mov [rbp-32], rax
+    call f_FileData__s_getInstance_0 ; jsig >I
+    mov [rbp-40], rax
+    push qword [rbp-40]
+    call f_jr_lin ; jsig I>I
+    add rsp, 8
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L1:
+    push qword [rbp-8]
+    mov rax, [rbp-32]
     push rax
-    push qword [rbp-32]
-    call f_jgetf_MINDOWNLOADABLEFILESIZE ; jsig I>I
+    push qword [rbp-40]
+    call f_jgetf_MINDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     setg al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L1
-    mov rax, [rbp-24]
     push rax
-    push qword [rbp-32]
-    call f_jgetf_MAXDOWNLOADABLEFILESIZE ; jsig I>I
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    mov rax, [rbp-32]
+    push rax
+    push qword [rbp-40]
+    call f_jgetf_MAXDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
     cmp rax, rcx
     setl al
     movzx eax, al
-    test rax, rax
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L2
-    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    push qword [rbp-16]
-    push qword [rbp-32]
-    call f_jgetf_MINLEN ; jsig I>I
-    add rsp, 8
-    push rax
-    push qword [rbp-32]
-    call f_jgetf_MAXLEN ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_isValidRequired_3__hSII ; jsig IIII>I
-    add rsp, 32
-    push rax
-    call f_jnot ; jsig I>I
-    add rsp, 8
-    test rax, rax
-    setne al
-    movzx eax, al
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L3
     push qword [rbp-8]
-    call f_jlit_e598e9ef699c151d0a00 ; jsig >I
+    call f_StringValidationUtil__s_getInstance_0 ; jsig >I
     push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-24]
+    push qword [rbp-40]
+    call f_jgetf_MINLEN__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
+    push qword [rbp-40]
+    call f_jgetf_MAXLEN__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_isValidRequired_3__hSII__xString_int_int ; jsig IIII>I
+    add rsp, 32
+    test rax, rax
+    sete al
     movzx eax, al
+    push rax
+    call f_jr_cond ; jsig II>I
+    add rsp, 16
     test rax, rax
     jz .L4
-    mov rax, 0
-    jmp .ret
-.L4:
-    push qword [rbp-8]
-    push qword [rbp-32]
-    call f_jgetf_MINLEN ; jsig I>I
-    add rsp, 8
+    push qword [rbp-16]
+    lea rax, [jlso_e598e9ef699c151d0a00]
+    shr rax, 3
     push rax
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L5
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L5:
-    push qword [rbp-8]
-    call f_jlit_918771d738b8da2aafe6 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-16]
+    push qword [rbp-40]
+    call f_jgetf_MINLEN__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L6
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L6:
-    push qword [rbp-8]
-    push qword [rbp-32]
-    call f_jgetf_MAXLEN ; jsig I>I
-    add rsp, 8
+    push qword [rbp-16]
+    lea rax, [jlso_918771d738b8da2aafe6]
+    shr rax, 3
     push rax
-    call f_jm_appendint_1__hI ; jsig II>I
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L7
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L7:
-    push qword [rbp-8]
-    call f_jlit_ae0058c24fcd1ca24c90 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-16]
+    push qword [rbp-40]
+    call f_jgetf_MAXLEN__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_append_1__hS ; jsig II>I
+    call f_jm_appendint_1__hI__xint ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L8
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L8:
-    push qword [rbp-8]
     push qword [rbp-16]
-    call f_jm_append_1__hS ; jsig II>I
+    lea rax, [jlso_ae0058c24fcd1ca24c90]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L9
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L9:
-    push qword [rbp-8]
-    call f_jlit_34f63e976147f4ae763f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    push qword [rbp-16]
+    push qword [rbp-24]
+    call f_jm_append_1__hS__xString ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
     jz .L10
-    mov rax, 0
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
 .L10:
-    jmp .L11
-.L3:
+    push qword [rbp-16]
+    lea rax, [jlso_34f63e976147f4ae763f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
 .L11:
     jmp .L12
-.L2:
+.L4:
+    cmp qword [g_jexc], 0
+    je .L13
     push qword [rbp-8]
-    call f_jlit_a5df1dc3cc831be49a01 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
+    push 0
+    call f_jr_fretp ; jsig II>I
     add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L13
-    mov rax, 0
     jmp .ret
+    jmp .L14
 .L13:
-    push qword [rbp-8]
-    push qword [rbp-32]
-    call f_jgetf_MINDOWNLOADABLEFILESIZE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L14
-    mov rax, 0
-    jmp .ret
 .L14:
-    push qword [rbp-8]
-    call f_jlit_d3c9aea9e3e1105ea778 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L15
-    mov rax, 0
-    jmp .ret
-.L15:
-    push qword [rbp-8]
-    push qword [rbp-32]
-    call f_jgetf_MAXDOWNLOADABLEFILESIZE ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_appendint_1__hI ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L16
-    mov rax, 0
-    jmp .ret
-.L16:
-    push qword [rbp-8]
-    call f_jlit_34f63e976147f4ae763f ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    push rax
-    call f_jm_append_1__hS ; jsig II>I
-    add rsp, 16
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L17
-    mov rax, 0
-    jmp .ret
-.L17:
 .L12:
-.L1:
-    mov rax, 0
+    jmp .L15
+.L3:
+    cmp qword [g_jexc], 0
+    je .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+    jmp .L17
+.L16:
+    push qword [rbp-16]
+    lea rax, [jlso_a5df1dc3cc831be49a01]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    push qword [rbp-16]
+    push qword [rbp-40]
+    call f_jgetf_MINDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    push qword [rbp-16]
+    lea rax, [jlso_d3c9aea9e3e1105ea778]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+    push qword [rbp-16]
+    push qword [rbp-40]
+    call f_jgetf_MAXDOWNLOADABLEFILESIZE__of_org_dallbinary_dlogic_dio_dfile_dFileData ; jsig I>I
+    add rsp, 8
+    push rax
+    call f_jm_appendint_1__hI__xint ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    push qword [rbp-16]
+    lea rax, [jlso_34f63e976147f4ae763f]
+    shr rax, 3
+    push rax
+    call f_jm_append_1__hS__xString ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L22:
+.L17:
+.L15:
+    jmp .L23
+.L2:
+    cmp qword [g_jexc], 0
+    je .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+.L23:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -3180,20 +3770,25 @@ f_AddFileValidationView__m_validationInfo_3__pOSL__xStringMaker_String_long: ; j
 f_AddFileValidationView__m_getTransformInfoInterface_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
     push qword [rbp+16]
     call f_DownloadableInventoryItemView__m_getTransformInfoInterface_0 ; jsig I>I
     add rsp, 8
-    jmp .ret
-    mov rax, 0
+    push rax
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_AddFileValidationView__sinit: dq 0
-g_AddFileValidationView__sv_ADDPRODUCT: dq 0
-g_AddFileValidationView__sv_ADDANOTHERDOWNLOADABLE: dq 0
-section .text
 

@@ -1,26 +1,30 @@
-section .text
-; 
-;  *
-;  * AllBinary Open License Version 1
-;  * Copyright (c) 2011 AllBinary
-;  * 
-;  * By agreeing to this license you and any business entity you represent are
-;  * legally bound to the AllBinary Open License Version 1 legal agreement.
-;  * 
-;  * You may obtain the AllBinary Open License Version 1 legal agreement from
-;  * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
-;  * 
-;  * Created By: Travis Berthelot
-;  *  
-;  
+;
+; AllBinary Open License Version 1
+; Copyright (c) 2011 AllBinary
+;
+; By agreeing to this license you and any business entity you represent are
+; legally bound to the AllBinary Open License Version 1 legal agreement.
+;
+; You may obtain the AllBinary Open License Version 1 legal agreement from
+; AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+;
+; Created By: Travis Berthelot
+;
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.logic.control.search
+
 ; jclass SearchData extends Object
+section .data
+g_SearchData__sinit: dq 0
+g_SearchData__sv_TOTAL_NUMBER_PAGES: dq 0
+section .text
 f_SearchData__sget_TOTAL_NUMBER_PAGES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_TOTAL_NUMBER_PAGES]
+    push qword [g_SearchData__sv_TOTAL_NUMBER_PAGES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -31,8 +35,14 @@ f_SearchData__sset_TOTAL_NUMBER_PAGES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_TOTAL_NUMBER_PAGES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_TOTAL_NUMBER_PAGES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -40,11 +50,16 @@ f_SearchData__sset_TOTAL_NUMBER_PAGES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: dq 0
+section .text
 f_SearchData__sget_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE]
+    push qword [g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -55,8 +70,14 @@ f_SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -64,11 +85,16 @@ f_SearchData__sset_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_TOTAL_NUMBER_ITEMS: dq 0
+section .text
 f_SearchData__sget_TOTAL_NUMBER_ITEMS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_TOTAL_NUMBER_ITEMS]
+    push qword [g_SearchData__sv_TOTAL_NUMBER_ITEMS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -79,8 +105,14 @@ f_SearchData__sset_TOTAL_NUMBER_ITEMS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_TOTAL_NUMBER_ITEMS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_TOTAL_NUMBER_ITEMS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -88,6 +120,9 @@ f_SearchData__sset_TOTAL_NUMBER_ITEMS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_DEFAULT_PAGE_LENGTH: dq 0
+section .text
 f_SearchData__sget_DEFAULT_PAGE_LENGTH: ; jsig >I
     push rbp
     mov rbp, rsp
@@ -103,8 +138,11 @@ f_SearchData__sset_DEFAULT_PAGE_LENGTH: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    jne .L0
     mov rax, [rbp+16]
     mov [g_SearchData__sv_DEFAULT_PAGE_LENGTH], rax
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -112,11 +150,16 @@ f_SearchData__sset_DEFAULT_PAGE_LENGTH: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_GENERATESTATICPAGES: dq 0
+section .text
 f_SearchData__sget_GENERATESTATICPAGES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_GENERATESTATICPAGES]
+    push qword [g_SearchData__sv_GENERATESTATICPAGES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -127,8 +170,14 @@ f_SearchData__sset_GENERATESTATICPAGES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_GENERATESTATICPAGES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_GENERATESTATICPAGES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -136,11 +185,16 @@ f_SearchData__sset_GENERATESTATICPAGES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_SEARCHBYSUMMARY: dq 0
+section .text
 f_SearchData__sget_SEARCHBYSUMMARY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_SEARCHBYSUMMARY]
+    push qword [g_SearchData__sv_SEARCHBYSUMMARY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -151,8 +205,14 @@ f_SearchData__sset_SEARCHBYSUMMARY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_SEARCHBYSUMMARY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_SEARCHBYSUMMARY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -160,11 +220,16 @@ f_SearchData__sset_SEARCHBYSUMMARY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_SEARCHBYDESCRIPTION: dq 0
+section .text
 f_SearchData__sget_SEARCHBYDESCRIPTION: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_SEARCHBYDESCRIPTION]
+    push qword [g_SearchData__sv_SEARCHBYDESCRIPTION]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -175,8 +240,14 @@ f_SearchData__sset_SEARCHBYDESCRIPTION: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_SEARCHBYDESCRIPTION], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_SEARCHBYDESCRIPTION]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -184,11 +255,16 @@ f_SearchData__sset_SEARCHBYDESCRIPTION: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_SEARCHBYCATEGORY: dq 0
+section .text
 f_SearchData__sget_SEARCHBYCATEGORY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_SEARCHBYCATEGORY]
+    push qword [g_SearchData__sv_SEARCHBYCATEGORY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -199,8 +275,14 @@ f_SearchData__sset_SEARCHBYCATEGORY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_SEARCHBYCATEGORY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_SEARCHBYCATEGORY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -208,11 +290,16 @@ f_SearchData__sset_SEARCHBYCATEGORY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_SEARCHCATEGORIES: dq 0
+section .text
 f_SearchData__sget_SEARCHCATEGORIES: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_SEARCHCATEGORIES]
+    push qword [g_SearchData__sv_SEARCHCATEGORIES]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -223,8 +310,14 @@ f_SearchData__sset_SEARCHCATEGORIES: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_SEARCHCATEGORIES], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_SEARCHCATEGORIES]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -232,11 +325,16 @@ f_SearchData__sset_SEARCHCATEGORIES: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_FILENAME: dq 0
+section .text
 f_SearchData__sget_FILENAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_FILENAME]
+    push qword [g_SearchData__sv_FILENAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -247,8 +345,14 @@ f_SearchData__sset_FILENAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_FILENAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_FILENAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -256,11 +360,16 @@ f_SearchData__sset_FILENAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_COLUMNNAME: dq 0
+section .text
 f_SearchData__sget_COLUMNNAME: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_COLUMNNAME]
+    push qword [g_SearchData__sv_COLUMNNAME]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -271,8 +380,14 @@ f_SearchData__sset_COLUMNNAME: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_COLUMNNAME], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_COLUMNNAME]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -280,11 +395,16 @@ f_SearchData__sset_COLUMNNAME: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_COLUMNVALUE: dq 0
+section .text
 f_SearchData__sget_COLUMNVALUE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_COLUMNVALUE]
+    push qword [g_SearchData__sv_COLUMNVALUE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -295,8 +415,14 @@ f_SearchData__sset_COLUMNVALUE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_COLUMNVALUE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_COLUMNVALUE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -304,11 +430,16 @@ f_SearchData__sset_COLUMNVALUE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_PARAMS: dq 0
+section .text
 f_SearchData__sget_PARAMS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_PARAMS]
+    push qword [g_SearchData__sv_PARAMS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -319,8 +450,14 @@ f_SearchData__sset_PARAMS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_PARAMS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_PARAMS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -328,11 +465,16 @@ f_SearchData__sset_PARAMS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_LENGTH: dq 0
+section .text
 f_SearchData__sget_LENGTH: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_LENGTH]
+    push qword [g_SearchData__sv_LENGTH]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -343,8 +485,14 @@ f_SearchData__sset_LENGTH: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_LENGTH], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_LENGTH]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -352,11 +500,16 @@ f_SearchData__sset_LENGTH: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_ORDER: dq 0
+section .text
 f_SearchData__sget_ORDER: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_ORDER]
+    push qword [g_SearchData__sv_ORDER]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -367,8 +520,14 @@ f_SearchData__sset_ORDER: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_ORDER], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_ORDER]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -376,11 +535,16 @@ f_SearchData__sset_ORDER: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_PAGE: dq 0
+section .text
 f_SearchData__sget_PAGE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_PAGE]
+    push qword [g_SearchData__sv_PAGE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -391,8 +555,14 @@ f_SearchData__sset_PAGE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_PAGE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_PAGE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -400,11 +570,16 @@ f_SearchData__sset_PAGE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_FIELDS: dq 0
+section .text
 f_SearchData__sget_FIELDS: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_FIELDS]
+    push qword [g_SearchData__sv_FIELDS]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -415,8 +590,14 @@ f_SearchData__sset_FIELDS: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_FIELDS], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_FIELDS]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -424,11 +605,16 @@ f_SearchData__sset_FIELDS: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_FIELD: dq 0
+section .text
 f_SearchData__sget_FIELD: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_FIELD]
+    push qword [g_SearchData__sv_FIELD]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -439,8 +625,14 @@ f_SearchData__sset_FIELD: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_FIELD], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_FIELD]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -448,11 +640,16 @@ f_SearchData__sset_FIELD: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_SORTBY: dq 0
+section .text
 f_SearchData__sget_SORTBY: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_SORTBY]
+    push qword [g_SearchData__sv_SORTBY]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -463,8 +660,14 @@ f_SearchData__sset_SORTBY: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_SORTBY], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_SORTBY]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -472,11 +675,16 @@ f_SearchData__sset_SORTBY: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_TYPE: dq 0
+section .text
 f_SearchData__sget_TYPE: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_TYPE]
+    push qword [g_SearchData__sv_TYPE]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -487,8 +695,14 @@ f_SearchData__sset_TYPE: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_TYPE], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_TYPE]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -496,11 +710,16 @@ f_SearchData__sset_TYPE: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_PAGE_INFO: dq 0
+section .text
 f_SearchData__sget_PAGE_INFO: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_PAGE_INFO]
+    push qword [g_SearchData__sv_PAGE_INFO]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -511,8 +730,14 @@ f_SearchData__sset_PAGE_INFO: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_PAGE_INFO], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_PAGE_INFO]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -520,11 +745,16 @@ f_SearchData__sset_PAGE_INFO: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_SEARCH: dq 0
+section .text
 f_SearchData__sget_SEARCH: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_SEARCH]
+    push qword [g_SearchData__sv_SEARCH]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -535,8 +765,14 @@ f_SearchData__sset_SEARCH: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_SEARCH], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_SEARCH]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -544,11 +780,16 @@ f_SearchData__sset_SEARCH: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
+section .data
+g_SearchData__sv_MAKEPUBLIC: dq 0
+section .text
 f_SearchData__sget_MAKEPUBLIC: ; jsig >I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [g_SearchData__sv_MAKEPUBLIC]
+    push qword [g_SearchData__sv_MAKEPUBLIC]
+    call f_jr_rd ; jsig I>I
+    add rsp, 8
     jmp .ret
     xor eax, eax
 .ret:
@@ -559,8 +800,14 @@ f_SearchData__sset_MAKEPUBLIC: ; jsig I>I
     push rbp
     mov rbp, rsp
     call f_SearchData__clinit ; jsig >I
-    mov rax, [rbp+16]
-    mov [g_SearchData__sv_MAKEPUBLIC], rax
+    cmp qword [g_jexc], 0
+    jne .L0
+    lea rax, [g_SearchData__sv_MAKEPUBLIC]
+    push rax
+    push qword [rbp+16]
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+.L0:
     mov rax, [rbp+16]
     jmp .ret
     xor eax, eax
@@ -593,130 +840,436 @@ f_SearchData__sset_MAKEPUBLIC: ; jsig I>I
 f_SearchData__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
-    mov rax, [g_SearchData__sinit]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_SearchData__sinit], 0
+    jne .L1
+    cmp qword [g_jexc], 0
+    je .L0
+.L1:
+    xor eax, eax
     jmp .ret
 .L0:
     mov qword [g_SearchData__sinit], 1
+    cmp qword [g_jexc], 0
+    je .L2
+    xor eax, eax
+    jmp .ret
+.L2:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     call f_Object__clinit ; jsig >I
-    call f_jlit_8ad756b98c18fb3cd8c0 ; jsig >I
-    push rax
-    call f_jr_str ; jsig I>I
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_TOTAL_NUMBER_PAGES], rax
-    call f_jlit_c81395ae16aa1bbb6897 ; jsig >I
+    test rax, rax
+    jz .L3
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L3:
+    lea rax, [g_SearchData__sv_TOTAL_NUMBER_PAGES]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE], rax
-    call f_jlit_771328f994d914eaab92 ; jsig >I
+    lea rax, [jlso_8ad756b98c18fb3cd8c0]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_TOTAL_NUMBER_ITEMS], rax
+    test rax, rax
+    jz .L4
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L4:
+    lea rax, [g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE]
+    push rax
+    lea rax, [jlso_c81395ae16aa1bbb6897]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L5
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L5:
+    lea rax, [g_SearchData__sv_TOTAL_NUMBER_ITEMS]
+    push rax
+    lea rax, [jlso_771328f994d914eaab92]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L6
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L6:
     mov qword [g_SearchData__sv_DEFAULT_PAGE_LENGTH], 10
-    call f_jlit_9aef9aad674727e50752 ; jsig >I
+    lea rax, [g_SearchData__sv_GENERATESTATICPAGES]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_GENERATESTATICPAGES], rax
-    call f_jlit_286aa969a522d3fd148b ; jsig >I
+    lea rax, [jlso_9aef9aad674727e50752]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_SEARCHBYSUMMARY], rax
-    call f_jlit_15940a3c94008cd87d48 ; jsig >I
+    test rax, rax
+    jz .L7
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L7:
+    lea rax, [g_SearchData__sv_SEARCHBYSUMMARY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_SEARCHBYDESCRIPTION], rax
-    call f_jlit_9d08a41ac5f218c8c3a9 ; jsig >I
+    lea rax, [jlso_286aa969a522d3fd148b]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_SEARCHBYCATEGORY], rax
-    call f_jlit_f59f987078c14d2e3416 ; jsig >I
+    test rax, rax
+    jz .L8
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L8:
+    lea rax, [g_SearchData__sv_SEARCHBYDESCRIPTION]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_SEARCHCATEGORIES], rax
-    call f_jlit_9b9c6538f4df14c75529 ; jsig >I
+    lea rax, [jlso_15940a3c94008cd87d48]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_FILENAME], rax
-    call f_jlit_a80fe8bb9d5d48de0297 ; jsig >I
+    test rax, rax
+    jz .L9
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L9:
+    lea rax, [g_SearchData__sv_SEARCHBYCATEGORY]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_COLUMNNAME], rax
-    call f_jlit_c9e3d16db257bc174a09 ; jsig >I
+    lea rax, [jlso_9d08a41ac5f218c8c3a9]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_COLUMNVALUE], rax
-    call f_jlit_beeea2133eb0b30d19c8 ; jsig >I
+    test rax, rax
+    jz .L10
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L10:
+    lea rax, [g_SearchData__sv_SEARCHCATEGORIES]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_PARAMS], rax
-    call f_jlit_407e6471c3b3d2c10164 ; jsig >I
+    lea rax, [jlso_f59f987078c14d2e3416]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_LENGTH], rax
-    call f_jlit_b4d2af19a6a4d890abd0 ; jsig >I
+    test rax, rax
+    jz .L11
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L11:
+    lea rax, [g_SearchData__sv_FILENAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_ORDER], rax
-    call f_jlit_e8431ece2ce21a098fde ; jsig >I
+    lea rax, [jlso_9b9c6538f4df14c75529]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_PAGE], rax
-    call f_jlit_269833bade13d0057c1b ; jsig >I
+    test rax, rax
+    jz .L12
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L12:
+    lea rax, [g_SearchData__sv_COLUMNNAME]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_FIELDS], rax
-    call f_jlit_f3d9c34418784d6989c2 ; jsig >I
+    lea rax, [jlso_a80fe8bb9d5d48de0297]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_FIELD], rax
-    call f_jlit_22f3fbbe0d43040e8bbb ; jsig >I
+    test rax, rax
+    jz .L13
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L13:
+    lea rax, [g_SearchData__sv_COLUMNVALUE]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_SORTBY], rax
-    call f_jlit_b0cb0c5d3f3fce3c5a50 ; jsig >I
+    lea rax, [jlso_c9e3d16db257bc174a09]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_TYPE], rax
-    call f_jlit_0a0ec4f3246a0f565308 ; jsig >I
+    test rax, rax
+    jz .L14
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L14:
+    lea rax, [g_SearchData__sv_PARAMS]
     push rax
-    call f_jr_str ; jsig I>I
-    add rsp, 8
-    mov [g_SearchData__sv_PAGE_INFO], rax
-    call f_jlit_f2ca50c98471ebfbe3cb ; jsig >I
+    lea rax, [jlso_beeea2133eb0b30d19c8]
+    shr rax, 3
     push rax
-    call f_jr_str ; jsig I>I
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_SEARCH], rax
-    call f_jlit_62de602bf6a77898c055 ; jsig >I
+    test rax, rax
+    jz .L15
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L15:
+    lea rax, [g_SearchData__sv_LENGTH]
     push rax
-    call f_jr_str ; jsig I>I
+    lea rax, [jlso_407e6471c3b3d2c10164]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
     add rsp, 8
-    mov [g_SearchData__sv_MAKEPUBLIC], rax
-    mov rax, 0
+    test rax, rax
+    jz .L16
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L16:
+    lea rax, [g_SearchData__sv_ORDER]
+    push rax
+    lea rax, [jlso_b4d2af19a6a4d890abd0]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L17
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L17:
+    lea rax, [g_SearchData__sv_PAGE]
+    push rax
+    lea rax, [jlso_e8431ece2ce21a098fde]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L18
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L18:
+    lea rax, [g_SearchData__sv_FIELDS]
+    push rax
+    lea rax, [jlso_269833bade13d0057c1b]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L19
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L19:
+    lea rax, [g_SearchData__sv_FIELD]
+    push rax
+    lea rax, [jlso_f3d9c34418784d6989c2]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L20
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L20:
+    lea rax, [g_SearchData__sv_SORTBY]
+    push rax
+    lea rax, [jlso_22f3fbbe0d43040e8bbb]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L21
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L21:
+    lea rax, [g_SearchData__sv_TYPE]
+    push rax
+    lea rax, [jlso_b0cb0c5d3f3fce3c5a50]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L22
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L22:
+    lea rax, [g_SearchData__sv_PAGE_INFO]
+    push rax
+    lea rax, [jlso_0a0ec4f3246a0f565308]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L23
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L23:
+    lea rax, [g_SearchData__sv_SEARCH]
+    push rax
+    lea rax, [jlso_f2ca50c98471ebfbe3cb]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L24
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L24:
+    lea rax, [g_SearchData__sv_MAKEPUBLIC]
+    push rax
+    lea rax, [jlso_62de602bf6a77898c055]
+    shr rax, 3
+    push rax
+    call f_jr_sset ; jsig II>I
+    add rsp, 16
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L25
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L25:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -726,7 +1279,18 @@ f_SearchData__clinit: ; jsig >I
 f_SearchData__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
-    mov rax, 0
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -736,23 +1300,46 @@ f_SearchData__initFields: ; jsig I>I
 f_SearchData__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
+    sub rsp, 8
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push qword [rbp+16]
     call f_Object__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
     test rax, rax
-    jz .L0
-    mov rax, 0
+    jz .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
+.L1:
     push qword [rbp+16]
     call f_SearchData__initFields ; jsig I>I
     add rsp, 8
-    mov rax, 0
+    push qword [rbp-8]
+    call f_jr_st ; jsig I>I
+    add rsp, 8
+    test rax, rax
+    jz .L2
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
+    jmp .ret
+.L2:
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
@@ -762,57 +1349,39 @@ f_SearchData__init_0: ; jsig I>I
 f_SearchData__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
-    sub rsp, 8
+    sub rsp, 16
     call f_SearchData__clinit ; jsig >I
+    cmp qword [g_jexc], 0
+    je .L0
+    xor eax, eax
+    jmp .ret
+.L0:
+    call f_jr_enter ; jsig >I
+    mov [rbp-8], rax
     push jcid_SearchData
     push jsize_SearchData
     call f_jnew ; jsig II>I
     add rsp, 16
-    mov [rbp-8], rax
-    push qword [rbp-8]
+    mov [rbp-16], rax
+    push qword [rbp-16]
     call f_SearchData__init_0 ; jsig I>I
     add rsp, 8
-    mov rax, [g_jexc]
-    mov rcx, 0
-    cmp rax, rcx
-    setne al
-    movzx eax, al
-    test rax, rax
-    jz .L0
-    mov rax, 0
+    cmp qword [g_jexc], 0
+    je .L1
+    push qword [rbp-8]
+    push 0
+    call f_jr_fretp ; jsig II>I
+    add rsp, 16
     jmp .ret
-.L0:
-    mov rax, [rbp-8]
+.L1:
+    push qword [rbp-8]
+    push qword [rbp-16]
+    call f_jr_fret ; jsig II>I
+    add rsp, 16
     jmp .ret
     xor eax, eax
 .ret:
     mov rsp, rbp
     pop rbp
     ret
-section .data
-g_SearchData__sinit: dq 0
-g_SearchData__sv_TOTAL_NUMBER_PAGES: dq 0
-g_SearchData__sv_TOTAL_NUMBER_ITEMS_ON_THIS_PAGE: dq 0
-g_SearchData__sv_TOTAL_NUMBER_ITEMS: dq 0
-g_SearchData__sv_DEFAULT_PAGE_LENGTH: dq 0
-g_SearchData__sv_GENERATESTATICPAGES: dq 0
-g_SearchData__sv_SEARCHBYSUMMARY: dq 0
-g_SearchData__sv_SEARCHBYDESCRIPTION: dq 0
-g_SearchData__sv_SEARCHBYCATEGORY: dq 0
-g_SearchData__sv_SEARCHCATEGORIES: dq 0
-g_SearchData__sv_FILENAME: dq 0
-g_SearchData__sv_COLUMNNAME: dq 0
-g_SearchData__sv_COLUMNVALUE: dq 0
-g_SearchData__sv_PARAMS: dq 0
-g_SearchData__sv_LENGTH: dq 0
-g_SearchData__sv_ORDER: dq 0
-g_SearchData__sv_PAGE: dq 0
-g_SearchData__sv_FIELDS: dq 0
-g_SearchData__sv_FIELD: dq 0
-g_SearchData__sv_SORTBY: dq 0
-g_SearchData__sv_TYPE: dq 0
-g_SearchData__sv_PAGE_INFO: dq 0
-g_SearchData__sv_SEARCH: dq 0
-g_SearchData__sv_MAKEPUBLIC: dq 0
-section .text
 
