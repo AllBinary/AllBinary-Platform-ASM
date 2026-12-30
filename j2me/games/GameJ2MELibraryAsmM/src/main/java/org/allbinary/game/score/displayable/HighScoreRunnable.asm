@@ -262,6 +262,7 @@ f_HighScoreRunnable__m_run_0: ; jsig I>I
     jnz .L9
     jmp .L8
 .L9:
+    call f_Thread__s_yield_0 ; jsig >I
     jmp .L7
 .L8:
     cmp qword [g_jexc], 0
@@ -375,6 +376,7 @@ f_HighScoreRunnable__m_run_0: ; jsig I>I
     jnz .L20
     jmp .L19
 .L20:
+    call f_Thread__s_yield_0 ; jsig >I
     jmp .L18
 .L19:
     cmp qword [g_jexc], 0
