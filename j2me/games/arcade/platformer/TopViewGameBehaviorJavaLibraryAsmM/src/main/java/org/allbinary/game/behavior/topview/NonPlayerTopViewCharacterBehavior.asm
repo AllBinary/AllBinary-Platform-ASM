@@ -15,6 +15,7 @@
 
 ; jclass NonPlayerTopViewCharacterBehavior extends TopViewCharacterBehavior
 ; jfield NonPlayerTopViewCharacterBehavior geographicMapBehavior CLIFF
+; jreflect NonPlayerTopViewCharacterBehavior geographicMapBehavior:18:MultiGeographicMapBehavior CLIFF:18:BasicTerrainInfo
 ; jfref NonPlayerTopViewCharacterBehavior geographicMapBehavior:MultiGeographicMapBehavior CLIFF:BasicTerrainInfo
 section .data
 g_NonPlayerTopViewCharacterBehavior__sinit: dq 0
@@ -91,7 +92,7 @@ f_NonPlayerTopViewCharacterBehavior__initFields: ; jsig I>I
     push qword [rbp+16]
     call f_AngleFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_DOWN__of_org_dallbinary_dmath_dAngleFactory ; jsig I>I
+    call f_jgetf_DOWN ; jsig I>I
     add rsp, 8
     push rax
     call f_BasicTerrainInfo__new_1 ; jsig I>I
@@ -310,7 +311,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer
     push rax
     call f_DirectionFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_LEFT__of_org_dallbinary_ddirection_dDirectionFactory ; jsig I>I
+    call f_jgetf_LEFT ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -336,7 +337,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer
     call f_jm_getRow_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getAt_2__hII__xint_int ; jsig III>I
+    call f_jm_getAt_2__hUU ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_lset ; jsig III>I
@@ -368,7 +369,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer
     push rax
     call f_DirectionFactory__s_getInstance_0 ; jsig >I
     push rax
-    call f_jgetf_RIGHT__of_org_dallbinary_ddirection_dDirectionFactory ; jsig I>I
+    call f_jgetf_RIGHT ; jsig I>I
     add rsp, 8
     mov rcx, rax
     pop rax
@@ -394,7 +395,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainEvent_7__pOOIIAAO__xAllBinaryLayer
     call f_jm_getRow_0 ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_getAt_2__hII__xint_int ; jsig III>I
+    call f_jm_getAt_2__hUU ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_lset ; jsig III>I
@@ -555,7 +556,7 @@ f_NonPlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII__xAllBinaryLayer_Bas
     push qword [rbp-16]
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_moveDXY_2__hII__xint_int ; jsig III>I
+    call f_jm_moveDXY_2__hII ; jsig III>I
     add rsp, 24
     push qword [rbp-8]
     call f_jr_st ; jsig I>I

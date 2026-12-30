@@ -1,3 +1,4 @@
+; jbinary TopViewCharacterFrictionProperties org.allbinary.game.behavior.topview.CharacterFrictionProperties
 ;
 ; AllBinary Open License Version 1
 ; Copyright (c) 2006 AllBinary
@@ -13,17 +14,18 @@
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.behavior.topview
 
-; jclass CharacterFrictionProperties extends FrictionProperties
-; jfield CharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
-; jprim CharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
+; jclass TopViewCharacterFrictionProperties extends FrictionProperties
+; jfield TopViewCharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
+; jreflect TopViewCharacterFrictionProperties WATER_FRICTION_NOMINATOR:18:int AIR_FRICTION_NOMINATOR:18:int COLLISION_FRICTION_NOMINATOR:18:int
+; jprim TopViewCharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
 section .data
-g_CharacterFrictionProperties__sinit: dq 0
+g_TopViewCharacterFrictionProperties__sinit: dq 0
 section .text
-f_CharacterFrictionProperties__clinit: ; jsig >I
+f_TopViewCharacterFrictionProperties__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    cmp qword [g_CharacterFrictionProperties__sinit], 0
+    cmp qword [g_TopViewCharacterFrictionProperties__sinit], 0
     jne .L1
     cmp qword [g_jexc], 0
     je .L0
@@ -31,7 +33,7 @@ f_CharacterFrictionProperties__clinit: ; jsig >I
     xor eax, eax
     jmp .ret
 .L0:
-    mov qword [g_CharacterFrictionProperties__sinit], 1
+    mov qword [g_TopViewCharacterFrictionProperties__sinit], 1
     cmp qword [g_jexc], 0
     je .L2
     xor eax, eax
@@ -61,7 +63,7 @@ f_CharacterFrictionProperties__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_CharacterFrictionProperties__initFields: ; jsig I>I
+f_TopViewCharacterFrictionProperties__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -82,7 +84,7 @@ f_CharacterFrictionProperties__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CharacterFrictionProperties__init_3: ; jsig IIII>I
+f_TopViewCharacterFrictionProperties__init_3: ; jsig IIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 32
@@ -114,7 +116,7 @@ f_CharacterFrictionProperties__init_3: ; jsig IIII>I
     jmp .ret
 .L1:
     push qword [rbp+40]
-    call f_CharacterFrictionProperties__initFields ; jsig I>I
+    call f_TopViewCharacterFrictionProperties__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -132,7 +134,7 @@ f_CharacterFrictionProperties__init_3: ; jsig IIII>I
     sub rax, [rbp-16]
     movsxd rax, eax
     push rax
-    call f_CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR ; jsig II>I
+    call f_TopViewCharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -150,7 +152,7 @@ f_CharacterFrictionProperties__init_3: ; jsig IIII>I
     sub rax, [rbp-32]
     movsxd rax, eax
     push rax
-    call f_CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR ; jsig II>I
+    call f_TopViewCharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -168,7 +170,7 @@ f_CharacterFrictionProperties__init_3: ; jsig IIII>I
     sub rax, [rbp-24]
     movsxd rax, eax
     push rax
-    call f_CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR ; jsig II>I
+    call f_TopViewCharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -191,11 +193,11 @@ f_CharacterFrictionProperties__init_3: ; jsig IIII>I
     mov rsp, rbp
     pop rbp
     ret
-f_CharacterFrictionProperties__new_3: ; jsig III>I
+f_TopViewCharacterFrictionProperties__new_3: ; jsig III>I
     push rbp
     mov rbp, rsp
     sub rsp, 16
-    call f_CharacterFrictionProperties__clinit ; jsig >I
+    call f_TopViewCharacterFrictionProperties__clinit ; jsig >I
     cmp qword [g_jexc], 0
     je .L0
     xor eax, eax
@@ -203,8 +205,8 @@ f_CharacterFrictionProperties__new_3: ; jsig III>I
 .L0:
     call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    push jcid_CharacterFrictionProperties
-    push jsize_CharacterFrictionProperties
+    push jcid_TopViewCharacterFrictionProperties
+    push jsize_TopViewCharacterFrictionProperties
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
@@ -212,7 +214,7 @@ f_CharacterFrictionProperties__new_3: ; jsig III>I
     push qword [rbp+32]
     push qword [rbp+24]
     push qword [rbp+16]
-    call f_CharacterFrictionProperties__init_3 ; jsig IIII>I
+    call f_TopViewCharacterFrictionProperties__init_3 ; jsig IIII>I
     add rsp, 32
     cmp qword [g_jexc], 0
     je .L1
@@ -232,7 +234,7 @@ f_CharacterFrictionProperties__new_3: ; jsig III>I
     mov rsp, rbp
     pop rbp
     ret
-f_CharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0: ; jsig I>I
+f_TopViewCharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -245,7 +247,7 @@ f_CharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0: ; jsig I>I
     mov [rbp-8], rax
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_CharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR ; jsig I>I
+    call f_TopViewCharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_fretp ; jsig II>I
@@ -256,7 +258,7 @@ f_CharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0: ; jsig I>I
+f_TopViewCharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -269,7 +271,7 @@ f_CharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0: ; jsig I>I
     mov [rbp-8], rax
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_CharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR ; jsig I>I
+    call f_TopViewCharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_fretp ; jsig II>I
@@ -280,7 +282,7 @@ f_CharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_CharacterFrictionProperties__m_getCOLLISION_FRICTION_NOMINATOR_0: ; jsig I>I
+f_TopViewCharacterFrictionProperties__m_getCOLLISION_FRICTION_NOMINATOR_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -293,7 +295,7 @@ f_CharacterFrictionProperties__m_getCOLLISION_FRICTION_NOMINATOR_0: ; jsig I>I
     mov [rbp-8], rax
     push qword [rbp-8]
     push qword [rbp+16]
-    call f_CharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR ; jsig I>I
+    call f_TopViewCharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR ; jsig I>I
     add rsp, 8
     push rax
     call f_jr_fretp ; jsig II>I

@@ -15,6 +15,7 @@
 
 ; jclass TopViewGameLayerBehavior extends GameLayerBehavior
 ; jfield TopViewGameLayerBehavior maxGravityActionIndex isJumpAction isJumpOver isFallingWithoutJumpAttempt gravityActionIndex
+; jreflect TopViewGameLayerBehavior maxGravityActionIndex:17:int isJumpAction:1:boolean isJumpOver:1:boolean isFallingWithoutJumpAttempt:1:boolean gravityActionIndex:1:int
 ; jprim TopViewGameLayerBehavior maxGravityActionIndex isJumpAction isJumpOver isFallingWithoutJumpAttempt gravityActionIndex
 section .data
 g_TopViewGameLayerBehavior__sinit: dq 0
@@ -304,7 +305,7 @@ f_TopViewGameLayerBehavior__m_land_1__pO__xVelocityProperties: ; jsig II>I
     add rsp, 8
     push rax
     push 0
-    call f_jm_setint_1__hI__xint ; jsig II>I
+    call f_jm_setint_1__hI ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -378,7 +379,7 @@ f_TopViewGameLayerBehavior__m_landReset_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_InitialJumpBehavior_int: ; jsig IIIII>I
+f_TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAccelerationProperties_TopViewInitialJumpBehavior_int: ; jsig IIIII>I
     push rbp
     mov rbp, rsp
     sub rsp, 48
@@ -455,7 +456,7 @@ f_TopViewGameLayerBehavior__m_up_4__pOOOI__xVelocityProperties_BasicAcceleration
     add rsp, 8
     push rax
     push qword [rbp-48]
-    call f_jm_addint_1__hI__xint ; jsig II>I
+    call f_jm_addint_1__hI ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I

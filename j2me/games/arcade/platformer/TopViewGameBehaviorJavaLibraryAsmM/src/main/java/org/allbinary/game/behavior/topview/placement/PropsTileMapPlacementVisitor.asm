@@ -15,6 +15,7 @@
 
 ; jclass PropsTileMapPlacementVisitor extends TileMapPlacementVisitor
 ; jfield PropsTileMapPlacementVisitor logUtil randomFactory
+; jreflect PropsTileMapPlacementVisitor logUtil:20:LogUtil randomFactory:18:MyRandomFactory
 ; jfref PropsTileMapPlacementVisitor logUtil:LogUtil randomFactory:MyRandomFactory
 section .data
 g_PropsTileMapPlacementVisitor__sinit: dq 0
@@ -209,7 +210,7 @@ f_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     mov [rbp-32], rax
     push qword [rbp-16]
     push qword [rbp-32]
-    call f_jm_getLayer_1__hI__xint ; jsig II>I
+    call f_jm_getLayer_1__hI ; jsig II>I
     add rsp, 16
     push rax
     call f_jcast_TileLayer ; jsig I>I
@@ -400,7 +401,7 @@ f_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     add rsp, 8
     push rax
     push 3
-    call f_jm_getAbsoluteNextIntAllowZero_1__hI__xint ; jsig II>I
+    call f_jm_getAbsoluteNextIntAllowZero_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     push qword [rbp-8]
@@ -520,7 +521,7 @@ f_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     add rsp, 8
     push rax
     push 3
-    call f_jm_getAbsoluteNextIntAllowZero_1__hI__xint ; jsig II>I
+    call f_jm_getAbsoluteNextIntAllowZero_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     push qword [rbp-8]
@@ -666,7 +667,7 @@ f_PropsTileMapPlacementVisitor__m_visit_2__pOA__xTiledMap_intAA: ; jsig III>I
     add rsp, 8
     push rax
     push 4
-    call f_jm_getAbsoluteNextIntAllowZero_1__hI__xint ; jsig II>I
+    call f_jm_getAbsoluteNextIntAllowZero_1__hI ; jsig II>I
     add rsp, 16
     mov [rbp-104], rax
     push qword [rbp-8]

@@ -1,3 +1,4 @@
+; jbinary TopViewInitialJumpBehavior org.allbinary.game.behavior.topview.InitialJumpBehavior
 ;
 ; AllBinary Open License Version 1
 ; Copyright (c) 2022 AllBinary
@@ -13,15 +14,15 @@
 ; Generated Code Do Not Modify
 ; jpackage org.allbinary.game.behavior.topview
 
-; jclass InitialJumpBehavior extends Object
+; jclass TopViewInitialJumpBehavior extends Object
 section .data
-g_InitialJumpBehavior__sinit: dq 0
+g_TopViewInitialJumpBehavior__sinit: dq 0
 section .text
-f_InitialJumpBehavior__clinit: ; jsig >I
+f_TopViewInitialJumpBehavior__clinit: ; jsig >I
     push rbp
     mov rbp, rsp
     sub rsp, 8
-    cmp qword [g_InitialJumpBehavior__sinit], 0
+    cmp qword [g_TopViewInitialJumpBehavior__sinit], 0
     jne .L1
     cmp qword [g_jexc], 0
     je .L0
@@ -29,7 +30,7 @@ f_InitialJumpBehavior__clinit: ; jsig >I
     xor eax, eax
     jmp .ret
 .L0:
-    mov qword [g_InitialJumpBehavior__sinit], 1
+    mov qword [g_TopViewInitialJumpBehavior__sinit], 1
     cmp qword [g_jexc], 0
     je .L2
     xor eax, eax
@@ -59,7 +60,7 @@ f_InitialJumpBehavior__clinit: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InitialJumpBehavior__initFields: ; jsig I>I
+f_TopViewInitialJumpBehavior__initFields: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -80,7 +81,7 @@ f_InitialJumpBehavior__initFields: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitialJumpBehavior__init_0: ; jsig I>I
+f_TopViewInitialJumpBehavior__init_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8
@@ -106,7 +107,7 @@ f_InitialJumpBehavior__init_0: ; jsig I>I
     jmp .ret
 .L1:
     push qword [rbp+16]
-    call f_InitialJumpBehavior__initFields ; jsig I>I
+    call f_TopViewInitialJumpBehavior__initFields ; jsig I>I
     add rsp, 8
     push qword [rbp-8]
     push 0
@@ -118,11 +119,11 @@ f_InitialJumpBehavior__init_0: ; jsig I>I
     mov rsp, rbp
     pop rbp
     ret
-f_InitialJumpBehavior__new_0: ; jsig >I
+f_TopViewInitialJumpBehavior__new_0: ; jsig >I
     push rbp
     mov rbp, rsp
     sub rsp, 16
-    call f_InitialJumpBehavior__clinit ; jsig >I
+    call f_TopViewInitialJumpBehavior__clinit ; jsig >I
     cmp qword [g_jexc], 0
     je .L0
     xor eax, eax
@@ -130,13 +131,13 @@ f_InitialJumpBehavior__new_0: ; jsig >I
 .L0:
     call f_jr_enter ; jsig >I
     mov [rbp-8], rax
-    push jcid_InitialJumpBehavior
-    push jsize_InitialJumpBehavior
+    push jcid_TopViewInitialJumpBehavior
+    push jsize_TopViewInitialJumpBehavior
     call f_jnew ; jsig II>I
     add rsp, 16
     mov [rbp-16], rax
     push qword [rbp-16]
-    call f_InitialJumpBehavior__init_0 ; jsig I>I
+    call f_TopViewInitialJumpBehavior__init_0 ; jsig I>I
     add rsp, 8
     cmp qword [g_jexc], 0
     je .L1
@@ -156,7 +157,7 @@ f_InitialJumpBehavior__new_0: ; jsig >I
     mov rsp, rbp
     pop rbp
     ret
-f_InitialJumpBehavior__m_process_0: ; jsig I>I
+f_TopViewInitialJumpBehavior__m_process_0: ; jsig I>I
     push rbp
     mov rbp, rsp
     sub rsp, 8

@@ -15,6 +15,7 @@
 
 ; jclass PlayerTopViewCharacterBehavior extends TopViewCharacterBehavior
 ; jfield PlayerTopViewCharacterBehavior logUtil
+; jreflect PlayerTopViewCharacterBehavior logUtil:20:LogUtil
 ; jfref PlayerTopViewCharacterBehavior logUtil:LogUtil
 section .data
 g_PlayerTopViewCharacterBehavior__sinit: dq 0
@@ -205,7 +206,7 @@ f_PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO__xAllBinaryLayer_Dir
     call f_jm_getNextInstance_1__hO__xAllBinaryLayer ; jsig II>I
     add rsp, 16
     push rax
-    call f_jm_fireEvent_1__hO ; jsig II>I
+    call f_jm_fireEvent_1__hU ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -346,7 +347,6 @@ f_PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII__xAllBinaryTile
     mov rcx, rax
     pop rax
     add rax, rcx
-    movsxd rax, eax
     push rax
     push qword [rbp-16]
     call f_jm_getWidth_0 ; jsig I>I

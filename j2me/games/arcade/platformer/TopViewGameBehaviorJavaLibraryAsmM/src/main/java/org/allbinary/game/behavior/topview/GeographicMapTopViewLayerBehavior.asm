@@ -507,7 +507,7 @@ f_GeographicMapTopViewLayerBehavior__m_hasSolidBlock_2__pAA__xBasicGeographicMap
 .L6:
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jgetf_BLOCK_CELL_TYPE__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapCellTypeFactory ; jsig I>I
+    call f_jgetf_BLOCK_CELL_TYPE ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]
@@ -633,7 +633,7 @@ f_GeographicMapTopViewLayerBehavior__m_isOffMap_2__pAA__xBasicGeographicMapA_Geo
 .L6:
     push qword [rbp-8]
     push qword [rbp-40]
-    call f_jgetf_OFF_MAP_CELL_TYPE__of_org_dallbinary_dmedia_dgraphics_dgeography_dmap_dtopview_dBasicTopViewGeographicMapCellTypeFactory ; jsig I>I
+    call f_jgetf_OFF_MAP_CELL_TYPE ; jsig I>I
     add rsp, 8
     push rax
     push qword [rbp-24]

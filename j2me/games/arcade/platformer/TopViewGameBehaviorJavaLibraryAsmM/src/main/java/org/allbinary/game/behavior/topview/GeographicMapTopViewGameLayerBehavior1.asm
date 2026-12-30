@@ -15,6 +15,7 @@
 
 ; jclass GeographicMapTopViewGameLayerBehavior1 extends GeographicMapTopViewLayerBehavior
 ; jfield GeographicMapTopViewGameLayerBehavior1 logUtil gravityUtil geographicMapBehavior autoStepBlocks offsetY previousGeographicMapCellPosition
+; jreflect GeographicMapTopViewGameLayerBehavior1 logUtil:20:LogUtil gravityUtil:18:GravityUtil geographicMapBehavior:18:MultiGeographicMapBehavior autoStepBlocks:18:boolean offsetY:18:int previousGeographicMapCellPosition:2:GeographicMapCellPosition
 ; jprim GeographicMapTopViewGameLayerBehavior1 autoStepBlocks offsetY
 ; jfref GeographicMapTopViewGameLayerBehavior1 logUtil:LogUtil gravityUtil:GravityUtil geographicMapBehavior:MultiGeographicMapBehavior previousGeographicMapCellPosition:GeographicMapCellPosition
 section .data
@@ -333,10 +334,10 @@ f_GeographicMapTopViewGameLayerBehavior1__m_gravity_4__pOAAO__xVelocityPropertie
     call f_GeographicMapTopViewGameLayerBehavior1__uget_gravityUtil ; jsig I>I
     add rsp, 8
     push rax
-    call f_jgetf_GAME_GRAVITY_VELOCITY__of_org_dallbinary_dgame_dphysics_dacceleration_dGravityUtil ; jsig I>I
+    call f_jgetf_GAME_GRAVITY_VELOCITY ; jsig I>I
     add rsp, 8
     push rax
-    call f_jm_process_2__hOI__xVelocityProperties_int ; jsig III>I
+    call f_jm_process_2__hOU ; jsig III>I
     add rsp, 24
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -438,7 +439,6 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeograph
     mov rcx, rax
     pop rax
     add rax, rcx
-    movsxd rax, eax
     mov [rbp-48], rax
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -469,7 +469,6 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeograph
     mov rcx, rax
     pop rax
     add rax, rcx
-    movsxd rax, eax
     mov [rbp-56], rax
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -490,7 +489,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getPosition_4__pAOII__xBasicGeograph
     push rax
     push qword [rbp-48]
     push qword [rbp-56]
-    call f_jm_getCellPositionAtXYNoThrow_2__hII__xint_int ; jsig III>I
+    call f_jm_getCellPositionAtXYNoThrow_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_fret ; jsig II>I
@@ -541,7 +540,6 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO__xBasicGeogra
     mov rcx, rax
     pop rax
     add rax, rcx
-    movsxd rax, eax
     mov [rbp-40], rax
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -562,7 +560,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getLeftPosition_2__pAO__xBasicGeogra
     push rax
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_getCellPositionAtXYNoThrow_2__hII__xint_int ; jsig III>I
+    call f_jm_getCellPositionAtXYNoThrow_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_fret ; jsig II>I
@@ -598,7 +596,6 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeogr
     mov rcx, rax
     pop rax
     add rax, rcx
-    movsxd rax, eax
     mov [rbp-32], rax
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -621,7 +618,6 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeogr
     mov rcx, rax
     pop rax
     add rax, rcx
-    movsxd rax, eax
     mov [rbp-40], rax
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -642,7 +638,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getRightPosition_2__pAO__xBasicGeogr
     push rax
     push qword [rbp-32]
     push qword [rbp-40]
-    call f_jm_getCellPositionAtXYNoThrow_2__hII__xint_int ; jsig III>I
+    call f_jm_getCellPositionAtXYNoThrow_2__hII ; jsig III>I
     add rsp, 24
     push rax
     call f_jr_fret ; jsig II>I
@@ -837,7 +833,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_getGeographicMapCellPositionIfNotSol
     add rsp, 8
     push rax
     push 0
-    call f_jm_setint_1__hI__xint ; jsig II>I
+    call f_jm_setint_1__hI ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -1227,7 +1223,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO__xBasicGeographicMapA_
     sub rax, 1
     movsxd rax, eax
     push rax
-    call f_jm_getAt_2__hII__xint_int ; jsig III>I
+    call f_jm_getAt_2__hUU ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     push qword [rbp-64]
@@ -1336,7 +1332,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_left_4__pAAOO__xBasicGeographicMapA_
     add rsp, 8
     push rax
     push 0
-    call f_jm_setint_1__hI__xint ; jsig II>I
+    call f_jm_setint_1__hI ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
@@ -1487,7 +1483,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO__xBasicGeographicMapA
     sub rax, 1
     movsxd rax, eax
     push rax
-    call f_jm_getAt_2__hII__xint_int ; jsig III>I
+    call f_jm_getAt_2__hUU ; jsig III>I
     add rsp, 24
     mov [rbp-64], rax
     push qword [rbp-64]
@@ -1596,7 +1592,7 @@ f_GeographicMapTopViewGameLayerBehavior1__m_right_4__pAAOO__xBasicGeographicMapA
     add rsp, 8
     push rax
     push 0
-    call f_jm_setint_1__hI__xint ; jsig II>I
+    call f_jm_setint_1__hI ; jsig II>I
     add rsp, 16
     push qword [rbp-8]
     call f_jr_st ; jsig I>I
